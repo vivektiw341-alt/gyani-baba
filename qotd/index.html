@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>Question of the Day · Ayurveda Library</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
@@ -288,6 +291,12 @@ async function showOld(d){$('#oldList').innerHTML='<p class="mut">Loading…</p>
   try{const Qz=await (await fetch('quiz/'+d+'.json')).json();const mine=store.get('qotd-'+d);$('#oldList').innerHTML=reviewHTML(Qz,mine?mine.ans:null)}catch(e){$('#oldList').innerHTML='<p class="mut">Could not load</p>'}}
 
 init();
+/* if the page was left open (or restored by an in-app browser) after IST midnight, reload to show the new day's quiz — never mid-attempt */
+function dayCheck(){if(istDate()!==TODAY&&!tick)location.reload()}
+window.addEventListener('pageshow',e=>{if(e.persisted)dayCheck()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)dayCheck()});
+window.addEventListener('focus',dayCheck);
+setInterval(dayCheck,60000);
 </script>
 </body>
 </html>
