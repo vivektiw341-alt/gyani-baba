@@ -63,78 +63,78 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:20px 0 30px}
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="brand">Ayurveda Library · डॉ. विवेक तिवारी</div>
+  <div class="brand">Ayurveda Library · Dr. Vivek Tiwari</div>
   <h1>Question <span>of the Day</span></h1>
-  <p>रोज़ 10 सवाल · explanation और reference के साथ · Leaderboard</p>
+  <p>Ayurguru Daily Challenge – Test Your Concepts · 10 Questions · Leaderboard</p>
   <span class="chip" id="dateChip">…</span>
 </div></header>
 
 <main class="wrap">
   <div class="tabs" role="tablist">
-    <button class="tab" role="tab" aria-selected="true" data-t="quiz">आज का Quiz</button>
+    <button class="tab" role="tab" aria-selected="true" data-t="quiz">Today's Quiz</button>
     <button class="tab" role="tab" aria-selected="false" data-t="lb">Leaderboard</button>
-    <button class="tab" role="tab" aria-selected="false" data-t="old">पिछले Quiz</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="old">Past Quizzes</button>
   </div>
 
   <!-- QUIZ -->
   <section id="t-quiz">
     <div class="card" id="startCard">
-      <h2 style="margin:0">आज के 10 सवाल तैयार हैं 🎯</h2>
-      <p class="mut" style="margin:6px 0 0">दिन में एक ही attempt · सही उत्तर +1 · बराबर score पर कम समय वाला आगे · रात 11:59 तक</p>
-      <label for="nm">आपका नाम</label>
-      <input id="nm" autocomplete="name" placeholder="जैसे — Riya Sharma">
-      <label for="ph">Classplus registered मोबाइल नंबर</label>
-      <input id="ph" inputmode="numeric" maxlength="10" placeholder="10 अंकों का नंबर">
-      <p class="mut" style="margin:4px 0 0">नंबर leaderboard पर नहीं दिखेगा — सिर्फ़ एक attempt पक्का करने के लिए।</p>
+      <h2 style="margin:0">Today's 10 questions are ready 🎯</h2>
+      <p class="mut" style="margin:6px 0 0">One attempt per day · +1 for each correct answer · On equal scores, faster time ranks higher · Open till 11:59 PM</p>
+      <label for="nm">Your Name</label>
+      <input id="nm" autocomplete="name" placeholder="e.g. Riya Sharma">
+      <label for="ph">Classplus registered mobile number</label>
+      <input id="ph" inputmode="numeric" maxlength="10" placeholder="10-digit number">
+      <p class="mut" style="margin:4px 0 0">Your number will not be shown on the leaderboard — it is used only to allow one attempt per day.</p>
       <div class="err" id="err"></div>
-      <button class="btn" id="startBtn">Quiz शुरू करें →</button>
+      <button class="btn" id="startBtn">Start Quiz →</button>
     </div>
 
     <div class="card" id="qCard" hidden>
-      <div class="row"><b id="qNo">प्रश्न 1/10</b><span class="mut" id="timer">⏱ 0:00</span></div>
+      <div class="row"><b id="qNo">Question 1/10</b><span class="mut" id="timer">⏱ 0:00</span></div>
       <div class="prog"><i id="bar" style="width:0"></i></div>
       <div class="meta" id="qMeta"></div>
       <div class="q" id="qText"></div>
       <div id="opts"></div>
       <div class="row" style="margin-top:12px">
-        <button class="btn sec" id="prevBtn">← पिछला</button>
-        <button class="btn" id="nextBtn">अगला →</button>
+        <button class="btn sec" id="prevBtn">← Previous</button>
+        <button class="btn" id="nextBtn">Next →</button>
       </div>
     </div>
 
     <div id="result" hidden>
       <div class="card score">
-        <div class="mut">आपका score</div>
+        <div class="mut">Your Score</div>
         <div class="big" id="scoreBig">0/10</div>
         <div id="scoreMsg" style="margin-top:6px"></div>
         <div class="mut" id="scoreTime"></div>
-        <div style="margin-top:12px"><button class="btn sec" data-go="lb">Leaderboard देखें</button></div>
+        <div style="margin-top:12px"><button class="btn sec" data-go="lb">View Leaderboard</button></div>
       </div>
-      <h2 style="font-size:20px">उत्तर और व्याख्या</h2>
+      <h2 style="font-size:20px">Answers & Explanations</h2>
       <div id="review"></div>
     </div>
 
     <div class="card" id="noQuiz" hidden>
-      <h2 style="margin:0">आज का quiz जल्द आ रहा है ⏳</h2>
-      <p class="mut">तब तक पिछले quiz हल करें।</p>
+      <h2 style="margin:0">Today's quiz is coming soon ⏳</h2>
+      <p class="mut">Meanwhile, practise the past quizzes.</p>
     </div>
   </section>
 
   <!-- LEADERBOARD -->
   <section id="t-lb" hidden>
     <div class="card">
-      <div class="row"><h2 style="margin:0;font-size:20px">🏆 आज का Leaderboard</h2><button class="btn sec" id="lbRefresh" style="min-height:38px;padding:0 14px;font-size:14px">↻ Refresh</button></div>
-      <p class="mut" style="margin:4px 0 10px" id="lbNote">नया score आने में 2–5 मिनट लग सकते हैं।</p>
-      <table class="lb"><thead><tr><th>#</th><th>नाम</th><th>Score</th><th>समय</th></tr></thead><tbody id="lbBody"><tr><td colspan="4" class="mut">लोड हो रहा है…</td></tr></tbody></table>
+      <div class="row"><h2 style="margin:0;font-size:20px">🏆 Today's Leaderboard</h2><button class="btn sec" id="lbRefresh" style="min-height:38px;padding:0 14px;font-size:14px">↻ Refresh</button></div>
+      <p class="mut" style="margin:4px 0 10px" id="lbNote">New scores may take 2–5 minutes to appear.</p>
+      <table class="lb"><thead><tr><th>#</th><th>Name</th><th>Score</th><th>Time</th></tr></thead><tbody id="lbBody"><tr><td colspan="4" class="mut">Loading…</td></tr></tbody></table>
     </div>
   </section>
 
   <!-- ARCHIVE -->
   <section id="t-old" hidden>
     <div class="card">
-      <label for="oldSel" style="margin-top:0">दिन चुनें</label>
+      <label for="oldSel" style="margin-top:0">Select a day</label>
       <select id="oldSel"></select>
-      <p class="mut" style="margin:6px 0 0">पिछले quiz practice के लिए हैं — इनका score leaderboard में नहीं जुड़ता।</p>
+      <p class="mut" style="margin:6px 0 0">Past quizzes are for practice — their scores are not added to the leaderboard.</p>
     </div>
     <div id="oldList"></div>
   </section>
@@ -156,7 +156,7 @@ const TODAY=istDate();
 const L='ABCD';
 let INDEX=[],QUIZ=null,ans=[],cur=0,t0=0,tick=null,ME=null;
 
-const fmtDate=s=>new Date(s+'T00:00:00').toLocaleDateString('hi-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const fmtDate=s=>new Date(s+'T00:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 const fmtT=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 $('#dateChip').textContent=fmtDate(TODAY);
@@ -197,13 +197,13 @@ async function fetchRows(){
 }
 function board(rows,date){const seen=new Set();return rows.filter(r=>r.date===date).filter(r=>!seen.has(r.id)&&seen.add(r.id)).sort((a,b)=>b.score-a.score||a.secs-b.secs)}
 async function loadLB(){
-  const tb=$('#lbBody');tb.innerHTML='<tr><td colspan="4" class="mut">लोड हो रहा है…</td></tr>';
+  const tb=$('#lbBody');tb.innerHTML='<tr><td colspan="4" class="mut">Loading…</td></tr>';
   let list=[];try{list=board(await fetchRows(),TODAY)}catch(e){}
   const mine=store.get('qotd-'+TODAY);
   if(mine&&!list.some(r=>r.id===mine.id)){list.push({...mine,pending:1});list.sort((a,b)=>b.score-a.score||a.secs-b.secs)}
-  if(!list.length){tb.innerHTML='<tr><td colspan="4" class="mut">अभी तक किसी ने attempt नहीं किया — पहले आप! 🚀</td></tr>';return}
+  if(!list.length){tb.innerHTML='<tr><td colspan="4" class="mut">No attempts yet — be the first! 🚀</td></tr>';return}
   const md=['🥇','🥈','🥉'];
-  tb.innerHTML=list.slice(0,50).map((r,i)=>`<tr class="${mine&&r.id===mine.id?'me':''}"><td>${i<3?`<span class="medal">${md[i]}</span>`:i+1}</td><td>${esc(r.name)}${r.pending?' <span class="mut">(जुड़ रहा है)</span>':''}</td><td><b>${r.score}/10</b></td><td>${fmtT(r.secs)}</td></tr>`).join('');
+  tb.innerHTML=list.slice(0,50).map((r,i)=>`<tr class="${mine&&r.id===mine.id?'me':''}"><td>${i<3?`<span class="medal">${md[i]}</span>`:i+1}</td><td>${esc(r.name)}${r.pending?' <span class="mut">(updating)</span>':''}</td><td><b>${r.score}/10</b></td><td>${fmtT(r.secs)}</td></tr>`).join('');
   if(mine){const rk=list.findIndex(r=>r.id===mine.id)+1;if(rk>50)tb.innerHTML+=`<tr class="me"><td>${rk}</td><td>${esc(mine.name)}</td><td><b>${mine.score}/10</b></td><td>${fmtT(mine.secs)}</td></tr>`}
 }
 $('#lbRefresh').onclick=loadLB;
@@ -220,12 +220,12 @@ async function init(){
 }
 $('#startBtn').onclick=async()=>{
   const name=$('#nm').value.trim().replace(/\s+/g,' '),phone=$('#ph').value.replace(/\D/g,'');
-  if(name.length<2)return $('#err').textContent='कृपया अपना नाम लिखें';
-  if(!/^[6-9]\d{9}$/.test(phone))return $('#err').textContent='सही 10 अंकों का मोबाइल नंबर लिखें';
-  $('#err').textContent='';$('#startBtn').disabled=true;$('#startBtn').textContent='जाँच हो रही है…';
+  if(name.length<2)return $('#err').textContent='Please enter your name';
+  if(!/^[6-9]\d{9}$/.test(phone))return $('#err').textContent='Please enter a valid 10-digit mobile number';
+  $('#err').textContent='';$('#startBtn').disabled=true;$('#startBtn').textContent='Checking…';
   const id=await sha(phone);
   try{const prev=(await fetchRows()).find(r=>r.date===TODAY&&r.id===id);
-    if(prev){$('#err').textContent=`इस नंबर से आज का quiz हो चुका है (score ${prev.score}/10)। कल फिर आइए!`;$('#startBtn').disabled=false;$('#startBtn').textContent='Quiz शुरू करें →';return}}catch(e){}
+    if(prev){$('#err').textContent=`Today's quiz has already been attempted with this number (score ${prev.score}/10). Come back tomorrow!`;$('#startBtn').disabled=false;$('#startBtn').textContent='Start Quiz →';return}}catch(e){}
   store.set('qotd-user',{name,phone});ME={name,phone,id};
   ans=new Array(QUIZ.questions.length).fill(null);cur=0;t0=Date.now();
   $('#startCard').hidden=true;$('#qCard').hidden=false;
@@ -234,13 +234,13 @@ $('#startBtn').onclick=async()=>{
 };
 function drawQ(){
   const Q=QUIZ.questions[cur],n=QUIZ.questions.length;
-  $('#qNo').textContent=`प्रश्न ${cur+1}/${n}`;$('#bar').style.width=(ans.filter(a=>a!==null).length/n*100)+'%';
+  $('#qNo').textContent=`Question ${cur+1}/${n}`;$('#bar').style.width=(ans.filter(a=>a!==null).length/n*100)+'%';
   $('#qMeta').innerHTML=`<b>${esc(Q.subject)}</b><b>${esc(Q.type||'')}</b>`;
   $('#qText').innerHTML=bi(Q.q);
   $('#opts').innerHTML=Q.options.map((o,i)=>`<button class="opt" aria-pressed="${ans[cur]===i}" data-i="${i}"><span class="k">${L[i]}</span><span>${bi(o)}</span></button>`).join('');
   $('#opts').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ans[cur]=+b.dataset.i;drawQ();if(cur<n-1)setTimeout(()=>{cur++;drawQ()},250)});
   $('#prevBtn').disabled=cur===0;
-  $('#nextBtn').textContent=cur===n-1?'Submit ✓':'अगला →';
+  $('#nextBtn').textContent=cur===n-1?'Submit ✓':'Next →';
 }
 $('#prevBtn').onclick=()=>{if(cur>0){cur--;drawQ()}};
 $('#nextBtn').onclick=()=>{const n=QUIZ.questions.length;
@@ -250,7 +250,7 @@ $('#nextBtn').onclick=()=>{const n=QUIZ.questions.length;
   submit();
 };
 let warned=false;
-function confirmLeft(left){if(warned)return true;warned=true;$('#qNo').textContent=`⚠ ${left} प्रश्न बाकी हैं — फिर भी Submit दबाएँ`;return false}
+function confirmLeft(left){if(warned)return true;warned=true;$('#qNo').textContent=`⚠ ${left} question(s) unanswered — tap Submit again to finish`;return false}
 function submit(){
   clearInterval(tick);const secs=Math.round((Date.now()-t0)/1000);
   const score=QUIZ.questions.reduce((s,q,i)=>s+(ans[i]===q.ans?1:0),0);
@@ -265,27 +265,27 @@ function submit(){
 function showResult(rec){
   $('#startCard').hidden=true;$('#qCard').hidden=true;$('#result').hidden=false;
   $('#scoreBig').textContent=rec.score+'/'+QUIZ.questions.length;
-  $('#scoreMsg').textContent=rec.score>=9?'शानदार! 🌟 आप तो टॉपर हैं':rec.score>=7?'बहुत बढ़िया! 👏':rec.score>=5?'अच्छा प्रयास 👍 व्याख्या ज़रूर पढ़ें':'कोई बात नहीं — नीचे व्याख्या पढ़कर revise करें 📖';
-  $('#scoreTime').textContent=`${rec.name} · समय ${fmtT(rec.secs)}`;
+  $('#scoreMsg').textContent=rec.score>=9?'Excellent! 🌟 Topper performance':rec.score>=7?'Great job! 👏':rec.score>=5?'Good effort 👍 Read the explanations below':'Keep going! Revise with the explanations below 📖';
+  $('#scoreTime').textContent=`${rec.name} · Time ${fmtT(rec.secs)}`;
   $('#review').innerHTML=reviewHTML(QUIZ,rec.ans);
 }
 function reviewHTML(Qz,given){
   return Qz.questions.map((Q,i)=>{const g=given?given[i]:null;
-    return `<div class="card"><div class="meta"><b>प्रश्न ${i+1}</b><b>${esc(Q.subject)}</b>${given?(g===Q.ans?'<b style="background:var(--okb);color:var(--ok)">✓ सही</b>':g===null?'<b>— छोड़ा</b>':'<b style="background:var(--badb);color:var(--bad)">✗ गलत</b>'):''}</div>
+    return `<div class="card"><div class="meta"><b>Q ${i+1}</b><b>${esc(Q.subject)}</b>${given?(g===Q.ans?'<b style="background:var(--okb);color:var(--ok)">✓ Correct</b>':g===null?'<b>— Skipped</b>':'<b style="background:var(--badb);color:var(--bad)">✗ Wrong</b>'):''}</div>
     <div class="q">${bi(Q.q)}</div>
     ${Q.options.map((o,j)=>`<div class="opt ${j===Q.ans?'ok':(j===g?'bad':'')}" style="cursor:default"><span class="k">${L[j]}</span><span>${bi(o)}</span></div>`).join('')}
-    <div class="exp"><b>उत्तर: ${L[Q.ans]}</b><br>${Q.shloka?`<div class="shl">${esc(Q.shloka)}</div>`:''}${bi(Q.exp)}<div class="ref">संदर्भ: ${esc(Q.ref)}</div></div></div>`}).join('');
+    <div class="exp"><b>Answer: ${L[Q.ans]}</b><br>${Q.shloka?`<div class="shl">${esc(Q.shloka)}</div>`:''}${bi(Q.exp)}<div class="ref">Reference: ${esc(Q.ref)}</div></div></div>`}).join('');
 }
 
 /* ---------- archive ---------- */
 let oldReady=false;
 function renderOld(){
   const past=INDEX.filter(d=>d<TODAY);const sel=$('#oldSel');
-  if(!past.length){sel.innerHTML='<option>अभी कोई पिछला quiz नहीं</option>';$('#oldList').innerHTML='';return}
+  if(!past.length){sel.innerHTML='<option>No past quizzes yet</option>';$('#oldList').innerHTML='';return}
   if(!oldReady){sel.innerHTML=past.map(d=>`<option value="${d}">${fmtDate(d)}</option>`).join('');sel.onchange=()=>showOld(sel.value);oldReady=true;showOld(past[0])}
 }
-async function showOld(d){$('#oldList').innerHTML='<p class="mut">लोड हो रहा है…</p>';
-  try{const Qz=await (await fetch('quiz/'+d+'.json')).json();const mine=store.get('qotd-'+d);$('#oldList').innerHTML=reviewHTML(Qz,mine?mine.ans:null)}catch(e){$('#oldList').innerHTML='<p class="mut">लोड नहीं हुआ</p>'}}
+async function showOld(d){$('#oldList').innerHTML='<p class="mut">Loading…</p>';
+  try{const Qz=await (await fetch('quiz/'+d+'.json')).json();const mine=store.get('qotd-'+d);$('#oldList').innerHTML=reviewHTML(Qz,mine?mine.ans:null)}catch(e){$('#oldList').innerHTML='<p class="mut">Could not load</p>'}}
 
 init();
 </script>
