@@ -47,6 +47,8 @@ table.mt th{background:var(--ind2)}
 .opt.bad{border-color:var(--bad);background:var(--badb)}
 .exp{background:#fbf7ee;border-left:4px solid var(--saf);border-radius:8px;padding:10px 12px;margin-top:10px;font-size:15.5px}
 .shl{font-family:'Tiro Devanagari Sanskrit',serif;color:#7a3e00;white-space:pre-line;margin-bottom:6px}
+.gap{display:block;height:2px}
+.hd{color:var(--ind)}
 .ref{font-weight:800;color:var(--ind);margin-top:6px}
 .score{text-align:center}
 .score .big{font-size:56px;font-weight:800;color:var(--ind);line-height:1}
@@ -165,8 +167,11 @@ function bi(txt){
   const flush=()=>{if(!tbl.length)return;const rows=tbl.filter(r=>!/^\|\s*-/.test(r)).map(r=>r.replace(/^\||\|$/g,'').split('|').map(c=>esc(c.trim())));
     out+='<table class="mt">'+rows.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${c}</td>`:`<th>${c}</th>`).join('')+'</tr>').join('')+'</table>';tbl=[]};
   lines.forEach((ln,i)=>{if(ln.trim().startsWith('|')){tbl.push(ln.trim());return}flush();
-    const isEn=i>0&&/^[\x00-\x7F]+$/.test(ln.replace(/[–—’‘“”]/g,''))&&/[A-Za-z]/.test(ln);
-    out+=isEn?`<span class="en">${esc(ln)}</span>`:(out&&!out.endsWith('</table>')?'<br>':'')+esc(ln)});
+    if(i>0&&ln.trim()===lines[i-1].trim())return;
+    if(!ln.trim()){out+='<span class="gap"></span>';return}
+    const isEn=i>0&&/^[\x00-\x7F]+$/.test(ln.replace(/[–—’‘“”•]/g,''))&&/[A-Za-z]/.test(ln);
+    const body=/—\s*$/.test(ln)?`<b class="hd">${esc(ln.replace(/\s*—\s*$/,''))}</b>`:esc(ln).replace(/^(सम्बन्धित विषय|विभिन्न आचार्यों का मत)(\s*\([^)]*\))?\s*—/,'<b class="hd">$1$2 —</b>');
+    out+=isEn?`<span class="en">${esc(ln)}</span>`:(out&&!out.endsWith('</table>')&&!out.endsWith('</span>')?'<br>':(out.endsWith('</span>')?'<br>':''))+body});
   flush();return out;
 }
 

@@ -14,38 +14,38 @@
       ],
       "ans": 0,
       "shloka": "कालबुद्धीन्द्रियार्थानां योगो मिथ्या न चाति च।\nद्वयाश्रयाणां व्याधीनां त्रिविधो हेतुसंग्रहः॥",
-      "exp": "काल (परिणाम), बुद्धि (प्रज्ञापराध) और इन्द्रियार्थ (असात्म्येन्द्रियार्थसंयोग) — इन तीनों का मिथ्या, अयोग और अतियोग शारीरिक व मानसिक (द्वयाश्रय) रोगों का त्रिविध हेतु संग्रह है।\nMithya-yoga, ayoga and atiyoga of Kala, Buddhi and Indriyartha are the three-fold causes of both somatic and psychic diseases.",
+      "exp": "काल (परिणाम), बुद्धि (प्रज्ञापराध) और इन्द्रियार्थ (असात्म्येन्द्रियार्थसंयोग) — इनका मिथ्यायोग, अयोग और अतियोग शारीरिक व मानसिक (द्वयाश्रय) रोगों का त्रिविध हेतु है।\nMithya-yoga, ayoga and atiyoga of Kala, Buddhi and Indriyartha are the three-fold causes of both somatic and psychic diseases.\n\nविभिन्न आचार्यों का मत —\n• वाग्भट: काल, अर्थ और कर्म का हीन, मिथ्या और अतियोग रोग का तथा सम्यग्योग आरोग्य का एकमात्र कारण है (अ.हृ.सू. 1/19)। यहाँ 'बुद्धि' के स्थान पर 'कर्म' शब्द है।\n• चरक: इन्हीं तीनों के सम्यग्योग को प्रकृति (आरोग्य) का कारण कहा।\nVagbhata uses 'Karma' in place of 'Buddhi'; samyak-yoga of the three is the cause of health.",
       "ref": "च.सू. 1/54"
     },
     {
       "subject": "सुश्रुत संहिता",
       "type": "One-liner",
-      "q": "आचार्य सुश्रुत के अनुसार यन्त्रों की संख्या कितनी है?\nAccording to Acharya Sushruta, how many Yantras are there?",
+      "q": "आचार्य सुश्रुत के अनुसार यन्त्रों की कुल संख्या कितनी है?\nAccording to Acharya Sushruta, the total number of Yantras is?",
       "options": [
         "20\n20",
         "101\n101",
         "108\n108",
-        "24\n24"
+        "26\n26"
       ],
       "ans": 1,
       "shloka": "यन्त्रशतमेकोत्तरम्, अत्र हस्तमेव प्रधानतमं यन्त्राणामवगच्छ।",
-      "exp": "सुश्रुत ने यन्त्र 101 बताए हैं और सभी यन्त्रों में हाथ (हस्त) को प्रधानतम यन्त्र कहा है, क्योंकि हाथ के बिना किसी यन्त्र का प्रयोग सम्भव नहीं। (शस्त्र 20 हैं — सु.सू. 8)\nSushruta describes 101 Yantras and calls the hand the chief Yantra. (Shastras are 20 — Su.Su. 8)",
+      "exp": "सुश्रुत ने 101 यन्त्र बताए और हाथ (हस्त) को प्रधानतम यन्त्र कहा, क्योंकि हाथ के बिना किसी यन्त्र का प्रयोग सम्भव नहीं।\nSushruta describes 101 Yantras; the hand is the chief Yantra.\n\nसम्बन्धित विषय — यन्त्रों के 6 प्रकार: स्वस्तिक (24), संदंश (2), ताल (2), नाडी (20), शलाका (28), उपयन्त्र (25) = 101।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत: शस्त्र 20 (सु.सू. 8)।\n• वाग्भट: शस्त्र 26 (अ.हृ.सू. 26)।\nShastras: Sushruta 20, Vagbhata 26.",
       "ref": "सु.सू. 7/3"
     },
     {
-      "subject": "अष्टाङ्ग हृदय",
-      "type": "One-liner",
-      "q": "अष्टाङ्ग हृदय के मंगलाचरण में किसे नमस्कार किया गया है?\nIn the Mangalacharana of Ashtanga Hridaya, salutation is offered to?",
+      "subject": "रोग निदान · Clinical",
+      "type": "Clinical",
+      "q": "40 वर्षीय रोगी को हाथ-पैर, गुल्फ, जानु और त्रिक सन्धियों में शोथ व वेदना है। वेदना एक सन्धि से दूसरी में जाती है और बिच्छू के डंक जैसी है। साथ में अरुचि, गौरव और अग्निमांद्य है। सम्भावित निदान क्या है?\nA 40-year-old has swelling and pain in joints of hands, feet, ankles, knees and sacral region; the pain shifts from joint to joint and is like a scorpion sting, with anorexia, heaviness and weak digestion. Most likely diagnosis?",
       "options": [
-        "धन्वन्तरि\nDhanvantari",
-        "ब्रह्मा\nBrahma",
-        "अपूर्व वैद्य\nApurva Vaidya (the unique physician)",
-        "अश्विनीकुमार\nAshvini Kumars"
+        "वातरक्त\nVatarakta",
+        "सन्धिगत वात\nSandhigata Vata",
+        "आमवात\nAmavata",
+        "क्रोष्टुकशीर्ष\nKroshtukashirsha"
       ],
       "ans": 2,
-      "shloka": "रागादिरोगान् सततानुषक्तानशेषकायप्रसृतानशेषान्।\nऔत्सुक्यमोहारतिदाञ्जघान योऽपूर्ववैद्याय नमोऽस्तु तस्मै॥",
-      "exp": "जिसने सदा साथ रहने वाले, पूरे शरीर में फैले, औत्सुक्य-मोह-अरति देने वाले राग आदि (मानस) रोगों का नाश किया — उस अपूर्व वैद्य को नमस्कार।\nSalutation to the 'Apurva Vaidya' who destroyed raga and other mental afflictions.",
-      "ref": "अ.हृ.सू. 1/1"
+      "shloka": "हस्तपादशिरोगुल्फत्रिकजानूरुसन्धिषु।\nकरोति सरुजं शोथं यत्र दोषः प्रपद्यते।\nस देशो रुज्यतेऽत्यर्थं व्याविद्ध इव वृश्चिकैः॥",
+      "exp": "अनेक सन्धियों में सरुज शोथ, वृश्चिकदंशवत् वेदना और अग्निमांद्य, अरुचि, गौरव जैसे आम के लक्षण — यह आमवात है।\nMultiple joint swelling, scorpion-sting-like pain and Ama features indicate Amavata.\n\nसम्बन्धित विषय — चिकित्सा सूत्र (चक्रदत्त): लंघन, स्वेदन, तिक्त-कटु-दीपन द्रव्य, विरेचन, स्नेहपान और बस्ति।\n\nविभिन्न आचार्यों का मत —\n• माधवकर: आमवात को पहली बार स्वतन्त्र रोग के रूप में वर्णित किया।\n• चक्रदत्त: इसकी विस्तृत चिकित्सा दी।\n• वातरक्त से भेद: वातरक्त प्रायः पाद के अंगुष्ठ या अंगुलि सन्धि से शुरू होता है और इसमें रक्त की दुष्टि प्रधान है।\nMadhavakara first described Amavata as a separate disease; Vatarakta usually starts in small joints of the feet with Rakta involvement.",
+      "ref": "मा.नि. 25"
     },
     {
       "subject": "द्रव्यगुण",
@@ -59,7 +59,7 @@
       ],
       "ans": 0,
       "shloka": "",
-      "exp": "सर्पगन्धा — Rauwolfia serpentina, कुल Apocynaceae (Solanaceae नहीं; Solanaceae में अश्वगन्धा, कण्टकारी, बृहती आते हैं)। मूल का प्रयोग निद्राजनन व उच्च रक्तचाप में।\nSarpagandha belongs to Apocynaceae, not Solanaceae (Ashwagandha, Kantakari belong to Solanaceae).",
+      "exp": "सर्पगन्धा — Rauwolfia serpentina, कुल Apocynaceae (Solanaceae नहीं)। इसके मूल का प्रयोग निद्राजनन और उच्च रक्तचाप में होता है। मुख्य alkaloid Reserpine है।\nSarpagandha belongs to Apocynaceae, not Solanaceae; root is hypnotic and antihypertensive (Reserpine).\n\nसम्बन्धित विषय —\n• Apocynaceae कुल के अन्य द्रव्य: कुटज, करवीर।\n• Solanaceae कुल के द्रव्य: अश्वगन्धा, कण्टकारी, बृहती, धत्तूर।\nOther Apocynaceae: Kutaja, Karavira. Solanaceae: Ashwagandha, Kantakari, Brihati, Dhattura.",
       "ref": "द्रव्यगुण विज्ञान भाग-2 (प्रियव्रत शर्मा)"
     },
     {
@@ -74,7 +74,7 @@
       ],
       "ans": 3,
       "shloka": "",
-      "exp": "क्रम — स्वेदन → मर्दन → मूर्च्छन → उत्थापन → पातन → बोधन (रोधन) → नियमन → दीपन। प्रथम संस्कार स्वेदन है।\nOrder: Svedana, Mardana, Murchhana, Utthapana, Patana, Bodhana, Niyamana, Deepana.",
+      "exp": "क्रम — स्वेदन → मर्दन → मूर्च्छन → उत्थापन → पातन → बोधन (रोधन) → नियमन → दीपन। प्रथम संस्कार स्वेदन है।\nOrder: Svedana, Mardana, Murchhana, Utthapana, Patana, Bodhana, Niyamana, Deepana.\n\nसम्बन्धित विषय — पारद के कुल 18 संस्कार बताए गए हैं। प्रथम 8 संस्कार देहसिद्धि (औषधि प्रयोग) के लिए पर्याप्त माने गए हैं, शेष लोहवाद (धातुवाद) के लिए।\nIn total 18 samskaras are described; the first 8 suffice for therapeutic use, the rest are for Lohavada.",
       "ref": "र.र.स. 11"
     },
     {
@@ -89,53 +89,53 @@
       ],
       "ans": 1,
       "shloka": "पञ्चविधं कषायकल्पनम्, तद्यथा — स्वरसः, कल्कः, शृतः, शीतः, फाण्टः कषाय इति। ... तेषां यथापूर्वं बलाधिक्यम्।",
-      "exp": "स्वरस, कल्क, शृत (क्वाथ), शीत (हिम), फाण्ट — इनमें पूर्व-पूर्व कल्पना अधिक बलवान है, अतः स्वरस सबसे बलवान और फाण्ट सबसे लघु है।\nEach preceding one is stronger: Svarasa is the most potent, Phanta the lightest.",
+      "exp": "स्वरस, कल्क, शृत (क्वाथ), शीत (हिम), फाण्ट — इनमें पहले वाली कल्पना अधिक बलवान है। अतः स्वरस सबसे बलवान और फाण्ट सबसे लघु है।\nEach preceding one is stronger: Svarasa is the most potent, Phanta the lightest.\n\nविभिन्न आचार्यों का मत —\n• चरक: 'यथापूर्वं बलाधिक्यम्' — पहले वाली अधिक बलवान (च.सू. 4/7)।\n• शार्ङ्गधर: वही पाँच कल्पनाएँ बताईं और कहा कि आगे वाली क्रमशः लघु होती हैं — 'लघवः स्युर्यथोत्तरम्' (शा.सं.म.ख. 1)।\n• कल्पना का चयन रोग और रोगी के बल के अनुसार करना चाहिए।\nCharaka and Sharangadhara agree: potency decreases from Svarasa to Phanta; choose according to the strength of disease and patient.",
       "ref": "च.सू. 4/7"
     },
     {
-      "subject": "स्वस्थवृत्त",
-      "type": "Assertion - Reason",
-      "q": "कथन (A) - स्वस्थ व्यक्ति को ब्राह्म मुहूर्त में उठना चाहिए।\nAssertion (A) - A healthy person should wake up in Brahma Muhurta.\nकारण (R) - यह आयु की रक्षा के लिए है।\nReason (R) - It is for the protection of life (Ayu).",
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "पित्तल आहार अधिक लेने वाले रोगी के नेत्र, त्वचा, नख और मुख हरिद्रा वर्ण के हैं। मूत्र रक्त-पीत है और रोगी भेक (मेंढक) वर्ण का दिखता है। चरक के अनुसार प्रधान शोधन क्या है?\nA patient on excess Pitta-aggravating diet has turmeric-yellow eyes, skin, nails and face, reddish-yellow urine and a frog-like complexion. Per Charaka, the main Shodhana is?",
       "options": [
-        "A और R दोनों सही, R, A की सही व्याख्या है\nBoth A and R true, R is the correct explanation of A",
-        "A और R दोनों सही, पर R, A की सही व्याख्या नहीं\nBoth true, but R is not the correct explanation of A",
-        "A सही, R गलत\nA true, R false",
-        "A गलत, R सही\nA false, R true"
+        "वमन\nVamana",
+        "विरेचन\nVirechana",
+        "निरूह बस्ति\nNiruha Basti",
+        "नस्य\nNasya"
       ],
-      "ans": 0,
-      "shloka": "ब्राह्मे मुहूर्त उत्तिष्ठेत् स्वस्थो रक्षार्थमायुषः।",
-      "exp": "वाग्भट दिनचर्या का आरम्भ इसी से करते हैं — स्वस्थ व्यक्ति आयु की रक्षा हेतु ब्राह्म मुहूर्त में उठे। अतः R, A की सही व्याख्या है।\nVagbhata states one should rise in Brahma Muhurta for protecting life — R explains A.",
-      "ref": "अ.हृ.सू. 2/1"
+      "ans": 1,
+      "shloka": "",
+      "exp": "यह कोष्ठाश्रया (बहुपित्ता) कामला के लक्षण हैं। पित्त प्रधान रोग में विरेचन श्रेष्ठ शोधन है। चरक ने कामला में मृदु और तिक्त द्रव्यों से विरेचन बताया है।\nThese are features of Koshthashrita (Bahupitta) Kamala; Virechana is the main Shodhana.\n\nसम्बन्धित विषय —\n• शाखाश्रया (रुद्धपथ) कामला: इसमें मल तिल-पिष्ट (सफेद) निकलता है। यहाँ पहले कफ-वात हर, कटु, तीक्ष्ण चिकित्सा से पित्त को कोष्ठ में लाते हैं, फिर कामला की चिकित्सा करते हैं।\n• कुम्भकामला और हलीमक — कामला की उपेक्षा से होने वाली अवस्थाएँ।\n\nविभिन्न आचार्यों का मत —\n• चरक: कामला को पाण्डु के बाद होने वाला रोग माना।\n• सुश्रुत: कामला को पाण्डु की ही एक अवस्था विशेष माना।\nIn Shakhashrita Kamala, Pitta is first brought back to the Koshtha. Charaka treats Kamala as a sequel of Pandu, Sushruta as a stage of Pandu.",
+      "ref": "च.चि. 16"
     },
     {
-      "subject": "रोग निदान",
+      "subject": "Modern · Paediatrics",
       "type": "One-liner",
-      "q": "माधव निदान पर 'मधुकोश' व्याख्या के रचयिता कौन हैं?\nWho wrote the 'Madhukosha' commentary on Madhava Nidana?",
+      "q": "Koplik spots किस रोग में देखे जाते हैं?\nKoplik spots are seen in?",
       "options": [
-        "चक्रपाणि दत्त\nChakrapani Datta",
-        "अरुणदत्त\nArunadatta",
-        "विजयरक्षित एवं श्रीकण्ठदत्त\nVijayarakshita & Srikanthadatta",
-        "डल्हण\nDalhana"
+        "Rubella\nRubella",
+        "Chickenpox\nChickenpox",
+        "Scarlet fever\nScarlet fever",
+        "Measles\nMeasles"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "Koplik spots Measles (खसरा / रोमान्तिका) की prodromal stage में दिखते हैं। ये गाल के अन्दर (buccal mucosa), lower molars के सामने, लाल पृष्ठभूमि पर नमक के दानों जैसे सफेद धब्बे होते हैं। ये rash आने से 1–2 दिन पहले दिखते हैं।\nKoplik spots: white 'salt-grain' spots on red buccal mucosa opposite lower molars, in the prodromal stage of measles, 1–2 days before the rash.\n\nसम्बन्धित विषय —\n• Forchheimer spots: Rubella में (soft palate पर)।\n• Strawberry tongue: Scarlet fever और Kawasaki disease में।\n• Measles vaccine (MR) — 9–12 माह और 16–24 माह पर (UIP)।\nForchheimer spots: Rubella; Strawberry tongue: Scarlet fever, Kawasaki; MR vaccine at 9–12 and 16–24 months.",
+      "ref": "Park's Textbook of Preventive & Social Medicine"
+    },
+    {
+      "subject": "Modern · Emergency",
+      "type": "Clinical",
+      "q": "Penicillin injection के कुछ मिनट बाद रोगी को श्वासकृच्छ्र, wheeze, urticaria और BP 80/50 mmHg हो जाता है। प्रथम drug of choice क्या है?\nMinutes after a penicillin injection, a patient develops breathlessness, wheeze, urticaria and BP 80/50 mmHg. First drug of choice?",
+      "options": [
+        "Hydrocortisone IV\nHydrocortisone IV",
+        "Chlorpheniramine IV\nChlorpheniramine IV",
+        "Adrenaline 1:1000 IM\nAdrenaline 1:1000 IM",
+        "Salbutamol nebulisation\nSalbutamol nebulisation"
       ],
       "ans": 2,
       "shloka": "",
-      "exp": "मधुकोश व्याख्या विजयरक्षित ने आरम्भ की और उनके शिष्य श्रीकण्ठदत्त ने पूर्ण की। (चक्रपाणि — चरक पर आयुर्वेददीपिका; अरुणदत्त — अ.हृ. पर सर्वाङ्गसुन्दरा; डल्हण — सुश्रुत पर निबन्धसंग्रह)\nStarted by Vijayarakshita and completed by his disciple Srikanthadatta.",
-      "ref": "माधव निदान (मधुकोश व्याख्या)"
-    },
-    {
-      "subject": "काय चिकित्सा",
-      "type": "Match the following",
-      "q": "चरक चिकित्सा स्थान के अध्याय क्रमांक से मिलान कीजिए —\nMatch Charaka Chikitsa Sthana chapter numbers —\n| सूची-I (अध्याय) | सूची-II (विषय) |\n|---|---|\n| A. च.चि. 1 | 1. ज्वर |\n| B. च.चि. 2 | 2. रक्तपित्त |\n| C. च.चि. 3 | 3. रसायन |\n| D. च.चि. 4 | 4. वाजीकरण |",
-      "options": [
-        "A-3, B-4, C-1, D-2",
-        "A-4, B-3, C-1, D-2",
-        "A-3, B-4, C-2, D-1",
-        "A-1, B-2, C-3, D-4"
-      ],
-      "ans": 0,
-      "shloka": "",
-      "exp": "चरक चिकित्सा स्थान — 1. रसायन, 2. वाजीकरण, 3. ज्वर, 4. रक्तपित्त। रसायन-वाजीकरण स्वस्थ के ऊर्जस्कर हैं, इसलिए पहले; रोगों में ज्वर प्रधान होने से रोग-चिकित्सा ज्वर से आरम्भ होती है।\nCh. Chi. 1 Rasayana, 2 Vajikarana, 3 Jvara, 4 Raktapitta.",
-      "ref": "च.चि. 1-4"
+      "exp": "यह Anaphylaxis है। प्रथम और जीवनरक्षक औषधि Adrenaline (1:1000) है। Adult dose 0.5 ml (0.5 mg) IM, जाँघ के anterolateral भाग में। आवश्यकता होने पर हर 5 मिनट पर दोहराएँ।\nThis is anaphylaxis: Adrenaline 1:1000, 0.5 mg IM in the anterolateral thigh, repeat every 5 min if needed.\n\nसम्बन्धित विषय —\n• Antihistamine और Hydrocortisone सहायक (second-line) औषधि हैं, प्रथम नहीं।\n• रोगी को लिटाकर पैर ऊपर करें, Oxygen और IV fluids दें।\n• बच्चों में dose: 0.01 mg/kg IM।\nAntihistamines and steroids are adjuncts only; lay flat with legs raised, give oxygen and IV fluids; paediatric dose 0.01 mg/kg IM.",
+      "ref": "Davidson's Principles & Practice of Medicine"
     },
     {
       "subject": "शल्य तन्त्र",
@@ -149,7 +149,7 @@
       ],
       "ans": 2,
       "shloka": "",
-      "exp": "जलौका 12 प्रकार — 6 सविष (कृष्णा, कर्बुरा, अलगर्दा, इन्द्रायुधा, सामुद्रिका, गोचन्दना) और 6 निर्विष (कपिला, पिङ्गला, शङ्कुमुखी, मूषिका, पुण्डरीकमुखी, सावरिका)। रक्तमोक्षण में निर्विष जलौका का प्रयोग।\n12 types: 6 savisha and 6 nirvisha; only nirvisha are used for bloodletting.",
+      "exp": "जलौका 12 प्रकार की हैं —\n• 6 सविष: कृष्णा, कर्बुरा, अलगर्दा, इन्द्रायुधा, सामुद्रिका, गोचन्दना।\n• 6 निर्विष: कपिला, पिङ्गला, शङ्कुमुखी, मूषिका, पुण्डरीकमुखी, सावरिका।\nरक्तमोक्षण में केवल निर्विष जलौका का प्रयोग होता है।\n12 types: 6 savisha and 6 nirvisha; only nirvisha are used for bloodletting.\n\nसम्बन्धित विषय (सुश्रुत) —\n• पित्त दुष्ट रक्त: जलौका (शीतल होने से)।\n• वात दुष्ट रक्त: शृङ्ग।\n• कफ दुष्ट रक्त: अलाबु।\n• जलौका सुकुमार रोगियों (बालक, वृद्ध, स्त्री, भीरु) के लिए श्रेष्ठ है।\nPitta-vitiated blood: Jalauka; Vata: Shringa; Kapha: Alabu. Jalauka is best for delicate patients.",
       "ref": "सु.सू. 13"
     }
   ]
