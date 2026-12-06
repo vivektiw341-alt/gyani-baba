@@ -216,20 +216,16 @@ async function onSend(){
  say(esc(v),'me');
  if(st.step==='name'){
    if(v.length<2){await botSay('कृपया अपना पूरा नाम लिखें।');return}
-   st.name=v;st.step='mob';await botSay('धन्यवाद, <b>'+esc(v.split(' ')[0])+'</b> जी।\nअब कृपया Ayurveda Library app (Classplus) में <b>registered मोबाइल नंबर</b> लिखें। इससे आपके course की पुष्टि की जाएगी।');hint('10 अंकों का registered मोबाइल नंबर।','मोबाइल नंबर…');return}
- if(st.step==='mob'){
-   const d=v.replace(/\D/g,'').slice(-10);
-   if(d.length!==10){await botSay('यह नंबर सही प्रतीत नहीं हो रहा। कृपया <b>10 अंकों</b> का मोबाइल नंबर लिखें।');return}
-   st.mob=d;st.step='sub';await botSay('धन्यवाद। कृपया बताएँ कि आपका doubt <b>किस विषय / ग्रंथ</b> से संबंधित है।\n(जैसे — चरक सूत्रस्थान अ. 5, द्रव्यगुण, शल्य, रसशास्त्र)');hint('विषय या ग्रंथ का नाम।','विषय / ग्रंथ…');return}
+   st.name=v;st.step='sub';await botSay('धन्यवाद, <b>'+esc(v.split(' ')[0])+'</b> जी।\nकृपया बताएँ कि आपका doubt <b>किस विषय / ग्रंथ</b> से संबंधित है।\n(जैसे — चरक सूत्रस्थान अ. 5, द्रव्यगुण, शल्य, रसशास्त्र)');hint('विषय या ग्रंथ का नाम।','विषय / ग्रंथ…');return}
  if(st.step==='sub'){st.sub=v;st.step='q';await botSay('अब कृपया अपना <b>doubt विस्तार से</b> लिखें। प्रश्न जितना स्पष्ट होगा, उत्तर उतना ही सटीक मिलेगा।');hint('अपना doubt लिखें (हिंदी / English / Hinglish)।','अपना doubt…');return}
  if(st.step==='q'){
    if(v.length<8){await botSay('कृपया अपना doubt थोड़ा और विस्तार से लिखें।');return}
    st.q=v.slice(0,1500);st.tok=newTok();st.step='done';inp.disabled=true;$('#send').disabled=true;
-   const u=FORM+'?usp=pp_url&'+[[EN.name,st.name],[EN.mob,st.mob],[EN.sub,st.sub],[EN.q,st.q],[EN.tok,st.tok]].map(([k,x])=>k+'='+encodeURIComponent(x)).join('&');
+   const u=FORM+'?usp=pp_url&'+[[EN.name,st.name],[EN.sub,st.sub],[EN.q,st.q],[EN.tok,st.tok]].map(([k,x])=>k+'='+encodeURIComponent(x)).join('&');
    const mine=store.get('gb_tokens',[]);if(!mine.includes(st.tok)){mine.unshift(st.tok);store.set('gb_tokens',mine.slice(0,10))}
    const m=await botSay('आपका doubt दर्ज करने के लिए तैयार है। आपका <b>Token ID</b> नीचे है — कृपया इसे सुरक्षित रखें:<span class="tok">'+st.tok+'</span><b>आख़िरी कदम:</b> नीचे वाले बटन से फ़ॉर्म खुलेगा, उसमें सब पहले से भरा होगा — बस <b>Submit</b> दबाना है।<div class="acts"><a class="btn go" target="_blank" rel="noopener" href="'+esc(u)+'">✅ Doubt भेजें (Submit)</a><button class="btn gh" type="button" data-copy>📋 Token copy करें</button></div>');
    m.querySelector('[data-copy]').onclick=async e=>{try{await navigator.clipboard.writeText(st.tok);e.target.textContent='✔ Copy हो गया'}catch(_){e.target.textContent='Token: '+st.tok}};
-   m.querySelector('.btn.go').addEventListener('click',async()=>{await botSay('धन्यवाद! 🙏 फ़ॉर्म Submit करने के बाद आपका उत्तर <b>लगभग 1 घंटे में</b> तैयार हो जाएगा।\nउत्तर देखने के लिए ऊपर <b>“Token से जवाब देखें”</b> में अपना Token <b>'+st.tok+'</b> डालें।\n\nनोट: यह सुविधा केवल active course वाले छात्रों के लिए है।<div class="acts"><button class="btn lf" type="button" data-new>नया doubt पूछें</button></div>',900).then(n=>n.querySelector('[data-new]').onclick=start)},{once:true});
+   m.querySelector('.btn.go').addEventListener('click',async()=>{await botSay('धन्यवाद! 🙏 फ़ॉर्म Submit करने के बाद आपका उत्तर <b>लगभग 1 घंटे में</b> तैयार हो जाएगा।\nउत्तर देखने के लिए ऊपर <b>“Token से जवाब देखें”</b> में अपना Token <b>'+st.tok+'</b> डालें।<div class="acts"><button class="btn lf" type="button" data-new>नया doubt पूछें</button></div>',900).then(n=>n.querySelector('[data-new]').onclick=start)},{once:true});
    hint('Token सँभाल कर रखें: '+st.tok);
  }
 }
