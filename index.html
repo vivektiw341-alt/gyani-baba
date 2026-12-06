@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library के ज्ञानी बाबा</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a kindly guru's chat — warm, simple, trustworthy
+   IDEA: a messaging thread with the library's sage
+   PICTURE: the chat itself, under a small header with Baba
+   COLOUR and TYPE: leaf green, turmeric accent, ivory; Mukta + Tiro Devanagari for shlokas
+   LAYOUT: one column: header, tabs (पूछें / जवाब देखें), chat or lookup, solved doubts */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe3,#14120d);--paper:light-dark(#fff,#1e1b14);--ink:light-dark(#1f2a24,#efe9dc);--mut:light-dark(#5d6a62,#a9a291);--leaf:#0f4d3f;--leaf2:light-dark(#e3efe8,#20372f);--tur:#e9a23b;--line:light-dark(#e6ddc9,#3a3427);--me:light-dark(#dcf3d3,#24452f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(3vw,12px)}
+h1,h2{line-height:1.1;text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--leaf);color:#fff;position:relative;overflow:hidden}
+.top .wrap{display:flex;align-items:flex-end;gap:12px;min-height:150px;padding-top:18px}
+.top .t{flex:1;padding-bottom:18px}
+.brand{font-size:13px;opacity:.85}
+.top h1{font-size:clamp(28px,6vw,42px);font-weight:800;margin-top:4px}
+.top h1 span{color:#f2b04a}
+.top p{margin:6px 0 0;font-size:15px;opacity:.9}
+.top svg{height:clamp(130px,26vw,190px);width:auto;flex:none;display:block}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 10px}
+.tab{min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:600 16px Mukta,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--leaf);color:#fff;border-color:var(--leaf)}
+.tab:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+</style>
+<header class="top"><div class="wrap">
+  <div class="t">
+    <div class="brand">Ayurveda Library · डॉ. विवेक तिवारी</div>
+    <h1>Library के <span>ज्ञानी बाबा</span></h1>
+    <p>Doubt है तो पूछो — श्लोक और reference के साथ जवाब</p>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" aria-hidden="true">
+ <defs>
+  <radialGradient id="halo" cx="50%" cy="40%" r="50%"><stop offset="0" stop-color="#ffe2a3" stop-opacity=".95"/><stop offset=".6" stop-color="#f2b04a" stop-opacity=".35"/><stop offset="1" stop-color="#f2b04a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="robe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a24"/><stop offset="1" stop-color="#c9600f"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9b27e"/><stop offset="1" stop-color="#d49561"/></linearGradient>
+ </defs>
+ <circle cx="300" cy="250" r="250" fill="url(#halo)"/>
+ <!-- body / robe -->
+ <path d="M90 700 C100 520 180 430 300 430 C420 430 500 520 510 700Z" fill="url(#robe)"/>
+ <path d="M300 432 C250 470 230 560 250 700 L210 700 C190 580 210 480 262 438Z" fill="#a84d0b" opacity=".45"/>
+ <!-- rudraksha mala -->
+ <g fill="#6b3410"><circle cx="232" cy="470" r="9"/><circle cx="244" cy="492" r="9"/><circle cx="258" cy="512" r="9"/><circle cx="276" cy="528" r="9"/><circle cx="296" cy="536" r="9"/><circle cx="316" cy="534" r="9"/><circle cx="335" cy="524" r="9"/><circle cx="351" cy="508" r="9"/><circle cx="364" cy="488" r="9"/><circle cx="374" cy="466" r="9"/></g>
+ <!-- neck -->
+ <rect x="268" y="360" width="64" height="80" rx="20" fill="url(#skin)"/>
+ <!-- ears -->
+ <ellipse cx="200" cy="262" rx="20" ry="30" fill="#d49561"/><ellipse cx="400" cy="262" rx="20" ry="30" fill="#d49561"/>
+ <!-- face -->
+ <ellipse cx="300" cy="250" rx="102" ry="120" fill="url(#skin)"/>
+ <!-- hair bun (jata) -->
+ <path d="M198 220 C190 130 250 95 300 95 C350 95 410 130 402 220 C390 170 350 150 300 150 C250 150 210 170 198 220Z" fill="#f4f1ea"/>
+ <ellipse cx="300" cy="92" rx="48" ry="40" fill="#f4f1ea"/>
+ <path d="M262 95 Q300 120 338 95" stroke="#d9d3c6" stroke-width="6" fill="none"/>
+ <!-- tilak -->
+ <path d="M240 190 Q300 176 360 190" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <path d="M240 202 Q300 188 360 202" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <circle cx="300" cy="212" r="8" fill="#d62828"/>
+ <!-- eyebrows -->
+ <path d="M232 232 Q258 218 282 232" stroke="#f4f1ea" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <path d="M318 232 Q342 218 368 232" stroke="#f4f1ea" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <!-- closed smiling eyes -->
+ <path d="M240 258 Q258 270 276 258" stroke="#3b2414" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <path d="M324 258 Q342 270 360 258" stroke="#3b2414" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <!-- cheeks -->
+ <circle cx="238" cy="292" r="14" fill="#e07a5f" opacity=".35"/><circle cx="362" cy="292" r="14" fill="#e07a5f" opacity=".35"/>
+ <!-- nose -->
+ <path d="M300 262 Q292 296 304 300" stroke="#b97a4a" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <!-- beard -->
+ <path d="M200 270 C196 360 240 470 300 500 C360 470 404 360 400 270 C390 330 350 352 300 352 C250 352 210 330 200 270Z" fill="#f4f1ea"/>
+ <path d="M300 352 L300 480 M262 360 L270 450 M338 360 L330 450" stroke="#ddd7ca" stroke-width="5" stroke-linecap="round"/>
+ <!-- moustache + smile -->
+ <path d="M248 322 Q276 306 300 320 Q324 306 352 322 Q330 336 300 328 Q270 336 248 322Z" fill="#fff"/>
+ <path d="M282 338 Q300 350 318 338" stroke="#7a3b22" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <!-- hands holding palm-leaf book -->
+ <g transform="translate(300 600)">
+  <rect x="-170" y="-46" width="340" height="70" rx="14" fill="#d8b46a"/>
+  <rect x="-170" y="-46" width="340" height="18" rx="9" fill="#c49a4c"/>
+  <path d="M-150 -6 H150 M-150 10 H120" stroke="#7a5a1e" stroke-width="5" stroke-linecap="round"/>
+  <rect x="-185" y="-58" width="14" height="94" rx="6" fill="#6b3410"/><rect x="171" y="-58" width="14" height="94" rx="6" fill="#6b3410"/>
+  <ellipse cx="-150" cy="34" rx="48" ry="26" fill="#d49561"/><ellipse cx="150" cy="34" rx="48" ry="26" fill="#d49561"/>
+ </g>
+</svg>
+</div></header>
+
+<main class="wrap">
+<div class="tabs" role="tablist">
+  <button class="tab" role="tab" id="tAsk" aria-selected="true">💬 Doubt पूछें</button>
+  <button class="tab" role="tab" id="tSee" aria-selected="false">🔑 Token से जवाब देखें</button>
+</div>
+
+<style>
+.chat{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.log{padding:16px 12px;display:flex;flex-direction:column;gap:10px;min-height:300px;max-height:62vh;overflow-y:auto;background:light-dark(#efe8d8,#191712)}
+.msg{max-width:86%;padding:10px 14px;border-radius:16px;white-space:pre-wrap;font-size:16px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.bot{align-self:flex-start;background:var(--paper);border-top-left-radius:4px}
+.me{align-self:flex-end;background:var(--me);border-top-right-radius:4px}
+.who{font-size:12px;font-weight:700;color:var(--leaf);margin-bottom:2px}
+:root[data-theme=dark] .who{color:#8fd1b6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .who{color:#8fd1b6}}
+.tok{display:block;font:800 30px Mukta,sans-serif;letter-spacing:.08em;color:var(--leaf);background:var(--leaf2);border-radius:12px;padding:6px 14px;margin:6px 0;text-align:center}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 18px;border-radius:12px;border:0;font:700 16px Mukta,sans-serif;cursor:pointer;text-decoration:none}
+.btn.go{background:var(--tur);color:#2b1a00}
+.btn.lf{background:var(--leaf);color:#fff}
+.btn.gh{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.bar{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line);background:var(--paper)}
+.bar textarea{flex:1;resize:none;min-height:48px;max-height:140px;font:16px Mukta,sans-serif;padding:11px 14px;border-radius:24px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.bar button{width:48px;height:48px;border-radius:50%;border:0;background:var(--leaf);color:#fff;font-size:20px;cursor:pointer;flex:none}
+.bar button:disabled{opacity:.4}
+.hint{font-size:13px;color:var(--mut);padding:0 12px 10px;background:var(--paper)}
+</style>
+<section id="pAsk">
+  <div class="chat">
+    <div class="log" id="log" aria-live="polite"></div>
+    <div class="bar"><textarea id="inp" rows="1" placeholder="यहाँ लिखें…" aria-label="संदेश"></textarea><button id="send" aria-label="भेजें">➤</button></div>
+    <div class="hint" id="hint">शुरू करने के लिए अपना नाम लिखें।</div>
+  </div>
+</section>
+
+<style>
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3.5vw,28px)}
+.card h2{font-size:22px;margin-bottom:6px}
+.card p{color:var(--mut);margin:0 0 12px;font-size:15px}
+.big{width:100%;min-height:52px;font:800 22px Mukta,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);margin-bottom:10px}
+.mine{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:4px 12px;font:600 14px Mukta,sans-serif;cursor:pointer;min-height:36px}
+.note{padding:14px 16px;border-radius:14px;background:var(--leaf2);font-size:16px;margin-top:14px}
+.dbt{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin-top:14px;overflow:hidden}
+.dq{padding:14px 18px;border-bottom:1px dashed var(--line)}
+.meta{font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:4px}
+.tag{background:var(--leaf2);color:var(--ink);padding:1px 10px;border-radius:99px;font-weight:600}
+.qt{font-weight:600;white-space:pre-wrap}
+.da{padding:14px 18px}
+.da p{margin:0 0 10px}
+.sh{font-family:"Tiro Devanagari Sanskrit",serif;font-size:19px;line-height:1.7;background:light-dark(#fdf3df,#2a2416);border-left:4px solid var(--tur);padding:10px 14px;border-radius:8px;margin:0 0 12px;white-space:pre-wrap}
+.da ul{margin:0 0 10px;padding-inline-start:22px}
+.ref{font-weight:700;color:var(--leaf);font-size:15px}
+:root[data-theme=dark] .ref{color:#8fd1b6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ref{color:#8fd1b6}}
+.pend{padding:14px 18px;color:var(--mut);font-size:15px}
+</style>
+<section id="pSee" hidden>
+  <form class="card" id="look">
+    <h2>अपना जवाब देखें</h2>
+    <p>Doubt भेजते समय मिला Token डालें (जैसे GB-4K7PM)।</p>
+    <input class="big" id="tokIn" autocomplete="off" maxlength="12" placeholder="GB-XXXXX" aria-label="Token ID">
+    <button class="btn lf" type="submit" style="width:100%">जवाब देखें</button>
+    <div class="mine" id="mine"></div>
+  </form>
+  <div id="res" aria-live="polite"></div>
+</section>
+
+<style>
+.recent{margin:36px 0 50px}
+.recent h2{font-size:24px}
+.rhead{display:flex;flex-wrap:wrap;gap:10px;align-items:end;justify-content:space-between;margin-bottom:6px}
+.rhead input{max-width:300px;width:100%;min-height:44px;font:16px Mukta,sans-serif;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+details.dbt summary{cursor:pointer;list-style:none;padding:14px 18px}
+details.dbt summary::-webkit-details-marker{display:none}
+details.dbt[open] summary{border-bottom:1px dashed var(--line)}
+.empty{color:var(--mut);padding:16px 0}
+footer{border-top:1px solid var(--line);padding:20px 0 30px;font-size:14px;color:var(--mut)}
+</style>
+<section class="recent">
+  <div class="rhead"><h2>हाल ही में हल हुए Doubts</h2><input id="q" type="search" placeholder="खोजें — जैसे वमन, रस, चरक" aria-label="Doubts में खोजें"></div>
+  <div style="font-size:13px;color:var(--mut)">दूसरों के doubts से भी सीखिए — यहाँ किसी का नाम या नंबर नहीं दिखाया जाता।</div>
+  <div id="list"><div class="empty">Doubts लोड हो रहे हैं…</div></div>
+</section>
+</main>
+<footer><div class="wrap">आयुर्वेद लाइब्रेरी (Ayurveda Library) · Helpline: 8428420057 (सोम–शनि, सुबह 10 – शाम 6)</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const FORM='https://docs.google.com/forms/d/e/1FAIpQLSdTeOSUZ_LEzwJFA8T7fRA-78wPVL7PmN9bs52QmPkHP5Ezhw/viewform';
+const EN={name:'entry.1343754637',mob:'entry.1725086420',sub:'entry.610790101',q:'entry.1775441240',tok:'entry.1646813324'};
+let DATA=[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
+function sha256(str){const K=[],H=[];let n=2,c=0;const f=x=>(x-(x|0))*4294967296|0;
+ while(c<64){let p=1;for(let d=2;d*d<=n;d++)if(n%d===0){p=0;break}if(p){if(c<8)H[c]=f(Math.pow(n,1/2));K[c++]=f(Math.pow(n,1/3))}n++}
+ const b=new TextEncoder().encode(str),l=b.length,w=[];const m=new Uint8Array(((l+9+63)>>6)<<6);m.set(b);m[l]=128;
+ const bl=l*8;m[m.length-4]=bl>>>24;m[m.length-3]=bl>>>16;m[m.length-2]=bl>>>8;m[m.length-1]=bl;
+ const r=(x,y)=>(x>>>y)|(x<<(32-y));const h=H.slice();
+ for(let i=0;i<m.length;i+=64){for(let j=0;j<64;j++){if(j<16)w[j]=m[i+4*j]<<24|m[i+4*j+1]<<16|m[i+4*j+2]<<8|m[i+4*j+3];
+  else{const a=w[j-15],e=w[j-2];w[j]=(w[j-16]+(r(a,7)^r(a,18)^(a>>>3))+w[j-7]+(r(e,17)^r(e,19)^(e>>>10)))|0}}
+  let[A,B,C,D,E,F,G,Hh]=h;for(let j=0;j<64;j++){const t1=(Hh+(r(E,6)^r(E,11)^r(E,25))+((E&F)^(~E&G))+K[j]+w[j])|0,t2=((r(A,2)^r(A,13)^r(A,22))+((A&B)^(A&C)^(B&C)))|0;
+  Hh=G;G=F;F=E;E=(D+t1)|0;D=C;C=B;B=A;A=(t1+t2)|0}
+  [A,B,C,D,E,F,G,Hh].forEach((v,k)=>h[k]=(h[k]+v)|0)}
+ return h.map(v=>(v>>>0).toString(16).padStart(8,'0')).join('')}
+
+/* ---------- tabs ---------- */
+function tab(which){const a=which==='ask';$('#tAsk').setAttribute('aria-selected',a);$('#tSee').setAttribute('aria-selected',!a);$('#pAsk').hidden=!a;$('#pSee').hidden=a;if(!a){chips();$('#tokIn').focus()}}
+$('#tAsk').onclick=()=>tab('ask');$('#tSee').onclick=()=>tab('see');
+
+/* ---------- chat ---------- */
+const log=$('#log'),inp=$('#inp');
+let st={step:'name'};
+function say(html,who){const d=document.createElement('div');d.className='msg '+(who||'bot');d.innerHTML=(who==='me'?'':'<div class="who">ज्ञानी बाबा</div>')+html;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+function botSay(html,ms){return new Promise(r=>setTimeout(()=>r(say(html)),ms??450))}
+function hint(t,ph){$('#hint').textContent=t;inp.placeholder=ph||'यहाँ लिखें…';inp.focus()}
+function newTok(){const A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',b=new Uint8Array(5);(self.crypto||{}).getRandomValues?crypto.getRandomValues(b):b.forEach((_,i)=>b[i]=Math.random()*256);return 'GB-'+[...b].map(x=>A[x%A.length]).join('')}
+async function start(){log.innerHTML='';st={step:'name'};inp.disabled=false;$('#send').disabled=false;
+ await botSay('🙏 प्रणाम बेटा! मैं <b>Library का ज्ञानी बाबा</b> हूँ।\nअपना doubt पूछने से पहले बताओ — <b>तुम्हारा नाम क्या है?</b>',150);hint('अपना पूरा नाम लिखें।','अपना नाम…')}
+async function onSend(){
+ const v=inp.value.trim(); if(!v)return; inp.value='';inp.style.height='';
+ say(esc(v),'me');
+ if(st.step==='name'){
+   if(v.length<2){await botSay('बेटा, पूरा नाम लिखो।');return}
+   st.name=v;st.step='mob';await botSay('बहुत अच्छा, <b>'+esc(v.split(' ')[0])+'</b>! 😊\nअब Classplus (Ayurveda Library app) में जो <b>मोबाइल नंबर registered</b> है, वह लिखो।');hint('10 अंकों का registered मोबाइल नंबर।','मोबाइल नंबर…');return}
+ if(st.step==='mob'){
+   const d=v.replace(/\D/g,'').slice(-10);
+   if(d.length!==10){await botSay('यह नंबर सही नहीं लगा। कृपया <b>10 अंकों</b> का मोबाइल नंबर लिखो।');return}
+   st.mob=d;st.step='sub';await botSay('धन्यवाद! यह doubt <b>किस विषय / ग्रंथ</b> से है?\n(जैसे — चरक सूत्रस्थान अ. 5, द्रव्यगुण, शल्य, रसशास्त्र)');hint('विषय या ग्रंथ का नाम।','विषय / ग्रंथ…');return}
+ if(st.step==='sub'){st.sub=v;st.step='q';await botSay('ठीक है। अब अपना <b>doubt विस्तार से</b> लिखो — जितना साफ़ लिखोगे, उतना अच्छा जवाब मिलेगा।');hint('अपना doubt लिखें (हिंदी / English / Hinglish)।','अपना doubt…');return}
+ if(st.step==='q'){
+   if(v.length<8){await botSay('बेटा, doubt थोड़ा और विस्तार से लिखो।');return}
+   st.q=v.slice(0,1500);st.tok=newTok();st.step='done';inp.disabled=true;$('#send').disabled=true;
+   const u=FORM+'?usp=pp_url&'+[[EN.name,st.name],[EN.mob,st.mob],[EN.sub,st.sub],[EN.q,st.q],[EN.tok,st.tok]].map(([k,x])=>k+'='+encodeURIComponent(x)).join('&');
+   const mine=store.get('gb_tokens',[]);if(!mine.includes(st.tok)){mine.unshift(st.tok);store.set('gb_tokens',mine.slice(0,10))}
+   const m=await botSay('तुम्हारा doubt तैयार है। यह रहा तुम्हारा <b>Token ID</b> — इसे संभाल कर रखो:<span class="tok">'+st.tok+'</span><b>आख़िरी कदम:</b> नीचे वाले बटन से फ़ॉर्म खुलेगा, उसमें सब पहले से भरा होगा — बस <b>Submit</b> दबाना है।<div class="acts"><a class="btn go" target="_blank" rel="noopener" href="'+esc(u)+'">✅ Doubt भेजें (Submit)</a><button class="btn gh" type="button" data-copy>📋 Token copy करें</button></div>');
+   m.querySelector('[data-copy]').onclick=async e=>{try{await navigator.clipboard.writeText(st.tok);e.target.textContent='✔ Copy हो गया'}catch(_){e.target.textContent='Token: '+st.tok}};
+   m.querySelector('.btn.go').addEventListener('click',async()=>{await botSay('शाबाश! 🙏 Submit करने के बाद <b>लगभग 1 घंटे में</b> जवाब तैयार हो जाएगा।\nतब ऊपर <b>“Token से जवाब देखें”</b> में <b>'+st.tok+'</b> डालो।\n\nनोट: जवाब सिर्फ़ उन्हीं छात्रों को मिलता है जिनका कोई course active है।<div class="acts"><button class="btn lf" type="button" data-new>नया doubt पूछें</button></div>',900).then(n=>n.querySelector('[data-new]').onclick=start)},{once:true});
+   hint('Token सँभाल कर रखें: '+st.tok);
+ }
+}
+$('#send').onclick=onSend;
+inp.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();onSend()}});
+inp.addEventListener('input',()=>{inp.style.height='';inp.style.height=Math.min(inp.scrollHeight,140)+'px'});
+
+/* ---------- answers ---------- */
+function ans(a){let o='',ul=false;for(const b of a||[]){if(b.t==='l'){if(!ul){o+='<ul>';ul=true}o+='<li>'+esc(b.x)+'</li>';continue}if(ul){o+='</ul>';ul=false}
+ if(b.t==='s')o+='<div class="sh">'+esc(b.x)+'</div>';else if(b.t==='r')o+='<p><span class="ref">संदर्भ: '+esc(b.x)+'</span></p>';else o+='<p>'+esc(b.x)+'</p>'}if(ul)o+='</ul>';return o}
+function card(d,open){
+ const head='<div class="meta"><span class="tag">'+esc(d.sub||'सामान्य')+'</span><span>'+esc(d.date||'')+'</span>'+'</div><div class="qt">'+esc(d.q)+'</div>';
+ const body=d.a&&d.a.length?'<div class="da">'+ans(d.a)+'</div>':'<div class="pend">⏳ Doubt मिल गया है — जवाब तैयार हो रहा है। थोड़ी देर बाद फिर देखें।</div>';
+ return open?'<article class="dbt"><div class="dq">'+head+'</div>'+body+'</article>':'<details class="dbt"><summary>'+head+'</summary>'+body+'</details>'}
+function chips(){const mine=store.get('gb_tokens',[]);$('#mine').innerHTML=mine.length?'<span style="font-size:13px;color:var(--mut);align-self:center">आपके Tokens:</span>'+mine.map(t=>'<button type="button" class="chip" data-t="'+esc(t)+'">'+esc(t)+'</button>').join(''):'';
+ $('#mine').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{$('#tokIn').value=b.dataset.t;show()})}
+function show(){
+ const raw=$('#tokIn').value.trim().toUpperCase().replace(/\s/g,''),box=$('#res');
+ let key=raw;const dig=raw.replace(/\D/g,'');
+ if(/^\d{10,}$/.test(raw))key=dig.slice(-10);else{if(!raw.startsWith('GB-'))key='GB-'+raw.replace(/^GB-?/,'');}
+ if(key.length<7){box.innerHTML='<div class="note">कृपया पूरा Token डालें, जैसे <b>GB-4K7PM</b>।</div>';return}
+ const h=sha256('ayurguru:'+key);const m=DATA.filter(d=>d.h===h);
+ box.innerHTML=m.length?m.map(d=>card(d,true)).join(''):'<div class="note">इस Token से अभी कोई जवाब नहीं मिला।<br>अगर आपने अभी-अभी doubt भेजा है तो <b>लगभग 1 घंटे बाद</b> फिर देखें। ध्यान रखें — फ़ॉर्म में <b>Submit</b> दबाना ज़रूरी है।</div>';
+ box.scrollIntoView({behavior:'smooth',block:'start'})}
+$('#look').addEventListener('submit',e=>{e.preventDefault();show()});
+
+function renderList(){const q=$('#q').value.trim().toLowerCase();const done=DATA.filter(d=>d.a&&d.a.length&&d.pub!==false);
+ const rows=done.filter(d=>!q||(d.q+' '+(d.sub||'')+' '+d.a.map(b=>b.x).join(' ')).toLowerCase().includes(q));
+ $('#list').innerHTML=rows.length?rows.slice(0,60).map(d=>card(d,false)).join(''):'<div class="empty">'+(done.length?'इस खोज से कोई doubt नहीं मिला।':'अभी तक कोई doubt हल नहीं हुआ — पहला doubt आप पूछिए!')+'</div>'}
+$('#q').addEventListener('input',renderList);
+
+fetch('doubts.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=(Array.isArray(d)?d:[]).sort((a,b)=>(b.ts||0)-(a.ts||0));renderList()}).catch(()=>{$('#list').innerHTML='<div class="empty">Doubts लोड नहीं हो पाए। पेज दोबारा खोलें।</div>'});
+if(location.hash==='#jawab')tab('see');
+start();
+}
+</script>
+</body>
+</html>
