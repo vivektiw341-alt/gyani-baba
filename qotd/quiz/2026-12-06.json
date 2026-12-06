@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-06",
+  "day": 1,
+  "questions": [
+    {
+      "subject": "चरक संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"कालबुद्धीन्द्रियार्थानां योगो मिथ्या न चाति च\" — यह श्लोकांश किसका वर्णन करता है?\n\"Kala-buddhi-indriyarthanam yogo mithya na chati cha\" — this line describes?",
+      "options": [
+        "त्रिविध हेतु संग्रह\nThree-fold causes of disease",
+        "त्रिविध रोगमार्ग\nThree pathways of disease",
+        "त्रिविध परीक्षा\nThree-fold examination",
+        "त्रिस्कन्ध\nThree pillars (Hetu, Linga, Aushadha)"
+      ],
+      "ans": 0,
+      "shloka": "कालबुद्धीन्द्रियार्थानां योगो मिथ्या न चाति च।\nद्वयाश्रयाणां व्याधीनां त्रिविधो हेतुसंग्रहः॥",
+      "exp": "काल (परिणाम), बुद्धि (प्रज्ञापराध) और इन्द्रियार्थ (असात्म्येन्द्रियार्थसंयोग) — इन तीनों का मिथ्या, अयोग और अतियोग शारीरिक व मानसिक (द्वयाश्रय) रोगों का त्रिविध हेतु संग्रह है।\nMithya-yoga, ayoga and atiyoga of Kala, Buddhi and Indriyartha are the three-fold causes of both somatic and psychic diseases.",
+      "ref": "च.सू. 1/54"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार यन्त्रों की संख्या कितनी है?\nAccording to Acharya Sushruta, how many Yantras are there?",
+      "options": [
+        "20\n20",
+        "101\n101",
+        "108\n108",
+        "24\n24"
+      ],
+      "ans": 1,
+      "shloka": "यन्त्रशतमेकोत्तरम्, अत्र हस्तमेव प्रधानतमं यन्त्राणामवगच्छ।",
+      "exp": "सुश्रुत ने यन्त्र 101 बताए हैं और सभी यन्त्रों में हाथ (हस्त) को प्रधानतम यन्त्र कहा है, क्योंकि हाथ के बिना किसी यन्त्र का प्रयोग सम्भव नहीं। (शस्त्र 20 हैं — सु.सू. 8)\nSushruta describes 101 Yantras and calls the hand the chief Yantra. (Shastras are 20 — Su.Su. 8)",
+      "ref": "सु.सू. 7/3"
+    },
+    {
+      "subject": "अष्टाङ्ग हृदय",
+      "type": "One-liner",
+      "q": "अष्टाङ्ग हृदय के मंगलाचरण में किसे नमस्कार किया गया है?\nIn the Mangalacharana of Ashtanga Hridaya, salutation is offered to?",
+      "options": [
+        "धन्वन्तरि\nDhanvantari",
+        "ब्रह्मा\nBrahma",
+        "अपूर्व वैद्य\nApurva Vaidya (the unique physician)",
+        "अश्विनीकुमार\nAshvini Kumars"
+      ],
+      "ans": 2,
+      "shloka": "रागादिरोगान् सततानुषक्तानशेषकायप्रसृतानशेषान्।\nऔत्सुक्यमोहारतिदाञ्जघान योऽपूर्ववैद्याय नमोऽस्तु तस्मै॥",
+      "exp": "जिसने सदा साथ रहने वाले, पूरे शरीर में फैले, औत्सुक्य-मोह-अरति देने वाले राग आदि (मानस) रोगों का नाश किया — उस अपूर्व वैद्य को नमस्कार।\nSalutation to the 'Apurva Vaidya' who destroyed raga and other mental afflictions.",
+      "ref": "अ.हृ.सू. 1/1"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Statement based",
+      "q": "सर्पगन्धा के सम्बन्ध में सही कथन चुनिए —\nकथन 1 - इसका Latin नाम Rauwolfia serpentina है।\nStatement 1 - Its Latin name is Rauwolfia serpentina.\nकथन 2 - इसका कुल (Family) Solanaceae है।\nStatement 2 - Its family is Solanaceae.",
+      "options": [
+        "केवल कथन 1 सही\nOnly statement 1 is correct",
+        "केवल कथन 2 सही\nOnly statement 2 is correct",
+        "दोनों सही\nBoth are correct",
+        "दोनों गलत\nBoth are incorrect"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "सर्पगन्धा — Rauwolfia serpentina, कुल Apocynaceae (Solanaceae नहीं; Solanaceae में अश्वगन्धा, कण्टकारी, बृहती आते हैं)। मूल का प्रयोग निद्राजनन व उच्च रक्तचाप में।\nSarpagandha belongs to Apocynaceae, not Solanaceae (Ashwagandha, Kantakari belong to Solanaceae).",
+      "ref": "द्रव्यगुण विज्ञान भाग-2 (प्रियव्रत शर्मा)"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "पारद के अष्ट संस्कारों में प्रथम संस्कार कौन-सा है?\nWhich is the first among the eight Samskaras of Parada?",
+      "options": [
+        "मर्दन\nMardana",
+        "मूर्च्छन\nMurchhana",
+        "पातन\nPatana",
+        "स्वेदन\nSvedana"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "क्रम — स्वेदन → मर्दन → मूर्च्छन → उत्थापन → पातन → बोधन (रोधन) → नियमन → दीपन। प्रथम संस्कार स्वेदन है।\nOrder: Svedana, Mardana, Murchhana, Utthapana, Patana, Bodhana, Niyamana, Deepana.",
+      "ref": "र.र.स. 11"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "One-liner",
+      "q": "पञ्चविध कषाय कल्पना में सबसे अधिक बलवान (गुरु) कल्पना कौन-सी है?\nAmong the five basic Kashaya Kalpanas, which is the most potent?",
+      "options": [
+        "फाण्ट\nPhanta",
+        "स्वरस\nSvarasa",
+        "क्वाथ\nKvatha",
+        "हिम\nHima"
+      ],
+      "ans": 1,
+      "shloka": "पञ्चविधं कषायकल्पनम्, तद्यथा — स्वरसः, कल्कः, शृतः, शीतः, फाण्टः कषाय इति। ... तेषां यथापूर्वं बलाधिक्यम्।",
+      "exp": "स्वरस, कल्क, शृत (क्वाथ), शीत (हिम), फाण्ट — इनमें पूर्व-पूर्व कल्पना अधिक बलवान है, अतः स्वरस सबसे बलवान और फाण्ट सबसे लघु है।\nEach preceding one is stronger: Svarasa is the most potent, Phanta the lightest.",
+      "ref": "च.सू. 4/7"
+    },
+    {
+      "subject": "स्वस्थवृत्त",
+      "type": "Assertion - Reason",
+      "q": "कथन (A) - स्वस्थ व्यक्ति को ब्राह्म मुहूर्त में उठना चाहिए।\nAssertion (A) - A healthy person should wake up in Brahma Muhurta.\nकारण (R) - यह आयु की रक्षा के लिए है।\nReason (R) - It is for the protection of life (Ayu).",
+      "options": [
+        "A और R दोनों सही, R, A की सही व्याख्या है\nBoth A and R true, R is the correct explanation of A",
+        "A और R दोनों सही, पर R, A की सही व्याख्या नहीं\nBoth true, but R is not the correct explanation of A",
+        "A सही, R गलत\nA true, R false",
+        "A गलत, R सही\nA false, R true"
+      ],
+      "ans": 0,
+      "shloka": "ब्राह्मे मुहूर्त उत्तिष्ठेत् स्वस्थो रक्षार्थमायुषः।",
+      "exp": "वाग्भट दिनचर्या का आरम्भ इसी से करते हैं — स्वस्थ व्यक्ति आयु की रक्षा हेतु ब्राह्म मुहूर्त में उठे। अतः R, A की सही व्याख्या है।\nVagbhata states one should rise in Brahma Muhurta for protecting life — R explains A.",
+      "ref": "अ.हृ.सू. 2/1"
+    },
+    {
+      "subject": "रोग निदान",
+      "type": "One-liner",
+      "q": "माधव निदान पर 'मधुकोश' व्याख्या के रचयिता कौन हैं?\nWho wrote the 'Madhukosha' commentary on Madhava Nidana?",
+      "options": [
+        "चक्रपाणि दत्त\nChakrapani Datta",
+        "अरुणदत्त\nArunadatta",
+        "विजयरक्षित एवं श्रीकण्ठदत्त\nVijayarakshita & Srikanthadatta",
+        "डल्हण\nDalhana"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "मधुकोश व्याख्या विजयरक्षित ने आरम्भ की और उनके शिष्य श्रीकण्ठदत्त ने पूर्ण की। (चक्रपाणि — चरक पर आयुर्वेददीपिका; अरुणदत्त — अ.हृ. पर सर्वाङ्गसुन्दरा; डल्हण — सुश्रुत पर निबन्धसंग्रह)\nStarted by Vijayarakshita and completed by his disciple Srikanthadatta.",
+      "ref": "माधव निदान (मधुकोश व्याख्या)"
+    },
+    {
+      "subject": "काय चिकित्सा",
+      "type": "Match the following",
+      "q": "चरक चिकित्सा स्थान के अध्याय क्रमांक से मिलान कीजिए —\nMatch Charaka Chikitsa Sthana chapter numbers —\n| सूची-I (अध्याय) | सूची-II (विषय) |\n|---|---|\n| A. च.चि. 1 | 1. ज्वर |\n| B. च.चि. 2 | 2. रक्तपित्त |\n| C. च.चि. 3 | 3. रसायन |\n| D. च.चि. 4 | 4. वाजीकरण |",
+      "options": [
+        "A-3, B-4, C-1, D-2",
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "चरक चिकित्सा स्थान — 1. रसायन, 2. वाजीकरण, 3. ज्वर, 4. रक्तपित्त। रसायन-वाजीकरण स्वस्थ के ऊर्जस्कर हैं, इसलिए पहले; रोगों में ज्वर प्रधान होने से रोग-चिकित्सा ज्वर से आरम्भ होती है।\nCh. Chi. 1 Rasayana, 2 Vajikarana, 3 Jvara, 4 Raktapitta.",
+      "ref": "च.चि. 1-4"
+    },
+    {
+      "subject": "शल्य तन्त्र",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार जलौका के कुल कितने प्रकार हैं?\nAccording to Sushruta, how many types of Jalauka (leeches) are there?",
+      "options": [
+        "6 (सभी निर्विष)\n6 (all non-poisonous)",
+        "8\n8",
+        "12 (6 सविष + 6 निर्विष)\n12 (6 poisonous + 6 non-poisonous)",
+        "10\n10"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "जलौका 12 प्रकार — 6 सविष (कृष्णा, कर्बुरा, अलगर्दा, इन्द्रायुधा, सामुद्रिका, गोचन्दना) और 6 निर्विष (कपिला, पिङ्गला, शङ्कुमुखी, मूषिका, पुण्डरीकमुखी, सावरिका)। रक्तमोक्षण में निर्विष जलौका का प्रयोग।\n12 types: 6 savisha and 6 nirvisha; only nirvisha are used for bloodletting.",
+      "ref": "सु.सू. 13"
+    }
+  ]
+}

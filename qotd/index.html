@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Question of the Day · Ayurveda Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e7;--paper:#fff;--ink:#1d1b2e;--mut:#635f75;--ind:#2b2470;--ind2:#ece9fb;--saf:#ef8a17;--ok:#1f8a4c;--okb:#e2f5ea;--bad:#c9352b;--badb:#fde8e6;--line:#e4dccb}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(3vw,12px)}
+button{font-family:inherit}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+.top{background:linear-gradient(135deg,#2b2470,#4a2f8a);color:#fff;padding:18px 0 20px}
+.brand{font-size:13px;opacity:.85}
+.top h1{margin:4px 0 0;font-size:clamp(26px,6vw,40px);line-height:1.1;font-weight:800}
+.top h1 span{color:#ffb44d}
+.top p{margin:6px 0 0;opacity:.9;font-size:15px}
+.chip{display:inline-block;background:#ffb44d;color:#2b2470;font-weight:800;border-radius:99px;padding:2px 12px;font-size:14px;margin-top:10px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.tab{min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ind);color:#fff;border-color:var(--ind)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+label{display:block;font-weight:600;margin:10px 0 4px}
+input,select{width:100%;font:inherit;padding:12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:12px;background:var(--saf);color:#fff;font-weight:800;font-size:17px;cursor:pointer}
+.btn.sec{background:var(--ind2);color:var(--ind)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.mut{color:var(--mut);font-size:14px}
+.err{color:var(--bad);font-weight:600;min-height:1.4em;margin-top:8px}
+.prog{height:8px;background:var(--ind2);border-radius:99px;overflow:hidden;margin:10px 0 14px}
+.prog i{display:block;height:100%;background:var(--saf);transition:width .25s}
+.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:13px}
+.meta b{background:var(--ind2);color:var(--ind);border-radius:99px;padding:1px 10px;font-weight:600}
+.q{font-weight:700;font-size:18px;margin:10px 0 12px;white-space:pre-line}
+.q .en,.opt .en,.exp .en{display:block;font-weight:400;color:var(--mut);font-size:15px}
+table.mt{border-collapse:collapse;width:100%;margin:8px 0;font-size:15px;font-weight:400}
+table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:left}
+table.mt th{background:var(--ind2)}
+.opt{display:flex;gap:10px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;cursor:pointer;font-size:16px;color:var(--ink)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ind2);color:var(--ind);display:grid;place-items:center;font-weight:800}
+.opt[aria-pressed=true]{border-color:var(--ind);background:var(--ind2)}
+.opt.ok{border-color:var(--ok);background:var(--okb)}
+.opt.bad{border-color:var(--bad);background:var(--badb)}
+.exp{background:#fbf7ee;border-left:4px solid var(--saf);border-radius:8px;padding:10px 12px;margin-top:10px;font-size:15.5px}
+.shl{font-family:'Tiro Devanagari Sanskrit',serif;color:#7a3e00;white-space:pre-line;margin-bottom:6px}
+.ref{font-weight:800;color:var(--ind);margin-top:6px}
+.score{text-align:center}
+.score .big{font-size:56px;font-weight:800;color:var(--ind);line-height:1}
+.lb{width:100%;border-collapse:collapse}
+.lb td,.lb th{padding:10px 6px;border-bottom:1px solid var(--line);text-align:left}
+.lb th{font-size:13px;color:var(--mut)}
+.lb tr.me{background:#fff4e2;font-weight:700}
+.medal{font-size:20px}
+[hidden]{display:none!important}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:20px 0 30px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">Ayurveda Library · डॉ. विवेक तिवारी</div>
+  <h1>Question <span>of the Day</span></h1>
+  <p>रोज़ 10 सवाल · explanation और reference के साथ · Leaderboard</p>
+  <span class="chip" id="dateChip">…</span>
+</div></header>
+
+<main class="wrap">
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-t="quiz">आज का Quiz</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="lb">Leaderboard</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="old">पिछले Quiz</button>
+  </div>
+
+  <!-- QUIZ -->
+  <section id="t-quiz">
+    <div class="card" id="startCard">
+      <h2 style="margin:0">आज के 10 सवाल तैयार हैं 🎯</h2>
+      <p class="mut" style="margin:6px 0 0">दिन में एक ही attempt · सही उत्तर +1 · बराबर score पर कम समय वाला आगे · रात 11:59 तक</p>
+      <label for="nm">आपका नाम</label>
+      <input id="nm" autocomplete="name" placeholder="जैसे — Riya Sharma">
+      <label for="ph">Classplus registered मोबाइल नंबर</label>
+      <input id="ph" inputmode="numeric" maxlength="10" placeholder="10 अंकों का नंबर">
+      <p class="mut" style="margin:4px 0 0">नंबर leaderboard पर नहीं दिखेगा — सिर्फ़ एक attempt पक्का करने के लिए।</p>
+      <div class="err" id="err"></div>
+      <button class="btn" id="startBtn">Quiz शुरू करें →</button>
+    </div>
+
+    <div class="card" id="qCard" hidden>
+      <div class="row"><b id="qNo">प्रश्न 1/10</b><span class="mut" id="timer">⏱ 0:00</span></div>
+      <div class="prog"><i id="bar" style="width:0"></i></div>
+      <div class="meta" id="qMeta"></div>
+      <div class="q" id="qText"></div>
+      <div id="opts"></div>
+      <div class="row" style="margin-top:12px">
+        <button class="btn sec" id="prevBtn">← पिछला</button>
+        <button class="btn" id="nextBtn">अगला →</button>
+      </div>
+    </div>
+
+    <div id="result" hidden>
+      <div class="card score">
+        <div class="mut">आपका score</div>
+        <div class="big" id="scoreBig">0/10</div>
+        <div id="scoreMsg" style="margin-top:6px"></div>
+        <div class="mut" id="scoreTime"></div>
+        <div style="margin-top:12px"><button class="btn sec" data-go="lb">Leaderboard देखें</button></div>
+      </div>
+      <h2 style="font-size:20px">उत्तर और व्याख्या</h2>
+      <div id="review"></div>
+    </div>
+
+    <div class="card" id="noQuiz" hidden>
+      <h2 style="margin:0">आज का quiz जल्द आ रहा है ⏳</h2>
+      <p class="mut">तब तक पिछले quiz हल करें।</p>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD -->
+  <section id="t-lb" hidden>
+    <div class="card">
+      <div class="row"><h2 style="margin:0;font-size:20px">🏆 आज का Leaderboard</h2><button class="btn sec" id="lbRefresh" style="min-height:38px;padding:0 14px;font-size:14px">↻ Refresh</button></div>
+      <p class="mut" style="margin:4px 0 10px" id="lbNote">नया score आने में 2–5 मिनट लग सकते हैं।</p>
+      <table class="lb"><thead><tr><th>#</th><th>नाम</th><th>Score</th><th>समय</th></tr></thead><tbody id="lbBody"><tr><td colspan="4" class="mut">लोड हो रहा है…</td></tr></tbody></table>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <section id="t-old" hidden>
+    <div class="card">
+      <label for="oldSel" style="margin-top:0">दिन चुनें</label>
+      <select id="oldSel"></select>
+      <p class="mut" style="margin:6px 0 0">पिछले quiz practice के लिए हैं — इनका score leaderboard में नहीं जुड़ता।</p>
+    </div>
+    <div id="oldList"></div>
+  </section>
+</main>
+<footer>© Ayurveda Library Online Classes · Helpline 8428420057</footer>
+
+<script>
+/* ===== CONFIG: Google Form (submissions) + published Sheet CSV (leaderboard) ===== */
+const CFG = {
+  FORM_ACTION: 'https://docs.google.com/forms/d/e/1FAIpQLSc5S6OqAtu9vr5gO9L7a1g9p3bDyyrdGncuu_zyFjAeAD2q8w/formResponse',
+  F: { date:'entry.578383707', name:'entry.1048784255', phone:'entry.1495566660', id:'entry.337485606', score:'entry.1539319267', secs:'entry.1921132802', answers:'entry.1384239035' },
+  SHEET_CSV: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQ4UByWAfMb6hWQitrT7O0fNScEPotBxC9esrCZIllGZk8O2oiDK7smGexMk-jzSSr0bxXiJTsU5q1B/pub?output=csv'
+};
+/* ================================================================================ */
+
+const $=s=>document.querySelector(s);
+const istDate=(d=new Date())=>new Date(d.getTime()+(330+d.getTimezoneOffset())*60000).toISOString().slice(0,10);
+const TODAY=istDate();
+const L='ABCD';
+let INDEX=[],QUIZ=null,ans=[],cur=0,t0=0,tick=null,ME=null;
+
+const fmtDate=s=>new Date(s+'T00:00:00').toLocaleDateString('hi-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const fmtT=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('#dateChip').textContent=fmtDate(TODAY);
+
+/* bilingual text: first line Hindi, rest English (muted); markdown tables -> html table */
+function bi(txt){
+  const lines=String(txt).split('\n');let out='',tbl=[];
+  const flush=()=>{if(!tbl.length)return;const rows=tbl.filter(r=>!/^\|\s*-/.test(r)).map(r=>r.replace(/^\||\|$/g,'').split('|').map(c=>esc(c.trim())));
+    out+='<table class="mt">'+rows.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${c}</td>`:`<th>${c}</th>`).join('')+'</tr>').join('')+'</table>';tbl=[]};
+  lines.forEach((ln,i)=>{if(ln.trim().startsWith('|')){tbl.push(ln.trim());return}flush();
+    const isEn=i>0&&/^[\x00-\x7F]+$/.test(ln.replace(/[–—’‘“”]/g,''))&&/[A-Za-z]/.test(ln);
+    out+=isEn?`<span class="en">${esc(ln)}</span>`:(out&&!out.endsWith('</table>')?'<br>':'')+esc(ln)});
+  flush();return out;
+}
+
+function tabTo(t){document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));
+  ['quiz','lb','old'].forEach(x=>$('#t-'+x).hidden=x!==t);if(t==='lb')loadLB();if(t==='old')renderOld();}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>tabTo(b.dataset.t));
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)tabTo(g.dataset.go)});
+
+async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('ayurlib|'+s));return [...new Uint8Array(b)].slice(0,8).map(x=>x.toString(16).padStart(2,'0')).join('')}
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* ---------- CSV / leaderboard ---------- */
+function parseCSV(t){const rows=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];
+  if(q){if(c=='"'&&t[i+1]=='"'){f+='"';i++}else if(c=='"')q=false;else f+=c}
+  else if(c=='"')q=true;else if(c==','){r.push(f);f=''}else if(c=='\n'){r.push(f);rows.push(r);r=[];f=''}else if(c!='\r')f+=c}
+  if(f||r.length){r.push(f);rows.push(r)}return rows}
+async function fetchRows(){
+  if(!CFG.SHEET_CSV)return [];
+  const t=await (await fetch(CFG.SHEET_CSV+(CFG.SHEET_CSV.includes('?')?'&':'?')+'t='+Date.now())).text();
+  const rows=parseCSV(t);const h=rows.shift()||[];const ix=k=>h.findIndex(x=>x.trim().toLowerCase()===k);
+  const I={date:ix('date'),name:ix('name'),id:ix('id'),score:ix('score'),secs:ix('secs')};
+  return rows.map(r=>({date:(r[I.date]||'').trim(),name:(r[I.name]||'').trim(),id:(r[I.id]||'').trim(),score:+r[I.score]||0,secs:+r[I.secs]||0})).filter(r=>r.date&&r.id);
+}
+function board(rows,date){const seen=new Set();return rows.filter(r=>r.date===date).filter(r=>!seen.has(r.id)&&seen.add(r.id)).sort((a,b)=>b.score-a.score||a.secs-b.secs)}
+async function loadLB(){
+  const tb=$('#lbBody');tb.innerHTML='<tr><td colspan="4" class="mut">लोड हो रहा है…</td></tr>';
+  let list=[];try{list=board(await fetchRows(),TODAY)}catch(e){}
+  const mine=store.get('qotd-'+TODAY);
+  if(mine&&!list.some(r=>r.id===mine.id)){list.push({...mine,pending:1});list.sort((a,b)=>b.score-a.score||a.secs-b.secs)}
+  if(!list.length){tb.innerHTML='<tr><td colspan="4" class="mut">अभी तक किसी ने attempt नहीं किया — पहले आप! 🚀</td></tr>';return}
+  const md=['🥇','🥈','🥉'];
+  tb.innerHTML=list.slice(0,50).map((r,i)=>`<tr class="${mine&&r.id===mine.id?'me':''}"><td>${i<3?`<span class="medal">${md[i]}</span>`:i+1}</td><td>${esc(r.name)}${r.pending?' <span class="mut">(जुड़ रहा है)</span>':''}</td><td><b>${r.score}/10</b></td><td>${fmtT(r.secs)}</td></tr>`).join('');
+  if(mine){const rk=list.findIndex(r=>r.id===mine.id)+1;if(rk>50)tb.innerHTML+=`<tr class="me"><td>${rk}</td><td>${esc(mine.name)}</td><td><b>${mine.score}/10</b></td><td>${fmtT(mine.secs)}</td></tr>`}
+}
+$('#lbRefresh').onclick=loadLB;
+
+/* ---------- quiz ---------- */
+async function init(){
+  try{INDEX=await (await fetch('quiz/index.json?v='+Date.now())).json()}catch(e){INDEX=[]}
+  INDEX=INDEX.filter(d=>d<=TODAY).sort().reverse();
+  if(INDEX[0]===TODAY){try{QUIZ=await (await fetch('quiz/'+TODAY+'.json?v='+Date.now())).json()}catch(e){}}
+  if(!QUIZ){$('#startCard').hidden=true;$('#noQuiz').hidden=false;return}
+  const done=store.get('qotd-'+TODAY);
+  if(done){showResult(done)}
+  const saved=store.get('qotd-user');if(saved){$('#nm').value=saved.name;$('#ph').value=saved.phone}
+}
+$('#startBtn').onclick=async()=>{
+  const name=$('#nm').value.trim().replace(/\s+/g,' '),phone=$('#ph').value.replace(/\D/g,'');
+  if(name.length<2)return $('#err').textContent='कृपया अपना नाम लिखें';
+  if(!/^[6-9]\d{9}$/.test(phone))return $('#err').textContent='सही 10 अंकों का मोबाइल नंबर लिखें';
+  $('#err').textContent='';$('#startBtn').disabled=true;$('#startBtn').textContent='जाँच हो रही है…';
+  const id=await sha(phone);
+  try{const prev=(await fetchRows()).find(r=>r.date===TODAY&&r.id===id);
+    if(prev){$('#err').textContent=`इस नंबर से आज का quiz हो चुका है (score ${prev.score}/10)। कल फिर आइए!`;$('#startBtn').disabled=false;$('#startBtn').textContent='Quiz शुरू करें →';return}}catch(e){}
+  store.set('qotd-user',{name,phone});ME={name,phone,id};
+  ans=new Array(QUIZ.questions.length).fill(null);cur=0;t0=Date.now();
+  $('#startCard').hidden=true;$('#qCard').hidden=false;
+  tick=setInterval(()=>$('#timer').textContent='⏱ '+fmtT(Math.round((Date.now()-t0)/1000)),1000);
+  drawQ();
+};
+function drawQ(){
+  const Q=QUIZ.questions[cur],n=QUIZ.questions.length;
+  $('#qNo').textContent=`प्रश्न ${cur+1}/${n}`;$('#bar').style.width=(ans.filter(a=>a!==null).length/n*100)+'%';
+  $('#qMeta').innerHTML=`<b>${esc(Q.subject)}</b><b>${esc(Q.type||'')}</b>`;
+  $('#qText').innerHTML=bi(Q.q);
+  $('#opts').innerHTML=Q.options.map((o,i)=>`<button class="opt" aria-pressed="${ans[cur]===i}" data-i="${i}"><span class="k">${L[i]}</span><span>${bi(o)}</span></button>`).join('');
+  $('#opts').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ans[cur]=+b.dataset.i;drawQ();if(cur<n-1)setTimeout(()=>{cur++;drawQ()},250)});
+  $('#prevBtn').disabled=cur===0;
+  $('#nextBtn').textContent=cur===n-1?'Submit ✓':'अगला →';
+}
+$('#prevBtn').onclick=()=>{if(cur>0){cur--;drawQ()}};
+$('#nextBtn').onclick=()=>{const n=QUIZ.questions.length;
+  if(cur<n-1){cur++;drawQ();return}
+  const left=ans.filter(a=>a===null).length;
+  if(left&&!confirmLeft(left))return;
+  submit();
+};
+let warned=false;
+function confirmLeft(left){if(warned)return true;warned=true;$('#qNo').textContent=`⚠ ${left} प्रश्न बाकी हैं — फिर भी Submit दबाएँ`;return false}
+function submit(){
+  clearInterval(tick);const secs=Math.round((Date.now()-t0)/1000);
+  const score=QUIZ.questions.reduce((s,q,i)=>s+(ans[i]===q.ans?1:0),0);
+  const rec={date:TODAY,name:ME.name,id:ME.id,score,secs,ans};
+  store.set('qotd-'+TODAY,rec);
+  if(CFG.FORM_ACTION){const fd=new FormData(),F=CFG.F;
+    fd.append(F.date,TODAY);fd.append(F.name,ME.name);fd.append(F.phone,'******'+ME.phone.slice(-4));fd.append(F.id,ME.id);
+    fd.append(F.score,score);fd.append(F.secs,secs);fd.append(F.answers,ans.map(a=>a===null?'-':L[a]).join(''));
+    fetch(CFG.FORM_ACTION,{method:'POST',mode:'no-cors',body:fd}).catch(()=>{});}
+  showResult(rec);
+}
+function showResult(rec){
+  $('#startCard').hidden=true;$('#qCard').hidden=true;$('#result').hidden=false;
+  $('#scoreBig').textContent=rec.score+'/'+QUIZ.questions.length;
+  $('#scoreMsg').textContent=rec.score>=9?'शानदार! 🌟 आप तो टॉपर हैं':rec.score>=7?'बहुत बढ़िया! 👏':rec.score>=5?'अच्छा प्रयास 👍 व्याख्या ज़रूर पढ़ें':'कोई बात नहीं — नीचे व्याख्या पढ़कर revise करें 📖';
+  $('#scoreTime').textContent=`${rec.name} · समय ${fmtT(rec.secs)}`;
+  $('#review').innerHTML=reviewHTML(QUIZ,rec.ans);
+}
+function reviewHTML(Qz,given){
+  return Qz.questions.map((Q,i)=>{const g=given?given[i]:null;
+    return `<div class="card"><div class="meta"><b>प्रश्न ${i+1}</b><b>${esc(Q.subject)}</b>${given?(g===Q.ans?'<b style="background:var(--okb);color:var(--ok)">✓ सही</b>':g===null?'<b>— छोड़ा</b>':'<b style="background:var(--badb);color:var(--bad)">✗ गलत</b>'):''}</div>
+    <div class="q">${bi(Q.q)}</div>
+    ${Q.options.map((o,j)=>`<div class="opt ${j===Q.ans?'ok':(j===g?'bad':'')}" style="cursor:default"><span class="k">${L[j]}</span><span>${bi(o)}</span></div>`).join('')}
+    <div class="exp"><b>उत्तर: ${L[Q.ans]}</b><br>${Q.shloka?`<div class="shl">${esc(Q.shloka)}</div>`:''}${bi(Q.exp)}<div class="ref">संदर्भ: ${esc(Q.ref)}</div></div></div>`}).join('');
+}
+
+/* ---------- archive ---------- */
+let oldReady=false;
+function renderOld(){
+  const past=INDEX.filter(d=>d<TODAY);const sel=$('#oldSel');
+  if(!past.length){sel.innerHTML='<option>अभी कोई पिछला quiz नहीं</option>';$('#oldList').innerHTML='';return}
+  if(!oldReady){sel.innerHTML=past.map(d=>`<option value="${d}">${fmtDate(d)}</option>`).join('');sel.onchange=()=>showOld(sel.value);oldReady=true;showOld(past[0])}
+}
+async function showOld(d){$('#oldList').innerHTML='<p class="mut">लोड हो रहा है…</p>';
+  try{const Qz=await (await fetch('quiz/'+d+'.json')).json();const mine=store.get('qotd-'+d);$('#oldList').innerHTML=reviewHTML(Qz,mine?mine.ans:null)}catch(e){$('#oldList').innerHTML='<p class="mut">लोड नहीं हुआ</p>'}}
+
+init();
+</script>
+</body>
+</html>
