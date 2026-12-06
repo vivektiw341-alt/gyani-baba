@@ -175,11 +175,6 @@ details.dbt[open] summary{border-bottom:1px dashed var(--line)}
 .empty{color:var(--mut);padding:16px 0}
 footer{border-top:1px solid var(--line);padding:20px 0 30px;font-size:14px;color:var(--mut)}
 </style>
-<section class="recent">
-  <div class="rhead"><h2>हाल ही में हल हुए Doubts</h2><input id="q" type="search" placeholder="खोजें — जैसे वमन, रस, चरक" aria-label="Doubts में खोजें"></div>
-  <div style="font-size:13px;color:var(--mut)">दूसरों के doubts से भी सीखिए — यहाँ किसी का नाम या नंबर नहीं दिखाया जाता।</div>
-  <div id="list"><div class="empty">Doubts लोड हो रहे हैं…</div></div>
-</section>
 </main>
 <footer><div class="wrap">आयुर्वेद लाइब्रेरी (Ayurveda Library) · Helpline: 8428420057 (सोम–शनि, सुबह 10 – शाम 6)</div></footer>
 
@@ -264,9 +259,9 @@ $('#look').addEventListener('submit',e=>{e.preventDefault();show()});
 function renderList(){const q=$('#q').value.trim().toLowerCase();const done=DATA.filter(d=>d.a&&d.a.length&&d.pub!==false);
  const rows=done.filter(d=>!q||(d.q+' '+(d.sub||'')+' '+d.a.map(b=>b.x).join(' ')).toLowerCase().includes(q));
  $('#list').innerHTML=rows.length?rows.slice(0,60).map(d=>card(d,false)).join(''):'<div class="empty">'+(done.length?'इस खोज से कोई doubt नहीं मिला।':'अभी तक कोई doubt हल नहीं हुआ — पहला doubt आप पूछिए!')+'</div>'}
-$('#q').addEventListener('input',renderList);
 
-fetch('doubts.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=(Array.isArray(d)?d:[]).sort((a,b)=>(b.ts||0)-(a.ts||0));renderList()}).catch(()=>{$('#list').innerHTML='<div class="empty">Doubts लोड नहीं हो पाए। पेज दोबारा खोलें।</div>'});
+
+fetch('doubts.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=(Array.isArray(d)?d:[]).sort((a,b)=>(b.ts||0)-(a.ts||0))}).catch(()=>{});
 if(location.hash==='#jawab')tab('see');
 start();
 }
