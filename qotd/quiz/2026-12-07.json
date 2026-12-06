@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-07",
+  "day": 2,
+  "questions": [
+    {
+      "subject": "Modern · PSM",
+      "type": "One-liner",
+      "q": "Cold chain में ताप (heat) के प्रति सबसे अधिक संवेदनशील vaccine कौन-सा है?\nWhich vaccine is the most sensitive to heat in the cold chain?",
+      "options": [
+        "Hepatitis B\nHepatitis B",
+        "OPV (Oral Polio Vaccine)\nOPV (Oral Polio Vaccine)",
+        "Tetanus toxoid (Td)\nTetanus toxoid (Td)",
+        "Pentavalent\nPentavalent"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "OPV ताप के प्रति सबसे अधिक संवेदनशील vaccine है, इसलिए इसे freezer में (−15 से −25°C) रखा जा सकता है। इसकी गुणवत्ता की निगरानी VVM (Vaccine Vial Monitor) से होती है।\nOPV is the most heat-sensitive vaccine; it can be stored frozen and its heat exposure is monitored by the VVM.\n\nसम्बन्धित विषय —\n• ताप संवेदनशीलता (अधिक → कम): OPV > Measles/MR > BCG (reconstituted) ... > Hep B, TT/Td (सबसे कम)।\n• Freezing के प्रति संवेदनशील (कभी freeze न करें): Hep B, Pentavalent, DPT, Td/TT, IPV — Hep B सर्वाधिक freeze-sensitive।\n• Freezing की जाँच: Shake test।\n• ILR (Ice Lined Refrigerator) में तापमान +2 से +8°C रखा जाता है।\n• Reconstituted BCG/MR vaccine 4 घंटे में प्रयोग करें या नष्ट करें।\nHeat-sensitive: OPV most; freeze-sensitive: Hep B most (shake test); ILR +2 to +8°C; reconstituted BCG/MR discard after 4 hours.",
+      "ref": "Park's Textbook of Preventive & Social Medicine"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Match the following",
+      "q": "चरक अनुसार अग्र्य द्रव्यों का सही मिलान कीजिए —\nMatch the Agrya dravyas as per Charaka —\n\n| सूची-I (द्रव्य) | सूची-II (श्रेष्ठ) |\n|---|---|\n| A. मुस्ता / Musta | 1. वयःस्थापन / Vayahsthapana |\n| B. आमलकी / Amalaki | 2. जीवनीय / Jivaniya |\n| C. क्षीर / Kshira | 3. सांग्राहिक-दीपनीय-पाचनीय / Sangrahi-Deepana-Pachana |\n| D. नक्ररेत / Nakraretas | 4. वृष्य / Vrishya |",
+      "options": [
+        "A-1, B-3, C-4, D-2\nA-1, B-3, C-4, D-2",
+        "A-3, B-2, C-1, D-4\nA-3, B-2, C-1, D-4",
+        "A-2, B-1, C-3, D-4\nA-2, B-1, C-3, D-4",
+        "A-3, B-1, C-2, D-4\nA-3, B-1, C-2, D-4"
+      ],
+      "ans": 3,
+      "shloka": "मुस्तं साङ्ग्राहिकदीपनीयपाचनीयानां, आमलकं वयःस्थापनानां ... क्षीरं जीवनीयानां ... नक्ररेतो वृष्याणाम्॥",
+      "exp": "चरक के यज्जःपुरुषीय अध्याय के अग्र्य संग्रह में — मुस्ता संग्राही, दीपनीय व पाचनीय द्रव्यों में; आमलकी वयःस्थापन में; क्षीर जीवनीय में; और नक्ररेत (मगर का शुक्र) वृष्य द्रव्यों में श्रेष्ठ है।\nIn Charaka's Agrya Sangraha: Musta – best sangrahi-deepana-pachana; Amalaki – vayahsthapana; Kshira – jivaniya; Nakraretas – vrishya.\n\nसम्बन्धित विषय — (अग्र्य संग्रह, च.सू. 25/40)\n• अन्नं वृत्तिकराणां, उदकम् आश्वासकराणां, सुरा श्रमहराणां श्रेष्ठम्।\n• कुक्कुट बल्य, हरीतकी पथ्य, मांस बृंहणीय में श्रेष्ठ।\n• मधु श्लेष्मपित्त प्रशमन, सर्पि वातपित्त प्रशमन, तैल वातश्लेष्म प्रशमन में श्रेष्ठ।\n• वमन श्लेष्महर, विरेचन पित्तहर, बस्ति वातहर में श्रेष्ठ।\n• व्यायाम स्थैर्यकर, स्वेद मार्दवकर, क्षार पुंस्त्वोपघाती में अग्र्य।\n\nविभिन्न आचार्यों का मत —\n• चरक: अग्र्य संग्रह में लगभग 152 अग्र्य भाव (द्रव्य, आहार, विहार, भाव) गिनाए (च.सू. 25/40)।\n• वाग्भट: अष्टांग हृदय में आमलकी को वयःस्थापन व रसायन तथा हरीतकी को पथ्य के रूप में प्रशंसित किया।\n• चक्रपाणि: 'अग्र्य' = अपने वर्ग में सर्वश्रेष्ठ, जिसका प्रयोग प्रथम विकल्प के रूप में करना चाहिए।\nSummary: Musta–sangrahi, Amalaki–vayahsthapana, Kshira–jivaniya, Nakraretas–vrishya.",
+      "ref": "च.सू. 25/40"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "35 वर्षीय रोगी को पिछले 10 दिनों से ज्वर है जो 24 घंटे (अहोरात्र) में दो बार आता है और बीच में कम हो जाता है। चरक के अनुसार यह कौन-सा विषम ज्वर है और इसमें दोष किस धातु में आश्रित है?\nA 35-year-old has had fever for 10 days that comes twice in every 24 hours (day-night) with remission in between. Per Charaka, which Vishama Jvara is this and in which dhatu does the dosha reside?",
+      "options": [
+        "सततक ज्वर — रक्त धातु\nSatataka Jvara — Rakta dhatu",
+        "अन्येद्युष्क ज्वर — मांस धातु\nAnyedyushka Jvara — Mamsa dhatu",
+        "सन्तत ज्वर — रस धातु\nSantata Jvara — Rasa dhatu",
+        "तृतीयक ज्वर — मेद धातु\nTritiyaka Jvara — Meda dhatu"
+      ],
+      "ans": 0,
+      "shloka": "रक्तधात्वाश्रयः प्रायो दोषः सततकं ज्वरम्।\n... अहोरात्रे सततको द्वौ कालावनुवर्तते॥",
+      "exp": "चरक के अनुसार सततक ज्वर में दोष प्रायः रक्त धातु में आश्रित होता है और यह ज्वर अहोरात्र (24 घंटे) में दो बार आता है।\nPer Charaka, Satataka Jvara is lodged mainly in Rakta dhatu and occurs twice in a day-night.\n\nसम्बन्धित विषय — पंचविध विषम ज्वर (चरक):\n• सन्तत: निरन्तर, बिना विराम (7, 10 या 12 दिन तक), रसादि सर्व धातु / रस-रक्त आश्रित।\n• सततक: अहोरात्र में दो बार — रक्त आश्रित।\n• अन्येद्युष्क: अहोरात्र में एक बार — दोष मेदोवह सिराओं को रोककर (च.चि. 3/63); मत भेद से शोणित आश्रित (च.चि. 3/65)।\n• तृतीयक: एक दिन छोड़कर (तीसरे दिन) — अस्थि आश्रित।\n• चातुर्थक: दो दिन छोड़कर (चौथे दिन) — मज्जा आश्रित; चातुर्थक विपर्यय भी बताया गया।\n\nविभिन्न आचार्यों का मत —\n• चरक: सततक — रक्त; अन्येद्युष्क — मेदोवह सिरा; तृतीयक-चातुर्थक — अस्थि-मज्जा (च.चि. 3/61-64)।\n• सुश्रुत: 'सततं रसरक्तस्थः सोऽन्येद्युः पिशिताश्रितः। मेदोगतस्तृतीयेऽह्नि त्वस्थिमज्जगतः पुनः॥' — अर्थात् अन्येद्युष्क मांस (पिशित) में, तृतीयक मेद में और चातुर्थक अस्थि-मज्जा में (सु.उ. 39)।\nSummary: twice in 24 h = Satataka (Rakta); Charaka places Anyedyushka in medovaha channels, Sushruta in Mamsa.",
+      "ref": "च.चि. 3/61-62"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): चिकित्सा (औषधि) प्रयोग हेतु वज्र अभ्रक सर्वश्रेष्ठ माना गया है।\nAssertion (A): Vajra Abhraka is considered the best for therapeutic use.\nकारण (R): अग्नि में तपाने पर वज्र अभ्रक में कोई विकार (स्फोट, ध्वनि, उछलना या पत्र अलग होना) नहीं होता।\nReason (R): On heating in fire, Vajra Abhraka shows no change (no bursting, hissing, jumping or separation of layers).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है, R असत्य है\nA is true, R is false",
+        "A असत्य है, R सत्य है\nA is false, R is true"
+      ],
+      "ans": 0,
+      "shloka": "पिनाकं दर्दुरं नागं वज्रं चेति चतुर्विधम्। ... वज्रं वज्रमिव स्थिरम्॥",
+      "exp": "अग्नि में डालने पर वज्र अभ्रक वज्र के समान स्थिर (निर्विकार) रहता है, इसी कारण यह चिकित्सा हेतु श्रेष्ठ है; अन्य तीन भेद रोगकारक माने गए हैं।\nVajra Abhraka remains unchanged like a thunderbolt on heating; hence it alone is used therapeutically, the other three are said to cause disease.\n\nसम्बन्धित विषय — अग्नि परीक्षा अनुसार अभ्रक के 4 भेद:\n• पिनाक: अग्नि में पत्र (परतें) अलग हो जाती हैं।\n• दर्दुर (मण्डूक): मेंढक की तरह उछलता है।\n• नाग: सर्प की तरह फुफकार (ध्वनि) करता है।\n• पिनाक, दर्दुर व नाग अभ्रक का सेवन विविध रोगकारक बताया गया है।\n• वज्र: निर्विकार — सर्वश्रेष्ठ।\n• वर्ण भेद से 4 प्रकार: श्वेत, रक्त, पीत, कृष्ण — चिकित्सा हेतु कृष्ण वज्राभ्रक श्रेष्ठ।\n• धान्याभ्रक: अभ्रक व शालि धान्य को कम्बल में बाँधकर जल में मर्दन कर बनाया जाता है।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (वाग्भट): पिनाक, दर्दुर, नाग, वज्र — 4 भेद; वज्र को सर्वरोगहर कहा (र.र.स. 2)।\n• रसतरंगिणी (सदानन्द शर्मा): कृष्ण वज्राभ्रक को ही भस्म हेतु ग्राह्य बताया।\n• धातुवाद हेतु श्वेत आदि वर्ण के अभ्रक का उल्लेख है, पर रसायन/औषधि हेतु कृष्ण वर्ण श्रेष्ठ।\nSummary: Pinaka – layers separate; Dardura – jumps; Naga – hisses; Vajra – unchanged and best; black variety preferred.",
+      "ref": "र.र.स. 2"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत द्वारा वर्णित अष्ट महागदों में निम्न में से कौन-सा सम्मिलित नहीं है?\nWhich of the following is NOT included in the eight Mahagadas described by Sushruta?",
+      "options": [
+        "भगन्दर\nBhagandara",
+        "अश्मरी\nAshmari",
+        "अपस्मार\nApasmara",
+        "मूढगर्भ\nMudhagarbha"
+      ],
+      "ans": 2,
+      "shloka": "वातव्याधिः प्रमेहश्च कुष्ठमर्शो भगन्दरम्।\nअश्मरी मूढगर्भश्च तथैवोदरमष्टमम्॥\nअष्टावेते प्रकृत्यैव दुश्चिकित्स्या महागदाः।",
+      "exp": "सुश्रुत के 8 महागद — वातव्याधि, प्रमेह, कुष्ठ, अर्श, भगन्दर, अश्मरी, मूढगर्भ और उदर। अपस्मार इनमें नहीं है (यह चरक के महागदों में है)।\nSushruta's 8 Mahagadas: Vatavyadhi, Prameha, Kushtha, Arsha, Bhagandara, Ashmari, Mudhagarbha, Udara. Apasmara is not in this list.\n\nसम्बन्धित विषय —\n• ये प्रकृति से ही दुश्चिकित्स्य हैं; यदि रोगी में प्राण-मांस क्षय, शोष, तृष्णा, छर्दि, ज्वर आदि उपद्रव हों तो इन्हें वर्जित (असाध्य) मानें (सु.सू. 33/5)।\n• सुश्रुत के अष्ट महागदों में 4 शल्य-प्रधान रोग हैं: अर्श, भगन्दर, अश्मरी, मूढगर्भ।\n\nविभिन्न आचार्यों का मत —\n• चरक: 'वातव्याधिरपस्मारी कुष्ठी शोफी तथोदरी। गुल्मी च मधुमेही च राजयक्ष्मी च यो नरः॥' — ये 8 बल-मांस क्षय होने पर अचिकित्स्य (च.इ. 9/8-9)।\n• दोनों में समान: वातव्याधि, कुष्ठ, उदर, प्रमेह/मधुमेह।\n• केवल चरक में: अपस्मार, शोथ, गुल्म, राजयक्ष्मा। केवल सुश्रुत में: अर्श, भगन्दर, अश्मरी, मूढगर्भ।\nSummary: Apasmara is a Mahagada of Charaka, not of Sushruta.",
+      "ref": "सु.सू. 33/4-5"
+    },
+    {
+      "subject": "पञ्चकर्म · Clinical",
+      "type": "Clinical",
+      "q": "एककुष्ठ के 40 वर्षीय रोगी को स्नेहन-स्वेदन के बाद त्रिवृत् अवलेह से विरेचन कराया गया। 20 वेग आए और अन्त में कफ निकला (कफान्त)। चरक अनुसार यह कौन-सी शुद्धि है और संसर्जन क्रम कितने अन्नकाल का होगा?\nA 40-year-old Ekakushtha patient, after snehana-svedana, was given Virechana with Trivrit avaleha. He had 20 vegas ending with Kapha (Kaphanta). Per Charaka, what type of Shuddhi is this and for how many Annakalas should Samsarjana Krama be given?",
+      "options": [
+        "प्रवर शुद्धि — 12 अन्नकाल\nPravara shuddhi — 12 annakala",
+        "मध्यम शुद्धि — 8 अन्नकाल\nMadhyama shuddhi — 8 annakala",
+        "अवर शुद्धि — 4 अन्नकाल\nAvara shuddhi — 4 annakala",
+        "मध्यम शुद्धि — 6 अन्नकाल\nMadhyama shuddhi — 6 annakala"
+      ],
+      "ans": 1,
+      "shloka": "जघन्यमध्यप्रवरे तु वेगाश्चत्वार इष्टा वमने षडष्टौ।\nदशैव ते द्वित्रिगुणा विरेके प्रस्थास्तथा द्वित्रिचतुर्गुणाश्च॥",
+      "exp": "विरेचन में 10 वेग अवर, 20 मध्यम और 30 प्रवर शुद्धि हैं। अतः 20 वेग = मध्यम शुद्धि, जिसमें संसर्जन क्रम 8 अन्नकाल (लगभग 4–5 दिन) का होता है।\nIn Virechana, 10/20/30 vegas indicate avara/madhyama/pravara shuddhi; madhyama needs 8 annakalas of Samsarjana.\n\nसम्बन्धित विषय —\n• वैगिकी: वमन 4/6/8 वेग; विरेचन 10/20/30 वेग (अवर/मध्यम/प्रवर)।\n• मानिकी: वमन 1/1.5/2 प्रस्थ; विरेचन 2/3/4 प्रस्थ।\n• आन्तिकी: वमन पित्तान्त; विरेचन कफान्त।\n• लैङ्गिकी: सम्यक् योग के लक्षण सबसे महत्त्वपूर्ण।\n• विरेचन में प्रारम्भ के 2–3 सविट्क (मल युक्त) वेग नहीं गिने जाते।\n• संसर्जन क्रम (पेया → विलेपी → अकृत/कृत यूष → अकृत/कृत मांसरस): प्रवर 12, मध्यम 8, अवर 4 अन्नकाल।\n\nविभिन्न आचार्यों का मत —\n• चरक: 'पेयां विलेपीमकृतं कृतं च यूषं रसं त्रीनुभयं तथैकम्' — प्रधान, मध्य, अवर शुद्धि अनुसार 3, 2, 1 अन्नकाल प्रत्येक आहार (च.सि. 1/11)।\n• वाग्भट: शुद्धि अनुसार पेयादि क्रम 'त्रीन् द्वौ एकम्' अन्नकाल — इसी प्रकार (अ.हृ.सू. 18)।\n• चक्रपाणि: विरेचन की गिनती में प्रारम्भ के मल-युक्त वेग छोड़कर, कफ निकलने तक के वेग गिने जाते हैं।\nSummary: 20 vegas Kaphanta virechana = Madhyama shuddhi → 8 annakala Samsarjana.",
+      "ref": "च.सि. 1/13-14"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "श्लोक आधारित",
+      "q": "\"हरीतकी पञ्चरसा ... तुवरा परम्\" — भावप्रकाश के अनुसार हरीतकी में कौन-सा रस अनुपस्थित है?\n\"Haritaki pancharasa ... tuvara param\" — according to Bhavaprakasha, which Rasa is absent in Haritaki?",
+      "options": [
+        "कषाय\nKashaya",
+        "अम्ल\nAmla",
+        "मधुर\nMadhura",
+        "लवण\nLavana"
+      ],
+      "ans": 3,
+      "shloka": "हरीतकी पञ्चरसाऽलवणा तुवरा परम्।\nरूक्षोष्णा दीपनी मेध्या स्वादुपाका रसायनी॥",
+      "exp": "हरीतकी में लवण को छोड़कर पाँचों रस (मधुर, अम्ल, कटु, तिक्त, कषाय) हैं, जिनमें कषाय प्रधान ('तुवरा परम्') है। विपाक मधुर, वीर्य उष्ण।\nHaritaki has all rasas except Lavana, Kashaya being dominant; madhura vipaka, ushna virya.\n\nसम्बन्धित विषय —\n• Terminalia chebula, कुल Combretaceae; प्रयोज्य अंग फल।\n• भावप्रकाश अनुसार 7 भेद: विजया, रोहिणी, पूतना, अमृता, अभया, जीवन्ती, चेतकी — विजया सर्वरोगहर व सर्वत्र प्रशस्त।\n• ऋतु हरीतकी: वर्षा में सैन्धव, शरद में शर्करा, हेमन्त में शुण्ठी, शिशिर में पिप्पली, वसन्त में मधु, ग्रीष्म में गुड़ के साथ।\n• आमलकी में भी लवण को छोड़कर पाँचों रस हैं, पर अम्ल प्रधान व वीर्य शीत।\n\nविभिन्न आचार्यों का मत —\n• चरक: 'हरीतकी पथ्यानाम्' — पथ्य द्रव्यों में श्रेष्ठ (च.सू. 25/40); रसायन अध्याय में हरीतकी को लवण रहित पञ्चरसा कहा (च.चि. 1)।\n• सुश्रुत: त्रिफला का घटक; व्रण शोधन-रोपण में प्रयोग।\n• भावप्रकाश: 7 भेद, ऋतु हरीतकी व 'पञ्चरसा अलवणा' गुण वर्णन (भा.प्र.नि. हरीतक्यादि वर्ग)।\nSummary: Haritaki lacks only Lavana rasa; Kashaya predominant.",
+      "ref": "भा.प्र.नि. हरीतक्यादि वर्ग"
+    },
+    {
+      "subject": "Modern · Medicine",
+      "type": "Match the following",
+      "q": "Cardiac murmurs को उनकी स्थितियों से मिलाइए —\nMatch the murmurs with their conditions —\n\n| सूची-I (Murmur) | सूची-II (Condition) |\n|---|---|\n| A. Austin Flint murmur | 1. Pulmonary regurgitation due to pulmonary hypertension (e.g. in Mitral stenosis) |\n| B. Graham Steell murmur | 2. Acute rheumatic fever (mitral valvulitis) |\n| C. Carey Coombs murmur | 3. Patent ductus arteriosus |\n| D. Machinery (continuous) murmur | 4. Severe aortic regurgitation |",
+      "options": [
+        "A-1, B-4, C-2, D-3\nA-1, B-4, C-2, D-3",
+        "A-4, B-2, C-1, D-3\nA-4, B-2, C-1, D-3",
+        "A-4, B-1, C-2, D-3\nA-4, B-1, C-2, D-3",
+        "A-2, B-1, C-4, D-3\nA-2, B-1, C-4, D-3"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "Austin Flint — severe aortic regurgitation में apex पर mid-diastolic rumble (regurgitant jet से anterior mitral leaflet का functional narrowing)। Graham Steell — pulmonary hypertension (जैसे mitral stenosis) में pulmonary regurgitation का early diastolic murmur। Carey Coombs — acute rheumatic fever में mitral valvulitis का short mid-diastolic murmur। Machinery murmur — PDA (Gibson murmur)।\nAustin Flint: severe AR; Graham Steell: PR from pulmonary hypertension; Carey Coombs: acute rheumatic carditis; machinery: PDA.\n\nसम्बन्धित विषय —\n• Mitral stenosis: opening snap के बाद mid-diastolic rumble with presystolic accentuation, apex पर, left lateral position में best।\n• Aortic stenosis: ejection systolic murmur, carotids तक radiation; Gallavardin phenomenon।\n• Hypertrophic cardiomyopathy murmur: Valsalva व standing से बढ़ता, squatting से घटता।\n• Aortic regurgitation के signs: water-hammer (Corrigan) pulse, de Musset sign, Quincke sign, Duroziez sign, Traube sign।\n• Right-sided murmurs inspiration में बढ़ते हैं (Carvallo sign — TR)।\nHigh-yield: AR peripheral signs; HOCM murmur increases with Valsalva; right-sided murmurs increase on inspiration.",
+      "ref": "Davidson's Principles & Practice of Medicine"
+    },
+    {
+      "subject": "कौमारभृत्य · Clinical",
+      "type": "Clinical",
+      "q": "10 माह का बालक अपनी माता का स्तन्यपान कर रहा है, जो पुनः गर्भवती है। बालक को कास, अग्निमांद्य, वमन, तन्द्रा, कृशता, अरुचि, भ्रम और उदर वृद्धि (कोष्ठ वृद्धि) है। सम्भावित रोग और चिकित्सा सूत्र क्या है?\nA 10-month-old is breastfed by his mother who is pregnant again. He has cough, weak digestion, vomiting, drowsiness, emaciation, anorexia, giddiness and abdominal distension. Likely disease and line of treatment?",
+      "options": [
+        "फक्क रोग — फक्क रथ\nPhakka roga — Phakka ratha",
+        "बालशोष — बृंहण\nBalashosha — Brimhana",
+        "क्षीरालसक — वमन\nKshiralasaka — Vamana",
+        "पारिगर्भिक (परिभव) — अग्निदीपन\nParigarbhika (Paribhava) — Agnideepana"
+      ],
+      "ans": 3,
+      "shloka": "मातुः कुमारो गर्भिण्याः स्तन्यं प्रायः पिबन्नपि।\nकासाग्निसादवमथुतन्द्राकार्श्यारुचिभ्रमैः॥\nयुज्यते कोष्ठवृद्ध्या च तमाहुः पारिगर्भिकम्।\nरोगं परिभवाख्यं च युञ्ज्यात्तत्राग्निदीपनम्॥",
+      "exp": "गर्भिणी माता का स्तन्य पीने से बालक में कास, अग्निसाद, वमथु, तन्द्रा, कार्श्य, अरुचि, भ्रम और कोष्ठवृद्धि होते हैं — इसे पारिगर्भिक या परिभव कहते हैं। चिकित्सा सूत्र अग्निदीपन है।\nA child suckling the milk of a pregnant mother develops these features — Parigarbhika (Paribhava); treatment is Agnideepana.\n\nसम्बन्धित विषय —\n• फक्क (कश्यप): एक वर्ष का बालक जो चल न सके; 3 भेद — क्षीरज, गर्भज, व्याधिज। गर्भज फक्क भी गर्भिणी माता के स्तन्यपान से होता है — इसे पारिगर्भिक का समरूप माना जाता है। चिकित्सा: फक्क रथ (चलने हेतु), घृत प्रयोग, शोधन व दीपन।\n• बालशोष — बालक में कृशता (कश्यप)।\n• क्षीरालसक — दुष्ट स्तन्य से उत्पन्न गम्भीर विकार।\n• गर्भिणी होने पर बालक का स्तन्यपान छुड़ाकर अन्य आहार/धात्री स्तन्य देना चाहिए।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट: पारिगर्भिक का वर्णन बालामय प्रतिषेध (अ.हृ.उ. 2) में; यही श्लोक माधवनिदान में उद्धृत (मा.नि. 68/10-11)।\n• कश्यप: इसी अवस्था को 'गर्भज फक्क' कहा; फक्क रथ का वर्णन (का.सं. चि. फक्क चिकित्सा)।\nSummary: Milk of a pregnant mother → Parigarbhika/Paribhava → Agnideepana.",
+      "ref": "मा.नि. 68/10-11; अ.हृ.उ. 2"
+    },
+    {
+      "subject": "स्वस्थवृत्त",
+      "type": "Statement based",
+      "q": "अष्टांग हृदय अनुसार व्यायाम के सम्बन्ध में कथन —\nStatements regarding Vyayama as per Ashtanga Hridaya —\nकथन 1 - ग्रीष्म ऋतु में बलवान व्यक्ति को अर्धशक्ति व्यायाम करना चाहिए।\nStatement 1 - In Grishma ritu, a strong person should do exercise up to half of his strength.\nकथन 2 - बलवान और स्निग्ध भोजन करने वालों को शीतकाल और वसन्त में अर्धशक्ति व्यायाम करना चाहिए।\nStatement 2 - Strong persons taking unctuous food should exercise up to half strength in winter and spring.",
+      "options": [
+        "केवल कथन 1 सही\nOnly statement 1 is correct",
+        "केवल कथन 2 सही\nOnly statement 2 is correct",
+        "दोनों सही\nBoth are correct",
+        "दोनों गलत\nBoth are incorrect"
+      ],
+      "ans": 1,
+      "shloka": "अर्धशक्त्या निषेव्यस्तु बलिभिः स्निग्धभोजिभिः।\nशीतकाले वसन्ते च मन्दमेव ततोऽन्यदा॥",
+      "exp": "वाग्भट के अनुसार अर्धशक्ति व्यायाम केवल बलवान व स्निग्धभोजी व्यक्ति शीतकाल (हेमन्त-शिशिर) और वसन्त में करें; अन्य ऋतुओं (ग्रीष्म आदि) में मन्द (अल्प) व्यायाम ही करें। अतः कथन 1 गलत है।\nPer Vagbhata, half-strength exercise is for strong, unctuous-diet persons in winter and spring; in other seasons only mild exercise.\n\nसम्बन्धित विषय —\n• व्यायाम के लाभ: लाघव, कर्मसामर्थ्य, दीप्ताग्नि, मेदःक्षय, विभक्त घनगात्रता (अ.हृ.सू. 2/10)।\n• व्यायाम वर्जित: वात-पित्त रोगी, बालक, वृद्ध, अजीर्ण पीड़ित (अ.हृ.सू. 2/11)।\n• अति व्यायाम से: तृष्णा, क्षय, प्रतमक, रक्तपित्त, श्रम, क्लम, कास, ज्वर, छर्दि।\n• व्यायाम के बाद सर्वांग को सुखपूर्वक मर्दन करना चाहिए।\n\nविभिन्न आचार्यों का मत —\n• चरक: 'शरीरचेष्टा या चेष्टा स्थैर्यार्था बलवर्धिनी। देहव्यायामसंख्याता मात्रया तां समाचरेत्॥' (च.सू. 7/31); सम्यक् व्यायाम लक्षण — स्वेदागम, श्वासवृद्धि, गात्र लाघव, हृदय आदि का उपरोध (च.सू. 7/33)।\n• सुश्रुत: व्यायाम प्रतिदिन बल के आधे (बलार्ध) तक ही करना चाहिए, अन्यथा यह हानिकारक है (सु.चि. 24)।\n• वाग्भट: अर्धशक्ति केवल शीत व वसन्त में; अन्य ऋतुओं में मन्द (अ.हृ.सू. 2/11-12)।\nSummary: Ardhashakti vyayama — strong & snigdha-bhoji, in winter and spring only; mild in other seasons.",
+      "ref": "अ.हृ.सू. 2/11-12"
+    }
+  ]
+}
