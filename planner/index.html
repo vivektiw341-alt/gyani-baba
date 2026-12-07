@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayurguru Study Planner</title>
+<meta name="claude:search" content="A personal study timetable maker for Ayurveda PG entrance students. A student enters their name, duty or college hours, wake and sleep times, backlog and upcoming test, and gets a full-day timetable split into Samhita, subjects, test practice and revision, plus a weekly subject rotation. Saffron and white planner look, English interface, like a printed day planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, guiding teacher; clear like a printed planner
+   IDEA: a daily dinacharya planner page torn from Guruji's register
+   PICTURE: the timetable itself — big hanging times, coloured study blocks
+   COLOUR and TYPE: saffron dominant, deep ink, teal accent; Tiro Devanagari headings + Hind body
+   LAYOUT: one calm form column → result: split bars, day timeline, weekly table */
+:root{color-scheme:light dark;--bg:light-dark(#fffaf4,#1a120d);--card:light-dark(#ffffff,#241a13);--ink:light-dark(#2b1a12,#f6ece3);--mute:light-dark(#7a6557,#b9a595);--line:light-dark(#efe1d2,#3a2b20);--saf:#d9541e;--teal:#0f8a7e;--S:#d9541e;--U:#0f8a7e;--T:#6b4bd6;--R:#c28a00;--C:#2a6fdb;--D:light-dark(#8b8178,#8d8379)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Hind,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Times New Roman',Times,'Liberation Serif',serif;font-weight:700;font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(4vw,14px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:var(--saf);color:#fff;padding:26px 0 70px}
+.top h1{font-size:clamp(30px,6vw,46px)}
+.top p{margin:6px 0 0;opacity:.95;max-width:60ch}
+.by{font:600 14px/1 'Times New Roman',Times,serif;letter-spacing:.3px;opacity:.9;margin-bottom:10px}
+</style>
+<header class="top"><div class="wrap">
+<div class="by">Ayurveda Library · Dr. Vivek Tiwari</div>
+<h1>My Personal Timetable</h1>
+<p>Tell us your duty hours, classes and backlog — get a full-day timetable for Samhita, subjects, tests and revision, built around your day.</p>
+</div></header>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,30px);box-shadow:0 10px 30px -18px rgba(90,40,10,.35)}
+#form{margin-top:-48px}
+.q{margin:0 0 22px}.q>label,.q>.lb{display:block;font-weight:600;margin-bottom:6px}
+.hint{font-size:14px;color:var(--mute);margin:-2px 0 8px}
+input[type=text],input[type=time],select{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:46px}
+input:focus-visible,select:focus-visible,button:focus-visible,.chip:has(input:focus-visible){outline:3px solid color-mix(in srgb,var(--saf) 55%,transparent);outline-offset:2px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;background:var(--bg);font-size:15px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip:has(input:checked){background:var(--saf);border-color:var(--saf);color:#fff}
+.grp{font-size:14px;font-weight:600;color:var(--teal);margin:12px 0 6px}
+.btn{font:600 17px/1 Hind,sans-serif;border:0;border-radius:14px;padding:15px 22px;min-height:50px;background:var(--saf);color:#fff;cursor:pointer;width:100%}
+.btn.ghost{background:transparent;color:var(--saf);border:1.5px solid var(--saf);width:auto}
+.err{color:#c62828;font-weight:600;min-height:1.4em;margin:8px 0 0}
+.hide{display:none!important}
+</style>
+<main class="wrap">
+<form id="form" class="card" novalidate>
+ <div class="q"><label for="nm">Your name</label><input id="nm" type="text" placeholder="e.g. Riya Sharma" autocomplete="name"></div>
+
+ <div class="q"><div class="lb">What are you doing currently?</div>
+  <div class="chips" id="st">
+   <label class="chip"><input type="radio" name="st" value="intern" checked>Internship</label>
+   <label class="chip"><input type="radio" name="st" value="ug">BAMS (College)</label>
+   <label class="chip"><input type="radio" name="st" value="job">Job / Practice</label>
+   <label class="chip"><input type="radio" name="st" value="full">Full-time preparation</label>
+  </div></div>
+
+ <div id="dutyBox">
+  <div class="q"><div class="lb" id="dutyLbl">Duty hours</div>
+   <div class="hint">For night duty, fill it the same way (e.g. 8:00 PM to 8:00 AM).</div>
+   <div class="row">
+    <div><label class="hint" for="ds">From</label><input id="ds" type="time" value="09:00"></div>
+    <div><label class="hint" for="de">To</label><input id="de" type="time" value="15:00"></div>
+    <div><label class="hint" for="tr">Travel time (one way)</label>
+     <select id="tr"><option value="0">0 min</option><option value="15">15 min</option><option value="30" selected>30 min</option><option value="45">45 min</option><option value="60">1 hour</option></select></div>
+   </div></div>
+  <div class="q"><div class="lb">Are Sundays off?</div>
+   <div class="chips"><label class="chip"><input type="radio" name="sun" value="1" checked>Yes</label><label class="chip"><input type="radio" name="sun" value="0">No</label></div></div>
+ </div>
+
+ <div class="q"><div class="lb">When do you wake up and go to sleep?</div>
+  <div class="row">
+   <div><label class="hint" for="wk">Wake</label><input id="wk" type="time" value="05:30"></div>
+   <div><label class="hint" for="sl">Sleep</label><input id="sl" type="time" value="23:30"></div>
+  </div></div>
+
+ <div class="q"><div class="lb">Evening Live Classes</div>
+  <div class="hint" id="clsHint"></div>
+  <div class="chips"><label class="chip"><input type="radio" name="live" value="live" checked>I attend Live</label><label class="chip"><input type="radio" name="live" value="rec">I watch Recorded later</label></div></div>
+
+ <div class="q"><div class="lb">What is your main goal right now?</div>
+  <div class="chips">
+   <label class="chip"><input type="radio" name="goal" value="backlog">Covering backlog</label>
+   <label class="chip"><input type="radio" name="goal" value="test">Test preparation</label>
+   <label class="chip"><input type="radio" name="goal" value="both" checked>Both together</label>
+  </div></div>
+
+ <div class="q"><label for="nt">Which subject is your next test on?</label>
+  <select id="nt"></select></div>
+
+ <div class="q"><div class="lb">What is still left to study? (Backlog)</div>
+  <div class="hint">Tick everything you haven’t studied yet. Leave blank if nothing is pending.</div>
+  <div id="bl"></div></div>
+
+ <button class="btn" type="submit">Create my timetable →</button>
+ <p class="err" id="err" role="alert"></p>
+</form>
+
+<style>
+#out{margin:28px 0 10px}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:16px}
+.hd h2{font-size:clamp(26px,5vw,36px)}
+.hd .sub{color:var(--mute);font-size:15px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.warn{background:color-mix(in srgb,#e53935 10%,var(--card));border:1px solid color-mix(in srgb,#e53935 40%,transparent);border-radius:12px;padding:10px 14px;margin:0 0 16px;font-size:15px}
+.split{display:grid;gap:10px;margin:6px 0 4px}
+.bar{display:grid;grid-template-columns:7.5em 1fr 4.6em;align-items:center;gap:10px;font-size:15px}
+.bar .tr{height:14px;border-radius:7px;background:var(--line);overflow:hidden}.bar .tr i{display:block;height:100%;border-radius:7px}
+.bar b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+h3{font-size:24px;margin:30px 0 12px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:6.4em 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.tm{font-weight:700;font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.3}.tm small{display:block;font-weight:500;font-size:13px;color:var(--mute)}
+.blk{border-left:5px solid var(--k,var(--D));padding:2px 0 2px 12px}
+.blk .t{font-weight:700;font-size:16.5px}.blk .d{font-size:15px;color:var(--mute)}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;color:#fff;background:var(--k);border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.lite .t{font-weight:500}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--mute);font-weight:600}
+.tips{margin:0;padding-left:1.2em}.tips li{margin:6px 0}
+.note{font-size:13.5px;color:var(--mute);margin-top:22px}
+@media(max-width:600px){.tl li{grid-template-columns:5.2em 1fr;gap:10px}.tm{font-size:15.5px}.bar{grid-template-columns:6.2em 1fr 4.2em}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-weight:600;color:var(--mute)}}
+</style>
+<section id="out" class="card hide" aria-live="polite"></section>
+<p class="note">Need help with your timetable? Helpline: 8428420057 (Call/WhatsApp, Mon–Sat, 10 AM–6 PM)</p>
+</main>
+
+<script>
+{
+/* ==== Institute settings: update when class timings / tests change ==== */
+const CLASSES=[{n:'Sushrut Sutrasthana (Live Class)',s:'19:00',e:'20:30'},{n:'Kaumarbhritya (Live Class)',s:'21:00',e:'22:00'}];
+const TESTS=['Charak Chikitsasthana','Kaumarbhritya','Charak Siddhi / Kalpasthana','Sushrut Sutrasthana','Sushrut Nidanasthana','Grand Test (MEDURA / AYUSH GK)','No upcoming test'];
+const SAM=[ // [id, label, chapters]
+ ['Charak',[['cs','Charak Sutrasthana',30],['cn','Charak Nidanasthana',8],['cv','Charak Vimanasthana',8],['csh','Charak Sharirasthana',8],['ci','Charak Indriyasthana',12],['cc','Charak Chikitsasthana',30],['ck','Charak Kalpa-Siddhisthana',24]]],
+ ['Sushrut',[['ss','Sushrut Sutrasthana',46],['sn','Sushrut Nidanasthana',16],['ssh','Sushrut Sharirasthana',10],['sc','Sushrut Chikitsasthana',40],['sk','Sushrut Kalpasthana',8],['su','Sushrut Uttaratantra',66]]],
+ ['Vagbhat',[['as','Ashtanga Hridaya Sutrasthana',30],['ao','Ashtanga Hridaya (other sthanas)',90]]]];
+const SUB=['Dravyaguna','Rasashastra-Bhaishajya Kalpana','Kayachikitsa','Shalya Tantra','Shalakya Tantra','Prasuti-Stri Roga','Kaumarbhritya','Swasthavritta-Yoga','Agad Tantra','Roga Nidan','Rachna-Kriya Sharir','Padartha Vigyan','Panchakarma','Sanskrit-Itihas','Modern Medicine'];
+const SPLIT={backlog:{S:.5,U:.25,T:.1,R:.15},test:{S:.35,U:.15,T:.35,R:.15},both:{S:.45,U:.2,T:.2,R:.15}};
+const KN={S:'Samhita',U:'Subject',T:'Test / MCQ',R:'Revision',C:'Live Class'};
+const DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toM=t=>{const[a,b]=t.split(':').map(Number);return a*60+b};
+const fmt=m=>{m=((m%1440)+1440)%1440;let h=Math.floor(m/60),mi=m%60,ap=h<12?'AM':'PM';h=h%12||12;return h+':'+String(mi).padStart(2,'0')+' '+ap};
+const hrs=m=>{const h=Math.floor(m/60),r=Math.round(m%60);return h?(h+'h'+(r?' '+r+'m':'')):r+'m'};
+const val=n=>(document.querySelector('input[name='+n+']:checked')||{}).value;
+
+/* build form pieces */
+$('#nt').innerHTML=TESTS.map(t=>`<option>${esc(t)}</option>`).join('');
+$('#clsHint').textContent='Current: '+CLASSES.map(c=>c.n.replace(' (Live Class)','')+' '+fmt(toM(c.s))+'–'+fmt(toM(c.e))).join(' · ');
+$('#bl').innerHTML=SAM.map(([g,items])=>`<div class="grp">${g==='Charak'?'Charak Samhita':g==='Sushrut'?'Sushrut Samhita':'Ashtanga Hridaya'}</div><div class="chips">${items.map(([id,l])=>`<label class="chip"><input type="checkbox" name="b" value="${id}">${esc(l)}</label>`).join('')}</div>`).join('')
+ +`<div class="grp">Subject</div><div class="chips">${SUB.map((s,i)=>`<label class="chip"><input type="checkbox" name="u" value="${i}">${esc(s)}</label>`).join('')}</div>`;
+const syncSt=()=>{const s=val('st');$('#dutyBox').classList.toggle('hide',s==='full');$('#dutyLbl').textContent=s==='ug'?'College hours':s==='job'?'Job / OPD hours':'Internship duty hours'};
+document.querySelectorAll('input[name=st]').forEach(r=>r.addEventListener('change',syncSt));
+
+/* ---------- planner ---------- */
+function plan(d){
+ const W=toM(d.wk),N=x=>((x-W)%1440+1440)%1440; // minutes after waking
+ let SL=N(toM(d.sl))||1440;
+ const busy=[],warn=[];
+ busy.push({s:0,e:40,k:'D',t:'Wake up, freshen up, light exercise / pranayama',lite:1});
+ const duty=d.st!=='full';
+ let dS,dE;
+ if(duty){dS=N(toM(d.ds));const len=((toM(d.de)-toM(d.ds))%1440+1440)%1440||480;dE=dS+len;
+  const tr=+d.tr;const a=Math.max(40,dS-tr),b=dE+tr;
+  if(b>SL) warn.push('Your duty overlaps your sleep time — please check your wake/sleep times.');
+  busy.push({s:a,e:Math.min(b,SL),k:'D',t:(d.st==='ug'?'College':d.st==='job'?'Job / OPD':'Internship duty')+(tr?' (incl. travel)':''),dd:'In free minutes: 10–15 MCQs on mobile or repeat today’s shlokas'});
+  if(b+45<SL) busy.push({s:b,e:b+45,k:'D',t:'Rest + meal',lite:1});
+ }
+ const recorded=[];
+ CLASSES.forEach(c=>{const s=N(toM(c.s)),e=s+(((toM(c.e)-toM(c.s))%1440+1440)%1440);
+  const clash=busy.some(x=>s<x.e&&e>x.s)||e>SL;
+  if(d.live==='live'&&!clash) busy.push({s,e,k:'C',t:c.n,dd:'Make notes alongside; ask doubts to Library ke Gyani Baba'});
+  else recorded.push(c.n.replace('Live Class','Recorded Lecture'));
+ });
+ const free=(s,e)=>!busy.some(x=>s<x.e&&e>x.s);
+ const lunch=N(toM('13:00'));if(lunch+30<SL&&free(lunch,lunch+30)) busy.push({s:lunch,e:lunch+30,k:'D',t:'Lunch + 10-min walk',lite:1});
+ for(let t=N(toM('20:30'));t+30<SL-30;t+=15){if(free(t,t+30)){busy.push({s:t,e:t+30,k:'D',t:'Dinner',lite:1});break}}
+ busy.sort((a,b)=>a.s-b.s);
+ // free windows
+ const wins=[];let cur=0;
+ busy.forEach(x=>{if(x.s>cur)wins.push([cur,x.s]);cur=Math.max(cur,x.e)});if(cur<SL)wins.push([cur,SL]);
+ // chop into blocks
+ const blocks=[];
+ wins.forEach(([a,b])=>{let t=a;while(b-t>=25){let len=Math.min(90,b-t);if(b-t-len<25&&b-t<=110)len=b-t;blocks.push({s:t,e:t+len});t+=len;if(b-t>=35){blocks.push({s:t,e:t+10,br:1});t+=10}}});
+ const study=blocks.filter(b=>!b.br);
+ // last block before sleep → revision (max 45)
+ const last=study[study.length-1];
+ if(last&&last.e>=SL-5&&last.e-last.s>55){const nb={s:last.e-40,e:last.e};last.e-=40;blocks.push(nb);study.push(nb)}
+ study.sort((a,b)=>a.s-b.s);blocks.sort((a,b)=>a.s-b.s);
+ const total=study.reduce((n,b)=>n+b.e-b.s,0);
+ const sp={...SPLIT[d.goal]},need={},got={S:0,U:0,T:0,R:0};
+ const noTest=d.nt===TESTS[TESTS.length-1];
+ if(noTest){sp.S+=sp.T*.6;sp.U+=sp.T*.4;sp.T=0}
+ for(const k in sp)need[k]=sp[k]*total;
+ const classEnds=busy.filter(x=>x.k==='C').map(x=>x.e);
+ study.forEach((b,i)=>{
+  let k;
+  if(i===study.length-1&&study.length>2)k='R';
+  else if(classEnds.some(e=>b.s-e>=0&&b.s-e<=45)&&got.R<need.R)k='R';
+  else if(i===0)k='S';
+  else k=['S','U','T','R'].sort((x,y)=>(need[y]-got[y])-(need[x]-got[x]))[0];
+  b.k=k;got[k]+=b.e-b.s;});
+ if(SL<1440-420) warn.push('You are getting only '+hrs(1440-SL)+' of sleep — you need at least 6.5–7 hours, otherwise what you study will not stay in memory.');
+ if(total<150) warn.push('Only '+hrs(total)+' is left for study. Use free time during duty and Sundays more.');
+ return {W,SL,busy,blocks,study,total,got,recorded,duty,warn,noTest};
+}
+
+function fill(p,d){
+ // content for each block
+ const bl=d.b,uSel=d.u.map(i=>SUB[i]);
+ const samQ=[];
+ SAM.forEach(([,it])=>it.forEach(([id,l])=>{if(bl.includes(id))samQ.push(l+' — Backlog (Recorded Lecture + original shlokas)')}));
+ const cur=['Sushrut Sutrasthana — read the Live Class chapter + memorise shlokas','Charak Samhita Part-1 — revision (will be taught again in January)','Ashtanga Hridaya Sutrasthana — 1 chapter daily'];
+ const sQ=d.goal==='backlog'?[...samQ,...cur]:[cur[0],...samQ,...cur.slice(1)];
+ if(p.recorded.length) sQ.unshift(...p.recorded.map(r=>r+' — today’s class'));
+ const subs=uSel.length?[...uSel]:[];if(!subs.includes('Kaumarbhritya'))subs.unshift('Kaumarbhritya');
+ const day=(new Date().getDay()+6)%7;
+ let si=0,ui=day,ri=0;
+ const rev=['Revise today’s class — complete notes, repeat key shlokas','Revise today’s study — shlokas, sutras, numbers (one-liners)','Before-sleep revision — today’s shlokas/flashcards + write tomorrow’s target'];
+ p.study.forEach((b,i)=>{
+  if(b.k==='S'){b.t=sQ[si%sQ.length];b.dd='Original text first, then commentary; end with 10 PYQs from this part';si++}
+  else if(b.k==='U'){b.t=subs[ui%subs.length];b.dd='Finish 1 topic from notes/book + 20 MCQs on it';ui++}
+  else if(b.k==='T'){b.t='Test prep — '+d.nt;b.dd='PYQ + 50 timed MCQs; keep a separate notebook of wrong answers'}
+  else{const cl=p.busy.some(x=>x.k==='C'&&b.s-x.e>=0&&b.s-x.e<=45);b.t=i===p.study.length-1?rev[2]:cl?rev[0]:rev[1];b.dd='';}
+ });
+ return {subs,samQ};
+}
+
+function weekly(d,subs,p){
+ const ss=d.sun==='1'||!p.duty;
+ return DAYS.map((dn,i)=>{
+  if(i===6&&ss&&p.duty) return [dn,'Day off: 3 hours of Samhita backlog in the morning','Revise the week’s subjects','Full-length mock test + error analysis'];
+  if(i===6) return [dn,'Revise the week’s Samhita','Revise the week’s subjects','Full-length mock test + analysis'];
+  return [dn,i%2?'Backlog chapter (Recorded)':'Sushrut Sutra (class chapter) + backlog',subs[i%subs.length],d.nt.startsWith('No ')?'Mixed PYQ (20)':(i===5?'50 MCQ mini-test: ':'MCQ: ')+d.nt];
+ });
+}
+
+function render(d){
+ const p=plan(d),{subs,samQ}=fill(p,d);
+ const W=p.W,tot=p.total||1;
+ const items=[...p.busy.map(x=>({...x,busy:1})),...p.blocks.filter(b=>b.br?false:true)].sort((a,b)=>a.s-b.s);
+ const breaks=p.blocks.filter(b=>b.br);
+ const all=[...items,...breaks.map(b=>({...b,k:'D',t:'10-min break (water, rest your eyes)',lite:1}))].sort((a,b)=>a.s-b.s);
+ all.push({s:p.SL,e:p.SL,k:'D',t:'Sleep',dd:'Phone off 15 minutes before',lite:1});
+ const bars=['S','U','T','R'].filter(k=>p.got[k]>0).map(k=>`<div class="bar"><span>${KN[k]}</span><span class="tr"><i style="width:${(p.got[k]/tot*100).toFixed(1)}%;background:var(--${k})"></i></span><b>${hrs(p.got[k])}</b></div>`).join('');
+ const cls=p.busy.filter(x=>x.k==='C').reduce((n,x)=>n+x.e-x.s,0);
+ const chap={};SAM.forEach(([,it])=>it.forEach(([id,,c])=>chap[id]=c));
+ const nCh=d.b.reduce((n,id)=>n+chap[id],0);
+ const backlogMin=p.study.filter(b=>b.k==='S'&&/Backlog/.test(b.t)).reduce((n,b)=>n+b.e-b.s,0);
+ let est='';
+ if(nCh){const perDay=Math.max(.5,backlogMin/75),wk=Math.ceil(nCh/(perDay*6));est=`<p>Your Samhita backlog has about <b>${nCh} chapters</b>. With this timetable you will cover ~${perDay.toFixed(1)} chapters per day, so in about <b>${wk} weeks</b> your backlog will be complete (estimate).</p>`}
+ const wkRows=weekly(d,subs,p);
+ const tips=[
+  'Give maximum time to Samhitas (Charak, Sushrut, Ashtanga Hridaya) — the biggest share of the PG exam comes from them.',
+  p.duty?'During free minutes at duty, revise shlokas and PYQs from the Ayurguru E-Library.':'If you are full-time, give the first 3 morning hours only to Samhita, phone away.',
+  'Attempt the Question of the Day every day.',
+  d.goal!=='backlog'?'2 days before a test, avoid new topics — only revision and PYQs.':'In backlog, do Charak first — Charak will be taught again in January, so have your base ready.',
+  'Every Sunday, look at this timetable and write next week’s target.'];
+ const nm=esc(d.nm);
+ $('#out').innerHTML=`
+ <div class="hd"><div><h2>${nm}’s Timetable</h2><div class="sub">Daily study: <b>${hrs(p.total)}</b>${cls?' + Live Class '+hrs(cls):''} · Wake ${fmt(W)} · Sleep ${fmt(W+p.SL)}</div></div>
+ <div class="acts"><button class="btn ghost" id="cp" type="button">Copy</button><button class="btn ghost" id="ed" type="button">Edit</button></div></div>
+ ${p.warn.map(w=>`<div class="warn">${esc(w)}</div>`).join('')}
+ <div class="split">${bars}</div>
+ ${est}
+ <h3>Full day</h3>
+ <ol class="tl">${all.map(x=>`<li><div class="tm">${fmt(W+x.s)}${x.e>x.s?`<small>${hrs(x.e-x.s)}</small>`:''}</div><div class="blk ${x.lite?'lite':''}" style="--k:var(--${x.k})"><div class="t">${x.k!=='D'?`<span class="tag">${KN[x.k]}</span>`:''}${esc(x.t)}</div>${x.dd?`<div class="d">${esc(x.dd)}</div>`:''}</div></li>`).join('')}</ol>
+ <h3>Weekly plan</h3>
+ <table class="stack"><thead><tr><th>Day</th><th>Samhita</th><th>Subject</th><th>Test / MCQ</th></tr></thead><tbody>${wkRows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>
+ <h3>Advice from Dr. Vivek Tiwari Sir</h3>
+ <ul class="tips">${tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`;
+ $('#out').classList.remove('hide');$('#form').classList.add('hide');
+ $('#out').scrollIntoView({behavior:'smooth',block:'start'});
+ $('#ed').onclick=()=>{$('#form').classList.remove('hide');$('#out').classList.add('hide');$('#form').scrollIntoView({behavior:'smooth'})};
+ $('#cp').onclick=async()=>{const txt=d.nm+'’s Timetable (Ayurveda Library)\n'+all.map(x=>fmt(W+x.s)+' – '+x.t).join('\n');
+  try{await navigator.clipboard.writeText(txt);$('#cp').textContent='Copied ✓'}catch(e){$('#cp').textContent='Copy failed'}};
+}
+
+const KEY='ayurguru-planner-en1';
+function read(){return{nm:$('#nm').value.trim(),st:val('st'),ds:$('#ds').value,de:$('#de').value,tr:$('#tr').value,sun:val('sun'),wk:$('#wk').value,sl:$('#sl').value,live:val('live'),goal:val('goal'),nt:$('#nt').value,
+ b:[...document.querySelectorAll('input[name=b]:checked')].map(x=>x.value),u:[...document.querySelectorAll('input[name=u]:checked')].map(x=>+x.value)}}
+function write(d){$('#nm').value=d.nm||'';['ds','de','tr','wk','sl','nt'].forEach(k=>{if(d[k])$('#'+k).value=d[k]});
+ ['st','sun','live','goal'].forEach(n=>{const r=document.querySelector(`input[name=${n}][value="${d[n]}"]`);if(r)r.checked=true});
+ (d.b||[]).forEach(v=>{const c=document.querySelector(`input[name=b][value="${v}"]`);if(c)c.checked=true});
+ (d.u||[]).forEach(v=>{const c=document.querySelector(`input[name=u][value="${v}"]`);if(c)c.checked=true});syncSt()}
+$('#form').addEventListener('submit',e=>{e.preventDefault();const d=read();
+ if(!d.nm){$('#err').textContent='Please enter your name.';$('#nm').focus();return}
+ if(!d.wk||!d.sl||(d.st!=='full'&&(!d.ds||!d.de))){$('#err').textContent='Please fill in all the times.';return}
+ $('#err').textContent='';try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}render(d)});
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s){write(s);render(s);scrollTo(0,0)}}catch(e){}
+syncSt();
+}
+</script>
+</body>
+</html>
