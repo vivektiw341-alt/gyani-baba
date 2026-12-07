@@ -146,7 +146,7 @@ const SAM=[ // [id, label, chapters]
  ['Charak',[['cs','Charak Sutrasthana',30],['cn','Charak Nidanasthana',8],['cv','Charak Vimanasthana',8],['csh','Charak Sharirasthana',8],['ci','Charak Indriyasthana',12],['cc','Charak Chikitsasthana',30],['ck','Charak Kalpa-Siddhisthana',24]]],
  ['Sushrut',[['ss','Sushrut Sutrasthana',46],['sn','Sushrut Nidanasthana',16],['ssh','Sushrut Sharirasthana',10],['sc','Sushrut Chikitsasthana',40],['sk','Sushrut Kalpasthana',8],['su','Sushrut Uttaratantra',66]]],
  ['Vagbhat',[['as','Ashtanga Hridaya Sutrasthana',30],['ao','Ashtanga Hridaya (other sthanas)',90]]]];
-const SUB=['Dravyaguna','Rasashastra-Bhaishajya Kalpana','Kayachikitsa','Shalya Tantra','Shalakya Tantra','Prasuti-Stri Roga','Kaumarbhritya','Swasthavritta-Yoga','Agad Tantra','Roga Nidan','Rachna-Kriya Sharir','Padartha Vigyan','Panchakarma','Sanskrit-Itihas','Modern Medicine'];
+const SUB=['Dravyaguna','Rasashastra-Bhaishajya Kalpana','Prasuti-Stri Roga','Kaumarbhritya','Swasthavritta-Yoga','Agad Tantra','Roga Nidan','Rachna-Kriya Sharir','Padartha Vigyan','Sanskrit-Itihas','Modern Medicine'];
 const SPLIT={backlog:{S:.5,U:.25,T:.1,R:.15},test:{S:.35,U:.15,T:.35,R:.15},both:{S:.45,U:.2,T:.2,R:.15}};
 const KN={S:'Samhita',U:'Subject',T:'Test / MCQ',R:'Revision',C:'Live Class'};
 const DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
@@ -289,7 +289,7 @@ function render(d){
   try{await navigator.clipboard.writeText(txt);$('#cp').textContent='Copied ✓'}catch(e){$('#cp').textContent='Copy failed'}};
 }
 
-const KEY='ayurguru-planner-en1';
+const KEY='ayurguru-planner-en2';
 function read(){return{nm:$('#nm').value.trim(),st:val('st'),ds:$('#ds').value,de:$('#de').value,tr:$('#tr').value,sun:val('sun'),wk:$('#wk').value,sl:$('#sl').value,live:val('live'),goal:val('goal'),nt:$('#nt').value,
  b:[...document.querySelectorAll('input[name=b]:checked')].map(x=>x.value),u:[...document.querySelectorAll('input[name=u]:checked')].map(x=>+x.value)}}
 function write(d){$('#nm').value=d.nm||'';['ds','de','tr','wk','sl','nt'].forEach(k=>{if(d[k])$('#'+k).value=d[k]});
