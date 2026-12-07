@@ -156,11 +156,11 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 const CLASSES=[{n:'Sushrut Sutrasthana',s:'19:00',e:'20:30'},{n:'Kaumarbhritya',s:'21:00',e:'22:00'}];
 const TESTS=['Kaumarbhritya (micro test — this week)','Charak Chikitsasthana','Charak Siddhi / Kalpasthana','Sushrut Sutrasthana','Sushrut Nidanasthana','Grand Test (MEDURA / AYUSH GK)','No upcoming test'];
 const SAM=[['cs','Charak Sutrasthana',30],['cn','Charak Nidanasthana',8],['cv','Charak Vimanasthana',8],['csh','Charak Sharirasthana',8],['ci','Charak Indriyasthana',12]]; // Charak Part-1: taught, will not be taught again
-const SUB=['Anatomy (Rachna Sharir)','Physiology (Kriya Sharir)','Pathology (Roga Nidan)']; // modern — students do these themselves
-const LATER=['Charak Chikitsa, Siddhi & Kalpa — Sir will teach from mid-January','Short subjects — Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan: Sir will teach them once in January','Sharangdhar Samhita — separate Samhita, will be taught','Prasuti-Stri Roga — will be taught in class'];
+const SUB=[]; // no subject backlog — all subjects will be taught in class
+const LATER=['Charak Chikitsa, Siddhi & Kalpa — Sir will teach from mid-January','Anatomy, Physiology & Pathology — Sir will teach them once more','Short subjects — Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan: Sir will teach them once in January','Sharangdhar Samhita — separate Samhita, will be taught','Prasuti-Stri Roga — will be taught in class'];
 const JAN=['Charak Chikitsasthana','Charak Siddhi / Kalpasthana'];
 const CUR_TEST=TESTS[0],NO_TEST=TESTS[TESTS.length-1];
-const SPLIT={backlog:{S:.45,U:.3,T:.1,R:.15},test:{S:.35,U:.15,T:.35,R:.15},both:{S:.4,U:.25,T:.2,R:.15}};
+const SPLIT={backlog:{S:.55,U:.15,T:.15,R:.15},test:{S:.4,U:.1,T:.35,R:.15},both:{S:.5,U:.15,T:.2,R:.15}};
 
 /* ==== Hindi text ==== */
 const HI={
@@ -192,6 +192,9 @@ const HI={
 'Short subjects — Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan: Sir will teach them once in January':'शॉर्ट सब्जेक्ट — रसशास्त्र, द्रव्यगुण, भैषज्य कल्पना, स्वस्थवृत्त, पदार्थ विज्ञान: सर जनवरी में एक बार पढ़ाएँगे',
 'Sharangdhar Samhita — separate Samhita, will be taught':'शार्ङ्गधर संहिता — अलग संहिता, पढ़ाई जाएगी',
 'Prasuti-Stri Roga — will be taught in class':'प्रसूति-स्त्री रोग — क्लास में पढ़ाया जाएगा',
+'Anatomy, Physiology & Pathology — Sir will teach them once more':'एनाटॉमी, फिजियोलॉजी और पैथोलॉजी — सर एक बार और पढ़ाएँगे',
+'Your only backlog: Charak Sutrasthana to Indriyasthana. Everything else will be taught in class.':'आपका बैकलॉग सिर्फ़ यही है: चरक सूत्रस्थान से इन्द्रियस्थान तक। बाकी सब क्लास में पढ़ाया जाएगा।',
+'Sushrut Sutrasthana — class chapters + MCQs':'सुश्रुत सूत्रस्थान — क्लास वाले अध्याय + MCQ',
 'Sir will teach this again from mid-January — give this test along with those classes. For now, prepare for the current Kaumarbhritya test.':'सर इसे मिड-जनवरी से दोबारा पढ़ाएँगे — उन्हीं क्लास के साथ यह टेस्ट दीजिए। अभी करंट कौमारभृत्य टेस्ट की तैयारी कीजिए।',
 'Current: ':'अभी: ',
 'Please enter your name.':'कृपया अपना नाम लिखें।','Please fill in all the times.':'कृपया सारे समय भरें।',
@@ -218,7 +221,7 @@ const HI={
 'Mon':'सोम','Tue':'मंगल','Wed':'बुध','Thu':'गुरु','Fri':'शुक्र','Sat':'शनि','Sun':'रवि','Day':'दिन',
 'Day off: 3 hours of Samhita backlog in the morning':'छुट्टी का दिन: सुबह 3 घंटे संहिता बैकलॉग','Revise the week’s subjects':'हफ्ते भर के सब्जेक्ट का रिवीजन',
 'Full-length mock test + error analysis':'फुल-लेंथ मॉक टेस्ट + गलतियों का विश्लेषण','Revise the week’s Samhita':'हफ्ते भर की संहिता का रिवीजन',
-'Sushrut Samhita (next chapter) + class chapter':'सुश्रुत संहिता (अगला अध्याय) + क्लास वाला अध्याय','Sushrut Sutra (class chapter) + Charak Part-1 backlog':'सुश्रुत सूत्र (क्लास वाला अध्याय) + चरक भाग-1 बैकलॉग',
+'Sushrut Samhita (next chapter) + class chapter':'सुश्रुत संहिता (अगला अध्याय) + क्लास वाला अध्याय','Charak backlog (Sutra → Indriya) + Sushrut class chapter':'चरक बैकलॉग (सूत्र → इन्द्रिय) + सुश्रुत क्लास वाला अध्याय',
 'Mixed PYQ (20)':'मिक्स PYQ (20)','Sushrut chapter-wise test (chapter read 2 days ago)':'सुश्रुत अध्याय-वार टेस्ट (2 दिन पहले पढ़ा अध्याय)','50 MCQ mini-test: ':'50 MCQ मिनी-टेस्ट: ','MCQ: ':'MCQ: ',
 'Full day':'पूरा दिन','Weekly plan':'हफ्ते का प्लान','Advice from Dr. Vivek Tiwari Sir':'डॉ. विवेक तिवारी सर की सलाह',
 'Copy':'कॉपी करें','Edit':'बदलें','Download PDF':'PDF डाउनलोड करें','Copied ✓':'कॉपी हो गया ✓','Copy failed':'कॉपी नहीं हुआ','Making PDF…':'PDF बन रहा है…','PDF downloaded ✓':'PDF डाउनलोड हो गया ✓',
@@ -261,7 +264,7 @@ function applyLang(){
  const bSel=[...document.querySelectorAll('input[name=b]')].length?new Set([...document.querySelectorAll('input[name=b]:checked')].map(x=>x.value)):null;
  const uSel=[...document.querySelectorAll('input[name=u]')].length?new Set([...document.querySelectorAll('input[name=u]:checked')].map(x=>x.value)):null;
  $('#bl').innerHTML=`<div class="grp">${esc(t('Charak Samhita — Part 1 (already taught, will not be taught again)'))}</div><div class="chips">${SAM.map(([id,l])=>`<label class="chip"><input type="checkbox" name="b" value="${id}" ${!bSel||bSel.has(id)?'checked':''}>${esc(t(l))}</label>`).join('')}</div>`
-  +`<div class="grp">${esc(t('Modern subjects — you have to do these yourself'))}</div><div class="chips">${SUB.map((x,i)=>`<label class="chip"><input type="checkbox" name="u" value="${i}" ${!uSel||uSel.has(String(i))?'checked':''}>${esc(t(x))}</label>`).join('')}</div>`
+  +`<p class="hint" style="margin:10px 0 0;font-weight:600;color:var(--teal)">${esc(t('Your only backlog: Charak Sutrasthana to Indriyasthana. Everything else will be taught in class.'))}</p>`
   +`<div class="later"><b>${esc(t('Not backlog — will be taught in class:'))}</b><ul>${LATER.map(x=>`<li>${esc(t(x))}</li>`).join('')}</ul></div>`;
  syncSt();ntHint();
 }
@@ -328,7 +331,7 @@ function fill(p){
  const sQ=nw?[sus,cur,...samQ]:d.goal==='test'?[cur,...samQ]:samQ.length?[samQ[0],cur,...samQ.slice(1)]:[cur];
  if(p.recorded.length) sQ.unshift(...p.recorded.map(r=>({t:r+t(' — today’s class')})));
  const pend=d.u.map(i=>SUB[i]).filter(Boolean).map(t);
- const subs=pend.length?pend.slice(0,2):[t('Kaumarbhritya — topics from the Live Class + MCQs')];
+ const subs=pend.length?pend.slice(0,2):[t('Kaumarbhritya — topics from the Live Class + MCQs'),t('Sushrut Sutrasthana — class chapters + MCQs')];
  const day=(new Date().getDay()+6)%7;
  let si=0,ui=day,ti=nw?day:0;
  const tQ=[[t('Test prep — ')+t(d.nt),t('Revise what was taught in class + PYQ + 50 timed MCQs')],[t('Sushrut chapter-wise test — the chapter you read 2 days ago'),t('Not the chapter you read today. For every wrong answer, go back to the theory and re-read it')]];
@@ -347,7 +350,7 @@ function weekly(d,subs,p){
  return DAYS.map((dn,i)=>{
   if(i===6&&ss&&p.duty) return [t(dn),t('Day off: 3 hours of Samhita backlog in the morning'),t('Revise the week’s subjects'),t('Full-length mock test + error analysis')];
   if(i===6) return [t(dn),t('Revise the week’s Samhita'),t('Revise the week’s subjects'),t('Full-length mock test + error analysis')];
-  return [t(dn),t(d.nw==='1'?'Sushrut Samhita (next chapter) + class chapter':'Sushrut Sutra (class chapter) + Charak Part-1 backlog'),subs[i%subs.length],
+  return [t(dn),t(d.nw==='1'?'Sushrut Samhita (next chapter) + class chapter':'Charak backlog (Sutra → Indriya) + Sushrut class chapter'),subs[i%subs.length],
    d.nt===NO_TEST?t('Mixed PYQ (20)'):(i%2?t('Sushrut chapter-wise test (chapter read 2 days ago)'):t(i===5?'50 MCQ mini-test: ':'MCQ: ')+t(d.nt))];
  });
 }
@@ -376,8 +379,8 @@ function render(d0,scroll){
   t('Never attempt questions right after reading a chapter — you will get them all right. Attempt that chapter’s questions 2 days later; that shows your real weak areas.'),
   t('Whatever you get wrong, go back to the theory and read it again.'),
   t('Main focus: the current Live Classes (Sushrut Sutrasthana at 7 PM, Kaumarbhritya at 9 PM) — revise the same day.'),
-  modern,
   t('Charak Part-1 (Sutra, Nidan, Viman, Sharir, Indriya) will not be taught again — finish it yourself from the recorded lectures.'),
+  t('Your only backlog: Charak Sutrasthana to Indriyasthana. Everything else will be taught in class.'),
   t('Charak Chikitsa, Siddhi, Kalpa and the short subjects (Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan) are not backlog — Sir will teach them; give those tests along with the classes.'),
   t(p.duty?'During free minutes at duty, revise shlokas and PYQs from the Ayurguru E-Library.':'If you are full-time, give the first 3 morning hours only to Samhita, phone away.'),
   t('Attempt the Question of the Day every day.')];
@@ -424,7 +427,7 @@ async function makePdf(name){
  btn.disabled=false;
 }
 
-const KEY='ayurguru-planner-en4',LKEY='ayurguru-planner-lang';
+const KEY='ayurguru-planner-en5',LKEY='ayurguru-planner-lang';
 function read(){return{nm:$('#nm').value.trim(),st:val('st'),ds:$('#ds').value,de:$('#de').value,tr:$('#tr').value,sun:val('sun'),wk:$('#wk').value,sl:$('#sl').value,live:val('live'),goal:val('goal'),nw:val('nw'),nt:$('#nt').value,
  b:[...document.querySelectorAll('input[name=b]:checked')].map(x=>x.value),u:[...document.querySelectorAll('input[name=u]:checked')].map(x=>+x.value)}}
 function write(d){$('#nm').value=d.nm||'';['ds','de','tr','wk','sl'].forEach(k=>{if(d[k])$('#'+k).value=d[k]});if(TESTS.includes(d.nt))$('#nt').value=d.nt;
