@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ayurguru Study Planner</title>
-<meta name="claude:search" content="A personal study timetable maker for Ayurveda PG entrance students. A student enters their name, duty or college hours, wake and sleep times, backlog and upcoming test, and gets a full-day timetable split into Samhita, subjects, test practice and revision, plus a weekly subject rotation. Saffron and white planner look, English interface, like a printed day planner.">
+<meta name="claude:search" content="A personal study timetable maker for Ayurveda PG entrance students. A student enters their name, duty or college hours, wake and sleep times, backlog and upcoming test, and gets a full-day timetable split into Samhita, subjects, test practice and revision, plus a weekly subject rotation. Saffron and white planner look, English or Hindi interface, PDF download, like a printed day planner.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <style>
@@ -54,10 +54,18 @@ input:focus-visible,select:focus-visible,button:focus-visible,.chip:has(input:fo
 .btn.ghost{background:transparent;color:var(--saf);border:1.5px solid var(--saf);width:auto}
 .err{color:#c62828;font-weight:600;min-height:1.4em;margin:8px 0 0}
 .hide{display:none!important}
+.lang{padding-bottom:16px;border-bottom:1px dashed var(--line)}
+.dl{margin:10px 0 0;font-size:14.5px;color:var(--mute)}.dl a{color:var(--saf);word-break:break-all}
+.pdfonly{display:none}
+.pdf{color-scheme:light;--bg:#fff;--card:#fff;--ink:#2b1a12;--mute:#6f5b4d;--line:#eadccd;--D:#8b8178;background:#fff;color:#2b1a12;border:0;box-shadow:none;padding:4px 2px 40px;width:720px}
+.pdf table{font-size:13px}.pdf td,.pdf th{padding:6px 6px}
+.pdf .pdfonly{display:block;font:700 13px 'Times New Roman',serif;color:#d9541e;margin-bottom:4px}
 .later{margin-top:14px;font-size:14.5px;background:color-mix(in srgb,var(--teal) 9%,var(--card));border-radius:12px;padding:10px 14px}.later ul{margin:4px 0 0;padding-left:1.2em}
 </style>
 <main class="wrap">
 <form id="form" class="card" novalidate>
+ <div class="q lang"><div class="lb">Timetable language / टाइम टेबल की भाषा</div>
+  <div class="chips"><label class="chip"><input type="radio" name="lg" value="en" checked>English</label><label class="chip"><input type="radio" name="lg" value="hi">हिंदी</label></div></div>
  <div class="q"><label for="nm">Your name</label><input id="nm" type="text" placeholder="e.g. Riya Sharma" autocomplete="name"></div>
 
  <div class="q"><div class="lb">What are you doing currently?</div>
@@ -141,78 +149,162 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <p class="note">Need help with your timetable? Helpline: 8428420057 (Call/WhatsApp, Mon–Sat, 10 AM–6 PM)</p>
 </main>
 
+<script src="html2pdf.bundle.min.js"></script>
 <script>
 {
 /* ==== Institute settings: update when class timings / tests change ==== */
-const CLASSES=[{n:'Sushrut Sutrasthana (Live Class)',s:'19:00',e:'20:30'},{n:'Kaumarbhritya (Live Class)',s:'21:00',e:'22:00'}];
+const CLASSES=[{n:'Sushrut Sutrasthana',s:'19:00',e:'20:30'},{n:'Kaumarbhritya',s:'21:00',e:'22:00'}];
 const TESTS=['Kaumarbhritya (micro test — this week)','Charak Chikitsasthana','Charak Siddhi / Kalpasthana','Sushrut Sutrasthana','Sushrut Nidanasthana','Grand Test (MEDURA / AYUSH GK)','No upcoming test'];
-const SAM=[ // [id, label, chapters] — Charak Part-1: already taught, will not be taught again
- ['Charak',[['cs','Charak Sutrasthana',30],['cn','Charak Nidanasthana',8],['cv','Charak Vimanasthana',8],['csh','Charak Sharirasthana',8],['ci','Charak Indriyasthana',12]]]];
+const SAM=[['cs','Charak Sutrasthana',30],['cn','Charak Nidanasthana',8],['cv','Charak Vimanasthana',8],['csh','Charak Sharirasthana',8],['ci','Charak Indriyasthana',12]]; // Charak Part-1: taught, will not be taught again
 const SUB=['Anatomy (Rachna Sharir)','Physiology (Kriya Sharir)','Pathology (Roga Nidan)']; // modern — students do these themselves
 const LATER=['Charak Chikitsa, Siddhi & Kalpa — Sir will teach from mid-January','Short subjects — Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan: Sir will teach them once in January','Sharangdhar Samhita — separate Samhita, will be taught','Prasuti-Stri Roga — will be taught in class'];
-const JAN=['Charak Chikitsasthana','Charak Siddhi / Kalpasthana']; // tests to postpone till January classes
-const CUR_TEST='Kaumarbhritya (micro test — this week)';
+const JAN=['Charak Chikitsasthana','Charak Siddhi / Kalpasthana'];
+const CUR_TEST=TESTS[0],NO_TEST=TESTS[TESTS.length-1];
 const SPLIT={backlog:{S:.45,U:.3,T:.1,R:.15},test:{S:.35,U:.15,T:.35,R:.15},both:{S:.4,U:.25,T:.2,R:.15}};
-const KN={S:'Samhita',U:'Subject',T:'Test / MCQ',R:'Revision',C:'Live Class'};
-const DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+
+/* ==== Hindi text ==== */
+const HI={
+'My Personal Timetable':'मेरा पर्सनल टाइम टेबल',
+'Tell us your duty hours, classes and backlog — get a full-day timetable for Samhita, subjects, tests and revision, built around your day.':'अपनी ड्यूटी, क्लास और बैकलॉग बताइए — आपके दिन के हिसाब से संहिता, सब्जेक्ट, टेस्ट और रिवीजन का पूरा टाइम टेबल यहीं बन जाएगा।',
+'Your name':'आपका नाम','e.g. Riya Sharma':'जैसे – Riya Sharma',
+'What are you doing currently?':'आप अभी क्या कर रहे हैं?','Internship':'इंटर्नशिप','BAMS (College)':'BAMS (कॉलेज)','Job / Practice':'नौकरी / प्रैक्टिस','Full-time preparation':'फुल-टाइम तैयारी',
+'Duty hours':'ड्यूटी का समय','Internship duty hours':'इंटर्नशिप ड्यूटी का समय','College hours':'कॉलेज का समय','Job / OPD hours':'नौकरी / OPD का समय',
+'For night duty, fill it the same way (e.g. 8:00 PM to 8:00 AM).':'नाइट ड्यूटी हो तो भी वैसे ही भरें (जैसे 8:00 PM से 8:00 AM)।',
+'From':'कब से','To':'कब तक','Travel time (one way)':'आने-जाने में (एक तरफ़)','0 min':'0 मिनट','15 min':'15 मिनट','30 min':'30 मिनट','45 min':'45 मिनट','1 hour':'1 घंटा',
+'Are Sundays off?':'रविवार को छुट्टी रहती है?','Yes':'हाँ','No':'नहीं',
+'When do you wake up and go to sleep?':'सुबह कब उठते हैं, रात कब सोते हैं?','Wake':'उठना','Sleep':'सोना',
+'Evening Live Classes':'शाम की Live Class','I attend Live':'Live देखता/देखती हूँ','I watch Recorded later':'बाद में Recorded देखूँगा/देखूँगी',
+'Have you joined the batch recently (new admission)?':'क्या आपने हाल ही में बैच ज्वाइन किया है (नया एडमिशन)?','Yes, I am new':'हाँ, मैं नया/नई हूँ',
+'What is your main goal right now?':'अभी आपका मुख्य लक्ष्य क्या है?','Covering backlog':'बैकलॉग कवर करना','Test preparation':'टेस्ट की तैयारी','Both together':'दोनों साथ में',
+'Which subject is your next test on?':'आपका अगला टेस्ट किस विषय का है?',
+'What is still left to study? (Backlog)':'क्या-क्या पढ़ना बाकी है? (बैकलॉग)',
+'Everything is ticked by default. Untick only what you have already completed.':'सब पर पहले से टिक है। जो आप पूरा कर चुके हैं, सिर्फ़ उसका टिक हटाएँ।',
+'Create my timetable →':'मेरा टाइम टेबल बनाओ →',
+'Need help with your timetable? Helpline: 8428420057 (Call/WhatsApp, Mon–Sat, 10 AM–6 PM)':'टाइम टेबल में कोई दिक्कत? हेल्पलाइन: 8428420057 (Call/WhatsApp, सोम–शनि, 10 AM–6 PM)',
+'Charak Sutrasthana':'चरक सूत्रस्थान','Charak Nidanasthana':'चरक निदानस्थान','Charak Vimanasthana':'चरक विमानस्थान','Charak Sharirasthana':'चरक शारीरस्थान','Charak Indriyasthana':'चरक इन्द्रियस्थान',
+'Charak Chikitsasthana':'चरक चिकित्सास्थान','Charak Siddhi / Kalpasthana':'चरक सिद्धि / कल्पस्थान','Sushrut Sutrasthana':'सुश्रुत सूत्रस्थान','Sushrut Nidanasthana':'सुश्रुत निदानस्थान','Kaumarbhritya':'कौमारभृत्य',
+'Kaumarbhritya (micro test — this week)':'कौमारभृत्य (माइक्रो टेस्ट — इस हफ्ते)','Grand Test (MEDURA / AYUSH GK)':'ग्रैंड टेस्ट (MEDURA / AYUSH GK)','No upcoming test':'अभी कोई टेस्ट नहीं',
+'Anatomy (Rachna Sharir)':'एनाटॉमी (रचना शारीर)','Physiology (Kriya Sharir)':'फिजियोलॉजी (क्रिया शारीर)','Pathology (Roga Nidan)':'पैथोलॉजी (रोग निदान)',
+'Charak Samhita — Part 1 (already taught, will not be taught again)':'चरक संहिता — भाग 1 (पढ़ाया जा चुका है, दोबारा नहीं पढ़ाया जाएगा)',
+'Modern subjects — you have to do these yourself':'मॉडर्न सब्जेक्ट — ये आपको खुद करने हैं',
+'Not backlog — will be taught in class:':'बैकलॉग नहीं — ये क्लास में पढ़ाए जाएँगे:',
+'Charak Chikitsa, Siddhi & Kalpa — Sir will teach from mid-January':'चरक चिकित्सा, सिद्धि और कल्प — सर मिड-जनवरी से पढ़ाएँगे',
+'Short subjects — Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan: Sir will teach them once in January':'शॉर्ट सब्जेक्ट — रसशास्त्र, द्रव्यगुण, भैषज्य कल्पना, स्वस्थवृत्त, पदार्थ विज्ञान: सर जनवरी में एक बार पढ़ाएँगे',
+'Sharangdhar Samhita — separate Samhita, will be taught':'शार्ङ्गधर संहिता — अलग संहिता, पढ़ाई जाएगी',
+'Prasuti-Stri Roga — will be taught in class':'प्रसूति-स्त्री रोग — क्लास में पढ़ाया जाएगा',
+'Sir will teach this again from mid-January — give this test along with those classes. For now, prepare for the current Kaumarbhritya test.':'सर इसे मिड-जनवरी से दोबारा पढ़ाएँगे — उन्हीं क्लास के साथ यह टेस्ट दीजिए। अभी करंट कौमारभृत्य टेस्ट की तैयारी कीजिए।',
+'Current: ':'अभी: ',
+'Please enter your name.':'कृपया अपना नाम लिखें।','Please fill in all the times.':'कृपया सारे समय भरें।',
+'Samhita':'संहिता','Subject':'सब्जेक्ट','Test / MCQ':'टेस्ट / MCQ','Revision':'रिवीजन','Live Class':'Live Class',
+'Wake up, freshen up, light exercise / pranayama':'उठना, फ्रेश होना, हल्का व्यायाम / प्राणायाम',
+'College':'कॉलेज','Job / OPD':'नौकरी / OPD','Internship duty':'इंटर्नशिप ड्यूटी',' (incl. travel)':' (आने-जाने सहित)',
+'In free minutes: 10–15 MCQs on mobile or repeat today’s shlokas':'खाली समय में मोबाइल पर 10–15 MCQ या आज के श्लोक दोहराएँ',
+'Rest + meal':'आराम + खाना','Lunch + 10-min walk':'दोपहर का खाना + 10 मिनट टहलना','Dinner':'रात का खाना',
+'Make notes alongside; ask doubts to Library ke Gyani Baba':'साथ में नोट्स बनाएँ; doubt हो तो Library के ज्ञानी बाबा से पूछें',
+' (Live Class)':' (Live Class)',' (Recorded Lecture)':' (Recorded Lecture)',' — today’s class':' — आज की क्लास',
+' — Backlog (Recorded Lecture + original shlokas)':' — बैकलॉग (Recorded Lecture + मूल श्लोक)',
+'Sushrut Sutrasthana — revise the Live Class chapter + memorise shlokas':'सुश्रुत सूत्रस्थान — Live Class वाला अध्याय दोहराएँ + श्लोक याद करें',
+'Sushrut Samhita — next chapter from recorded lectures (chapter-wise, start from Ch 1)':'सुश्रुत संहिता — recorded lecture से अगला अध्याय (अध्याय-वार, अध्याय 1 से शुरू)',
+'Kaumarbhritya — topics from the Live Class + MCQs':'कौमारभृत्य — Live Class के टॉपिक + MCQ',' — Backlog':' — बैकलॉग',
+'Test prep — ':'टेस्ट की तैयारी — ','Revise what was taught in class + PYQ + 50 timed MCQs':'क्लास में पढ़ाया हुआ दोहराएँ + PYQ + टाइमर लगाकर 50 MCQ',
+'Sushrut chapter-wise test — the chapter you read 2 days ago':'सुश्रुत अध्याय-वार टेस्ट — जो अध्याय 2 दिन पहले पढ़ा था',
+'Not the chapter you read today. For every wrong answer, go back to the theory and re-read it':'आज पढ़े अध्याय का नहीं। जो गलत हो, उसकी थ्योरी पर लौटकर दोबारा पढ़ें',
+'Original text first, then commentary; end with 10 PYQs from this part':'पहले मूल पाठ, फिर टीका; अंत में इसी हिस्से के 10 PYQ',
+'Finish 1 topic from notes/book + 20 MCQs on it':'नोट्स/किताब से 1 टॉपिक पूरा + उसी के 20 MCQ',
+'Revise today’s class — complete notes, repeat key shlokas':'आज की क्लास का रिवीजन — नोट्स पूरे करें, मुख्य श्लोक दोहराएँ',
+'Revise today’s study — shlokas, sutras, numbers (one-liners)':'आज पढ़े हुए का रिवीजन — श्लोक, सूत्र, संख्याएँ (one-liners)',
+'Before-sleep revision — today’s shlokas/flashcards + write tomorrow’s target':'सोने से पहले रिवीजन — आज के श्लोक/flashcards + कल का टारगेट लिखें',
+'10-min break (water, rest your eyes)':'10 मिनट ब्रेक (पानी, आँखों को आराम)','Phone off 15 minutes before':'सोने से 15 मिनट पहले मोबाइल बंद',
+'Mon':'सोम','Tue':'मंगल','Wed':'बुध','Thu':'गुरु','Fri':'शुक्र','Sat':'शनि','Sun':'रवि','Day':'दिन',
+'Day off: 3 hours of Samhita backlog in the morning':'छुट्टी का दिन: सुबह 3 घंटे संहिता बैकलॉग','Revise the week’s subjects':'हफ्ते भर के सब्जेक्ट का रिवीजन',
+'Full-length mock test + error analysis':'फुल-लेंथ मॉक टेस्ट + गलतियों का विश्लेषण','Revise the week’s Samhita':'हफ्ते भर की संहिता का रिवीजन',
+'Sushrut Samhita (next chapter) + class chapter':'सुश्रुत संहिता (अगला अध्याय) + क्लास वाला अध्याय','Sushrut Sutra (class chapter) + Charak Part-1 backlog':'सुश्रुत सूत्र (क्लास वाला अध्याय) + चरक भाग-1 बैकलॉग',
+'Mixed PYQ (20)':'मिक्स PYQ (20)','Sushrut chapter-wise test (chapter read 2 days ago)':'सुश्रुत अध्याय-वार टेस्ट (2 दिन पहले पढ़ा अध्याय)','50 MCQ mini-test: ':'50 MCQ मिनी-टेस्ट: ','MCQ: ':'MCQ: ',
+'Full day':'पूरा दिन','Weekly plan':'हफ्ते का प्लान','Advice from Dr. Vivek Tiwari Sir':'डॉ. विवेक तिवारी सर की सलाह',
+'Copy':'कॉपी करें','Edit':'बदलें','Download PDF':'PDF डाउनलोड करें','Copied ✓':'कॉपी हो गया ✓','Copy failed':'कॉपी नहीं हुआ','Making PDF…':'PDF बन रहा है…','PDF downloaded ✓':'PDF डाउनलोड हो गया ✓',
+'If the PDF did not download inside the app, open this page in Chrome and download from there:':'अगर ऐप के अंदर PDF डाउनलोड नहीं हुआ, तो यह पेज Chrome में खोलें और वहाँ से डाउनलोड करें:',
+'Copy link':'लिंक कॉपी करें',
+'Your duty overlaps your sleep time — please check your wake/sleep times.':'आपकी ड्यूटी सोने के समय से टकरा रही है — उठने/सोने का समय दोबारा देखें।',
+'Whatever you get wrong, go back to the theory and read it again.':'जो भी गलत हो, उसकी थ्योरी पर वापस जाकर दोबारा पढ़ें।',
+'Never attempt questions right after reading a chapter — you will get them all right. Attempt that chapter’s questions 2 days later; that shows your real weak areas.':'कोई भी अध्याय पढ़ने के तुरंत बाद सवाल न लगाएँ — तब सब सही हो जाते हैं। उस अध्याय के सवाल 2 दिन बाद लगाएँ, तभी आपके असली कमज़ोर हिस्से पता चलेंगे।',
+'You have joined recently: study Sushrut Samhita chapter-wise and give its chapter-wise tests. This week prepare the Kaumarbhritya micro test, and keep preparing for the Sushrut Samhita tests too.':'आपने हाल ही में ज्वाइन किया है: सुश्रुत संहिता अध्याय-वार पढ़ें और उसके अध्याय-वार टेस्ट दें। इस हफ्ते कौमारभृत्य के माइक्रो टेस्ट की तैयारी करें, और साथ में सुश्रुत संहिता के टेस्ट की तैयारी भी करते रहें।',
+'Main focus: the current Live Classes (Sushrut Sutrasthana at 7 PM, Kaumarbhritya at 9 PM) — revise the same day.':'मुख्य फोकस: करंट Live Class (सुश्रुत सूत्रस्थान शाम 7 बजे, कौमारभृत्य रात 9 बजे) — उसी दिन रिवीजन करें।',
+'Charak Part-1 (Sutra, Nidan, Viman, Sharir, Indriya) will not be taught again — finish it yourself from the recorded lectures.':'चरक भाग-1 (सूत्र, निदान, विमान, शारीर, इन्द्रिय) दोबारा नहीं पढ़ाया जाएगा — इसे recorded lectures से खुद पूरा करें।',
+'Charak Chikitsa, Siddhi, Kalpa and the short subjects (Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan) are not backlog — Sir will teach them; give those tests along with the classes.':'चरक चिकित्सा, सिद्धि, कल्प और शॉर्ट सब्जेक्ट (रसशास्त्र, द्रव्यगुण, भैषज्य कल्पना, स्वस्थवृत्त, पदार्थ विज्ञान) बैकलॉग नहीं हैं — सर पढ़ाएँगे; उनके टेस्ट क्लास के साथ ही दें।',
+'Attempt the Question of the Day every day.':'रोज़ Question of the Day ज़रूर अटेम्प्ट करें।',
+'During free minutes at duty, revise shlokas and PYQs from the Ayurguru E-Library.':'ड्यूटी पर खाली मिनटों में Ayurguru E-Library से श्लोक और PYQ दोहराएँ।',
+'If you are full-time, give the first 3 morning hours only to Samhita, phone away.':'फुल-टाइम हैं तो सुबह के पहले 3 घंटे सिर्फ़ संहिता को दें, मोबाइल दूर रखें।'
+};
+let LANG='en';
+const t=s=>LANG==='hi'?(HI[s]??s):s;
+const H=()=>LANG==='hi';
+
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const toM=t=>{const[a,b]=t.split(':').map(Number);return a*60+b};
+const toM=x=>{const[a,b]=x.split(':').map(Number);return a*60+b};
 const fmt=m=>{m=((m%1440)+1440)%1440;let h=Math.floor(m/60),mi=m%60,ap=h<12?'AM':'PM';h=h%12||12;return h+':'+String(mi).padStart(2,'0')+' '+ap};
-const hrs=m=>{const h=Math.floor(m/60),r=Math.round(m%60);return h?(h+'h'+(r?' '+r+'m':'')):r+'m'};
+const hrs=m=>{const h=Math.floor(m/60),r=Math.round(m%60),hh=H()?' घं':'h',mm=H()?' मि':'m';return h?(h+hh+(r?' '+r+mm:'')):r+mm};
 const val=n=>(document.querySelector('input[name='+n+']:checked')||{}).value;
+const KN=k=>t({S:'Samhita',U:'Subject',T:'Test / MCQ',R:'Revision',C:'Live Class'}[k]);
+const DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
 
-/* build form pieces */
-$('#nt').innerHTML=TESTS.map(t=>`<option>${esc(t)}</option>`).join('');
-$('#clsHint').textContent='Current: '+CLASSES.map(c=>c.n.replace(' (Live Class)','')+' '+fmt(toM(c.s))+'–'+fmt(toM(c.e))).join(' · ');
-$('#bl').innerHTML=`<div class="grp">Charak Samhita — Part 1 (already taught, will not be taught again)</div><div class="chips">${SAM[0][1].map(([id,l])=>`<label class="chip"><input type="checkbox" name="b" value="${id}" checked>${esc(l)}</label>`).join('')}</div>`
- +`<div class="grp">Modern subjects — you have to do these yourself</div><div class="chips">${SUB.map((s,i)=>`<label class="chip"><input type="checkbox" name="u" value="${i}" checked>${esc(s)}</label>`).join('')}</div>`
- +`<div class="later"><b>Not backlog — will be taught in class:</b><ul>${LATER.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`;
-const ntHint=()=>{$('#ntNote').textContent=JAN.includes($('#nt').value)?'Sir will teach this again from mid-January — give this test along with those classes. For now, prepare for the current Kaumarbhritya test.':''};
+/* translate static page text */
+const statics=[];
+(function collect(root){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const k=n.nodeValue.trim();if(k&&HI[k])statics.push([n,n.nodeValue,k])}})(document.body);
+function applyLang(){
+ document.documentElement.lang=LANG;
+ statics.forEach(([n,orig,k])=>n.nodeValue=H()?orig.replace(k,HI[k]):orig);
+ $('#nm').placeholder=t('e.g. Riya Sharma');
+ const keep=$('#nt').value||CUR_TEST;
+ $('#nt').innerHTML=TESTS.map(x=>`<option value="${esc(x)}">${esc(t(x))}</option>`).join('');$('#nt').value=keep;
+ $('#clsHint').textContent=t('Current: ')+CLASSES.map(c=>t(c.n)+' '+fmt(toM(c.s))+'–'+fmt(toM(c.e))).join(' · ');
+ const bSel=[...document.querySelectorAll('input[name=b]')].length?new Set([...document.querySelectorAll('input[name=b]:checked')].map(x=>x.value)):null;
+ const uSel=[...document.querySelectorAll('input[name=u]')].length?new Set([...document.querySelectorAll('input[name=u]:checked')].map(x=>x.value)):null;
+ $('#bl').innerHTML=`<div class="grp">${esc(t('Charak Samhita — Part 1 (already taught, will not be taught again)'))}</div><div class="chips">${SAM.map(([id,l])=>`<label class="chip"><input type="checkbox" name="b" value="${id}" ${!bSel||bSel.has(id)?'checked':''}>${esc(t(l))}</label>`).join('')}</div>`
+  +`<div class="grp">${esc(t('Modern subjects — you have to do these yourself'))}</div><div class="chips">${SUB.map((x,i)=>`<label class="chip"><input type="checkbox" name="u" value="${i}" ${!uSel||uSel.has(String(i))?'checked':''}>${esc(t(x))}</label>`).join('')}</div>`
+  +`<div class="later"><b>${esc(t('Not backlog — will be taught in class:'))}</b><ul>${LATER.map(x=>`<li>${esc(t(x))}</li>`).join('')}</ul></div>`;
+ syncSt();ntHint();
+}
+const ntHint=()=>{$('#ntNote').textContent=JAN.includes($('#nt').value)?t('Sir will teach this again from mid-January — give this test along with those classes. For now, prepare for the current Kaumarbhritya test.'):''};
 $('#nt').addEventListener('change',ntHint);
-const syncSt=()=>{const s=val('st');$('#dutyBox').classList.toggle('hide',s==='full');$('#dutyLbl').textContent=s==='ug'?'College hours':s==='job'?'Job / OPD hours':'Internship duty hours'};
+const syncSt=()=>{const s=val('st');$('#dutyBox').classList.toggle('hide',s==='full');$('#dutyLbl').textContent=t(s==='ug'?'College hours':s==='job'?'Job / OPD hours':'Internship duty hours')};
 document.querySelectorAll('input[name=st]').forEach(r=>r.addEventListener('change',syncSt));
 
 /* ---------- planner ---------- */
 function plan(d){
  if(JAN.includes(d.nt)){d={...d,ntOrig:d.nt,nt:CUR_TEST}}
- const W=toM(d.wk),N=x=>((x-W)%1440+1440)%1440; // minutes after waking
+ const W=toM(d.wk),N=x=>((x-W)%1440+1440)%1440;
  let SL=N(toM(d.sl))||1440;
  const busy=[],warn=[];
- busy.push({s:0,e:40,k:'D',t:'Wake up, freshen up, light exercise / pranayama',lite:1});
+ busy.push({s:0,e:40,k:'D',t:t('Wake up, freshen up, light exercise / pranayama'),lite:1});
  const duty=d.st!=='full';
- let dS,dE;
- if(duty){dS=N(toM(d.ds));const len=((toM(d.de)-toM(d.ds))%1440+1440)%1440||480;dE=dS+len;
-  const tr=+d.tr;const a=Math.max(40,dS-tr),b=dE+tr;
-  if(b>SL) warn.push('Your duty overlaps your sleep time — please check your wake/sleep times.');
-  busy.push({s:a,e:Math.min(b,SL),k:'D',t:(d.st==='ug'?'College':d.st==='job'?'Job / OPD':'Internship duty')+(tr?' (incl. travel)':''),dd:'In free minutes: 10–15 MCQs on mobile or repeat today’s shlokas'});
-  if(b+45<SL) busy.push({s:b,e:b+45,k:'D',t:'Rest + meal',lite:1});
+ if(duty){const dS=N(toM(d.ds)),len=((toM(d.de)-toM(d.ds))%1440+1440)%1440||480,dE=dS+len;
+  const tr=+d.tr,a=Math.max(40,dS-tr),b=dE+tr;
+  if(b>SL) warn.push(t('Your duty overlaps your sleep time — please check your wake/sleep times.'));
+  busy.push({s:a,e:Math.min(b,SL),k:'D',t:t(d.st==='ug'?'College':d.st==='job'?'Job / OPD':'Internship duty')+(tr?t(' (incl. travel)'):''),dd:t('In free minutes: 10–15 MCQs on mobile or repeat today’s shlokas')});
+  if(b+45<SL) busy.push({s:b,e:b+45,k:'D',t:t('Rest + meal'),lite:1});
  }
  const recorded=[];
  CLASSES.forEach(c=>{const s=N(toM(c.s)),e=s+(((toM(c.e)-toM(c.s))%1440+1440)%1440);
   const clash=busy.some(x=>s<x.e&&e>x.s)||e>SL;
-  if(d.live==='live'&&!clash) busy.push({s,e,k:'C',t:c.n,dd:'Make notes alongside; ask doubts to Library ke Gyani Baba'});
-  else recorded.push(c.n.replace('Live Class','Recorded Lecture'));
+  if(d.live==='live'&&!clash) busy.push({s,e,k:'C',t:t(c.n)+t(' (Live Class)'),dd:t('Make notes alongside; ask doubts to Library ke Gyani Baba')});
+  else recorded.push(t(c.n)+t(' (Recorded Lecture)'));
  });
  const free=(s,e)=>!busy.some(x=>s<x.e&&e>x.s);
- const lunch=N(toM('13:00'));if(lunch+30<SL&&free(lunch,lunch+30)) busy.push({s:lunch,e:lunch+30,k:'D',t:'Lunch + 10-min walk',lite:1});
- for(let t=N(toM('20:30'));t+30<SL-30;t+=15){if(free(t,t+30)){busy.push({s:t,e:t+30,k:'D',t:'Dinner',lite:1});break}}
+ const lunch=N(toM('13:00'));if(lunch+30<SL&&free(lunch,lunch+30)) busy.push({s:lunch,e:lunch+30,k:'D',t:t('Lunch + 10-min walk'),lite:1});
+ for(let x=N(toM('20:30'));x+30<SL-30;x+=15){if(free(x,x+30)){busy.push({s:x,e:x+30,k:'D',t:t('Dinner'),lite:1});break}}
  busy.sort((a,b)=>a.s-b.s);
- // free windows
  const wins=[];let cur=0;
  busy.forEach(x=>{if(x.s>cur)wins.push([cur,x.s]);cur=Math.max(cur,x.e)});if(cur<SL)wins.push([cur,SL]);
- // chop into blocks
  const blocks=[];
- wins.forEach(([a,b])=>{let t=a;while(b-t>=25){let len=Math.min(90,b-t);if(b-t-len<25&&b-t<=110)len=b-t;blocks.push({s:t,e:t+len});t+=len;if(b-t>=35){blocks.push({s:t,e:t+10,br:1});t+=10}}});
+ wins.forEach(([a,b])=>{let x=a;while(b-x>=25){let len=Math.min(90,b-x);if(b-x-len<25&&b-x<=110)len=b-x;blocks.push({s:x,e:x+len});x+=len;if(b-x>=35){blocks.push({s:x,e:x+10,br:1});x+=10}}});
  const study=blocks.filter(b=>!b.br);
- // last block before sleep → revision (max 45)
  const last=study[study.length-1];
  if(last&&last.e>=SL-5&&last.e-last.s>55){const nb={s:last.e-40,e:last.e};last.e-=40;blocks.push(nb);study.push(nb)}
  study.sort((a,b)=>a.s-b.s);blocks.sort((a,b)=>a.s-b.s);
  const total=study.reduce((n,b)=>n+b.e-b.s,0);
  const sp={...SPLIT[d.goal]},need={},got={S:0,U:0,T:0,R:0};
- const noTest=d.nt===TESTS[TESTS.length-1];
- if(noTest){sp.S+=sp.T*.6;sp.U+=sp.T*.4;sp.T=0}
+ if(d.nt===NO_TEST){sp.S+=sp.T*.6;sp.U+=sp.T*.4;sp.T=0}
  for(const k in sp)need[k]=sp[k]*total;
  const classEnds=busy.filter(x=>x.k==='C').map(x=>x.e);
  study.forEach((b,i)=>{
@@ -222,101 +314,133 @@ function plan(d){
   else if(i===0)k='S';
   else k=['S','U','T','R'].sort((x,y)=>(need[y]-got[y])-(need[x]-got[x]))[0];
   b.k=k;got[k]+=b.e-b.s;});
- if(SL<1440-420) warn.push('You are getting only '+hrs(1440-SL)+' of sleep — you need at least 6.5–7 hours, otherwise what you study will not stay in memory.');
- if(total<150) warn.push('Only '+hrs(total)+' is left for study. Use free time during duty and Sundays more.');
- if(d.ntOrig) warn.unshift(d.ntOrig+': Sir will teach this again from mid-January, so give that test along with those classes. For now your test prep is set to the current Kaumarbhritya test.');
- return {W,SL,busy,blocks,study,total,got,recorded,duty,warn,noTest,d};
+ if(SL<1440-420) warn.push(H()?'आप सिर्फ़ '+hrs(1440-SL)+' सो रहे हैं — कम से कम 6.5–7 घंटे की नींद ज़रूरी है, वरना पढ़ा हुआ याद नहीं रहेगा।':'You are getting only '+hrs(1440-SL)+' of sleep — you need at least 6.5–7 hours, otherwise what you study will not stay in memory.');
+ if(total<150) warn.push(H()?'पढ़ाई के लिए सिर्फ़ '+hrs(total)+' बच रहे हैं। ड्यूटी के बीच का खाली समय और रविवार ज़्यादा इस्तेमाल करें।':'Only '+hrs(total)+' is left for study. Use free time during duty and Sundays more.');
+ if(d.ntOrig) warn.unshift(H()?t(d.ntOrig)+': सर इसे मिड-जनवरी से दोबारा पढ़ाएँगे, उन्हीं क्लास के साथ यह टेस्ट दीजिए। अभी आपकी टेस्ट की तैयारी करंट कौमारभृत्य टेस्ट की रखी गई है।':d.ntOrig+': Sir will teach this again from mid-January, so give that test along with those classes. For now your test prep is set to the current Kaumarbhritya test.');
+ return {W,SL,busy,blocks,study,total,got,recorded,duty,warn,d};
 }
 
-function fill(p,d){
- d=p.d;
- const samQ=SAM[0][1].filter(([id])=>d.b.includes(id)).map(([,l])=>l+' — Backlog (Recorded Lecture + original shlokas)');
- const cur='Sushrut Sutrasthana — revise the Live Class chapter + memorise shlokas';
- const nw=d.nw==='1',sus='Sushrut Samhita — next chapter from recorded lectures (chapter-wise, start from Ch 1)';
+function fill(p){
+ const d=p.d,nw=d.nw==='1';
+ const samQ=SAM.filter(([id])=>d.b.includes(id)).map(([,l])=>({t:t(l)+t(' — Backlog (Recorded Lecture + original shlokas)'),bk:1}));
+ const cur={t:t('Sushrut Sutrasthana — revise the Live Class chapter + memorise shlokas')};
+ const sus={t:t('Sushrut Samhita — next chapter from recorded lectures (chapter-wise, start from Ch 1)')};
  const sQ=nw?[sus,cur,...samQ]:d.goal==='test'?[cur,...samQ]:samQ.length?[samQ[0],cur,...samQ.slice(1)]:[cur];
- if(p.recorded.length) sQ.unshift(...p.recorded.map(r=>r+' — today’s class'));
- const pend=d.u.map(i=>SUB[i]).filter(Boolean);
- const subs=pend.length?pend.slice(0,2):['Kaumarbhritya — topics from the Live Class + MCQs'];
+ if(p.recorded.length) sQ.unshift(...p.recorded.map(r=>({t:r+t(' — today’s class')})));
+ const pend=d.u.map(i=>SUB[i]).filter(Boolean).map(t);
+ const subs=pend.length?pend.slice(0,2):[t('Kaumarbhritya — topics from the Live Class + MCQs')];
  const day=(new Date().getDay()+6)%7;
  let si=0,ui=day,ti=nw?day:0;
- const tQ=[['Test prep — '+d.nt,'Revise what was taught in class + PYQ + 50 timed MCQs'],['Sushrut chapter-wise test — the chapter you read 2 days ago','Not the chapter you read today. For every wrong answer, go back to the theory and re-read it']];
- const rev=['Revise today’s class — complete notes, repeat key shlokas','Revise today’s study — shlokas, sutras, numbers (one-liners)','Before-sleep revision — today’s shlokas/flashcards + write tomorrow’s target'];
+ const tQ=[[t('Test prep — ')+t(d.nt),t('Revise what was taught in class + PYQ + 50 timed MCQs')],[t('Sushrut chapter-wise test — the chapter you read 2 days ago'),t('Not the chapter you read today. For every wrong answer, go back to the theory and re-read it')]];
+ const rev=['Revise today’s class — complete notes, repeat key shlokas','Revise today’s study — shlokas, sutras, numbers (one-liners)','Before-sleep revision — today’s shlokas/flashcards + write tomorrow’s target'].map(t);
  p.study.forEach((b,i)=>{
-  if(b.k==='S'){b.t=sQ[si%sQ.length];b.dd='Original text first, then commentary; end with 10 PYQs from this part';si++}
-  else if(b.k==='U'){b.t=subs[ui%subs.length]+(pend.length?' — Backlog':'');b.dd='Finish 1 topic from notes/book + 20 MCQs on it';ui++}
-  else if(b.k==='T'){const q=d.nt.startsWith('No ')?tQ[1]:tQ[ti%2];ti++;b.t=q[0];b.dd=q[1]}
-  else{const cl=p.busy.some(x=>x.k==='C'&&b.s-x.e>=0&&b.s-x.e<=45);b.t=i===p.study.length-1?rev[2]:cl?rev[0]:rev[1];b.dd='';}
+  if(b.k==='S'){const q=sQ[si%sQ.length];b.t=q.t;b.bk=q.bk;b.dd=t('Original text first, then commentary; end with 10 PYQs from this part');si++}
+  else if(b.k==='U'){b.t=subs[ui%subs.length]+(pend.length?t(' — Backlog'):'');b.dd=t('Finish 1 topic from notes/book + 20 MCQs on it');ui++}
+  else if(b.k==='T'){const q=d.nt===NO_TEST?tQ[1]:tQ[ti%2];ti++;b.t=q[0];b.dd=q[1]}
+  else{const cl=p.busy.some(x=>x.k==='C'&&b.s-x.e>=0&&b.s-x.e<=45);b.t=i===p.study.length-1?rev[2]:cl?rev[0]:rev[1];b.dd=''}
  });
- return {subs,samQ,pend};
+ return {subs,pend};
 }
 
 function weekly(d,subs,p){
  const ss=d.sun==='1'||!p.duty;
  return DAYS.map((dn,i)=>{
-  if(i===6&&ss&&p.duty) return [dn,'Day off: 3 hours of Samhita backlog in the morning','Revise the week’s subjects','Full-length mock test + error analysis'];
-  if(i===6) return [dn,'Revise the week’s Samhita','Revise the week’s subjects','Full-length mock test + analysis'];
-  return [dn,d.nw==='1'?'Sushrut Samhita (next chapter) + class chapter':'Sushrut Sutra (class chapter) + Charak Part-1 backlog',subs[i%subs.length],d.nt.startsWith('No ')?'Mixed PYQ (20)':(i%2?'Sushrut chapter-wise test (chapter read 2 days ago)':(i===5?'50 MCQ mini-test: ':'MCQ: ')+d.nt)];
+  if(i===6&&ss&&p.duty) return [t(dn),t('Day off: 3 hours of Samhita backlog in the morning'),t('Revise the week’s subjects'),t('Full-length mock test + error analysis')];
+  if(i===6) return [t(dn),t('Revise the week’s Samhita'),t('Revise the week’s subjects'),t('Full-length mock test + error analysis')];
+  return [t(dn),t(d.nw==='1'?'Sushrut Samhita (next chapter) + class chapter':'Sushrut Sutra (class chapter) + Charak Part-1 backlog'),subs[i%subs.length],
+   d.nt===NO_TEST?t('Mixed PYQ (20)'):(i%2?t('Sushrut chapter-wise test (chapter read 2 days ago)'):t(i===5?'50 MCQ mini-test: ':'MCQ: ')+t(d.nt))];
  });
 }
 
-function render(d0){
- const p=plan(d0),d=p.d,{subs,samQ,pend}=fill(p,d0);
+let last=null;
+function render(d0,scroll){
+ last=d0;
+ const p=plan(d0),d=p.d,{subs,pend}=fill(p);
  const W=p.W,tot=p.total||1;
- const items=[...p.busy.map(x=>({...x,busy:1})),...p.blocks.filter(b=>b.br?false:true)].sort((a,b)=>a.s-b.s);
- const breaks=p.blocks.filter(b=>b.br);
- const all=[...items,...breaks.map(b=>({...b,k:'D',t:'10-min break (water, rest your eyes)',lite:1}))].sort((a,b)=>a.s-b.s);
- all.push({s:p.SL,e:p.SL,k:'D',t:'Sleep',dd:'Phone off 15 minutes before',lite:1});
- const bars=['S','U','T','R'].filter(k=>p.got[k]>0).map(k=>`<div class="bar"><span>${KN[k]}</span><span class="tr"><i style="width:${(p.got[k]/tot*100).toFixed(1)}%;background:var(--${k})"></i></span><b>${hrs(p.got[k])}</b></div>`).join('');
+ const all=[...p.busy,...p.blocks.map(b=>b.br?{...b,k:'D',t:t('10-min break (water, rest your eyes)'),lite:1}:b)].sort((a,b)=>a.s-b.s);
+ all.push({s:p.SL,e:p.SL,k:'D',t:t('Sleep'),dd:t('Phone off 15 minutes before'),lite:1});
+ const bars=['S','U','T','R'].filter(k=>p.got[k]>0).map(k=>`<div class="bar"><span>${KN(k)}</span><span class="tr"><i style="width:${(p.got[k]/tot*100).toFixed(1)}%;background:var(--${k})"></i></span><b>${hrs(p.got[k])}</b></div>`).join('');
  const cls=p.busy.filter(x=>x.k==='C').reduce((n,x)=>n+x.e-x.s,0);
- const chap={};SAM.forEach(([,it])=>it.forEach(([id,,c])=>chap[id]=c));
+ const chap=Object.fromEntries(SAM.map(([id,,c])=>[id,c]));
  const nCh=d.b.reduce((n,id)=>n+(chap[id]||0),0);
- const backlogMin=p.study.filter(b=>b.k==='S'&&/Backlog/.test(b.t)).reduce((n,b)=>n+b.e-b.s,0);
+ const backlogMin=p.study.filter(b=>b.bk).reduce((n,b)=>n+b.e-b.s,0);
  let est='';
- if(nCh){const perDay=Math.max(.5,backlogMin/75),wk=Math.ceil(nCh/(perDay*6));est=`<p>Your Charak Part-1 backlog has about <b>${nCh} chapters</b>. With this timetable you will cover ~${perDay.toFixed(1)} chapters per day, so in about <b>${wk} weeks</b> your backlog will be complete (estimate).</p>`}
+ if(nCh){const perDay=Math.max(.5,backlogMin/75),wk=Math.ceil(nCh/(perDay*6));
+  est=H()?`<p>आपके चरक भाग-1 बैकलॉग में लगभग <b>${nCh} अध्याय</b> हैं। इस टाइम टेबल से रोज़ ~${perDay.toFixed(1)} अध्याय होंगे, यानी लगभग <b>${wk} हफ्ते</b> में बैकलॉग पूरा (अनुमान)।</p>`
+  :`<p>Your Charak Part-1 backlog has about <b>${nCh} chapters</b>. With this timetable you will cover ~${perDay.toFixed(1)} chapters per day, so in about <b>${wk} weeks</b> your backlog will be complete (estimate).</p>`}
  const wkRows=weekly(d,subs,p);
+ const modern=H()?'एनाटॉमी, फिजियोलॉजी और पैथोलॉजी (मॉडर्न) आपको खुद करने हैं — एक साथ 2 सब्जेक्ट लेकर चलें'+(pend.length?' (अभी: '+subs.join(' और ')+')':'')+'।'
+  :'Anatomy, Physiology and Pathology (modern) you have to do yourself — carry 2 at a time'+(pend.length?' (now: '+subs.join(' and ')+')':'')+'.';
  const tips=[
-  ...(d.nw==='1'?['You have joined recently: study Sushrut Samhita chapter-wise and give its chapter-wise tests. This week prepare the Kaumarbhritya micro test, and keep preparing for the Sushrut Samhita tests too.']:[]),
-  'Never attempt questions right after reading a chapter — you will get them all right. Attempt that chapter’s questions 2 days later; that shows your real weak areas.',
-  'Whatever you get wrong, go back to the theory and read it again.',
-  'Main focus: the current Live Classes (Sushrut Sutrasthana at 7 PM, Kaumarbhritya at 9 PM) — revise the same day.',
-  'Anatomy, Physiology and Pathology (modern) you have to do yourself — carry 2 at a time'+(pend.length?' (now: '+subs.join(' and ')+')':'')+'.',
-  'Charak Part-1 (Sutra, Nidan, Viman, Sharir, Indriya) will not be taught again — finish it yourself from the recorded lectures.',
-  'Charak Chikitsa, Siddhi, Kalpa and the short subjects (Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan) are not backlog — Sir will teach them; give those tests along with the classes.',
-  'Attempt the Question of the Day every day.'];
+  ...(d.nw==='1'?[t('You have joined recently: study Sushrut Samhita chapter-wise and give its chapter-wise tests. This week prepare the Kaumarbhritya micro test, and keep preparing for the Sushrut Samhita tests too.')]:[]),
+  t('Never attempt questions right after reading a chapter — you will get them all right. Attempt that chapter’s questions 2 days later; that shows your real weak areas.'),
+  t('Whatever you get wrong, go back to the theory and read it again.'),
+  t('Main focus: the current Live Classes (Sushrut Sutrasthana at 7 PM, Kaumarbhritya at 9 PM) — revise the same day.'),
+  modern,
+  t('Charak Part-1 (Sutra, Nidan, Viman, Sharir, Indriya) will not be taught again — finish it yourself from the recorded lectures.'),
+  t('Charak Chikitsa, Siddhi, Kalpa and the short subjects (Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan) are not backlog — Sir will teach them; give those tests along with the classes.'),
+  t(p.duty?'During free minutes at duty, revise shlokas and PYQs from the Ayurguru E-Library.':'If you are full-time, give the first 3 morning hours only to Samhita, phone away.'),
+  t('Attempt the Question of the Day every day.')];
  const nm=esc(d.nm);
+ const title=H()?`${nm} का टाइम टेबल`:`${nm}’s Timetable`;
+ const sub=H()?`रोज़ पढ़ाई: <b>${hrs(p.total)}</b>${cls?' + Live Class '+hrs(cls):''} · उठना ${fmt(W)} · सोना ${fmt(W+p.SL)}`:`Daily study: <b>${hrs(p.total)}</b>${cls?' + Live Class '+hrs(cls):''} · Wake ${fmt(W)} · Sleep ${fmt(W+p.SL)}`;
  $('#out').innerHTML=`
- <div class="hd"><div><h2>${nm}’s Timetable</h2><div class="sub">Daily study: <b>${hrs(p.total)}</b>${cls?' + Live Class '+hrs(cls):''} · Wake ${fmt(W)} · Sleep ${fmt(W+p.SL)}</div></div>
- <div class="acts"><button class="btn ghost" id="cp" type="button">Copy</button><button class="btn ghost" id="ed" type="button">Edit</button></div></div>
+ <div class="hd"><div><div class="pdfonly">Ayurveda Library · Dr. Vivek Tiwari</div><h2>${title}</h2><div class="sub">${sub}</div></div>
+ <div class="acts"><button class="btn" id="pdf" type="button" style="width:auto">${esc(t('Download PDF'))}</button><button class="btn ghost" id="cp" type="button">${esc(t('Copy'))}</button><button class="btn ghost" id="ed" type="button">${esc(t('Edit'))}</button></div></div>
+ <p class="dl hide" id="dlNote">${esc(t('If the PDF did not download inside the app, open this page in Chrome and download from there:'))}<br><a href="${esc(location.href.split('#')[0])}" target="_blank" rel="noopener">${esc(location.href.split('#')[0])}</a> <button class="btn ghost" id="cl" type="button" style="min-height:36px;padding:6px 12px;font-size:14px">${esc(t('Copy link'))}</button></p>
  ${p.warn.map(w=>`<div class="warn">${esc(w)}</div>`).join('')}
  <div class="split">${bars}</div>
  ${est}
- <h3>Full day</h3>
- <ol class="tl">${all.map(x=>`<li><div class="tm">${fmt(W+x.s)}${x.e>x.s?`<small>${hrs(x.e-x.s)}</small>`:''}</div><div class="blk ${x.lite?'lite':''}" style="--k:var(--${x.k})"><div class="t">${x.k!=='D'?`<span class="tag">${KN[x.k]}</span>`:''}${esc(x.t)}</div>${x.dd?`<div class="d">${esc(x.dd)}</div>`:''}</div></li>`).join('')}</ol>
- <h3>Weekly plan</h3>
- <table class="stack"><thead><tr><th>Day</th><th>Samhita</th><th>Subject</th><th>Test / MCQ</th></tr></thead><tbody>${wkRows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>
- <h3>Advice from Dr. Vivek Tiwari Sir</h3>
- <ul class="tips">${tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`;
+ <h3>${esc(t('Full day'))}</h3>
+ <ol class="tl">${all.map(x=>`<li><div class="tm">${fmt(W+x.s)}${x.e>x.s?`<small>${hrs(x.e-x.s)}</small>`:''}</div><div class="blk ${x.lite?'lite':''}" style="--k:var(--${x.k})"><div class="t">${x.k!=='D'?`<span class="tag">${KN(x.k)}</span>`:''}${esc(x.t)}</div>${x.dd?`<div class="d">${esc(x.dd)}</div>`:''}</div></li>`).join('')}</ol>
+ <h3>${esc(t('Weekly plan'))}</h3>
+ <table class="stack"><thead><tr>${['Day','Samhita','Subject','Test / MCQ'].map(h=>`<th>${esc(t(h))}</th>`).join('')}</tr></thead><tbody>${wkRows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>
+ <h3>${esc(t('Advice from Dr. Vivek Tiwari Sir'))}</h3>
+ <ul class="tips">${tips.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
  $('#out').classList.remove('hide');$('#form').classList.add('hide');
- $('#out').scrollIntoView({behavior:'smooth',block:'start'});
+ if(scroll!==false)$('#out').scrollIntoView({behavior:'smooth',block:'start'});
  $('#ed').onclick=()=>{$('#form').classList.remove('hide');$('#out').classList.add('hide');$('#form').scrollIntoView({behavior:'smooth'})};
- $('#cp').onclick=async()=>{const txt=d.nm+'’s Timetable (Ayurveda Library)\n'+all.map(x=>fmt(W+x.s)+' – '+x.t).join('\n');
-  try{await navigator.clipboard.writeText(txt);$('#cp').textContent='Copied ✓'}catch(e){$('#cp').textContent='Copy failed'}};
+ $('#cp').onclick=async()=>{const txt=(H()?d.nm+' का टाइम टेबल':d.nm+'’s Timetable')+' (Ayurveda Library)\n'+all.map(x=>fmt(W+x.s)+' – '+x.t).join('\n');
+  try{await navigator.clipboard.writeText(txt);$('#cp').textContent=t('Copied ✓')}catch(e){$('#cp').textContent=t('Copy failed')}};
+ $('#cl').onclick=async()=>{try{await navigator.clipboard.writeText(location.href.split('#')[0]);$('#cl').textContent=t('Copied ✓')}catch(e){}};
+ $('#pdf').onclick=()=>makePdf(d.nm);
 }
 
-const KEY='ayurguru-planner-en4';
+async function makePdf(name){
+ const btn=$('#pdf');btn.textContent=t('Making PDF…');btn.disabled=true;
+ $('#dlNote').classList.remove('hide');
+ try{
+  const el=$('#out').cloneNode(true);
+  el.querySelectorAll('.acts,#dlNote').forEach(x=>x.remove());
+  el.classList.add('pdf');el.removeAttribute('id');
+  el.querySelectorAll('.stack').forEach(x=>x.classList.remove('stack'));el.querySelectorAll('[data-l]').forEach(x=>x.removeAttribute('data-l'));
+  const opt={margin:[8,8,10,8],filename:'Timetable - '+(name||'Ayurveda Library').replace(/[^\p{L}\p{M}\p{N} _-]/gu,'').trim()+'.pdf',image:{type:'jpeg',quality:.95},
+   html2canvas:{scale:2,backgroundColor:'#ffffff',scrollX:0,scrollY:0,windowWidth:760},jsPDF:{unit:'mm',format:'a4',orientation:'portrait'},pagebreak:{mode:['avoid-all']}};
+  const y=window.scrollY;window.scrollTo(0,0);
+  await html2pdf().set(opt).from(el).save();
+  window.scrollTo(0,y);
+  btn.textContent=t('PDF downloaded ✓');
+ }catch(e){btn.textContent=t('Download PDF');}
+ btn.disabled=false;
+}
+
+const KEY='ayurguru-planner-en4',LKEY='ayurguru-planner-lang';
 function read(){return{nm:$('#nm').value.trim(),st:val('st'),ds:$('#ds').value,de:$('#de').value,tr:$('#tr').value,sun:val('sun'),wk:$('#wk').value,sl:$('#sl').value,live:val('live'),goal:val('goal'),nw:val('nw'),nt:$('#nt').value,
  b:[...document.querySelectorAll('input[name=b]:checked')].map(x=>x.value),u:[...document.querySelectorAll('input[name=u]:checked')].map(x=>+x.value)}}
-function write(d){$('#nm').value=d.nm||'';['ds','de','tr','wk','sl','nt'].forEach(k=>{if(d[k])$('#'+k).value=d[k]});
+function write(d){$('#nm').value=d.nm||'';['ds','de','tr','wk','sl'].forEach(k=>{if(d[k])$('#'+k).value=d[k]});if(TESTS.includes(d.nt))$('#nt').value=d.nt;
  ['st','sun','live','goal','nw'].forEach(n=>{const r=document.querySelector(`input[name=${n}][value="${d[n]}"]`);if(r)r.checked=true});
  document.querySelectorAll('input[name=b]').forEach(c=>c.checked=(d.b||[]).includes(c.value));
  document.querySelectorAll('input[name=u]').forEach(c=>c.checked=(d.u||[]).includes(+c.value));syncSt();ntHint()}
+document.querySelectorAll('input[name=lg]').forEach(r=>r.addEventListener('change',()=>{LANG=val('lg');try{localStorage.setItem(LKEY,LANG)}catch(e){}applyLang();if(last&&!$('#out').classList.contains('hide'))render(last,false)}));
 $('#form').addEventListener('submit',e=>{e.preventDefault();const d=read();
- if(!d.nm){$('#err').textContent='Please enter your name.';$('#nm').focus();return}
- if(!d.wk||!d.sl||(d.st!=='full'&&(!d.ds||!d.de))){$('#err').textContent='Please fill in all the times.';return}
+ if(!d.nm){$('#err').textContent=t('Please enter your name.');$('#nm').focus();return}
+ if(!d.wk||!d.sl||(d.st!=='full'&&(!d.ds||!d.de))){$('#err').textContent=t('Please fill in all the times.');return}
  $('#err').textContent='';try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}render(d)});
-try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s){write(s);render(s);scrollTo(0,0)}}catch(e){}
-syncSt();
+try{const l=localStorage.getItem(LKEY);if(l==='hi'||l==='en'){LANG=l;const r=document.querySelector(`input[name=lg][value=${l}]`);if(r)r.checked=true}}catch(e){}
+applyLang();
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s){write(s);render(s,false);scrollTo(0,0)}}catch(e){}
 }
 </script>
+
 </body>
 </html>
