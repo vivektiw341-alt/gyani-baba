@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-08",
+  "day": 3,
+  "questions": [
+    {
+      "subject": "Modern · FMT",
+      "type": "One-liner",
+      "q": "IPC धारा 320 (grievous hurt) के 'Eighthly' खण्ड के अनुसार कितने दिनों तक severe bodily pain या सामान्य कार्य करने में असमर्थता होने पर hurt को grievous माना जाता है?\nAs per the 'Eighthly' clause of IPC Section 320 (grievous hurt), severe bodily pain or inability to follow ordinary pursuits for how many days makes a hurt grievous?",
+      "options": [
+        "7 दिन\n7 days",
+        "15 दिन\n15 days",
+        "20 दिन\n20 days",
+        "30 दिन\n30 days"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "IPC 320 Eighthly — कोई भी hurt जो जीवन को संकट में डाले, या जिससे पीड़ित 20 दिन तक severe bodily pain में रहे या अपने सामान्य कार्य न कर सके — grievous hurt है।\nIPC 320 Eighthly: any hurt that endangers life or causes severe bodily pain / inability to follow ordinary pursuits for 20 days is grievous hurt.\n\nसम्बन्धित विषय —\n• IPC 320 में grievous hurt के 8 प्रकार: (1) Emasculation, (2) किसी भी नेत्र की दृष्टि का स्थायी नाश, (3) किसी भी कर्ण की श्रवण शक्ति का स्थायी नाश, (4) किसी अंग या सन्धि का विनाश, (5) किसी अंग या सन्धि की शक्ति का स्थायी नाश, (6) सिर या चेहरे का स्थायी विरूपण, (7) अस्थि या दाँत का fracture या dislocation, (8) जीवन को संकट या 20 दिन तक तीव्र पीड़ा।\n• IPC 319 — Hurt की परिभाषा; IPC 323 — Voluntarily causing hurt की सजा; IPC 325 — Voluntarily causing grievous hurt की सजा; IPC 326 — खतरनाक हथियार से grievous hurt; IPC 326A — Acid attack।\n• Bharatiya Nyaya Sanhita (BNS) 2023 (1 July 2024 से लागू): grievous hurt धारा 116 में; अवधि 20 दिन से घटाकर 15 दिन की गई।\n• Simple hurt — जो grievous की श्रेणी में न आए।\nSummary: IPC 320 — 8 types of grievous hurt; 'Eighthly' = 20 days (BNS 116 → 15 days).",
+      "ref": "Indian Penal Code, Section 320; Reddy's Essentials of Forensic Medicine"
+    },
+    {
+      "subject": "प्रसूति तन्त्र एवं स्त्री रोग",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): अष्टम मास में जन्म लेने वाला शिशु प्रायः जीवित नहीं रहता, इसलिए अष्टम मास को गणना में नहीं लिया जाता (अप्रशस्त माना गया है)।\nAssertion (A): A baby born in the 8th month usually does not survive, hence the 8th month is considered inauspicious for delivery.\nकारण (R): अष्टम मास में ओज अस्थिर होता है — वह रसवाहिनी नाड़ियों द्वारा बार-बार माता से गर्भ में और गर्भ से माता में जाता रहता है।\nReason (R): In the 8th month Ojas is unstable — it repeatedly moves from mother to fetus and fetus to mother through the nutrient-carrying channels.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है, R असत्य है\nA is true, R is false",
+        "A असत्य है, R सत्य है\nA is false, R is true"
+      ],
+      "ans": 0,
+      "shloka": "अष्टमे मासि गर्भश्च मातृतो गर्भतश्च माता रसहारिणीभिः संवाहिनीभिर्मुहुर्मुहुरोजः परस्परत आददाते ... तस्मात्तं कालमपरिसंख्येयमित्याचक्षते कुशलाः।",
+      "exp": "चरक के अनुसार अष्टम मास में ओज माता और गर्भ के बीच बार-बार आता-जाता रहता है, अतः अस्थिर रहता है। ओज-रहित अवस्था में जन्म होने पर शिशु के जीवित रहने में संशय होता है — इसलिए यह मास अप्रशस्त है। R, A की सही व्याख्या है।\nAs per Charaka, in the 8th month Ojas shuttles between mother and fetus and is unstable; a baby born when devoid of Ojas has doubtful survival — so R correctly explains A.\n\nसम्बन्धित विषय — (गर्भ की मासानुमासिक वृद्धि, चरक)\n• प्रथम मास: कलल (खेटभूत) अवस्था।\n• द्वितीय मास: घन — पिण्ड (पुरुष), पेशी (स्त्री), अर्बुद (नपुंसक)।\n• तृतीय मास: सभी इन्द्रियाँ व अंग-प्रत्यंग एक साथ प्रकट होते हैं।\n• चतुर्थ मास: स्थिरता; दौहृद (द्विहृदया)।\n• पञ्चम मास: मांस-शोणित उपचय अधिक; मन अधिक प्रतिबुद्ध (सुश्रुत)।\n• षष्ठ मास: बल-वर्ण उपचय; बुद्धि (सुश्रुत)।\n• सप्तम मास: सर्वांग परिपूर्णता।\n• नवम मास से दशम मास तक प्रसव काल प्रशस्त।\n\nविभिन्न आचार्यों का मत —\n• चरक: ओज का परस्पर आदान — 'अपरिसंख्येय' काल (च.शा. 4/24)।\n• सुश्रुत: 'अष्टमे अस्थिरीभवत्योजः; तत्र जातश्चेन्न जीवेन्निरोजस्त्वान्नैर्ऋतभागत्वाच्च' — ओज-रहितता व नैर्ऋत (राक्षस) भाग होने से (सु.शा. 3/30)।\n• वाग्भट: अष्टम मास में ओज अस्थिर; इस मास में जन्मे शिशु का जीवन संशयपूर्ण (अ.हृ.शा. 1)।\nSummary: 8th month — unstable Ojas shuttling between mother and fetus → baby born then rarely survives.",
+      "ref": "च.शा. 4/24; सु.शा. 3/30"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "One-liner",
+      "q": "चरक के मात्राशितीय अध्याय के अनुसार निम्न में से कौन-सा द्रव्य नित्य सेवन (अभ्यास) योग्य है?\nAccording to Charaka's Matrashitiya chapter, which of the following is fit for habitual (daily) use?",
+      "options": [
+        "दधि\nDadhi (curd)",
+        "माष\nMasha (black gram)",
+        "किलाट\nKilata (inspissated milk)",
+        "यव\nYava (barley)"
+      ],
+      "ans": 3,
+      "shloka": "षष्टिकाञ्छालिमुद्गांश्च सैन्धवामलके यवान्।\nआन्तरीक्षं पयः सर्पिर्जाङ्गलं मधु चाभ्यसेत्॥",
+      "exp": "चरक ने षष्टिक शालि, शालि, मुद्ग, सैन्धव, आमलक, यव, आन्तरीक्ष जल, पय, सर्पि, जाङ्गल मांस और मधु को नित्य सेवनीय कहा है। दधि, माष और किलाट 'न शीलयेत्' (नित्य न सेवन करें) की सूची में हैं।\nCharaka lists shashtika, shali, mudga, saindhava, amalaka, yava, rain water, milk, ghee, jangala meat and honey for daily use; dadhi, masha and kilata are in the 'not to be used habitually' list.\n\nसम्बन्धित विषय —\n• नित्य न सेवनीय (च.सू. 5/10-11): वल्लूर (शुष्क मांस), शुष्क शाक, शालूक, बिस, कृश मांस, कूर्चिका, किलाट, शौकर, गव्य व माहिष मांस, मत्स्य, दधि, माष, यवक।\n• मात्रावत् आहार 'अग्निबल' व 'आहारद्रव्य की गुरुता-लघुता' पर निर्भर (च.सू. 5/3)।\n• गुरु द्रव्य — सौहित्य का आधा या तिहाई; लघु द्रव्य — 'नातिसौहित्य' (च.सू. 5/7)।\n• पिष्टमय, तण्डुल, पृथुक जैसे गुरु द्रव्य भोजन के बाद नहीं खाने चाहिए (च.सू. 5/10)।\n• दधि: रात्रि में सेवन निषेध; उष्ण करके, बिना घृत-शर्करा-मुद्गयूष-मधु-आमलक के नित्य सेवन से ज्वर, रक्तपित्त, विसर्प, कुष्ठ, पाण्डु, भ्रम, कामला (च.सू. 7/61-62)।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट: नित्य सेवनीय व 'नाभ्यसेत्' (दधि आदि) द्रव्यों की समान सूची मात्राशितीय अध्याय में (अ.हृ.सू. 8)।\n• चक्रपाणि: 'अभ्यसेत्' = प्रतिदिन प्रयोग; ये द्रव्य स्वास्थ्य-रक्षक व व्याधि-अजनक हैं।\nSummary: Yava is nitya-sevaniya; dadhi, masha, kilata should not be taken habitually (Charaka).",
+      "ref": "च.सू. 5/10-12"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "40 वर्षीय रोगी को रात्रि में श्वास के तीव्र वेग आते हैं, घुरघुराहट (घुर्घुरक) होती है, कफ निकलने पर क्षणिक आराम मिलता है। बादल, वर्षा, शीत, पूर्वी वायु और कफवर्धक आहार से रोग बढ़ता है। रोग 6 वर्ष पुराना है। चरक के अनुसार निदान व साध्यासाध्यता क्या है?\nA 40-year-old gets severe attacks of dyspnoea at night with wheezing; brief relief after expectoration. Clouds, rain, cold, easterly wind and kapha-increasing food aggravate it. Disease is 6 years old. As per Charaka, diagnosis and prognosis?",
+      "options": [
+        "क्षुद्र श्वास — साध्य\nKshudra shwasa — Sadhya",
+        "महा श्वास — असाध्य\nMaha shwasa — Asadhya",
+        "तमक श्वास — याप्य\nTamaka shwasa — Yapya",
+        "ऊर्ध्व श्वास — असाध्य\nUrdhva shwasa — Asadhya"
+      ],
+      "ans": 2,
+      "shloka": "मेघाम्बुशीतप्राग्वातैः श्लेष्मलैश्चाभिवर्धते।\nस याप्यस्तमकश्वासः साध्यो वा स्यान्नवोत्थितः॥",
+      "exp": "रात्रि में वेग, घुर्घुरक, कफ निकलने पर क्षणिक सुख और मेघ-अम्बु-शीत-प्राग्वात से वृद्धि — तमक श्वास के लक्षण हैं। चरक ने इसे याप्य कहा है; नवोत्थित (नया) होने पर साध्य हो सकता है। यहाँ रोग 6 वर्ष पुराना है, अतः याप्य।\nNocturnal attacks, wheeze, relief after expectoration and aggravation by clouds, rain, cold, east wind indicate Tamaka shwasa — Yapya (Sadhya only if recent). Being chronic here, it is Yapya.\n\nसम्बन्धित विषय —\n• श्वास के 5 भेद: महा, ऊर्ध्व, छिन्न, तमक, क्षुद्र।\n• साध्यासाध्यता (चरक): क्षुद्र — साध्य; तमक — याप्य (नवोत्थित साध्य); महा, ऊर्ध्व, छिन्न — असाध्य (प्राणहर)।\n• तमक के उपभेद: प्रतमक (ज्वर व मूर्च्छा युक्त) व सन्तमक (तम में प्रवेश जैसा अनुभव; शीत उपचार से शान्ति)।\n• श्वास का उद्भव स्थान — पित्तस्थान; मूल — प्राणवह स्रोत; दोष — वात व कफ।\n• चिकित्सा: प्रथम लवण-तैल अभ्यङ्ग से स्निग्ध कर नाडी/प्रस्तर/संकर स्वेद, फिर वमन (बलवान कफाधिक्य में) व धूम; दुर्बल में शमन व बृंहण।\n\nविभिन्न आचार्यों का मत —\n• चरक: तमक याप्य, नवोत्थित साध्य (च.चि. 17/62); प्रतमक-सन्तमक (च.चि. 17/63-64)।\n• सुश्रुत: श्वास के 5 भेद व चिकित्सा उत्तर तन्त्र (सु.उ. 51) में; हिक्का-श्वास का निदान समान।\n• माधवकर: चरक का ही अनुसरण; तमक को याप्य (मा.नि. श्वास निदान)।\nSummary: Classic nocturnal wheeze aggravated by cold/cloudy weather = Tamaka shwasa → Yapya (Sadhya if recent).",
+      "ref": "च.चि. 17/55-62"
+    },
+    {
+      "subject": "क्रिया शारीर",
+      "type": "श्लोक आधारित",
+      "q": "\"त्रीणि त्रीणि कलासहस्राणि पञ्चदश च कलाः\" — सुश्रुत का यह वचन किससे सम्बन्धित है?\n\"Trini trini kala-sahasrani panchadasha cha kalah\" — this statement of Sushruta relates to?",
+      "options": [
+        "रस का प्रत्येक धातु में अवस्थान काल\nDuration Rasa stays in each Dhatu",
+        "गर्भ की मासानुमासिक वृद्धि\nMonth-wise growth of the fetus",
+        "ओज का प्रमाण\nQuantity of Ojas",
+        "अहोरात्र का काल मान\nTime-measure of a day and night"
+      ],
+      "ans": 0,
+      "shloka": "स खल्वाप्यो रसो ... एकैकस्मिन् धातौ त्रीणि त्रीणि कलासहस्राणि पञ्चदश च कला अवतिष्ठते; एवं मासेन रसः शुक्रीभवति स्त्रीणां चार्तवम्।",
+      "exp": "सुश्रुत के अनुसार रस प्रत्येक धातु में 3015 कला तक रहता है; इस प्रकार 6 धातुओं में 18090 कला (लगभग एक मास) में रस शुक्र (स्त्रियों में आर्तव) में परिणत होता है।\nAs per Sushruta, Rasa stays 3015 kalas in each dhatu; total 18090 kalas (about one month) for Rasa to become Shukra (Artava in women).\n\nसम्बन्धित विषय —\n• 3015 कला ≈ 5 दिन; 6 × 3015 = 18090 कला ≈ 30 दिन।\n• रस का मूल स्थान — हृदय; 'रस' इसलिए कि 'अहरहर्गच्छतीति रसः' (सु.सू. 14/13)।\n• रस का संचरण: शब्द, अर्चि (अग्नि) व जल सन्तानवत् (सु.सू. 14/16)।\n• रस धातु के उपधातु — स्तन्य व रज (चरक); मल — कफ।\n• धातु पोषण न्याय (चक्रपाणि): क्षीर-दधि न्याय (क्रमपरिणाम), केदारी-कुल्या न्याय, खले-कपोत न्याय।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत: एक मास में रस से शुक्र (सु.सू. 14/14)।\n• चरक: रस से रक्त, रक्त से मांस ... मज्जा से शुक्र — क्रमिक धातु पोषण (च.चि. 15)।\n• चक्रपाणि: धातु पोषण के तीन न्याय — क्षीर-दधि (क्रमशः परिणाम), केदारी-कुल्या (क्रमशः सिंचन), खले-कपोत (प्रत्येक धातु अपना अंश सीधे ग्रहण करती है); वाजीकरण द्रव्यों से शीघ्र शुक्र वृद्धि खले-कपोत पक्ष का समर्थन करती है।\nSummary: 3015 kala in each dhatu → 18090 kala (~1 month) for Rasa to become Shukra (Sushruta).",
+      "ref": "सु.सू. 14/14"
+    },
+    {
+      "subject": "रचना शारीर",
+      "type": "One-liner",
+      "q": "सुश्रुत के अनुसार निम्न में से कौन-सा युग्म (शारीर अवयव — संख्या) गलत है?\nAs per Sushruta, which of the following pairs (body component — number) is INCORRECT?",
+      "options": [
+        "अस्थि — 300\nAsthi — 300",
+        "स्नायु — 900\nSnayu — 900",
+        "पेशी — 500\nPeshi — 500",
+        "सन्धि — 200\nSandhi — 200"
+      ],
+      "ans": 3,
+      "shloka": "त्रीणि सषष्टीन्यस्थिशतानि वेदवादिनो भाषन्ते, शल्यतन्त्रे तु त्रीण्येव शतानि ... सन्धयस्तु द्वे शते दशोत्तरे ... नव स्नायुशतानि ... पञ्च पेशीशतानि ...",
+      "exp": "सुश्रुत के अनुसार सन्धियाँ 210 हैं, 200 नहीं। अस्थि 300, स्नायु 900 और पेशी 500 सही हैं।\nAs per Sushruta, Sandhi are 210 (not 200); Asthi 300, Snayu 900 and Peshi 500 are correct.\n\nसम्बन्धित विषय — (सुश्रुत शारीर स्थान 5 — शरीर संख्या)\n• अस्थि 300; सन्धि 210; स्नायु 900; पेशी 500 (स्त्रियों में 20 अधिक — 520); सिरा 700; धमनी 24; मर्म 107।\n• प्रत्यंग: त्वचा 7, कला 7, आशय 7 (स्त्री में गर्भाशय सहित 8), धातु 7, मल 7।\n• स्त्रियों की अतिरिक्त 20 पेशियाँ — स्तन में 10 (5-5), योनि में 4 (बाह्य 2 + आभ्यन्तर 2), गर्भच्छिद्र में 3, शुक्र-आर्तव प्रवेश मार्ग में 3।\n• सन्धि के 8 प्रकार: कोर, उलूखल, सामुद्ग, प्रतर, तुन्नसेवनी, वायसतुण्ड, मण्डल, शंखावर्त।\n\nविभिन्न आचार्यों का मत —\n• चरक: अस्थि 360 (दन्त, नख सहित) (च.शा. 7/6); पेशी 400, सन्धि 200, स्नायु 900, सिरा 700 (च.शा. 7)।\n• सुश्रुत: अस्थि 300 ('वेदवादी 360 कहते हैं') (सु.शा. 5/18)।\n• वाग्भट: अस्थि 360 (चरक का अनुसरण); मर्म 107।\nSummary: Sushruta — Sandhi 210 (not 200); Charaka counts Sandhi 200, Peshi 400 and Asthi 360.",
+      "ref": "सु.शा. 5/18"
+    },
+    {
+      "subject": "शल्य तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "45 वर्षीय रोगी को गुदा में अर्श है। परीक्षण में अर्श कर्कश (खुरदुरे), स्थिर, पृथु (चौड़े) और कठिन (कड़े) पाए गए। सुश्रुत के अनुसार इनकी उचित चिकित्सा क्या है?\nA 45-year-old has haemorrhoids (Arsha). On examination they are rough, fixed, broad-based and hard. As per Sushruta, the appropriate treatment is?",
+      "options": [
+        "क्षार कर्म\nKshara karma",
+        "अग्नि कर्म\nAgni karma",
+        "शस्त्र कर्म\nShastra karma",
+        "केवल भेषज चिकित्सा\nOnly medicinal therapy"
+      ],
+      "ans": 1,
+      "shloka": "तत्र अचिरकालजातान्यल्पदोषलिङ्गोपद्रवाणि भेषजसाध्यानि, मृदुप्रसृतावगाढोच्छ्रितानि क्षारेण, कर्कशस्थिरपृथुकठिनान्यग्निना, तनुमूलान्युच्छ्रितानि क्लेदवन्ति च शस्त्रेण।",
+      "exp": "सुश्रुत ने अर्श की चतुर्विध चिकित्सा (भेषज, क्षार, अग्नि, शस्त्र) बताई है। कर्कश, स्थिर, पृथु और कठिन अर्श अग्नि कर्म से साध्य होते हैं।\nSushruta describes four-fold treatment of Arsha; rough, fixed, broad and hard piles are treated by Agni karma.\n\nसम्बन्धित विषय — (सुश्रुत अर्श चतुर्विध चिकित्सा)\n• भेषज: अचिरकालजात (नवीन), अल्प दोष, अल्प लिंग व अल्प उपद्रव वाले अर्श।\n• क्षार: मृदु, प्रसृत, अवगाढ (गहरे) व उच्छ्रित (उभरे) अर्श।\n• अग्नि: कर्कश, स्थिर, पृथु व कठिन अर्श।\n• शस्त्र: तनुमूल (पतली जड़), उच्छ्रित व क्लेदयुक्त अर्श।\n• अर्श यन्त्र: 4 अंगुल लम्बा, गोस्तनाकार; पुरुष में परिणाह 5 अंगुल, स्त्री में 6 अंगुल; 'एकच्छिद्र' (शस्त्र-क्षार-अग्नि हेतु) व 'द्विच्छिद्र' (केवल दर्शन हेतु)।\n• अर्श 6 प्रकार के — वातज, पित्तज, कफज, सन्निपातज, रक्तज, सहज।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत: चतुर्विध चिकित्सा; अर्श अष्ट महागदों में (सु.चि. 6/3)।\n• चरक: शस्त्र, क्षार, अग्नि का प्रयोग उचित न होने पर गलत प्रयोग से होने वाले उपद्रवों का भय बताकर भेषज चिकित्सा पर अधिक बल (च.चि. 14); शुष्क अर्श व स्रावी अर्श की पृथक चिकित्सा।\n• वाग्भट: अर्श की चिकित्सा अ.हृ.चि. 8 में; क्षार को शस्त्र-अनुशस्त्रों में प्रधान कहा (अ.हृ.सू. 30)।\nSummary: Karkasha-sthira-prithu-kathina Arsha → Agni karma (Sushruta).",
+      "ref": "सु.चि. 6/3"
+    },
+    {
+      "subject": "अष्टांग हृदय",
+      "type": "Statement based",
+      "q": "अष्टांग हृदय दिनचर्या के सम्बन्ध में कथन —\nStatements regarding Dinacharya as per Ashtanga Hridaya —\nकथन 1 - सौवीराञ्जन का प्रयोग नेत्रों के लिए नित्य हितकर है।\nStatement 1 - Sauviranjana is beneficial for the eyes daily.\nकथन 2 - स्रावण हेतु रसाञ्जन का प्रयोग सप्ताह में एक बार (सात रात्रि में) करना चाहिए।\nStatement 2 - Rasanjana should be used once in seven nights for draining (Shravana).\nकथन 3 - अर्दित, कास और ज्वर के रोगी के लिए दन्तधावन हितकर है।\nStatement 3 - Dantadhavana is beneficial for patients of Ardita, Kasa and Jwara.",
+      "options": [
+        "केवल कथन 1 व 2 सही\nOnly statements 1 and 2 are correct",
+        "केवल कथन 2 व 3 सही\nOnly statements 2 and 3 are correct",
+        "सभी कथन सही\nAll statements are correct",
+        "केवल कथन 1 सही\nOnly statement 1 is correct"
+      ],
+      "ans": 0,
+      "shloka": "सौवीरमञ्जनं नित्यं हितमक्ष्णोस्ततो भजेत्।\nचक्षुस्तेजोमयं तस्य विशेषाच्छ्लेष्मतो भयम्॥\nयोजयेत्सप्तरात्रेऽस्मात्स्रावणार्थं रसाञ्जनम्॥",
+      "exp": "नेत्र तेजोमय (पित्तप्रधान) है और उसे विशेषतः कफ से भय है, अतः सौवीराञ्जन नित्य तथा कफ स्रावण हेतु रसाञ्जन सप्ताह में एक बार — कथन 1 व 2 सही। वाग्भट ने अजीर्ण, वमथु, श्वास, कास, ज्वर, अर्दित, तृष्णा, आस्यपाक, हृद्-नेत्र-शिर-कर्ण रोग में दन्तधावन निषिद्ध किया है — कथन 3 गलत।\nEyes are tejomaya and fear Kapha, so Sauviranjana daily and Rasanjana weekly for draining; Dantadhavana is contraindicated in Ardita, Kasa, Jwara etc. — Statement 3 is wrong.\n\nसम्बन्धित विषय — (अ.हृ.सू. 2 दिनचर्या)\n• ब्राह्म मुहूर्त में उठना; दन्तधावन हेतु अर्क, न्यग्रोध, खदिर, करञ्ज, ककुभ आदि की कषाय-कटु-तिक्त दातुन।\n• अञ्जन के बाद नस्य, गण्डूष, धूम, ताम्बूल।\n• अभ्यङ्ग नित्य — विशेषतः शिर, श्रवण व पाद में; कफग्रस्त, संशुद्ध व अजीर्णी को अभ्यङ्ग वर्ज्य।\n• व्यायाम — बलवान व स्निग्धभोजी को शीत व वसन्त में अर्धशक्ति, अन्य ऋतुओं में अल्प।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत: दन्तधावन काष्ठ 12 अंगुल लम्बा, कनिष्ठिका समान मोटा; रसाञ्जन का भी उल्लेख (सु.चि. 24)।\n• चरक: सौवीराञ्जन नित्य, रसाञ्जन 5वें या 8वें दिन स्रावण हेतु — 'पञ्चरात्रेऽष्टरात्रे वा' (च.सू. 5/15-16)।\n• वाग्भट: सप्तरात्र (सप्ताह) में रसाञ्जन (अ.हृ.सू. 2/5-6)।\nSummary: Sauviranjana daily, Rasanjana weekly (AH; Charaka: every 5th/8th night); Dantadhavana contraindicated in Ardita, Kasa, Jwara.",
+      "ref": "अ.हृ.सू. 2/4-6"
+    },
+    {
+      "subject": "Modern · OBG",
+      "type": "Match the following",
+      "q": "गर्भावस्था के चिह्नों का सही मिलान कीजिए —\nMatch the signs of pregnancy —\n\n| सूची-I (Sign) | सूची-II (Finding) |\n|---|---|\n| A. Chadwick (Jacquemier) sign | 1. Lateral fornix में धमनी स्पन्दन / Pulsation in lateral fornix |\n| B. Hegar sign | 2. Cervix का मृदु होना / Softening of cervix |\n| C. Goodell sign | 3. Isthmus का मृदु होना / Softening of isthmus |\n| D. Osiander sign | 4. Vagina का bluish discolouration / Bluish discolouration of vagina |",
+      "options": [
+        "A-4, B-2, C-3, D-1\nA-4, B-2, C-3, D-1",
+        "A-1, B-3, C-2, D-4\nA-1, B-3, C-2, D-4",
+        "A-3, B-4, C-1, D-2\nA-3, B-4, C-1, D-2",
+        "A-4, B-3, C-2, D-1\nA-4, B-3, C-2, D-1"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "Chadwick — vaginal mucosa का bluish/purplish रंग (~8 सप्ताह); Hegar — isthmus का मृदु होना (6–10 सप्ताह, bimanual पर अंगुलियाँ मिलती प्रतीत होती हैं); Goodell — cervix मृदु (~6 सप्ताह); Osiander — lateral fornix में बढ़ा हुआ arterial pulsation (~8 सप्ताह)।\nChadwick – bluish vagina; Hegar – soft isthmus; Goodell – soft cervix; Osiander – pulsation in lateral fornix.\n\nसम्बन्धित विषय —\n• Palmer sign — uterus का rhythmic contraction (4–8 सप्ताह)।\n• Piskacek sign — implantation स्थल पर uterus का asymmetrical enlargement।\n• Braxton Hicks contractions — painless, irregular (~16 सप्ताह से)।\n• Quickening — primigravida ~18–20 सप्ताह, multigravida ~16–18 सप्ताह।\n• Positive signs: fetal heart sounds, fetal parts palpation, USG पर fetus।\n• Spalding sign — intrauterine fetal death में skull bones का overlapping; Robert sign — fetal great vessels में gas।\nSummary: Chadwick–vagina bluish, Hegar–isthmus soft, Goodell–cervix soft, Osiander–fornix pulsation.",
+      "ref": "D.C. Dutta's Textbook of Obstetrics"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "Match the following",
+      "q": "शार्ङ्गधर के अनुसार कल्पनाओं की सवीर्यता अवधि का सही मिलान कीजिए —\nMatch the Saviryata Avadhi (potency period) as per Sharangadhara —\n\n| सूची-I (कल्पना) | सूची-II (सवीर्यता अवधि) |\n|---|---|\n| A. चूर्ण / Churna | 1. 1 वर्ष / 1 year |\n| B. गुटिका व अवलेह / Gutika & Avaleha | 2. 4 मास / 4 months |\n| C. घृत व तैल / Ghrita & Taila | 3. पुराने होने पर गुणवृद्धि / Improve with age |\n| D. आसव, धातु व रस / Asava, Dhatu & Rasa | 4. 2 मास / 2 months |",
+      "options": [
+        "A-1, B-4, C-2, D-3\nA-1, B-4, C-2, D-3",
+        "A-4, B-1, C-2, D-3\nA-4, B-1, C-2, D-3",
+        "A-4, B-2, C-1, D-3\nA-4, B-2, C-1, D-3",
+        "A-2, B-1, C-4, D-3\nA-2, B-1, C-4, D-3"
+      ],
+      "ans": 1,
+      "shloka": "मासद्वयात्तथा चूर्णं हीनवीर्यत्वमाप्नुयात्।\nहीनत्वं गुटिकालेहौ लभेते वत्सरात्परम्॥\nहीनाः स्युर्घृततैलाद्याश्चतुर्मासाधिकात्तथा।\nओषध्यो लघुपाकाः स्युर्निर्वीर्या वत्सरात्परम्।\nपुराणाः स्युर्गुणैर्युक्ता आसवा धातवो रसाः॥",
+      "exp": "शार्ङ्गधर के अनुसार चूर्ण 2 मास बाद, गुटिका व अवलेह 1 वर्ष बाद, घृत-तैल 4 मास बाद हीनवीर्य होते हैं; आसव, धातु (भस्म) व रस औषधियाँ पुरानी होने पर अधिक गुणयुक्त होती हैं।\nPer Sharangadhara: Churna 2 months, Gutika/Avaleha 1 year, Ghrita/Taila 4 months; Asava, Dhatu and Rasa preparations gain potency with age.\n\nसम्बन्धित विषय —\n• सामान्य औषधि (कच्ची) 1 वर्ष बाद गुणहीन; लघुपाक ओषधियाँ भी 1 वर्ष बाद निर्वीर्य।\n• आधुनिक काल में Drugs & Cosmetics Rules (Rule 161-B) के अन्तर्गत कल्पनाओं की shelf life अलग से निर्धारित है — शास्त्रीय सवीर्यता अवधि से भिन्न।\n• पुराण गुड़, पुराना घृत (उन्माद-अपस्मार में), पुराना मधु (मेदोहर) — पुराणता से गुणवृद्धि के उदाहरण।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर: उपरोक्त अवधि (शा.पू. 1/51-53)।\n• योगरत्नाकर व वङ्गसेन ने कुछ कल्पनाओं की अवधि शार्ङ्गधर से भिन्न दी है; परीक्षा में प्रायः शार्ङ्गधर का मत पूछा जाता है।\n• भावप्रकाश: चूर्ण का शार्ङ्गधर समान मत; नवीन द्रव्य ग्रहण का निर्देश, अपवाद — विडङ्ग, पिप्पली, गुड़, धान्यक, घृत, मधु पुराने श्रेष्ठ।\nSummary: Sharangadhara — Churna 2 mo, Gutika/Avaleha 1 yr, Ghrita/Taila 4 mo, Asava/Dhatu/Rasa improve with age.",
+      "ref": "शा.सं.पू.ख. 1/51-53"
+    }
+  ]
+}
