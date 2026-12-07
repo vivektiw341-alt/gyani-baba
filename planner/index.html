@@ -427,7 +427,8 @@ async function makePdf(name){
  btn.disabled=false;
 }
 
-const KEY='ayurguru-planner-en5',LKEY='ayurguru-planner-lang';
+const KEY='ayurguru-planner-r1',LKEY='ayurguru-planner-lang';
+try{Object.keys(localStorage).forEach(k=>{if(k.startsWith('ayurguru-planner-')&&k!==KEY&&k!==LKEY)localStorage.removeItem(k)})}catch(e){}
 function read(){return{nm:$('#nm').value.trim(),st:val('st'),ds:$('#ds').value,de:$('#de').value,tr:$('#tr').value,sun:val('sun'),wk:$('#wk').value,sl:$('#sl').value,live:val('live'),goal:val('goal'),nw:val('nw'),nt:$('#nt').value,
  b:[...document.querySelectorAll('input[name=b]:checked')].map(x=>x.value),u:[...document.querySelectorAll('input[name=u]:checked')].map(x=>+x.value)}}
 function write(d){$('#nm').value=d.nm||'';['ds','de','tr','wk','sl'].forEach(k=>{if(d[k])$('#'+k).value=d[k]});if(TESTS.includes(d.nt))$('#nt').value=d.nt;
