@@ -91,6 +91,9 @@ input:focus-visible,select:focus-visible,button:focus-visible,.chip:has(input:fo
   <div class="hint" id="clsHint"></div>
   <div class="chips"><label class="chip"><input type="radio" name="live" value="live" checked>I attend Live</label><label class="chip"><input type="radio" name="live" value="rec">I watch Recorded later</label></div></div>
 
+ <div class="q"><div class="lb">Have you joined the batch recently (new admission)?</div>
+  <div class="chips"><label class="chip"><input type="radio" name="nw" value="1">Yes, I am new</label><label class="chip"><input type="radio" name="nw" value="0" checked>No</label></div></div>
+
  <div class="q"><div class="lb">What is your main goal right now?</div>
   <div class="chips">
    <label class="chip"><input type="radio" name="goal" value="backlog">Covering backlog</label>
@@ -142,13 +145,13 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 {
 /* ==== Institute settings: update when class timings / tests change ==== */
 const CLASSES=[{n:'Sushrut Sutrasthana (Live Class)',s:'19:00',e:'20:30'},{n:'Kaumarbhritya (Live Class)',s:'21:00',e:'22:00'}];
-const TESTS=['Kaumarbhritya','Charak Chikitsasthana','Charak Siddhi / Kalpasthana','Sushrut Sutrasthana','Sushrut Nidanasthana','Grand Test (MEDURA / AYUSH GK)','No upcoming test'];
+const TESTS=['Kaumarbhritya (micro test — this week)','Charak Chikitsasthana','Charak Siddhi / Kalpasthana','Sushrut Sutrasthana','Sushrut Nidanasthana','Grand Test (MEDURA / AYUSH GK)','No upcoming test'];
 const SAM=[ // [id, label, chapters] — Charak Part-1: already taught, will not be taught again
  ['Charak',[['cs','Charak Sutrasthana',30],['cn','Charak Nidanasthana',8],['cv','Charak Vimanasthana',8],['csh','Charak Sharirasthana',8],['ci','Charak Indriyasthana',12]]]];
-const SUB=['Rachna Sharir (Anatomy)','Kriya Sharir (Physiology)','Roga Nidan (Pathology)','Swasthavritta','Prasuti-Stri Roga']; // backlog subjects, in this order
-const LATER=['Charak Chikitsa, Kalpa & Siddhi — Sir will teach again from mid-January','Dravyaguna & Sharangdhar — will be taught again','Rasashastra — after Kaumarbhritya'];
+const SUB=['Anatomy (Rachna Sharir)','Physiology (Kriya Sharir)','Pathology (Roga Nidan)']; // modern — students do these themselves
+const LATER=['Charak Chikitsa, Siddhi & Kalpa — Sir will teach from mid-January','Short subjects — Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan: Sir will teach them once in January','Sharangdhar Samhita — separate Samhita, will be taught','Prasuti-Stri Roga — will be taught in class'];
 const JAN=['Charak Chikitsasthana','Charak Siddhi / Kalpasthana']; // tests to postpone till January classes
-const CUR_TEST='Kaumarbhritya';
+const CUR_TEST='Kaumarbhritya (micro test — this week)';
 const SPLIT={backlog:{S:.45,U:.3,T:.1,R:.15},test:{S:.35,U:.15,T:.35,R:.15},both:{S:.4,U:.25,T:.2,R:.15}};
 const KN={S:'Samhita',U:'Subject',T:'Test / MCQ',R:'Revision',C:'Live Class'};
 const DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
@@ -163,7 +166,7 @@ const val=n=>(document.querySelector('input[name='+n+']:checked')||{}).value;
 $('#nt').innerHTML=TESTS.map(t=>`<option>${esc(t)}</option>`).join('');
 $('#clsHint').textContent='Current: '+CLASSES.map(c=>c.n.replace(' (Live Class)','')+' '+fmt(toM(c.s))+'–'+fmt(toM(c.e))).join(' · ');
 $('#bl').innerHTML=`<div class="grp">Charak Samhita — Part 1 (already taught, will not be taught again)</div><div class="chips">${SAM[0][1].map(([id,l])=>`<label class="chip"><input type="checkbox" name="b" value="${id}" checked>${esc(l)}</label>`).join('')}</div>`
- +`<div class="grp">Subjects</div><div class="chips">${SUB.map((s,i)=>`<label class="chip"><input type="checkbox" name="u" value="${i}" checked>${esc(s)}</label>`).join('')}</div>`
+ +`<div class="grp">Modern subjects — you have to do these yourself</div><div class="chips">${SUB.map((s,i)=>`<label class="chip"><input type="checkbox" name="u" value="${i}" checked>${esc(s)}</label>`).join('')}</div>`
  +`<div class="later"><b>Not backlog — will be taught in class:</b><ul>${LATER.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`;
 const ntHint=()=>{$('#ntNote').textContent=JAN.includes($('#nt').value)?'Sir will teach this again from mid-January — give this test along with those classes. For now, prepare for the current Kaumarbhritya test.':''};
 $('#nt').addEventListener('change',ntHint);
@@ -229,17 +232,19 @@ function fill(p,d){
  d=p.d;
  const samQ=SAM[0][1].filter(([id])=>d.b.includes(id)).map(([,l])=>l+' — Backlog (Recorded Lecture + original shlokas)');
  const cur='Sushrut Sutrasthana — revise the Live Class chapter + memorise shlokas';
- const sQ=d.goal==='test'?[cur,...samQ]:samQ.length?[samQ[0],cur,...samQ.slice(1)]:[cur];
+ const nw=d.nw==='1',sus='Sushrut Samhita — next chapter from recorded lectures (chapter-wise, start from Ch 1)';
+ const sQ=nw?[sus,cur,...samQ]:d.goal==='test'?[cur,...samQ]:samQ.length?[samQ[0],cur,...samQ.slice(1)]:[cur];
  if(p.recorded.length) sQ.unshift(...p.recorded.map(r=>r+' — today’s class'));
  const pend=d.u.map(i=>SUB[i]).filter(Boolean);
  const subs=pend.length?pend.slice(0,2):['Kaumarbhritya — topics from the Live Class + MCQs'];
  const day=(new Date().getDay()+6)%7;
- let si=0,ui=day;
+ let si=0,ui=day,ti=nw?day:0;
+ const tQ=[['Test prep — '+d.nt,'Revise what was taught in class + PYQ + 50 timed MCQs'],['Sushrut chapter-wise test — the chapter you read 2 days ago','Not the chapter you read today. For every wrong answer, go back to the theory and re-read it']];
  const rev=['Revise today’s class — complete notes, repeat key shlokas','Revise today’s study — shlokas, sutras, numbers (one-liners)','Before-sleep revision — today’s shlokas/flashcards + write tomorrow’s target'];
  p.study.forEach((b,i)=>{
   if(b.k==='S'){b.t=sQ[si%sQ.length];b.dd='Original text first, then commentary; end with 10 PYQs from this part';si++}
   else if(b.k==='U'){b.t=subs[ui%subs.length]+(pend.length?' — Backlog':'');b.dd='Finish 1 topic from notes/book + 20 MCQs on it';ui++}
-  else if(b.k==='T'){b.t='Test prep — '+d.nt+(d.nt===CUR_TEST?' (current test)':'');b.dd='Revise what was taught in class + PYQ + 50 timed MCQs; keep a notebook of wrong answers'}
+  else if(b.k==='T'){const q=d.nt.startsWith('No ')?tQ[1]:tQ[ti%2];ti++;b.t=q[0];b.dd=q[1]}
   else{const cl=p.busy.some(x=>x.k==='C'&&b.s-x.e>=0&&b.s-x.e<=45);b.t=i===p.study.length-1?rev[2]:cl?rev[0]:rev[1];b.dd='';}
  });
  return {subs,samQ,pend};
@@ -250,7 +255,7 @@ function weekly(d,subs,p){
  return DAYS.map((dn,i)=>{
   if(i===6&&ss&&p.duty) return [dn,'Day off: 3 hours of Samhita backlog in the morning','Revise the week’s subjects','Full-length mock test + error analysis'];
   if(i===6) return [dn,'Revise the week’s Samhita','Revise the week’s subjects','Full-length mock test + analysis'];
-  return [dn,'Sushrut Sutra (class chapter) + Charak Part-1 backlog',subs[i%subs.length],d.nt.startsWith('No ')?'Mixed PYQ (20)':(i===5?'50 MCQ mini-test: ':'MCQ: ')+d.nt];
+  return [dn,d.nw==='1'?'Sushrut Samhita (next chapter) + class chapter':'Sushrut Sutra (class chapter) + Charak Part-1 backlog',subs[i%subs.length],d.nt.startsWith('No ')?'Mixed PYQ (20)':(i%2?'Sushrut chapter-wise test (chapter read 2 days ago)':(i===5?'50 MCQ mini-test: ':'MCQ: ')+d.nt)];
  });
 }
 
@@ -270,11 +275,13 @@ function render(d0){
  if(nCh){const perDay=Math.max(.5,backlogMin/75),wk=Math.ceil(nCh/(perDay*6));est=`<p>Your Charak Part-1 backlog has about <b>${nCh} chapters</b>. With this timetable you will cover ~${perDay.toFixed(1)} chapters per day, so in about <b>${wk} weeks</b> your backlog will be complete (estimate).</p>`}
  const wkRows=weekly(d,subs,p);
  const tips=[
+  ...(d.nw==='1'?['You have joined recently: study Sushrut Samhita chapter-wise and give its chapter-wise tests. This week prepare the Kaumarbhritya micro test, and keep preparing for the Sushrut Samhita tests too.']:[]),
+  'Never attempt questions right after reading a chapter — you will get them all right. Attempt that chapter’s questions 2 days later; that shows your real weak areas.',
+  'Whatever you get wrong, go back to the theory and read it again.',
   'Main focus: the current Live Classes (Sushrut Sutrasthana at 7 PM, Kaumarbhritya at 9 PM) — revise the same day.',
-  'Carry only 2 backlog subjects at a time'+(pend.length?' — right now: '+subs.join(' and ')+'. When one is finished, start the next.':'.'),
+  'Anatomy, Physiology and Pathology (modern) you have to do yourself — carry 2 at a time'+(pend.length?' (now: '+subs.join(' and ')+')':'')+'.',
   'Charak Part-1 (Sutra, Nidan, Viman, Sharir, Indriya) will not be taught again — finish it yourself from the recorded lectures.',
-  'Charak Chikitsa, Kalpa and Siddhi are not backlog — Sir will teach them again from mid-January; give those tests along with the classes.',
-  p.duty?'During free minutes at duty, revise shlokas and PYQs from the Ayurguru E-Library.':'If you are full-time, give the first 3 morning hours only to Samhita, phone away.',
+  'Charak Chikitsa, Siddhi, Kalpa and the short subjects (Rasashastra, Dravyaguna, Bhaishajya Kalpana, Swasthavritta, Padartha Vigyan) are not backlog — Sir will teach them; give those tests along with the classes.',
   'Attempt the Question of the Day every day.'];
  const nm=esc(d.nm);
  $('#out').innerHTML=`
@@ -296,11 +303,11 @@ function render(d0){
   try{await navigator.clipboard.writeText(txt);$('#cp').textContent='Copied ✓'}catch(e){$('#cp').textContent='Copy failed'}};
 }
 
-const KEY='ayurguru-planner-en3';
-function read(){return{nm:$('#nm').value.trim(),st:val('st'),ds:$('#ds').value,de:$('#de').value,tr:$('#tr').value,sun:val('sun'),wk:$('#wk').value,sl:$('#sl').value,live:val('live'),goal:val('goal'),nt:$('#nt').value,
+const KEY='ayurguru-planner-en4';
+function read(){return{nm:$('#nm').value.trim(),st:val('st'),ds:$('#ds').value,de:$('#de').value,tr:$('#tr').value,sun:val('sun'),wk:$('#wk').value,sl:$('#sl').value,live:val('live'),goal:val('goal'),nw:val('nw'),nt:$('#nt').value,
  b:[...document.querySelectorAll('input[name=b]:checked')].map(x=>x.value),u:[...document.querySelectorAll('input[name=u]:checked')].map(x=>+x.value)}}
 function write(d){$('#nm').value=d.nm||'';['ds','de','tr','wk','sl','nt'].forEach(k=>{if(d[k])$('#'+k).value=d[k]});
- ['st','sun','live','goal'].forEach(n=>{const r=document.querySelector(`input[name=${n}][value="${d[n]}"]`);if(r)r.checked=true});
+ ['st','sun','live','goal','nw'].forEach(n=>{const r=document.querySelector(`input[name=${n}][value="${d[n]}"]`);if(r)r.checked=true});
  document.querySelectorAll('input[name=b]').forEach(c=>c.checked=(d.b||[]).includes(c.value));
  document.querySelectorAll('input[name=u]').forEach(c=>c.checked=(d.u||[]).includes(+c.value));syncSt();ntHint()}
 $('#form').addEventListener('submit',e=>{e.preventDefault();const d=read();
