@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-09",
+  "day": 4,
+  "questions": [
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "रसरत्नसमुच्चय के अनुसार निम्न में से कौन-सा द्रव्य 'महारस' वर्ग में आता है?\nAs per Rasaratna Samuccaya, which of the following belongs to the 'Maharasa' group?",
+      "options": [
+        "गन्धक\nGandhaka (Sulphur)",
+        "हरताल\nHaratala (Orpiment)",
+        "गैरिक\nGairika (Red ochre)",
+        "विमल\nVimala (Iron pyrite)"
+      ],
+      "ans": 3,
+      "shloka": "अभ्रवैक्रान्तमाक्षिकविमलाद्रिजसस्यकम्।\nचपलो रसकश्चेति ज्ञात्वाष्टौ संग्रहेद्रसान्॥",
+      "exp": "रसरत्नसमुच्चय में अभ्रक, वैक्रान्त, माक्षिक, विमल, शिलाजतु, सस्यक, चपल और रसक (खर्पर) — ये 8 महारस हैं। अतः विमल (Iron pyrite) महारस है; गन्धक, हरताल व गैरिक उपरस हैं।\nIn RRS the 8 Maharasa are Abhraka, Vaikranta, Makshika, Vimala, Shilajatu, Sasyaka, Chapala and Rasaka — so Vimala is a Maharasa; Gandhaka, Haratala and Gairika are Uparasa.\n\nसम्बन्धित विषय —\n• 8 उपरस (र.र.स. 3): गन्धक, गैरिक, कासीस, स्फटिकारी (काङ्क्षी), हरताल (ताल), मनःशिला, अञ्जन, कंकुष्ठ।\n• 8 साधारण रस (र.र.स. 3): कम्पिल्लक, गौरीपाषाण, नवसादर, कपर्दिका, अग्निजार, गिरिसिन्दूर, हिंगुल, मृद्दारशृङ्ग।\n• विमल = Iron pyrite (FeS₂); माक्षिक (स्वर्णमाक्षिक) = Copper pyrite (CuFeS₂); सस्यक = Copper sulphate; चपल = Bismuth (मत भिन्न); रसक/खर्पर = Zinc ore (Calamine)।\n• विमल के 3 भेद — वङ्ग विमल (श्वेत), हेम विमल (पीत), तार विमल (कृष्ण/रजत वर्ण)।\n• सस्यक को 'मयूरतुत्थ' भी कहते हैं।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (वाग्भट): महारस–उपरस–साधारण रस, प्रत्येक वर्ग में 8 द्रव्य — यही वर्गीकरण परीक्षा में सर्वाधिक पूछा जाता है (र.र.स. 2 एवं 3)।\n• अन्य रस ग्रन्थों (रसार्णव, रसेन्द्रचूडामणि, रसतरंगिणी) में वर्गों के द्रव्यों में भिन्नता मिलती है; अतः प्रश्न में ग्रन्थ का नाम अवश्य देखें।\nSummary: RRS Maharasa (8) — Abhraka, Vaikranta, Makshika, Vimala, Shilajatu, Sasyaka, Chapala, Rasaka; Gandhaka/Tala/Gairika are Uparasa.",
+      "ref": "र.र.स. 2/1; 3/1"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "28 वर्षीय बलवान पुरुष, जो अधिक तीक्ष्ण-उष्ण-कटु आहार लेता है और धूप में कार्य करता है, को 3 दिन से नासा और मुख से रक्तस्राव (ऊर्ध्वग रक्तपित्त) हो रहा है। कोई उपद्रव नहीं है। चरक के 'प्रतिमार्ग हरण' सिद्धान्त अनुसार उचित शोधन क्या है?\nA strong 28-year-old man, who eats very pungent-hot food and works in the sun, has had bleeding from the nose and mouth (Urdhvaga Raktapitta) for 3 days, without complications. As per Charaka's 'Pratimarga harana' principle, the appropriate shodhana is?",
+      "options": [
+        "वमन\nVamana",
+        "नस्य\nNasya",
+        "निरूह बस्ति\nNiruha Basti",
+        "विरेचन\nVirechana"
+      ],
+      "ans": 3,
+      "shloka": "प्रतिमार्गं च हरणं रक्तपित्ते विधीयते।\nविरेचनेनोर्ध्वभागमधोगं वमनेन च॥",
+      "exp": "रक्तपित्त में दोष को विपरीत मार्ग से निकाला जाता है (प्रतिमार्ग हरण) — ऊर्ध्वग रक्तपित्त में विरेचन तथा अधोग रक्तपित्त में वमन। बलवान, अनुपद्रव, नवीन रोगी में शोधन उचित है।\nIn Raktapitta the dosha is removed through the opposite route — Virechana for Urdhvaga and Vamana for Adhoga; suitable in a strong, recent, uncomplicated case.\n\nसम्बन्धित विषय —\n• साध्यासाध्यता (मार्ग अनुसार): ऊर्ध्वग — साध्य; अधोग — याप्य; उभयग (दोनों मार्ग) — असाध्य (च.चि. 4/16)।\n• दोष अनुसार: एकदोषज — साध्य; द्विदोषज — याप्य; त्रिदोषज — असाध्य (च.चि. 4/13-14)।\n• साध्य लक्षण: एकमार्ग, बलवान रोगी, अतिवेग नहीं, नवीन, अनुपद्रव (च.चि. 4/22)।\n• दोष-दूषित उत्क्लिष्ट रक्त का आरम्भ में स्तम्भन नहीं करना चाहिए — 'नादौ स्तम्भनमर्हति' (च.चि. 4/25); बलवान रोगी में प्रारम्भ में रक्तपित्त की उपेक्षा (च.चि. 4/28)।\n• 'अधोवहे रक्तपित्ते वमनं परमुच्यते' (च.चि. 4/60)।\n• अनुबन्ध: ऊर्ध्वग — कफ संसर्ग; अधोग — वात संसर्ग।\n\nविभिन्न आचार्यों का मत —\n• चरक: प्रतिमार्ग हरण — ऊर्ध्वग में विरेचन, अधोग में वमन (च.चि. 4/56)।\n• सुश्रुत: रक्तपित्त प्रतिषेध में यही प्रतिमार्ग सिद्धान्त; दुर्बल व क्षीण रोगी में शमन (सु.उ. 45)।\n• वाग्भट: ऊर्ध्वग में विरेचन, अधोग में वमन; बलवान में आरम्भ में लंघन/तर्पण, स्तम्भन बाद में (अ.हृ.चि. 2)।\nSummary: Raktapitta — Pratimarga harana: Urdhvaga → Virechana, Adhoga → Vamana.",
+      "ref": "च.चि. 4/56"
+    },
+    {
+      "subject": "Modern · Pharmacology",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): Vancomycin का तीव्र (rapid) IV infusion देने पर चेहरे, गर्दन व ऊपरी धड़ पर flushing, खुजली और hypotension हो सकता है (Red man syndrome)।\nAssertion (A): Rapid IV infusion of Vancomycin can cause flushing of the face, neck and upper trunk, itching and hypotension (Red man syndrome).\nकारण (R): यह mast cells से histamine के सीधे (non-IgE mediated) स्राव के कारण होता है।\nReason (R): It is due to direct (non-IgE mediated) release of histamine from mast cells.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है, R असत्य है\nA is true, R is false",
+        "A असत्य है, R सत्य है\nA is false, R is true"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Red man syndrome vancomycin के तीव्र infusion से होने वाली anaphylactoid (true allergy नहीं) प्रतिक्रिया है, जो mast cell degranulation द्वारा histamine के सीधे स्राव से होती है। अतः R, A की सही व्याख्या है।\nRed man syndrome is an anaphylactoid (not IgE allergic) reaction to rapid vancomycin infusion caused by direct histamine release — R correctly explains A.\n\nसम्बन्धित विषय —\n• बचाव: infusion धीरे (कम से कम 60 मिनट में) दें; पूर्व में antihistamine (H1 blocker) दे सकते हैं।\n• Vancomycin: glycopeptide; cell wall synthesis रोकता है (D-Ala-D-Ala से बन्ध); MRSA हेतु drug of choice; oral vancomycin — C. difficile colitis।\n• अन्य दुष्प्रभाव: nephrotoxicity, ototoxicity।\n• अन्य high-yield drug reactions: Grey baby syndrome — Chloramphenicol; Disulfiram-like reaction — Metronidazole; Gingival hyperplasia — Phenytoin; Hand-foot syndrome — Capecitabine/5-FU; Teeth discolouration — Tetracycline।\nSummary: Rapid vancomycin infusion → histamine release → Red man syndrome; slow infusion prevents it.",
+      "ref": "K.D. Tripathi, Essentials of Medical Pharmacology"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"दशैवायतनान्याहुः प्राणा येषु प्रतिष्ठिताः\" — चरक सूत्रस्थान के इस श्लोक में वर्णित दश प्राणायतनों में निम्न में से कौन सम्मिलित नहीं है?\n\"Dashaivayatananyahuh prana yeshu pratishthitah\" — which of the following is NOT included among the ten Pranayatana in this verse of Charaka Sutrasthana?",
+      "options": [
+        "शङ्ख\nShankha (temples)",
+        "ओज\nOjas",
+        "नाभि\nNabhi (umbilicus)",
+        "गुद\nGuda (anus)"
+      ],
+      "ans": 2,
+      "shloka": "दशैवायतनान्याहुः प्राणा येषु प्रतिष्ठिताः।\nशङ्खौ मर्मत्रयं कण्ठो रक्तं शुक्रौजसी गुदम्॥",
+      "exp": "चरक सूत्रस्थान के इस श्लोक में दश प्राणायतन — 2 शङ्ख, 3 मर्म (शिर, हृदय, बस्ति), कण्ठ, रक्त, शुक्र, ओज और गुद — गिनाए गए हैं। नाभि इस सूची में नहीं है; नाभि शारीरस्थान की सूची में है।\nThis Sutrasthana verse lists 2 Shankha, 3 Marma (Shira, Hridaya, Basti), Kantha, Rakta, Shukra, Ojas and Guda — Nabhi is not in it; Nabhi appears in the Sharirasthana list.\n\nसम्बन्धित विषय —\n• दोनों सूचियों में समान: शिर (मूर्धा), हृदय, बस्ति, कण्ठ, रक्त (शोणित), शुक्र, ओज, गुद।\n• सूत्रस्थान में विशेष: शङ्ख (2)।\n• शारीरस्थान (च.शा. 7/9) में विशेष: नाभि और मांस — शङ्ख के स्थान पर।\n• त्रिमर्म (शिर, हृदय, बस्ति) — चरक ने इनको 'प्रधान मर्म' माना; इनके रक्षण हेतु त्रिमर्मीय चिकित्सा (च.चि. 26) और सिद्धिस्थान में भी वर्णन।\n• प्राणायतन पर आघात — प्राणनाश का भय; अतः इनका विशेष रक्षण।\n\nविभिन्न आचार्यों का मत —\n• चरक सूत्रस्थान (च.सू. 29/3): शङ्खौ, मर्मत्रय, कण्ठ, रक्त, शुक्र, ओज, गुद।\n• चरक शारीरस्थान (च.शा. 7/9): मूर्धा, कण्ठ, हृदय, नाभि, गुद, बस्ति, ओज, शुक्र, शोणित, मांस।\n• सुश्रुत: प्राणायतन शब्द के स्थान पर 107 मर्मों का विस्तृत वर्णन (सु.शा. 6); सद्यःप्राणहर मर्म 19।\nSummary: Ch.Su. 29/3 Pranayatana include Shankha but not Nabhi; Ch.Sha. 7/9 includes Nabhi and Mamsa instead of Shankha.",
+      "ref": "च.सू. 29/3; च.शा. 7/9"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "Match the following",
+      "q": "शार्ङ्गधर के अनुसार कल्पना और द्रव्य : द्रव (जल/दुग्ध) के अनुपात का सही मिलान कीजिए —\nMatch the preparation with its drug : liquid ratio as per Sharangadhara —\n\n| सूची-I (कल्पना) | सूची-II (अनुपात) |\n|---|---|\n| A. क्वाथ / Kwatha | 1. 1 : 4 (उष्ण जल) / 1 : 4 (hot water) |\n| B. हिम / Hima | 2. 1 : 6 (शीत जल, रात्रि भर) / 1 : 6 (cold water, overnight) |\n| C. फाण्ट / Phanta | 3. 1 : 8 : 32 (द्रव्य : दुग्ध : जल) / 1 : 8 : 32 (drug : milk : water) |\n| D. क्षीरपाक / Ksheerapaka | 4. 1 : 16, अष्टमांश शेष / 1 : 16, reduced to 1/8 |",
+      "options": [
+        "A-4, B-2, C-1, D-3\nA-4, B-2, C-1, D-3",
+        "A-4, B-1, C-2, D-3\nA-4, B-1, C-2, D-3",
+        "A-3, B-2, C-1, D-4\nA-3, B-2, C-1, D-4",
+        "A-2, B-4, C-3, D-1\nA-2, B-4, C-3, D-1"
+      ],
+      "ans": 0,
+      "shloka": "पानीयं षोडशगुणं क्षुण्णे द्रव्यपले क्षिपेत्।\nमृत्पात्रे क्वाथयेद् ग्राह्यमष्टमांशावशेषितम्॥",
+      "exp": "क्वाथ — 1 भाग द्रव्य, 16 भाग जल, अष्टमांश शेष; हिम — 1 : 6 शीत जल में रात्रि भर; फाण्ट — 1 पल द्रव्य में 4 पल (1 कुडव) उष्ण जल; क्षीरपाक — द्रव्य से 8 गुना दुग्ध और दुग्ध से 4 गुना जल (1 : 8 : 32), दुग्धावशेष।\nKwatha 1:16 reduced to 1/8; Hima 1:6 overnight; Phanta 1:4 hot water; Ksheerapaka 1:8:32 boiled till only milk remains.\n\nसम्बन्धित विषय —\n• शार्ङ्गधर अनुसार मात्रा: स्वरस — ½ पल; कल्क — 1 कर्ष; चूर्ण — 1 कर्ष; क्वाथ, हिम, फाण्ट — 2 पल।\n• क्वाथ में द्रव्य की कठोरता अनुसार जल की मात्रा बढ़ाई जाती है (मृदु — कम, कठिन — अधिक, 16 गुना तक)।\n• क्षीरपाक सूत्र: 'द्रव्यादष्टगुणं क्षीरं क्षीराद् तोयं चतुर्गुणम्। क्षीरावशेषं तत्पीतं शूलमामोद्भवं जयेत्॥'\n• प्रमथ्या — कल्क को 8 गुना जल में पकाकर चतुर्थांश शेष (शा.म. 2)।\n• पञ्चविध कषाय में बल क्रम (चरक): स्वरस > कल्क > शृत (क्वाथ) > शीत (हिम) > फाण्ट।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर: क्वाथ (शा.म. 2/1), फाण्ट (शा.म. 3/1), हिम (शा.म. 4/1) के निश्चित अनुपात।\n• चरक: पञ्चविध कषाय कल्पना का वर्णन (च.सू. 4/7) परन्तु शार्ङ्गधर जैसे सुनिश्चित अनुपात नहीं।\n• चक्रदत्त: षडङ्ग पानीय — 1 कर्ष द्रव्य, 1 प्रस्थ जल (1 : 64), अर्धावशेष (ज्वर चिकित्सा)।\nSummary: Kwatha 1:16→1/8, Hima 1:6, Phanta 1:4, Ksheerapaka 1:8:32.",
+      "ref": "शा.सं.म.ख. 2/1; 3/1; 4/1"
+    },
+    {
+      "subject": "अगद तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "32 वर्षीय किसान को खेत में सर्प ने डँसा। दंश स्थान पर श्वयथु, अत्यधिक परिदाह, शरीर व रक्त में पीतता, तृष्णा, स्वेद, ज्वर और दृष्टि में धुंधलापन है। सुश्रुत अनुसार सम्भावित सर्प वर्ग और प्रकुपित दोष क्या है?\nA 32-year-old farmer is bitten by a snake. There is swelling at the bite site, intense burning, yellowness of body and blood, thirst, sweating, fever and blurred vision. As per Sushruta, the likely snake group and the aggravated dosha are?",
+      "options": [
+        "मण्डली — पित्त\nMandali — Pitta",
+        "दर्वीकर — वात\nDarvikara — Vata",
+        "राजिमान — कफ\nRajimanta — Kapha",
+        "वैकरञ्ज — त्रिदोष\nVaikaranja — Tridosha"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "पीतता, परिदाह, तृष्णा, स्वेद व ज्वर — ये पित्त-प्रधान लक्षण हैं जो मण्डली सर्प के विष वेगों में वर्णित हैं (प्रथम वेग में रक्त पीत होता है, परिदाह व अंगों में पीतावभासता)। मण्डली विष पित्त का प्रकोप करता है।\nYellowness, burning, thirst, sweating and fever are Pitta features described in the vegas of Mandali poisoning — Mandali venom aggravates Pitta.\n\nसम्बन्धित विषय —\n• दर्वीकर (फणयुक्त, cobra) — वात प्रकोप; राजिमान (रेखायुक्त, krait) — कफ प्रकोप; मण्डली (मण्डलयुक्त, viper) — पित्त प्रकोप।\n• सुश्रुत अनुसार सर्प: दर्वीकर 26, मण्डली 22, राजिमान 10, निर्विष 12, वैकरञ्ज 3 + इनके संकर 7 = कुल 80।\n• मण्डली दंश में अग्निकर्म निषिद्ध — विष पित्त-प्रधान होने से (सु.क. 5)।\n• पित्तज विष में शीत परिषेक, शीत प्रलेप, रक्तमोक्षण उपयोगी।\n• Modern: Viper (Russell's) — haemotoxic, local swelling, coagulopathy; Cobra/Krait — neurotoxic।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत: सर्प दंश में 7 विष वेग, प्रत्येक सर्प वर्ग के अलग लक्षण (सु.क. 4/39)।\n• चरक: विष चिकित्सा हेतु 24 उपक्रम (च.चि. 23)।\n• वाग्भट: सर्प वर्गीकरण सुश्रुत समान; दर्वीकर-वात, मण्डली-पित्त, राजिमान-कफ (अ.हृ.उ. 36)।\nSummary: Burning + yellowness + fever after snake bite → Mandali → Pitta prakopa.",
+      "ref": "सु.क. 4/39; सु.क. 5"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "Statement based",
+      "q": "सुश्रुत अनुसार अग्निकर्म के सम्बन्ध में कथन —\nStatements regarding Agnikarma as per Sushruta —\nकथन 1 - त्वक्गत दहन हेतु पिप्पली, अजाशकृत्, गोदन्त, शर और शलाका प्रयुक्त होते हैं।\nStatement 1 - Pippali, Ajashakrit, Godanta, Shara and Shalaka are used for skin-level cauterisation.\nकथन 2 - सिरा, स्नायु, सन्धि और अस्थिगत दहन हेतु क्षौद्र, गुड और स्नेह प्रयुक्त होते हैं।\nStatement 2 - Kshaudra, Guda and Sneha are used for cauterisation of Sira, Snayu, Sandhi and Asthi.\nकथन 3 - शरद और ग्रीष्म ऋतु को छोड़कर सभी ऋतुओं में अग्निकर्म किया जा सकता है।\nStatement 3 - Agnikarma can be done in all seasons except Sharad and Grishma.\nकथन 4 - सुश्रुत ने अग्निदग्ध के 3 प्रकार बताए हैं।\nStatement 4 - Sushruta described 3 types of Agnidagdha.\nसही कथन चुनिए —\nChoose the correct statements —",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "1, 2 और 3\n1, 2 and 3",
+        "2, 3 और 4\n2, 3 and 4",
+        "सभी (1, 2, 3, 4)\nAll (1, 2, 3, 4)"
+      ],
+      "ans": 1,
+      "shloka": "तत्र सर्वर्तुषु कुर्यादन्यत्र शरद्ग्रीष्माभ्याम्॥",
+      "exp": "कथन 1, 2 और 3 सही हैं (सु.सू. 12/4-5)। कथन 4 गलत है — सुश्रुत ने अग्निदग्ध 4 प्रकार का बताया: प्लुष्ट, दुर्दग्ध, सम्यग्दग्ध और अतिदग्ध (सु.सू. 12/16)।\nStatements 1, 2, 3 are correct; statement 4 is wrong — Sushruta described 4 types: Plushta, Durdagdha, Samyagdagdha, Atidagdha.\n\nसम्बन्धित विषय —\n• दहनोपकरण (सु.सू. 12/4): त्वक् — पिप्पली, अजाशकृत्, गोदन्त, शर, शलाका; मांस — जाम्बवौष्ठ व अन्य लौह; सिरा-स्नायु-सन्धि-अस्थि — क्षौद्र, गुड, स्नेह।\n• 'क्षाराद् अग्निर्गरीयान्' — अग्निकर्म से दग्ध रोगों की पुनरुत्पत्ति नहीं होती, अतः क्षार से श्रेष्ठ (सु.सू. 12/3)।\n• आत्ययिक अवस्था में शरद-ग्रीष्म में भी शीत उपचार के साथ अग्निकर्म किया जा सकता है।\n• दहन विशेष (आकृति) — वलय, बिन्दु, विलेखा, प्रतिसारण।\n• अग्निकर्म के पूर्व पिच्छिल अन्न भोजन; मूढगर्भ, अश्मरी, भगन्दर, उदर, अर्श, मुखरोग में अभुक्त (खाली पेट)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत: 4 दहन विशेष — वलय, बिन्दु, विलेखा, प्रतिसारण (सु.सू. 12)।\n• वाग्भट: इनके अतिरिक्त अर्धचन्द्र, स्वस्तिक, अष्टापद आदि आकृतियाँ भी (अ.हृ.सू. 30)।\n• वाग्भट ने अग्निकर्म को क्षारकर्म से श्रेष्ठ माना — सुश्रुत के समान।\nSummary: Agnikarma — avoid Sharad & Grishma; tools by tissue level; 4 types of Agnidagdha.",
+      "ref": "सु.सू. 12/4-5, 16"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "One-liner",
+      "q": "निम्न में से कौन-सा द्रव्य रस में कटु होते हुए भी विपाक में मधुर है?\nWhich of the following drugs is Katu in Rasa but Madhura in Vipaka?",
+      "options": [
+        "मरिच\nMaricha",
+        "चित्रक\nChitraka",
+        "शुण्ठी\nShunthi",
+        "लशुन\nLashuna"
+      ],
+      "ans": 2,
+      "shloka": "शुण्ठी रुच्यामवातघ्नी पाचनी कटुका लघुः।\nस्निग्धोष्णा मधुरा पाके कफवातविबन्धनुत्॥",
+      "exp": "शुण्ठी (Zingiber officinale) रस में कटु, गुण में लघु-स्निग्ध, वीर्य में उष्ण होते हुए भी विपाक में मधुर है — यह 'कटु रस का सामान्यतः कटु विपाक' नियम का अपवाद है। मरिच, चित्रक व लशुन कटु विपाकी हैं।\nShunthi is Katu in rasa, Laghu-Snigdha, Ushna virya but Madhura vipaka — an exception to the rule; Maricha, Chitraka and Lashuna have Katu vipaka.\n\nसम्बन्धित विषय —\n• अन्य अपवाद: पिप्पली — रस कटु, विपाक मधुर ('स्वादुपाका'); हरीतकी व आमलकी — रस में अम्ल/कषाय प्रधान, विपाक मधुर।\n• सामान्य नियम: मधुर-लवण रस → मधुर विपाक; अम्ल → अम्ल विपाक; तिक्त-कटु-कषाय → कटु विपाक।\n• शुण्ठी — 'विश्वभेषज', 'महौषध'; आमवात में श्रेष्ठ; Family Zingiberaceae; प्रयोज्य अंग — कन्द (rhizome)।\n• आर्द्रक (ताजा) — गुरु, तीक्ष्ण; भोजन पूर्व लवण के साथ आर्द्रक सेवन अग्निदीपक।\n\nविभिन्न आचार्यों का मत —\n• चरक: 3 विपाक — मधुर, अम्ल, कटु (च.सू. 26)।\n• सुश्रुत: 2 विपाक — मधुर (गुरु) और कटु (लघु); अम्ल विपाक को स्वीकार नहीं (सु.सू. 40)।\n• भावप्रकाश: शुण्ठी 'मधुरा पाके' (भा.प्र.नि. हरीतक्यादि वर्ग)।\nSummary: Shunthi — Katu rasa, Ushna virya, Madhura vipaka.",
+      "ref": "भा.प्र.नि. हरीतक्यादि वर्ग"
+    },
+    {
+      "subject": "Modern · Surgery",
+      "type": "Match the following",
+      "q": "Clinical signs का उनकी स्थितियों से सही मिलान कीजिए —\nMatch the clinical signs with their conditions —\n\n| सूची-I (Sign) | सूची-II (Condition) |\n|---|---|\n| A. Murphy's sign | 1. Acute appendicitis |\n| B. Rovsing's sign | 2. Splenic rupture (left shoulder tip pain) |\n| C. Cullen's sign | 3. Acute cholecystitis |\n| D. Kehr's sign | 4. Acute haemorrhagic pancreatitis (periumbilical ecchymosis) |",
+      "options": [
+        "A-1, B-3, C-4, D-2\nA-1, B-3, C-4, D-2",
+        "A-3, B-1, C-4, D-2\nA-3, B-1, C-4, D-2",
+        "A-3, B-1, C-2, D-4\nA-3, B-1, C-2, D-4",
+        "A-4, B-1, C-3, D-2\nA-4, B-1, C-3, D-2"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "Murphy's — right hypochondrium दबाने पर गहरी श्वास के समय रुक जाना (acute cholecystitis); Rovsing's — left iliac fossa दबाने पर right iliac fossa में दर्द (appendicitis); Cullen's — नाभि के चारों ओर ecchymosis (haemorrhagic pancreatitis, ruptured ectopic); Kehr's — splenic rupture में diaphragm irritation से बाएँ कन्धे में दर्द।\nMurphy – cholecystitis; Rovsing – appendicitis; Cullen – periumbilical bruising in haemorrhagic pancreatitis; Kehr – left shoulder pain in splenic rupture.\n\nसम्बन्धित विषय —\n• Grey Turner sign — flanks पर ecchymosis (haemorrhagic pancreatitis)।\n• Boas sign — right subscapular area में hyperaesthesia (cholecystitis)।\n• Psoas sign व Obturator sign — retrocaecal / pelvic appendix।\n• McBurney's point — umbilicus से ASIS तक की रेखा का lateral 1/3 व medial 2/3 का संगम।\n• Courvoisier's law — palpable gallbladder + jaundice → stone से नहीं, प्रायः carcinoma head of pancreas।\n• Charcot's triad (cholangitis) — fever, jaundice, RUQ pain; Reynolds' pentad = + hypotension + confusion।\nSummary: Murphy–GB, Rovsing–appendix, Cullen–pancreatitis, Kehr–spleen.",
+      "ref": "Bailey & Love's Short Practice of Surgery"
+    },
+    {
+      "subject": "स्वस्थवृत्त",
+      "type": "Statement based",
+      "q": "अष्टांग हृदय अनुसार ऋतुचर्या के सम्बन्ध में कथन —\nStatements regarding Ritucharya as per Ashtanga Hridaya —\nकथन 1 - पूर्व ऋतु के अन्तिम 7 दिन और आगामी ऋतु के प्रथम 7 दिन 'ऋतुसन्धि' कहलाते हैं।\nStatement 1 - The last 7 days of the outgoing season and the first 7 days of the incoming season are called 'Ritusandhi'.\nकथन 2 - आदान काल में शिशिर, वसन्त, ग्रीष्म ऋतु में क्रमशः कटु, तिक्त, कषाय रस बलवान होते हैं।\nStatement 2 - In Adana kala, Katu, Tikta and Kashaya rasas are dominant in Shishira, Vasanta and Grishma respectively.\nकथन 3 - विसर्ग काल में वर्षा, शरद, हेमन्त ऋतु में क्रमशः अम्ल, लवण, मधुर रस बलवान होते हैं।\nStatement 3 - In Visarga kala, Amla, Lavana and Madhura rasas are dominant in Varsha, Sharad and Hemanta respectively.\nकथन 4 - शीत काल (हेमन्त-शिशिर) में बल उत्तम, वसन्त-शरद में मध्य तथा वर्षा-ग्रीष्म में अल्प होता है।\nStatement 4 - Strength is best in winter (Hemanta-Shishira), moderate in Vasanta-Sharad and least in Varsha-Grishma.\nसही कथन चुनिए —\nChoose the correct statements —",
+      "options": [
+        "केवल 1 और 3\nOnly 1 and 3",
+        "1, 3 और 4\n1, 3 and 4",
+        "2, 3 और 4\n2, 3 and 4",
+        "सभी (1, 2, 3, 4)\nAll (1, 2, 3, 4)"
+      ],
+      "ans": 1,
+      "shloka": "तिक्तः कषायः कटुको बलिनोऽत्र रसाः क्रमात्।\n...\nऋत्वोरन्त्यादिसप्ताहावृतुसन्धिरिति स्मृतः॥",
+      "exp": "कथन 2 गलत है — आदान काल में शिशिर, वसन्त, ग्रीष्म में क्रमशः तिक्त, कषाय, कटु रस बलवान होते हैं ('तिक्तः कषायः कटुको बलिनोऽत्र रसाः क्रमात्', अ.हृ.सू. 3/4)। कथन 1 (अ.हृ.सू. 3/58), 3 (3/6) और 4 (3/7) सही हैं।\nStatement 2 is wrong — the order in Adana is Tikta, Kashaya, Katu. Statements 1, 3 and 4 are correct.\n\nसम्बन्धित विषय —\n• आदान काल (उत्तरायण): शिशिर, वसन्त, ग्रीष्म — सूर्य बलवान, रूक्ष गुण वृद्धि, बल का क्रमशः ह्रास।\n• विसर्ग काल (दक्षिणायन): वर्षा, शरद, हेमन्त — चन्द्र बलवान, स्निग्ध गुण, बल की क्रमशः वृद्धि।\n• विसर्ग में रस: वर्षा — अम्ल, शरद — लवण, हेमन्त — मधुर।\n• हेमन्त में शीत से रोमकूप बन्द होने के कारण अन्तः ऊष्मा बढ़कर अग्नि बलवान होती है (अ.हृ.सू. 3/7)।\n• ऋतुसन्धि में पूर्व ऋतुचर्या का क्रमशः त्याग और आगामी ऋतुचर्या का क्रमशः अभ्यास करें।\n\nविभिन्न आचार्यों का मत —\n• चरक: 'आदावन्ते च दौर्बल्यं विसर्गादानयोर्नृणाम्' — विसर्ग के आदि व आदान के अन्त में दौर्बल्य, मध्य में मध्य बल (च.सू. 6/8)।\n• सुश्रुत: दोष चय-प्रकोप हेतु प्रावृट् सहित 6 ऋतुएँ — वर्षा, शरद, हेमन्त, वसन्त, ग्रीष्म, प्रावृट् (सु.सू. 6)।\n• वाग्भट: ऋतुसन्धि = 14 दिन (अ.हृ.सू. 3/58)।\nSummary: Adana — Tikta, Kashaya, Katu; Visarga — Amla, Lavana, Madhura; Ritusandhi = 7+7 days.",
+      "ref": "अ.हृ.सू. 3/4, 6, 7, 58"
+    }
+  ]
+}
