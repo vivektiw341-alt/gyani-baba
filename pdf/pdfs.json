@@ -1,0 +1,516 @@
+{
+ "updated": "2026-12-08",
+ "subjects": [
+  {
+   "id": "charak",
+   "name": "संहिता DPP (चरक–सुश्रुत)",
+   "kw": "Charak Sushrut Samhita DPP",
+   "color": "#0f4d3f"
+  },
+  {
+   "id": "vagbhat",
+   "name": "अष्टांग हृदय / संग्रह (वाग्भट)",
+   "kw": "Vagbhat Ashtanga Hridaya Sangraha",
+   "color": "#2f5d8a"
+  },
+  {
+   "id": "kashyap",
+   "name": "काश्यप संहिता / कौमारभृत्य",
+   "kw": "Kashyap Kaumarbhritya Balrog",
+   "color": "#a0522d"
+  },
+  {
+   "id": "sharangdhar",
+   "name": "शार्ङ्गधर / भैषज्य कल्पना",
+   "kw": "Sharangdhar Bhaishajya Kalpana",
+   "color": "#7b3f98"
+  },
+  {
+   "id": "bhavprakash",
+   "name": "भावप्रकाश",
+   "kw": "Bhavprakash Bhavaprakasha",
+   "color": "#b5651d"
+  },
+  {
+   "id": "dravyaguna",
+   "name": "द्रव्यगुण",
+   "kw": "Dravyaguna DG",
+   "color": "#3d7d2c"
+  },
+  {
+   "id": "rasa",
+   "name": "रसशास्त्र",
+   "kw": "Rasashastra Rasa Shastra RS",
+   "color": "#9c2a2a"
+  },
+  {
+   "id": "agad",
+   "name": "अगद तंत्र / FMT",
+   "kw": "Agad Tantra Toxicology Forensic FMT विष",
+   "color": "#5a5a5a"
+  },
+  {
+   "id": "stree",
+   "name": "स्त्री रोग एवं प्रसूति तंत्र",
+   "kw": "Stree Prasuti Gynae Obs OBG",
+   "color": "#c2185b"
+  },
+  {
+   "id": "swastha",
+   "name": "स्वस्थवृत्त एवं योग",
+   "kw": "Swasthavritta Yoga Gherand PSM",
+   "color": "#00897b"
+  },
+  {
+   "id": "itihas",
+   "name": "आयुर्वेद का इतिहास",
+   "kw": "History of Ayurveda Itihas",
+   "color": "#8d6e63"
+  },
+  {
+   "id": "sanskrit",
+   "name": "संस्कृत",
+   "kw": "Sanskrit",
+   "color": "#e65100"
+  },
+  {
+   "id": "gk",
+   "name": "AYUSH GK / Current",
+   "kw": "AYUSH GK current affairs",
+   "color": "#1565c0"
+  },
+  {
+   "id": "series",
+   "name": "MEDURA / Govind Pareek",
+   "kw": "Medura series Govind Pareek 80 pages revision",
+   "color": "#6a1b9a"
+  },
+  {
+   "id": "modern",
+   "name": "Modern Subjects",
+   "kw": "Modern Anatomy Physiology Pathology Surgery Pediatrics Ophthalmology Gynaecology Research",
+   "color": "#37474f"
+  },
+  {
+   "id": "schedule",
+   "name": "Test Schedule (ETS 4.0)",
+   "kw": "ETS Eklavya test series schedule micro test",
+   "color": "#455a64"
+  }
+ ],
+ "pdfs": [
+  {
+   "s": "agad",
+   "t": "अगद तंत्र एवं Forensic Medicine (Notes)",
+   "k": "N",
+   "id": "1asbzThzUudPDXeDlyjqRXzUGEbuO-HW-",
+   "mb": 11.4
+  },
+  {
+   "s": "agad",
+   "t": "Forensic Medicine & Toxicology",
+   "k": "N",
+   "id": "1iSdjYJ4MAaoPHHFO9YKOhlMO6SkUciXD",
+   "mb": 1.4
+  },
+  {
+   "s": "agad",
+   "t": "Toxicology – Practice Questions",
+   "k": "Q",
+   "id": "1tXXaDeHNYRTYmKiGuKwRfXHFWhGWiN5g",
+   "mb": 0.7
+  },
+  {
+   "s": "agad",
+   "t": "Toxigyan",
+   "k": "N",
+   "id": "18yxztYqp63ArTbmD-JSElStGV0JNXNni",
+   "mb": 2.2
+  },
+  {
+   "s": "modern",
+   "t": "Anatomy (Notes)",
+   "k": "N",
+   "id": "1OeciHowdc0IhaqSzIcvmuNf8YDxhuFsE",
+   "mb": 9.5
+  },
+  {
+   "s": "modern",
+   "t": "Anatomy – Practice Questions",
+   "k": "Q",
+   "id": "17IoZT17mA2Ngtpd2SmbfukWH2Nl0PvtP",
+   "mb": 1.4
+  },
+  {
+   "s": "gk",
+   "t": "AYUSH GK – Ayurveda Library",
+   "k": "N",
+   "id": "18mH5kMYe1YX9HT2ZZS9Hk7ZtNiEQ5wYi",
+   "mb": 71.1
+  },
+  {
+   "s": "gk",
+   "t": "AYUSH GK (May 2025 – May 2026)",
+   "k": "N",
+   "id": "1IoxszNKno9c8mFmnv2bvLXY5CaWgZWXY",
+   "mb": 5.8
+  },
+  {
+   "s": "bhavprakash",
+   "t": "भावप्रकाश (Notes)",
+   "k": "N",
+   "id": "10l2qTm0qv6JbsmUFBtCkSxebXWzGdZ5_",
+   "mb": 16.3
+  },
+  {
+   "s": "bhavprakash",
+   "t": "भावप्रकाश संहिता – Practice Questions",
+   "k": "Q",
+   "id": "1x9H9BPZxalAbwHAf7d4IzbQb2aO2pppN",
+   "mb": 1.6
+  },
+  {
+   "s": "charak",
+   "t": "चरक संहिता DPP 2027 – पूर्वार्ध",
+   "k": "D",
+   "id": "1tu_4qnt-iJ44_zUAoPIIwxSTD6TGx0hj",
+   "mb": 10.3
+  },
+  {
+   "s": "charak",
+   "t": "चरक संहिता DPP 2027 – उत्तरार्ध",
+   "k": "D",
+   "id": "117xUKUm5fWuwZyDaFYfZisY8bL2FFomX",
+   "mb": 11.1
+  },
+  {
+   "s": "charak",
+   "t": "सुश्रुत संहिता DPP 2027",
+   "k": "D",
+   "id": "1jBjo6QPnpecp7obLhL4mIyMTcamDIFyY",
+   "mb": 12.0
+  },
+  {
+   "s": "dravyaguna",
+   "t": "द्रव्यगुण Part A (Notes)",
+   "k": "N",
+   "id": "1NRe6-3e2mHVVXhR2iKR52G4-43rc2OoR",
+   "mb": 8.5
+  },
+  {
+   "s": "dravyaguna",
+   "t": "द्रव्यगुण Part B (Notes)",
+   "k": "N",
+   "id": "1lUtVXR1Go-UXZDGot1XMdJLgTTsEJY-f",
+   "mb": 17.2
+  },
+  {
+   "s": "dravyaguna",
+   "t": "द्रव्यगुण Practice Questions – Part A",
+   "k": "Q",
+   "id": "1dc3l49vHYezL66-VSRxuYUBRpWQz4cEb",
+   "mb": 1.8
+  },
+  {
+   "s": "dravyaguna",
+   "t": "द्रव्यगुण Practice Questions – Part B",
+   "k": "Q",
+   "id": "1Rj8bMS2WH_h6tJmnKxEe0AtEJlawgdYi",
+   "mb": 2.0
+  },
+  {
+   "s": "dravyaguna",
+   "t": "द्रव्यगुण PYQs",
+   "k": "P",
+   "id": "1U8lNrhRp2U5DzCEKhO7iZRKKkkLraQyD",
+   "mb": 1.6
+  },
+  {
+   "s": "series",
+   "t": "Govind Pareek 80 Pages (New Updated)",
+   "k": "N",
+   "id": "1Ww3341DvGmj5PO3GJCyD784cEZjEd-Yh",
+   "mb": 51.2
+  },
+  {
+   "s": "modern",
+   "t": "Gynaecology & Obstetrics (Notes)",
+   "k": "N",
+   "id": "1dcCjRrQNvXjboGdxbQwGUt82un5YK29e",
+   "mb": 4.2
+  },
+  {
+   "s": "modern",
+   "t": "Gynaecology & Obstetrics – Practice Questions",
+   "k": "Q",
+   "id": "1ruo_o5RCTDwOU0-721ossOhWkTivxmIy",
+   "mb": 1.8
+  },
+  {
+   "s": "itihas",
+   "t": "आयुर्वेद का इतिहास (Notes)",
+   "k": "N",
+   "id": "17lm2gnYQbys4EAZ0PuMga8nh4SQZQBzP",
+   "mb": 13.5
+  },
+  {
+   "s": "itihas",
+   "t": "आयुर्वेद का इतिहास – प्रश्नावली",
+   "k": "Q",
+   "id": "1AgR-9bm6-RbrSifxcdGLlNXJZWOTOH9f",
+   "mb": 0.8
+  },
+  {
+   "s": "itihas",
+   "t": "आयुर्वेद इतिहास – Practice Questions",
+   "k": "Q",
+   "id": "1tfJZ2KrG41zZECjLFyrRINARH9XYNWL7",
+   "mb": 1.0
+  },
+  {
+   "s": "kashyap",
+   "t": "काश्यप संहिता (Notes)",
+   "k": "N",
+   "id": "1-vac858b4ZiU2LfW-vchu_oQnbUF0FdZ",
+   "mb": 84.4
+  },
+  {
+   "s": "kashyap",
+   "t": "काश्यप संहिता – Practice Questions",
+   "k": "Q",
+   "id": "1pv7aJm9Ol56QML8dZPbK8-DHizPIngYl",
+   "mb": 5.1
+  },
+  {
+   "s": "kashyap",
+   "t": "कौमारभृत्य PYQ",
+   "k": "P",
+   "id": "19PgSDnjqm9ugy4EI6FkKcnAbk-cNcNcw",
+   "mb": 7.1
+  },
+  {
+   "s": "series",
+   "t": "The MEDURA Series – Ayurveda Library",
+   "k": "N",
+   "id": "1LAy6gUz7qvYUlh3pMhHrQiFWljFQY72Y",
+   "mb": 19.5
+  },
+  {
+   "s": "schedule",
+   "t": "ETS 4.0 – Upcoming Test Schedule",
+   "k": "S",
+   "id": "1GijZbh4LDzRsG9jOkHbAMAUPp2rEHKYb",
+   "mb": 0.3
+  },
+  {
+   "s": "schedule",
+   "t": "Micro Test Schedule 2027",
+   "k": "S",
+   "id": "15QA4aN4OWER-QM05RMof74gK6Gkpv5XJ",
+   "mb": 0.3
+  },
+  {
+   "s": "modern",
+   "t": "Ophthalmology (Notes)",
+   "k": "N",
+   "id": "1NLqQeGZj3i5HdQ8PgsjpNP69Qac1xSsm",
+   "mb": 12.0
+  },
+  {
+   "s": "modern",
+   "t": "Ophthalmology – Practice Questions",
+   "k": "Q",
+   "id": "12g3PTBIQeZzxriDPHgAGp2FJt2RXJDOL",
+   "mb": 1.0
+  },
+  {
+   "s": "modern",
+   "t": "Pathology (Notes)",
+   "k": "N",
+   "id": "1Gx86LQpUWWcrKF_jjYWfK_b5YDf6jFBO",
+   "mb": 8.6
+  },
+  {
+   "s": "modern",
+   "t": "Pathology – Practice Questions",
+   "k": "Q",
+   "id": "1o7Hlar8r3tVmS07KKfBHQbsO_8s77qOd",
+   "mb": 1.7
+  },
+  {
+   "s": "modern",
+   "t": "Pediatrics (Notes)",
+   "k": "N",
+   "id": "1ctj9_NSDIiw5gkrJV12JvRhU_HribURs",
+   "mb": 11.6
+  },
+  {
+   "s": "modern",
+   "t": "Pediatrics – Practice Questions",
+   "k": "Q",
+   "id": "1EFTgv_n-c6wPvF2SzH0ZjnkISkcUh2E3",
+   "mb": 1.3
+  },
+  {
+   "s": "modern",
+   "t": "Physiology (Notes)",
+   "k": "N",
+   "id": "1uTpawyMshh9hfzn9xYtDJS_Bz4pSFq9X",
+   "mb": 15.6
+  },
+  {
+   "s": "modern",
+   "t": "Physiology – Practice Questions",
+   "k": "Q",
+   "id": "1bgjhFZS_FSU2g1-M3IktC9e9lBHfIHs0",
+   "mb": 1.4
+  },
+  {
+   "s": "rasa",
+   "t": "रसशास्त्र (Notes – New)",
+   "k": "N",
+   "id": "1XBOIqzeZo34a5FIj34ff6bRZvR5G6OI0",
+   "mb": 4.8
+  },
+  {
+   "s": "rasa",
+   "t": "रसशास्त्र – IMP Points",
+   "k": "N",
+   "id": "1HpkJmL9LAQGvf7kaGXCfkixEXyjzR5lt",
+   "mb": 0.4
+  },
+  {
+   "s": "rasa",
+   "t": "रसशास्त्र – Action Plan",
+   "k": "N",
+   "id": "1-B3HCxtbVWJkv3jTAqpsMsAETgxg5X7K",
+   "mb": 0.2
+  },
+  {
+   "s": "rasa",
+   "t": "रसशास्त्र – Practice Questions",
+   "k": "Q",
+   "id": "1z5bGu4j22R_DbMGBkCOs-o59c5vJZ_s0",
+   "mb": 4.0
+  },
+  {
+   "s": "rasa",
+   "t": "रसशास्त्र – Previous Year Questions",
+   "k": "P",
+   "id": "1IYUPVIDq22gM5X2Z9TPLY1mV1deUY3f1",
+   "mb": 1.5
+  },
+  {
+   "s": "modern",
+   "t": "Research Methodology & Statistics",
+   "k": "N",
+   "id": "1a3EQ3mzJzw0CUWfdbuFEsjgvrlwzqbaI",
+   "mb": 12.5
+  },
+  {
+   "s": "sanskrit",
+   "t": "संस्कृत (Notes)",
+   "k": "N",
+   "id": "1qLsSt0pleD3O0CgkITKsJ7J2Go-uLV8e",
+   "mb": 4.8
+  },
+  {
+   "s": "sharangdhar",
+   "t": "शार्ङ्गधर संहिता – Complete (Notes)",
+   "k": "N",
+   "id": "1Cmobs1uWBsI4ZAH4ZR3zkiNkfA2y_vWI",
+   "mb": 2.9
+  },
+  {
+   "s": "sharangdhar",
+   "t": "शार्ङ्गधर संहिता – Practice Questions (Complete)",
+   "k": "Q",
+   "id": "1K98xEwU0yU86T3pK9CgrT4BBGneGozuJ",
+   "mb": 10.2
+  },
+  {
+   "s": "sharangdhar",
+   "t": "शार्ङ्गधर एवं भैषज्य कल्पना – PYQ",
+   "k": "P",
+   "id": "12SMiob6tnutQA3rvCmK_kV7-7fjkRRFk",
+   "mb": 3.6
+  },
+  {
+   "s": "stree",
+   "t": "स्त्री रोग एवं प्रसूति तंत्र (Notes)",
+   "k": "N",
+   "id": "1cUpexgwCUpO-TGzmSeMC31NOkK81Z6SZ",
+   "mb": 9.8
+  },
+  {
+   "s": "stree",
+   "t": "स्त्री रोग एवं प्रसूति तंत्र – वस्तुनिष्ठ प्रश्न संग्रह",
+   "k": "Q",
+   "id": "1zV-DQQhTdw_wriG3SkAFoT4EAwrrr1cC",
+   "mb": 2.1
+  },
+  {
+   "s": "modern",
+   "t": "Surgery (Notes)",
+   "k": "N",
+   "id": "1egoOaeCJZfS6L1tzHgIzaPSRxnQRPerk",
+   "mb": 14.9
+  },
+  {
+   "s": "modern",
+   "t": "Surgery – Practice Questions",
+   "k": "Q",
+   "id": "1p5p89w7UYanB-F6bKTa-VkWpciH9S6J5",
+   "mb": 1.4
+  },
+  {
+   "s": "swastha",
+   "t": "घेरण्ड, स्वस्थवृत्त एवं योग – Practice Questions",
+   "k": "Q",
+   "id": "1bPH7YiJT56VWCqnV8EqS14B7-WIaqBg-",
+   "mb": 0.8
+  },
+  {
+   "s": "vagbhat",
+   "t": "अष्टांग हृदय सूत्रस्थान – Complete",
+   "k": "N",
+   "id": "1f1irq6C2SIpEhFiTBHodDxQ_xx7CcqL_",
+   "mb": 59.6
+  },
+  {
+   "s": "vagbhat",
+   "t": "अष्टांग हृदय सूत्रस्थान – Ayurveda Library",
+   "k": "N",
+   "id": "110ee46uYsOQWmHQMoB3iIk_4OA9Usmof",
+   "mb": 18.5
+  },
+  {
+   "s": "vagbhat",
+   "t": "अष्टांग हृदय सूत्रस्थान – Hand Written Notes",
+   "k": "N",
+   "id": "1BdDbTUR1DuWtks2v-534OQOW-3PX602v",
+   "mb": 17.2
+  },
+  {
+   "s": "vagbhat",
+   "t": "अष्टांग हृदय – शारीर, निदान, चिकित्सा, उत्तर स्थान",
+   "k": "N",
+   "id": "1yUtgNUjOinKSwcBFypnRA5-ba6ytnpF5",
+   "mb": 2.4
+  },
+  {
+   "s": "vagbhat",
+   "t": "अष्टांग हृदय – Correction",
+   "k": "N",
+   "id": "1hdX_MNgSlaLA46Ta3Q8nmhvQjYyPRKRc",
+   "mb": 0.4
+  },
+  {
+   "s": "vagbhat",
+   "t": "अष्टांग संग्रह (Notes)",
+   "k": "N",
+   "id": "1skYcqu7lxbPoU6pWJYduagcvZ6uhv2vo",
+   "mb": 12.9
+  }
+ ]
+}
