@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-10",
+  "day": 5,
+  "questions": [
+    {
+      "subject": "पदार्थ विज्ञान",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): न्याय दर्शन चार प्रमाण स्वीकार करता है — प्रत्यक्ष, अनुमान, उपमान और शब्द।\nAssertion (A): Nyaya Darshana accepts four Pramanas — Pratyaksha, Anumana, Upamana and Shabda.\nकारण (R): चार्वाक दर्शन केवल प्रत्यक्ष को ही प्रमाण मानता है।\nReason (R): Charvaka Darshana accepts only Pratyaksha as Pramana.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is NOT the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 1,
+      "shloka": "प्रत्यक्षानुमानोपमानशब्दाः प्रमाणानि॥",
+      "exp": "दोनों कथन सत्य हैं — न्याय सूत्र (1/1/3) में चार प्रमाण गिनाए गए हैं और चार्वाक केवल प्रत्यक्ष को मानता है। परन्तु चार्वाक का मत न्याय के चतुर्विध प्रमाण का कारण नहीं है, अतः R, A की व्याख्या नहीं है।\nBoth statements are true, but Charvaka's single-pramana view does not explain why Nyaya accepts four pramanas.\n\nसम्बन्धित विषय —\n• चार्वाक — 1 (प्रत्यक्ष)\n• वैशेषिक (व बौद्ध) — 2 (प्रत्यक्ष, अनुमान)\n• सांख्य व योग — 3 (प्रत्यक्ष, अनुमान, शब्द)\n• न्याय — 4 (+ उपमान)\n• प्रभाकर मीमांसा — 5 (+ अर्थापत्ति)\n• भाट्ट मीमांसा व वेदान्त — 6 (+ अनुपलब्धि)\n• पौराणिक — 8 (+ सम्भव, ऐतिह्य)\nCharvaka 1, Vaisheshika 2, Sankhya 3, Nyaya 4, Prabhakara 5, Bhatta/Vedanta 6, Pauranika 8.\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 11/17): चतुर्विध परीक्षा — आप्तोपदेश, प्रत्यक्ष, अनुमान, युक्ति। युक्ति को पृथक् प्रमाण मानना चरक की विशेषता है।\n• चरक (च.वि. 4/3): रोग परीक्षा हेतु त्रिविध — आप्तोपदेश, प्रत्यक्ष, अनुमान।\n• चरक (च.वि. 8): वादमार्ग पदों में ऐतिह्य, औपम्य आदि का भी वर्णन।\n• सुश्रुत: प्रत्यक्ष, अनुमान, आगम, उपमान — चार।\nSummary: Nyaya = 4 pramanas; Charaka uniquely adds Yukti; Charvaka accepts only Pratyaksha.",
+      "ref": "न्याय सूत्र 1/1/3; च.सू. 11/17"
+    },
+    {
+      "subject": "Modern · Paediatrics",
+      "type": "One-liner",
+      "q": "गर्दन के AP X-ray पर 'Steeple sign' किस रोग में देखा जाता है?\n'Steeple sign' on AP neck X-ray is seen in?",
+      "options": [
+        "Acute epiglottitis",
+        "Retropharyngeal abscess",
+        "Croup (Laryngotracheobronchitis)",
+        "Foreign body bronchus"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "Croup (प्रायः Parainfluenza virus) में subglottic oedema से trachea का ऊपरी भाग शंकु / गिरजाघर के शिखर (steeple) जैसा संकुचित दिखता है।\nIn croup, subglottic narrowing gives the tapering 'steeple' or 'pencil-tip' appearance on AP neck film.\n\nसम्बन्धित विषय —\n• Thumb sign (lateral neck X-ray) — Acute epiglottitis (H. influenzae type b); बच्चा tripod position में, drooling, toxic; throat examination न करें।\n• Croup — barking (seal-like) cough, inspiratory stridor, hoarseness; आयु 6 माह–3 वर्ष; Westley croup score।\n• Croup उपचार — oral/IM Dexamethasone (0.15–0.6 mg/kg), गम्भीर में nebulised Adrenaline।\n• Retropharyngeal abscess — lateral X-ray में prevertebral soft tissue का चौड़ा होना।\n• Spinnaker sail sign — pneumomediastinum; Sail sign — left lower lobe collapse (वयस्क) / thymus (शिशु)।\nSummary: Steeple sign = Croup; Thumb sign = Epiglottitis.",
+      "ref": "Nelson Textbook of Pediatrics; O.P. Ghai Essential Pediatrics"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"प्रशाम्यत्यौषधैः पूर्वो दैवयुक्तिव्यपाश्रयैः। मानसो ...\" — चरक के इस श्लोक के अनुसार मानस दोषों के शमन हेतु बताए गए उपायों में निम्न में से कौन सम्मिलित नहीं है?\n\"Prashamyatyaushadhaih purvo daiva-yukti-vyapashrayaih; manaso ...\" — as per this verse of Charaka, which is NOT among the measures for pacifying Manasa doshas?",
+      "options": [
+        "ज्ञान\nJnana (knowledge)",
+        "धैर्य\nDhairya (courage)",
+        "समाधि\nSamadhi (concentration)",
+        "मन्त्र\nMantra (incantation)"
+      ],
+      "ans": 3,
+      "shloka": "प्रशाम्यत्यौषधैः पूर्वो दैवयुक्तिव्यपाश्रयैः।\nमानसो ज्ञानविज्ञानधैर्यस्मृतिसमाधिभिः॥",
+      "exp": "शारीरिक दोष दैवव्यपाश्रय व युक्तिव्यपाश्रय औषध से तथा मानस दोष ज्ञान, विज्ञान, धैर्य, स्मृति और समाधि से शान्त होते हैं। मन्त्र दैवव्यपाश्रय चिकित्सा का अंग है, मानस दोष शमन के पाँच उपायों में नहीं।\nSomatic doshas are pacified by daiva- and yukti-vyapashraya remedies; psychic doshas by jnana, vijnana, dhairya, smriti and samadhi. Mantra belongs to daivavyapashraya.\n\nसम्बन्धित विषय —\n• मानस दोष — रज और तम (च.सू. 1/57)।\n• त्रिविध औषध (च.सू. 11/54) — दैवव्यपाश्रय, युक्तिव्यपाश्रय, सत्त्वावजय।\n• दैवव्यपाश्रय — मन्त्र, औषधि (धारण), मणि, मङ्गल, बलि, उपहार, होम, नियम, प्रायश्चित्त, उपवास, स्वस्त्ययन, प्रणिपात, तीर्थगमन आदि।\n• सत्त्वावजय — 'अहितेभ्योऽर्थेभ्यो मनोनिग्रहः' (मन को अहित विषयों से रोकना)।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 1/26): 'धीधैर्यात्मादिविज्ञानं मनोदोषौषधं परम्' — बुद्धि, धैर्य और आत्मविज्ञान मनोदोष की श्रेष्ठ औषध।\n• चक्रपाणि: ज्ञान = शास्त्रज्ञान/आत्मज्ञान, विज्ञान = विशेष (शास्त्रार्थ) ज्ञान, समाधि = विषयों से निवृत्त कर मन को आत्मा में स्थिर करना।\nSummary: Manasa dosha chikitsa = Jnana, Vijnana, Dhairya, Smriti, Samadhi (5); Mantra is daivavyapashraya.",
+      "ref": "च.सू. 1/58"
+    },
+    {
+      "subject": "प्रसूति तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "26 वर्षीय रूक्ष प्रकृति की स्त्री को प्रसव के तीसरे दिन से नाभि के नीचे, पार्श्व, बस्ति और शिर में तीव्र शूल है। प्रसवोत्तर दुष्ट रक्त का पूर्ण निर्हरण नहीं हुआ और वायु द्वारा अवरुद्ध रक्त से उदर में ग्रन्थि बन गई है। सुश्रुत के अनुसार निदान व प्रमुख चिकित्सा क्या है?\nA 26-year-old woman of ruksha constitution develops severe colicky pain below the umbilicus, flanks, bladder and head from the 3rd day after delivery. The post-partum blood was not fully expelled and, obstructed by Vata, has formed a granthi in the abdomen. As per Sushruta, what is the diagnosis and main treatment?",
+      "options": [
+        "मक्कल्ल — यवक्षार चूर्ण घृत या सुखोष्ण जल के साथ\nMakkalla — Yavakshara powder with ghee or lukewarm water",
+        "सूतिका ज्वर — लङ्घन व दशमूल क्वाथ\nSutika Jwara — Langhana and Dashamula decoction",
+        "रक्तगुल्म — दश मास पश्चात् भेदन\nRaktagulma — Bhedana after ten months",
+        "योनिकन्द — क्षारकर्म\nYonikanda — Kshara karma"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "प्रसवोत्तर रूक्ष स्त्री में अप्रवृत्त रक्त वायु से अवरुद्ध होकर नाभि के नीचे/पार्श्व/बस्ति/शिर में ग्रन्थि व तीव्र शूल उत्पन्न करता है — इसे मक्कल्ल (मक्कल्ल शूल) कहते हैं। सुश्रुत इसमें यवक्षार चूर्ण को घृत या सुखोष्ण जल के साथ पिलाने का निर्देश देते हैं।\nIn a ruksha puerperal woman, retained blood obstructed by Vata forms a granthi with severe colic — Makkalla; Sushruta advises Yavakshara with ghee or warm water.\n\nसम्बन्धित विषय —\n• मक्कल्ल की अन्य चिकित्सा (सुश्रुत): वीरतर्वादि गण का क्वाथ ऊषकादि गण के चूर्ण के साथ; पिप्पल्यादि गण क्वाथ में सैन्धव लवण; त्रिकटु, चातुर्जात व कुस्तुम्बुरु पुराण गुड़ के साथ; अरिष्ट।\n• सूतिका काल — सार्ध मास (डेढ़ मास) या पुनः रजोदर्शन तक (सु.शा. 10)।\n• रक्तगुल्म — केवल स्त्रियों में; दश मास पश्चात् चिकित्सा (च.नि. 3)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत: मक्कल्ल को सूतिका का विशिष्ट रोग मानकर उसका नामकरण व चिकित्सा (सु.शा. 10) तथा निदान स्थान (विद्रधि प्रकरण) में भी उल्लेख।\nSummary: Post-partum retained blood + Vata → granthi with colic = Makkalla; Yavakshara with ghee/warm water.",
+      "ref": "सु.शा. 10"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Statement based",
+      "q": "द्रव्यों के कुल (Family) के सम्बन्ध में कथन —\nStatements regarding the families of drugs —\nकथन 1 - अर्जुन का कुल Myrtaceae है।\nStatement 1 - Arjuna belongs to the family Myrtaceae.\nकथन 2 - वासा का कुल Acanthaceae है।\nStatement 2 - Vasa belongs to the family Acanthaceae.",
+      "options": [
+        "केवल कथन 1 सही\nOnly statement 1 is correct",
+        "केवल कथन 2 सही\nOnly statement 2 is correct",
+        "दोनों सही\nBoth are correct",
+        "दोनों गलत\nBoth are incorrect"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "अर्जुन (Terminalia arjuna) का कुल Combretaceae है, Myrtaceae नहीं; वासा (Adhatoda vasica / Justicia adhatoda) Acanthaceae कुल का है। अतः केवल कथन 2 सही।\nArjuna belongs to Combretaceae (not Myrtaceae); Vasa belongs to Acanthaceae.\n\nसम्बन्धित विषय —\n• Combretaceae — अर्जुन, हरीतकी, बिभीतक (Terminalia वंश)।\n• Myrtaceae — जम्बू, लवङ्ग, Eucalyptus।\n• Acanthaceae — वासा, कालमेघ (Andrographis paniculata)।\n• Menispermaceae — गुडूची, पाठा।\n• वासा के प्रमुख alkaloid — Vasicine, Vasicinone (bronchodilator); अर्जुन — Arjunolic acid, Arjunin।\n\nविभिन्न आचार्यों का मत —\n• भावप्रकाश (वासा): 'वासके विद्यमाने तु आशायां जीवितस्य च। रक्तपित्ती क्षयी कासी किमर्थमवसीदति॥' — रक्तपित्त, क्षय, कास में श्रेष्ठ।\n• चरक (च.सू. 4): अर्जुन उदर्दप्रशमन महाकषाय में।\n• चक्रदत्त: हृद्रोग में अर्जुन क्षीरपाक प्रसिद्ध।\n\nSummary: Arjuna – Combretaceae; Vasa – Acanthaceae; only statement 2 is correct.",
+      "ref": "द्रव्यगुण विज्ञान भाग-2 (प्रियव्रत शर्मा); भा.प्र.नि. गुडूच्यादि वर्ग"
+    },
+    {
+      "subject": "शल्य तन्त्र",
+      "type": "Match the following",
+      "q": "सुश्रुत के अष्टविध शस्त्रकर्म और उनके योग्य रोगों का सही मिलान कीजिए —\nMatch Sushruta's surgical procedures with the conditions indicated —\n\n| सूची-I (कर्म) | सूची-II (रोग) |\n|---|---|\n| A. लेख्य (Lekhya) | 1. दकोदर (Ascites) |\n| B. वेध्य (Vedhya) | 2. नाडी (Sinus) |\n| C. एष्य (Eshya) | 3. त्रिविध शर्करा (Gravel / corn) |\n| D. आहार्य (Aharya) | 4. रोहिणी (Rohini) |",
+      "options": [
+        "A-4, B-2, C-1, D-3",
+        "A-1, B-4, C-2, D-3",
+        "A-4, B-1, C-3, D-2",
+        "A-4, B-1, C-2, D-3"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "सुश्रुत अनुसार रोहिणी लेख्य, दकोदर (व सिराएँ, मूत्रवृद्धि) वेध्य, नाडी (व शल्ययुक्त व्रण) एष्य तथा त्रिविध शर्करा, दन्त-कर्ण मल, मूढगर्भ, वर्च व शल्य आहार्य हैं।\nRohini – Lekhya; Dakodara – Vedhya; Nadi – Eshya; Sharkara – Aharya.\n\nसम्बन्धित विषय —\n• अष्टविध शस्त्रकर्म — छेदन, भेदन, लेखन, वेधन, एषण, आहरण, विस्रावण, सीवन।\n• बस्तिगत अश्मरी भेद्य (भेदन) कर्म में आती है, जबकि शर्करा आहार्य।\n• विस्राव्य — पञ्चविध कुष्ठ, शोफ, कर्णपाली रोग, श्लीपद, विसर्प, ग्रन्थि आदि।\n• सीव्य — मेदोज रोग, लिखित/छिन्न व्रण, सद्योव्रण, चल स्थानों के रोग।\n• एषणी यन्त्र — नाडीव्रण की गति जानने हेतु।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 5): 'अष्टविधं शस्त्रकर्म' — पूर्व, प्रधान, पश्चात् कर्म में विभाजन।\nSummary: Lekhya–Rohini, Vedhya–Dakodara, Eshya–Nadi, Aharya–Sharkara.",
+      "ref": "सु.सू. 25; सु.सू. 5"
+    },
+    {
+      "subject": "Modern · PSM",
+      "type": "Match the following",
+      "q": "राष्ट्रीय टीकाकरण सारणी (UIP) अनुसार vaccine और उसके route/site का सही मिलान कीजिए —\nMatch the vaccine with its route/site as per India's National Immunization Schedule —\n\n| सूची-I (Vaccine) | सूची-II (Route / Site) |\n|---|---|\n| A. BCG | 1. Intradermal – left upper arm |\n| B. Pentavalent | 2. Intramuscular – anterolateral mid-thigh |\n| C. MR (Measles-Rubella) | 3. Subcutaneous – right upper arm |\n| D. fIPV | 4. Intradermal (0.1 ml fractional) – right upper arm |",
+      "options": [
+        "A-1, B-2, C-3, D-4",
+        "A-1, B-3, C-2, D-4",
+        "A-4, B-2, C-3, D-1",
+        "A-1, B-2, C-4, D-3"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "BCG — intradermal, बायीं ऊपरी भुजा; Pentavalent — IM, जाँघ का anterolateral मध्य भाग; MR — subcutaneous, दायीं ऊपरी भुजा; fIPV — 0.1 ml intradermal, दायीं ऊपरी भुजा।\nBCG ID left arm; Pentavalent IM anterolateral thigh; MR SC right arm; fIPV 0.1 ml ID right arm.\n\nसम्बन्धित विषय —\n• BCG मात्रा — 0.1 ml (1 माह से कम आयु में 0.05 ml); जन्म पर, 1 वर्ष तक दिया जा सकता है।\n• OPV — 2 बूँद oral; OPV-0 जन्म पर (15 दिन तक), फिर 6, 10, 14 सप्ताह; booster 16–24 माह।\n• Pentavalent (DPT + Hep B + Hib) — 0.5 ml, 6/10/14 सप्ताह।\n• fIPV — 6 व 14 सप्ताह (दो fractional doses)।\n• MR — 0.5 ml, 9–12 माह व 16–24 माह।\n• PCV — IM anterolateral thigh, 6 व 14 सप्ताह + booster 9–12 माह; Rotavirus — oral, 6/10/14 सप्ताह।\nSummary: ID – BCG (left), fIPV (right); IM thigh – Pentavalent, PCV; SC right arm – MR.",
+      "ref": "National Immunization Schedule (MoHFW); Park's Textbook of PSM"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "पारद के सप्त कञ्चुक (औपाधिक) दोषों में निम्न में से कौन सम्मिलित नहीं है?\nWhich of the following is NOT among the seven Kanchuka (Aupadhika) doshas of Parada?",
+      "options": [
+        "पर्पटी\nParpati",
+        "पाटनी\nPatani",
+        "विष\nVisha",
+        "ध्वाङ्क्षी\nDhwankshi"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "सप्त कञ्चुक दोष — पर्पटी, पाटनी, भेदी, द्रावी, मलकरी, अन्धकारी, ध्वाङ्क्षी। विष पारद का नैसर्गिक दोष है, कञ्चुक नहीं।\nThe seven kanchukas are Parpati, Patani, Bhedi, Dravi, Malakari, Andhakari, Dhwankshi; Visha is a naisargika dosha.\n\nसम्बन्धित विषय —\n• नैसर्गिक दोष — विष, वह्नि, मल।\n• यौगिक दोष — नाग (सीसा), वङ्ग।\n• औपाधिक (कञ्चुक) दोष — 7, जो पारद के ऊपर आवरण (कञ्चुक) रूप में रहते हैं।\n• अष्ट संस्कार दोष-निवारण हेतु — स्वेदन (प्रथम), मर्दन, मूर्च्छन, उत्थापन, पातन, बोधन, नियमन, दीपन।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय व रसेन्द्रचूडामणि: सप्त कञ्चुक का वर्णन।\n• रसतरङ्गिणी (5 तरंग): दोषों का नैसर्गिक, यौगिक, औपाधिक वर्गीकरण।\nSummary: Kanchuka = 7 (Parpati … Dhwankshi); Visha is naisargika.",
+      "ref": "रसरत्नसमुच्चय; रसतरङ्गिणी 5"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "25 वर्षीय स्त्री को मिट्टी खाने की तीव्र इच्छा (लौल्य) है। उसे पाण्डुता, दौर्बल्य, अग्निमांद्य के साथ गण्ड, अक्षिकूट, भ्रू, पाद, नाभि व मेढ्र प्रदेश में शोथ, कोष्ठ में कृमि तथा रक्त व कफ युक्त अतिसार है। चरक अनुसार प्रथम चिकित्सा क्या है?\nA 25-year-old woman with intense craving for eating clay has pallor, weakness, poor digestion, swelling of cheeks, eye sockets, brows, feet, umbilicus and genitals, worms in the gut and diarrhoea with blood and mucus. As per Charaka, what is the first line of treatment?",
+      "options": [
+        "केवल लौह भस्म से शमन चिकित्सा\nOnly shamana with Lauha bhasma",
+        "तीक्ष्ण शोधन द्वारा भक्षित मृत्तिका का शरीर से निर्हरण, फिर बलवर्धक घृत\nExpelling the eaten clay by tikshna shodhana, then strength-promoting ghrita",
+        "प्रथम तिक्त घृत से स्नेहपान, फिर रसायन\nFirst snehapana with tikta ghrita, then rasayana",
+        "तत्काल रसायन सेवन\nImmediate Rasayana therapy"
+      ],
+      "ans": 1,
+      "shloka": "निष्पातयेच्छरीरात्तु मृत्तिकां भक्षितां भिषक्।\nयुक्तिज्ञः शोधनैस्तीक्ष्णैः प्रसमीक्ष्य बलाबलम्॥\nशुद्धकायस्य सर्पींषि बलाधानानि योजयेत्॥",
+      "exp": "यह मृद्भक्षणजन्य पाण्डु है। चरक के अनुसार वैद्य रोगी का बलाबल देखकर तीक्ष्ण शोधन से भक्षित मृत्तिका को शरीर से निकाले, फिर शुद्ध शरीर वाले को बलाधान घृत दे।\nThis is Mridbhakshanaja Pandu; first expel the swallowed clay by strong shodhana, then give strength-giving ghritas.\n\nसम्बन्धित विषय —\n• मृत्तिका के रस अनुसार दोष प्रकोप — कषाय से वात, क्षार/लवण से पित्त, मधुर से कफ (च.चि. 16/27)।\n• मृत्तिका रूक्ष होने से अविपक्व रहकर स्रोतसों को भरती व अवरुद्ध करती है (च.चि. 16/28)।\n• शोधन पश्चात् घृत — व्योष, बिल्व, हरिद्रा, त्रिफला, पुनर्नवा, मुस्त, लौह भस्म, पाठा, विडङ्ग, देवदारु आदि से सिद्ध (च.चि. 16/119-120)।\n• मिट्टी के प्रति अरुचि उत्पन्न करने हेतु — विडङ्ग, एला, अतिविषा, निम्बपत्र, पाठा, वार्ताक, कटुरोहिणी, कुटज या मूर्वा से भावित मृत्तिका देना (च.चि. 16/122-123)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 16/3) व वाग्भट: पाण्डु पाँच प्रकार — वातज, पित्तज, कफज, सन्निपातज, मृद्भक्षणज।\n• सुश्रुत (सु.उ. 44): पाण्डु चार प्रकार — मृद्भक्षण को पृथक् भेद न मानकर कारण रूप में।\nSummary: Mridbhakshanaja Pandu → tikshna shodhana to expel clay first, then balya ghrita; aversion therapy with medicated clay.",
+      "ref": "च.चि. 16/30, 117-118"
+    },
+    {
+      "subject": "शालाक्य तन्त्र",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार कृष्णगत (कृष्णमण्डलगत) नेत्ररोगों की संख्या कितनी है?\nAs per Acharya Sushruta, how many diseases affect the Krishna mandala (black part) of the eye?",
+      "options": [
+        "9",
+        "11",
+        "21",
+        "4"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "सुश्रुत अनुसार कृष्णगत रोग 4 हैं — सव्रण शुक्र, अव्रण शुक्र, अक्षिपाकात्यय और अजकाजात।\nSushruta describes 4 Krishnagata rogas — Savrana Shukra, Avrana Shukra, Akshipakatyaya and Ajakajata.\n\nसम्बन्धित विषय —\n• सुश्रुत अनुसार नेत्ररोग स्थानानुसार — सन्धिगत 9, वर्त्मगत 21, शुक्लगत 11, कृष्णगत 4, सर्वगत 17, दृष्टिगत 12, बाह्य 2 = कुल 76।\n• शुक्लगत 11 में बलासग्रथित सम्मिलित; पञ्चविध अर्म भी शुक्लगत।\n• सन्धिगत 9 — पूयालस, उपनाह, चतुर्विध स्राव, पर्वणी, अलजी, कृमिग्रन्थि।\n• अजकाजात — कृष्णमण्डल से बकरी की मल-गुटिका सदृश उभार (corneal perforation with iris prolapse)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.उ. 1): कुल 76 नेत्ररोग।\n• वाग्भट (अ.हृ.उ. 8-16): कुल 94 नेत्ररोग।\nSummary: Krishnagata = 4 (Sushruta); total eye diseases 76 (Sushruta), 94 (Vagbhata).",
+      "ref": "सु.उ. 5/2-3; सु.उ. 1"
+    }
+  ]
+}
