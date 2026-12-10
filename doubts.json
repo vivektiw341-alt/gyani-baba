@@ -1,5 +1,48 @@
 [
  {
+  "id": "21101fc1f336",
+  "h": "0b71c615216a94a650a545aeedb15560b920c6a6a7e2762c81111dbdfc63e070",
+  "ts": 1796921547,
+  "date": "10 दिस. 2026",
+  "sub": "निष्प्रत्यनीक (चरक चिकित्सा – ज्वर)",
+  "q": "Ka kya matlab hai",
+  "a": [
+   {
+    "t": "p",
+    "x": "‘निष्प्रत्यनीक’ = निः (बिना) + प्रत्यनीक (विरोधी/प्रतिपक्षी)। अर्थात् – जिसका कोई विरोधी न हो, जिसके विरुद्ध कुछ भी काम न कर रहा हो। यह शब्द आचार्य चरक ने ज्वर चिकित्सा में सन्तत ज्वर के लिए प्रयोग किया है।"
+   },
+   {
+    "t": "s",
+    "x": "कालदूष्यप्रकृतिभिर्दोषस्तुल्यो हि सन्ततम्।\nनिष्प्रत्यनीकः कुरुते तस्माज्ज्ञेयः सुदुःसहः॥"
+   },
+   {
+    "t": "r",
+    "x": "च.चि. 3/55–56"
+   },
+   {
+    "t": "p",
+    "x": "भावार्थ – जब कुपित दोष काल (ऋतु/समय), दूष्य (रसादि धातु) और प्रकृति – तीनों के तुल्य (अनुकूल) होता है, तब उसका कोई भी विरोधी भाव नहीं रहता; ऐसा ‘निष्प्रत्यनीक’ दोष सन्तत ज्वर उत्पन्न करता है, इसलिए सन्तत ज्वर अत्यन्त दुःसह (कठिन) होता है।"
+   },
+   {
+    "t": "l",
+    "x": "उदाहरण – वसन्त ऋतु + कफ प्रकृति + मेद दूषित → कफज; शरद ऋतु + पित्त प्रकृति + रक्त दूषित → पित्तज; वर्षा + वात प्रकृति + अस्थि दूषित → वातज। यहाँ सब कुछ दोष के पक्ष में है।"
+   },
+   {
+    "t": "l",
+    "x": "सिद्धान्त – यदि काल, दूष्य या प्रकृति में से कोई एक भी दोष के विपरीत हो (प्रत्यनीक हो), तो रोग का बल घटता है और वह साध्य/सुखसाध्य की ओर जाता है; सब अनुकूल हों तो कृच्छ्र/असाध्य।"
+   },
+   {
+    "t": "l",
+    "x": "विपरीत शब्द – ‘सप्रत्यनीक’: अन्येद्युष्क आदि विषम ज्वरों में दोष काल, प्रकृति, दूष्य में से किसी एक का ही बल पाकर ज्वर करता है, शेष उसके विरोधी रहते हैं (च.चि. 3/63 के आसपास)।"
+   },
+   {
+    "t": "p",
+    "x": "Exam tip: ‘निष्प्रत्यनीक’ → सन्तत ज्वर → सुदुःसह। यही शब्द साध्यासाध्यता के सामान्य सिद्धान्त में भी काम आता है – दोष, दूष्य, काल, प्रकृति सब समान हों तो रोग असाध्य/कष्टसाध्य होता है।"
+   }
+  ],
+  "pub": true
+ },
+ {
   "id": "e5e356dea507",
   "h": "1a38419708321e2c0e43b8c6e2dcf43d13241a322f452827e78d53b456885478",
   "ts": 1796915751,
@@ -7494,6 +7537,45 @@
    {
     "t": "p",
     "x": "Exam tip: क्रम याद रखें — penicillin रोकें, A-B-C, रोगी को लिटाकर पैर ऊपर, Adrenaline IM → High-flow O2 + IV fluids → फिर antihistamine/steroid। प्रश्न में 'first drug of choice in anaphylaxis' हो तो उत्तर हमेशा Adrenaline IM।"
+   }
+  ],
+  "pub": true
+ },
+ {
+  "id": "8df3eabd7060",
+  "h": "b309abd1b2a2a153cf8f77d475b65b8a66f561fd6a97ea760ba3a8b54df150ed",
+  "ts": 1796655457,
+  "date": "7 दिस. 2026",
+  "sub": "Modern Medicine – Emergency",
+  "q": "Penicillin injection के कुछ मिनट बाद रोगी को श्वासकृच्छ्र, wheeze, urticaria और BP 80/50 mmHg हो जाता है। प्रथम drug of choice क्या है?\nMinutes after a penicillin injection, a patient develops breathlessness, wheeze, urticaria and BP 80/50 mmHg. First drug of choice?\nA\nHydrocortisone IV\nB\nChlorpheniramine IV\nC\nAdrenaline 1:1000 IM\nD\nSalbutamol nebulisation\n\n\n\nIs me adranaline BP ok increase k lite bataya h jab ki atropine Jo adranaline hota o to heart rate ko bachata h BP bad hand k liye Inj norad dete h",
+  "a": [
+   {
+    "t": "p",
+    "x": "सही उत्तर (C) Adrenaline 1:1000 IM ही है। Penicillin के कुछ मिनट बाद श्वासकृच्छ्र, wheeze, urticaria और hypotension (BP 80/50) – यह Anaphylaxis (anaphylactic shock) है, और इसकी प्रथम व सबसे महत्वपूर्ण औषधि Adrenaline (Epinephrine) है। आपके doubt में एक भ्रम है – उसे स्पष्ट कर लेते हैं:"
+   },
+   {
+    "t": "l",
+    "x": "Atropine ≠ Adrenaline: Atropine एक anticholinergic (muscarinic receptor blocker) है, adrenaline नहीं। इसका प्रयोग symptomatic bradycardia और organophosphate poisoning में होता है। Anaphylaxis में इसका कोई प्राथमिक स्थान नहीं।"
+   },
+   {
+    "t": "l",
+    "x": "Adrenaline क्यों? यह एक साथ तीनों समस्याएँ ठीक करती है – α1: vasoconstriction → BP बढ़ता है, mucosal oedema घटता है; β1: heart rate व contractility बढ़ती है; β2: bronchodilation (wheeze ठीक) तथा mast cell से mediator release रुकता है।"
+   },
+   {
+    "t": "l",
+    "x": "Noradrenaline क्यों नहीं? यह मुख्यतः α-agonist है – BP तो बढ़ाती है पर bronchospasm पर लगभग प्रभाव नहीं और mast cell stabilisation नहीं। यह septic shock में IV infusion के रूप में first-line vasopressor है; anaphylaxis में केवल refractory hypotension में ICU स्तर पर विचार होता है।"
+   },
+   {
+    "t": "l",
+    "x": "Dose (adult): 0.5 mg IM = 0.5 mL of 1:1000, जाँघ के anterolateral भाग में; सुधार न हो तो 5 मिनट बाद दोहराएँ। बच्चों में 0.01 mg/kg (अधिकतम 0.5 mg)।"
+   },
+   {
+    "t": "l",
+    "x": "साथ में: रोगी को लिटाएँ व पैर ऊपर करें, High-flow O2, IV fluids (crystalloid bolus)। Chlorpheniramine, Hydrocortisone व Salbutamol केवल सहायक (adjunct) हैं – ये adrenaline का स्थान नहीं ले सकते और इन्हें पहले देकर adrenaline में देर करना गलती है।"
+   },
+   {
+    "t": "p",
+    "x": "Exam tip: Anaphylaxis = Adrenaline IM (1:1000); Cardiac arrest = Adrenaline IV (1 mg, 1:10,000); Bradycardia = Atropine; Septic shock = Noradrenaline। यह चारों जोड़ियाँ याद रखें – MCQ में यही घुमाकर पूछा जाता है।"
    }
   ],
   "pub": true
