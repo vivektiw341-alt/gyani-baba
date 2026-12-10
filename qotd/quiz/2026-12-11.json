@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-11",
+  "day": 6,
+  "questions": [
+    {
+      "subject": "अष्टांग हृदय",
+      "type": "One-liner",
+      "q": "अष्टांग हृदय में वर्णित 13 अधारणीय वेगों में से कौन-सा वेग चरक की अधारणीय वेग सूची में सम्मिलित नहीं है?\nWhich of the 13 non-suppressible urges listed in Ashtanga Hridaya is NOT included in Charaka's list of adharaniya vega?",
+      "options": [
+        "उद्गार\nUdgara (belching)",
+        "कास\nKasa (cough)",
+        "जृम्भा\nJrumbha (yawning)",
+        "निद्रा\nNidra (sleep)"
+      ],
+      "ans": 1,
+      "shloka": "वेगान्न धारयेद्वातविण्मूत्रक्षवतृट्क्षुधाम्। निद्राकासश्रमश्वासजृम्भाश्रुच्छर्दिरेतसाम्॥ (अ.हृ.सू. 4/1)",
+      "exp": "वाग्भट की सूची — वात, विट्, मूत्र, क्षव, तृट्, क्षुधा, निद्रा, कास, श्रमश्वास, जृम्भा, अश्रु, छर्दि, रेतस् (13)। चरक की सूची में कास नहीं है; उसके स्थान पर उद्गार है। अतः कास वाग्भट में है, चरक में नहीं।\nVagbhata's 13 urges include Kasa; Charaka's 13 have Udgara instead — so Kasa is the one absent from Charaka's list.\n\nसम्बन्धित विषय —\n• चरक (च.सू. 7/3-4) के 13 अधारणीय वेग — मूत्र, पुरीष, रेतस्, वात (अपान), छर्दि, क्षवथु, उद्गार, जृम्भा, क्षुधा, पिपासा, बाष्प (अश्रु), निद्रा, श्रमजनित निःश्वास।\n• दोनों में संख्या समान (13); अन्तर केवल उद्गार (चरक) ↔ कास (वाग्भट)।\n• उद्गार न होने पर भी वाग्भट ने उद्गार-वेगरोध के लक्षण (अरुचि, कम्प, हृदय-उर विबन्ध, आध्मान, कास, हिध्मा) बताए हैं।\n• धारणीय वेग (च.सू. 7/26-29) — लोभ, शोक, भय, क्रोध, मान, निर्लज्जता, ईर्ष्या, अतिराग, अभिध्या (मानसिक); साहसिक कर्म, परपीडाकर वचन आदि।\n• वेगधारण ही उदावर्त का प्रमुख निदान है (सु.उ. 55 — 13 वेग)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 7/3-4): 13 वेग, उद्गार सहित; 'न वेगान् धारयेद्धीमान्...'।\n• वाग्भट (अ.हृ.सू. 4/1): 13 वेग, कास सहित; अध्याय का नाम 'रोगानुत्पादनीय'।\n• सुश्रुत (सु.उ. 55): वेगविधारण से उदावर्त — 13 प्रकार।\nSummary: Kasa is an adharaniya vega in AH 4/1 but not in Charaka Su 7, where Udgara takes its place.",
+      "ref": "अ.हृ.सू. 4/1; च.सू. 7/3-4"
+    },
+    {
+      "subject": "Modern · FMT",
+      "type": "One-liner",
+      "q": "Postmortem change 'Tache noire' कहाँ देखा जाता है?\nWhere is the postmortem change 'Tache noire' seen?",
+      "options": [
+        "Sclera (नेत्र का श्वेत पटल)\nSclera",
+        "पीठ की त्वचा\nSkin of the back",
+        "Nail beds (नखतल)\nNail beds",
+        "ओष्ठ\nLips"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Tache noire de la sclérotique — मृत्यु के बाद यदि पलकें खुली रहें तो खुले भाग की sclera सूखने (desiccation) से उस पर भूरे-काले, त्रिकोणाकार धब्बे बन जाते हैं (कुछ घंटों में)।\nIf the eyelids remain open after death, the exposed sclera dries and shows brownish-black (often triangular) patches — tache noire.\n\nसम्बन्धित विषय —\n• Corneal clouding/opacity — मृत्यु के कुछ घंटों में, पलकें खुली हों तो शीघ्र।\n• Rigor mortis — Nysten's rule: पहले eyelids/चेहरा, फिर ऊपर से नीचे; internally सबसे पहले myocardium।\n• Postmortem lividity (hypostasis) — लगभग 6 घंटे में fixed मानी जाती है; carbon monoxide में cherry-red।\n• Cadaveric spasm (instantaneous rigor) — मृत्यु के क्षण में, बिना primary flaccidity; suicide/drowning में महत्त्वपूर्ण medicolegal प्रमाण।\n• Kevorkian sign — retinal vessels में रक्त-स्तम्भ का खण्डित होना (trucking), मृत्यु का प्रारम्भिक नेत्र-चिह्न।\nSummary: Tache noire = desiccation patches on exposed sclera after death.",
+      "ref": "Reddy's Essentials of Forensic Medicine & Toxicology; Parikh's Textbook of Medical Jurisprudence"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 45 वर्षीय स्थूल, बलवान, आलसी व्यापारी, जो दिन में सोता है, अधिक दधि, आनूप मांस, दुग्ध व गुड़ से बने पदार्थ खाता है, उसे बहुमूत्रता व आविल (गदला) मूत्र है। चरक के आधार पर निम्न का मिलान कीजिए —\nA 45-year-old obese, strong, sedentary businessman who sleeps by day and eats much curd, marshy-animal meat, milk and jaggery preparations has polyuria with turbid urine. Based on Charaka, match the following —\n\n| सूची-I (प्रश्न) | सूची-II (उत्तर) |\n|---|---|\n| 1. प्रमेह के कुल भेद / Total types of Prameha | a. 10 |\n| 2. कफज प्रमेह की संख्या / Number of Kaphaja Prameha | b. असाध्य / Incurable |\n| 3. वातज प्रमेह का साध्यत्व / Prognosis of Vataja Prameha | c. 20 |\n| 4. इस स्थूल बलवान रोगी की प्रधान चिकित्सा / Main line of treatment for this obese strong patient | d. संशोधन / Shodhana |",
+      "options": [
+        "1-a, 2-c, 3-b, 4-d",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-c, 2-a, 3-b, 4-d",
+        "1-a, 2-c, 3-d, 4-b"
+      ],
+      "ans": 2,
+      "shloka": "स्थूलः प्रमेही बलवानिहैकः कृशस्तथैकः परिदुर्बलश्च। सम्बृंहणं तत्र कृशस्य कार्यं संशोधनं दोषबलाधिकस्य॥ (च.चि. 6/15)",
+      "exp": "चरक अनुसार प्रमेह 20 (कफज 10 साध्य, पित्तज 6 याप्य, वातज 4 असाध्य)। स्थूल-बलवान, दोषबल-अधिक प्रमेही में संशोधन तथा कृश-दुर्बल में बृंहण चिकित्सा।\nCharaka: 20 Prameha — 10 Kaphaja (curable), 6 Pittaja (palliable), 4 Vataja (incurable); obese strong patient → Shodhana, lean weak → Brimhana.\n\nसम्बन्धित विषय —\n• निदान (च.चि. 6/4): 'आस्यासुखं स्वप्नसुखं दधीनि ग्राम्यौदकानूपरसाः पयांसि। नवान्नपानं गुडवैकृतं च प्रमेहहेतुः कफकृच्च सर्वम्॥'\n• 'साध्याः कफोत्था दश, पित्तजाः षट् याप्या, न साध्यः पवनाच्चतुष्कः' (च.चि. 6/7)।\n• पित्तज 6 — क्षार, काल, नील, हारिद्र, माञ्जिष्ठ, रक्त मेह।\n• वातज 4 — वसा, मज्जा, ओज (मधु/क्षौद्र), लसीका से युक्त मूत्र (हस्तिमेह सहित)।\n• सिकतामेह कफज में; सहज प्रमेह असाध्य।\n• पूर्वरूप में केश जटिलता, मुख-तालु-कण्ठ शोष, कर-पाद दाह, मूत्र में मधुरता आदि।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.नि. 4; च.चि. 6): 20 प्रमेह, स्थूल-कृश भेद से चिकित्सा।\n• सुश्रुत (सु.नि. 6): भी 20 प्रमेह (कफ 10, पित्त 6, वात 4); सहज व अपथ्यनिमित्तज — दो प्रकार के प्रमेही।\n• वाग्भट (अ.हृ.नि. 10): 20 प्रमेह; सभी प्रमेह उपेक्षा से मधुमेह में परिवर्तित होते हैं।\nSummary: 1-c (20), 2-a (10), 3-b (incurable), 4-d (Shodhana for sthula-balavan pramehi).",
+      "ref": "च.चि. 6/4, 7-8, 15; च.नि. 4"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "श्लोक आधारित",
+      "q": "\"किञ्चिदम्लं हि सङ्ग्राहि किञ्चिदम्लं भिनत्ति च\" — चरक के इस श्लोक के अनुसार कौन-सा द्रव्य अम्ल होते हुए भी भेदन (विरेचक) कर्म करता है?\nAs per this verse of Charaka, which drug, though Amla, is purgative (bhedi)?",
+      "options": [
+        "कपित्थ\nKapittha",
+        "दाडिम\nDadima",
+        "वृक्षाम्ल\nVrikshamla",
+        "आमलक\nAmalaka"
+      ],
+      "ans": 3,
+      "shloka": "किञ्चिदम्लं हि सङ्ग्राहि किञ्चिदम्लं भिनत्ति च। यथा कपित्थं सङ्ग्राहि भेदि चामलकं तथा॥ (च.सू. 26/50)",
+      "exp": "चरक ने रस-सामान्य कर्म के अपवाद में बताया कि सभी अम्ल द्रव्य एक-सा कर्म नहीं करते — कपित्थ अम्ल होकर संग्राही है, जबकि आमलक अम्ल होकर भेदी है।\nCharaka cites exceptions: Kapittha is amla yet astringent (sangrahi), whereas Amalaka is amla yet purgative (bhedi).\n\nसम्बन्धित विषय —\n• च.सू. 26/48 — मधुर किन्तु उष्ण: महत्पञ्चमूल, अब्ज व आनूप मांस।\n• च.सू. 26/49 — लवण किन्तु अनुष्ण: सैन्धव; अम्ल किन्तु अनुष्ण: आमलक; कटु किन्तु अनुष्ण (वृष्य): पिप्पली व शुण्ठी।\n• ये उदाहरण 'प्रभाव / विशेष प्रत्यय' को दर्शाते हैं — रस से सामान्य कर्म का अनुमान सदैव सही नहीं।\n• आमलक — लवण वर्जित पञ्चरस, शीत वीर्य, मधुर विपाक; त्रिदोषशामक, श्रेष्ठ वयःस्थापन (च.सू. 25 अग्र्य)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 26/48-50): रस-विपाक-वीर्य के अपवाद उदाहरण सहित।\n• चक्रपाणि: ऐसे अपवाद द्रव्य-स्वभाव (प्रभाव) से होते हैं।\n• भावप्रकाश (हरीतक्यादि वर्ग): आमलकी को हरीतकी-समान गुणयुक्त, विशेषतः रक्तपित्त-प्रमेहहर बताया।\nSummary: Kapittha — amla & sangrahi; Amalaka — amla & bhedi (Ch.Su. 26/50).",
+      "ref": "च.सू. 26/48-50"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): रसरत्नसमुच्चय अनुसार पीत वर्ण का गन्धक रस-रसायन कर्म हेतु प्रयुक्त होता है।\nAssertion (A): As per Rasa Ratna Samuchchaya, yellow Gandhaka is used for rasa-rasayana purposes.\nकारण (R): रक्त वर्ण का गन्धक धातुवाद (लोहवेध) हेतु श्रेष्ठ माना गया है।\nReason (R): Red Gandhaka is considered best for Dhatuvada (metallic transmutation).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "र.र.स. में गन्धक के वर्णानुसार उपयोग — रक्त: धातुवाद; पीत: रस-रसायन; श्वेत: लेपन व लोहमारण; कृष्ण: दुर्लभ, जरामृत्युनाशक। दोनों कथन सत्य हैं, पर रक्त गन्धक का धातुवाद में प्रयोग, पीत गन्धक के रसायन प्रयोग की व्याख्या नहीं करता।\nBoth statements are true (red → dhatuvada; yellow → rasa-rasayana), but R does not explain A.\n\nसम्बन्धित विषय —\n• गन्धक उपरस वर्ग में; पीत गन्धक को 'आमलसार' कहा जाता है, शुकपिच्छ (तोते के पंख वर्ण) गन्धक औषधि हेतु उत्तम।\n• शोधन — लोह दर्वी में गोघृत के साथ पिघलाकर, वस्त्र से छानते हुए गोदुग्ध (या भृङ्गराज स्वरस) में डालना; 3 या 7 बार।\n• अन्य शोधन विधियाँ — स्वेदन, भावना, पातन, ढालन।\n• गन्धक — रसायन, कुष्ठघ्न, कण्डूघ्न, विषघ्न, कृमिघ्न; पारद के साथ कज्जली निर्माण।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (र.र.स. 3): चार वर्ण — रक्त, पीत, श्वेत, कृष्ण; कृष्ण दुर्लभ।\n• आयुर्वेद प्रकाश (2/20): शुकपिच्छ वर्ण गन्धक औषधि हेतु श्रेष्ठ।\n• रसेन्द्र पुराण: दो भेद — लोणिया व आमलसार।\nSummary: Red sulphur–dhatuvada, yellow–rasa-rasayana, white–lepana/lohamarana, black–rare; both true, R not the explanation.",
+      "ref": "र.र.स. 3"
+    },
+    {
+      "subject": "Modern · Medicine",
+      "type": "Match the following",
+      "q": "Clinical signs का उनकी स्थितियों से सही मिलान कीजिए —\nMatch the clinical signs with their conditions —\n\n| सूची-I (Sign) | सूची-II (Condition) |\n|---|---|\n| A. Kayser-Fleischer ring | 1. Hypocalcaemia |\n| B. Janeway lesions | 2. Wilson disease |\n| C. Kussmaul sign (inspiration पर JVP का बढ़ना) | 3. Infective endocarditis |\n| D. Trousseau sign | 4. Constrictive pericarditis |",
+      "options": [
+        "A-2, B-4, C-3, D-1",
+        "A-3, B-2, C-4, D-1",
+        "A-2, B-3, C-4, D-1",
+        "A-1, B-3, C-4, D-2"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "KF ring — Descemet's membrane में copper जमाव (Wilson disease); Janeway lesions — हथेली/तलवों पर painless haemorrhagic macules (infective endocarditis); Kussmaul sign — inspiration पर JVP का विरोधाभासी बढ़ना (constrictive pericarditis); Trousseau sign — BP cuff फुलाने पर carpopedal spasm (hypocalcaemia)।\nKF ring – Wilson; Janeway – IE; Kussmaul sign – constrictive pericarditis; Trousseau – hypocalcaemia.\n\nसम्बन्धित विषय —\n• Osler nodes — painful, उँगलियों के पोरों पर (IE); Roth spots — retina में (IE)।\n• Chvostek sign — facial nerve tap पर चेहरे की मांसपेशी का संकुचन (hypocalcaemia)।\n• Pulsus paradoxus — cardiac tamponade (inspiration पर systolic BP >10 mmHg गिरना)।\n• Beck's triad — hypotension, raised JVP, muffled heart sounds (tamponade)।\n• Wilson disease — ATP7B gene, low serum ceruloplasmin; sunflower cataract।\nSummary: A-2, B-3, C-4, D-1.",
+      "ref": "Davidson's Principles & Practice of Medicine; Harrison's Principles of Internal Medicine"
+    },
+    {
+      "subject": "कौमारभृत्य",
+      "type": "One-liner",
+      "q": "आचार्य काश्यप के अनुसार फक्क रोग के कितने व कौन-से प्रकार हैं?\nAccording to Kashyapa, how many and which types of Phakka roga are there?",
+      "options": [
+        "3 — क्षीरज, गर्भज, व्याधिज\n3 — Kshiraja, Garbhaja, Vyadhija",
+        "2 — क्षीरज, गर्भज\n2 — Kshiraja, Garbhaja",
+        "4 — वातज, पित्तज, कफज, सन्निपातज\n4 — Vataja, Pittaja, Kaphaja, Sannipataja",
+        "3 — वातज, पित्तज, कफज\n3 — Vataja, Pittaja, Kaphaja"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "काश्यप संहिता (चिकित्सा स्थान — फक्क चिकित्सा) में फक्क तीन प्रकार का — क्षीरज (दुष्ट/कफदुष्ट स्तन्य से), गर्भज (स्तनपान कराती माता के पुनः गर्भवती होने पर) तथा व्याधिज (किसी रोग के बाद बालक के कृश होने से)।\nKashyapa describes three types of Phakka — Kshiraja, Garbhaja and Vyadhija.\n\nसम्बन्धित विषय —\n• फक्क — एक वर्ष की आयु के बाद भी बालक का पैरों पर खड़ा होना/चलना न सीख पाना; कुपोषणजन्य रोग (rickets/PEM से तुलना)।\n• चिकित्सा — अग्निदीपन, संशोधन, घृत प्रयोग व पोषण; चलना सिखाने हेतु 'फक्क रथ' (शिशु-गाड़ी)।\n• गर्भज फक्क को परिगर्भिक/परिभव के समान माना जाता है।\n• काश्यप — 'वेदना अध्याय' में न बोल पाने वाले शिशु की वेदनाओं का ज्ञान।\n\nविभिन्न आचार्यों का मत —\n• काश्यप (का.चि. 17): फक्क का विशद वर्णन, 3 भेद।\n• वाग्भट (अ.हृ.उ. 2) व माधव (मा.नि. 68): पारिगर्भिक/परिभव — माता के गर्भवती होने पर स्तन्यपान से बालक में कास, अग्निमांद्य, कार्श्य।\nSummary: Phakka (Kashyapa) — 3 types: Kshiraja, Garbhaja, Vyadhija.",
+      "ref": "का.सं.चि. 17 (फक्क चिकित्सा)"
+    },
+    {
+      "subject": "शल्य तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "40 वर्षीय पुरुष को गुदा से एक-दो अंगुल दूरी पर पिडका हुई जिसमें तोद-भेद (सुई चुभने जैसी) वेदना थी। पकने पर उसमें छलनी के समान अनेक सूक्ष्म छिद्र बन गए, जिनसे निरन्तर फेनयुक्त स्राव होता है। सुश्रुत अनुसार निदान व दोष क्या है?\nA 40-year-old man developed a pidika one or two fingers' breadth from the anus with pricking pain. On suppuration it formed numerous minute sieve-like openings with continuous frothy discharge. As per Sushruta, what is the diagnosis and dosha?",
+      "options": [
+        "उष्ट्रग्रीव — पित्तज\nUshtragriva — Pittaja",
+        "परिस्रावी — कफज\nParisravi — Kaphaja",
+        "शम्बूकावर्त — सन्निपातज\nShambukavarta — Sannipataja",
+        "शतपोनक — वातज\nShataponaka — Vataja"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "तोद-भेद वेदना, छलनी जैसे अनेक (शत) सूक्ष्म छिद्र और फेनिल स्राव — ये वातज भगन्दर 'शतपोनक' के लक्षण हैं।\nPricking pain, multiple sieve-like openings and frothy discharge characterise Vataja Bhagandara — Shataponaka.\n\nसम्बन्धित विषय —\n• सुश्रुत के 5 भगन्दर (यथासंख्य): शतपोनक (वात), उष्ट्रग्रीव (पित्त), परिस्रावी (कफ), शम्बूकावर्त (सन्निपात), उन्मार्गी (आगन्तुज/शल्यज)।\n• उष्ट्रग्रीव — ऊँट की गर्दन जैसी उन्नत रक्ताभ पिडका, दाह, दुर्गन्धित उष्ण स्राव; परिस्रावी — कण्डू, निरन्तर पिच्छिल स्राव।\n• साध्यासाध्य: शम्बूकावर्त व उन्मार्गी असाध्य; शेष कृच्छ्रसाध्य।\n• चिकित्सा (सु.चि. 8): अपक्व अवस्था में अपतर्पण से विरेचन तक; पक्व में एषण के बाद छेदन, क्षार व अग्निकर्म; शतपोनक में खर्जूर, लाङ्गल, अर्धलाङ्गल, सर्वतोभद्र, गोतीर्थक छेद।\n• क्षारसूत्र का प्रथम उल्लेख — चक्रदत्त (भगन्दर/नाडीव्रण में)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.नि. 4): 5 प्रकार; भगन्दर अष्ट महागदों में।\n• वाग्भट (अ.हृ.उ. 28): 8 प्रकार (परिक्षेपी, ऋजु, अर्शोभगन्दर आदि जोड़कर)।\n• चरक (च.चि. 12 शोथ प्रकरण): भगन्दर का संक्षिप्त उल्लेख, शस्त्रकर्म हेतु शल्यविद् को सौंपना।\nSummary: Sieve-like multiple openings + frothy discharge + pricking pain = Shataponaka (Vataja).",
+      "ref": "सु.नि. 4/3-10; सु.चि. 8"
+    },
+    {
+      "subject": "अगद तन्त्र",
+      "type": "Statement based",
+      "q": "चरक अनुसार विष के गुणों के सम्बन्ध में कथन —\nStatements regarding properties of Visha as per Charaka —\nकथन 1: विष के कुल 10 गुण हैं।\nStatement 1: Visha has 10 gunas in total.\nकथन 2: विष लघु गुण युक्त है।\nStatement 2: Visha possesses laghu (lightness) guna.\nकथन 3: 'अनिर्देश्यरस' विष का एक गुण है।\nStatement 3: 'Anirdeshya rasa' (indistinct taste) is one of its gunas.\nकथन 4: विष शीत गुण युक्त है।\nStatement 4: Visha possesses sheeta (cold) guna.",
+      "options": [
+        "केवल कथन 1 व 2 सही\nOnly statements 1 and 2 are correct",
+        "केवल कथन 2 व 4 सही\nOnly statements 2 and 4 are correct",
+        "कथन 1, 3 व 4 सही\nStatements 1, 3 and 4 are correct",
+        "कथन 1, 2 व 3 सही\nStatements 1, 2 and 3 are correct"
+      ],
+      "ans": 3,
+      "shloka": "लघु रूक्षमाशु विशदं व्यवायि तीक्ष्णं विकासि सूक्ष्मं च। उष्णमनिर्देश्यरसं दशगुणमुक्तं विषं तज्ज्ञैः॥ (च.चि. 23/24)",
+      "exp": "चरक के 10 विष गुण — लघु, रूक्ष, आशु, विशद, व्यवायी, तीक्ष्ण, विकासी, सूक्ष्म, उष्ण, अनिर्देश्यरस। विष उष्ण है, शीत नहीं; अतः कथन 4 गलत है।\nCharaka's ten gunas of visha include laghu and anirdeshya rasa and it is ushna, not sheeta — so statements 1, 2, 3 are correct.\n\nसम्बन्धित विषय —\n• विष के गुण ओज के गुणों के विपरीत होने से ओज का नाश करते हैं।\n• चरक के 24 विषोपक्रम (च.चि. 23) — मन्त्र, अरिष्टाबन्धन, उत्कर्तन, निष्पीडन, चूषण, अग्नि, परिषेक, अवगाहन, रक्तमोक्षण, वमन, विरेचन, उपधान, हृदयावरण, अञ्जन, नस्य, धूम, लेह, औषध, प्रशमन, प्रतिसारण, प्रतिविष, संज्ञास्थापन, लेप, मृतसञ्जीवन।\n• विष के दो मूल भेद — स्थावर व जङ्गम; कृत्रिम (गर) विष तीसरा।\n• दूषीविष — जीर्ण, अल्पवीर्य विष जो शरीर में कफावृत होकर वर्षों तक रहता है (सु.क. 2)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 23/24): अनिर्देश्यरस सहित 10 गुण।\n• सुश्रुत (सु.क. 2): भी 10 गुण बताए, क्रम व कुछ शब्दों में भेद।\nSummary: Visha's 10 gunas (Charaka) include laghu and anirdeshya rasa; visha is ushna, not sheeta.",
+      "ref": "च.चि. 23/24"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Statement based",
+      "q": "चरक स्नेहाध्याय के सम्बन्ध में कथन —\nStatements regarding Charaka's Snehadhyaya —\nकथन 1: छह रसों के संयोग से स्नेह के 63 भेद तथा केवल स्नेह 1 — कुल 64 प्रविचारणा होती हैं।\nStatement 1: Combinations with six rasas give 63 forms plus plain sneha 1 — a total of 64 pravicharana.\nकथन 2: अच्छपेय (केवल) स्नेह को विचारणा नहीं कहा गया है।\nStatement 2: Acchapeya (plain) sneha is not called a vicharana.\nकथन 3: ओदन, विलेपी, यवागू, नस्य, गण्डूष आदि 24 स्नेह-प्रविचारणाएँ हैं।\nStatement 3: Odana, vilepi, yavagu, nasya, gandusha etc. are the 24 sneha-pravicharana.\nकथन 4: सभी स्नेहों में तैल सर्वोत्तम है।\nStatement 4: Taila is the best of all snehas.",
+      "options": [
+        "कथन 1, 2 व 3 सही\nStatements 1, 2 and 3 are correct",
+        "केवल कथन 1 व 4 सही\nOnly statements 1 and 4 are correct",
+        "कथन 2, 3 व 4 सही\nStatements 2, 3 and 4 are correct",
+        "सभी कथन सही\nAll statements are correct"
+      ],
+      "ans": 0,
+      "shloka": "रसैश्चोपहितः स्नेहः समासव्यासयोगिभिः। षड्भिस्त्रिषष्टिधा सङ्ख्यां प्राप्नोत्येकश्च केवलः॥ एवमेताश्चतुःषष्टिः स्नेहानां प्रविचारणाः॥ (च.सू. 13/27-28)",
+      "exp": "स्नेह रस-संयोग से 63 प्रकार + केवल (अच्छपेय) 1 = 64 (च.सू. 13/27-28)। अच्छपेय को विचारणा नहीं, 'प्राथमकल्पिक' (प्रथम श्रेष्ठ विधि) कहा (13/26)। 24 प्रविचारणाएँ 13/23-25 में। चरक ने 'एषु चैवोत्तमं सर्पिः' कहकर घृत को सर्वोत्तम माना — तैल को नहीं; अतः कथन 4 गलत।\nSneha: 63 rasa combinations + 1 plain = 64; acchapeya is not a vicharana; 24 pravicharana exist; but ghee, not oil, is the best sneha.\n\nसम्बन्धित विषय —\n• 24 प्रविचारणा — ओदन, विलेपी, रस, मांस, पय, दधि, यवागू, सूप, शाक, यूष, काम्बलिक, खड, सक्तु, तिलपिष्ट, मद्य, लेह, भक्ष्य, अभ्यञ्जन, बस्ति, उत्तरबस्ति, गण्डूष, कर्णतैल, नस्य, कर्णाक्षितर्पण।\n• चतुर्विध महास्नेह — सर्पि, तैल, वसा, मज्जा; सर्पि उत्तम।\n• तैलों में तिल तैल श्रेष्ठ (बल्य, स्नेहन); विरेचन हेतु एरण्ड तैल (च.सू. 13/12)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 13): 64 प्रविचारणा; अच्छपेय सर्वश्रेष्ठ।\n• चक्रपाणि: अच्छपेय स्नेह शीघ्र व पूर्ण स्नेहन करता है, इसलिए प्रथम कल्प; विचारणा अल्प मात्रा में, स्नेहद्वेषी/बालक-वृद्ध आदि हेतु।\nSummary: Statements 1, 2, 3 correct; ghee (not oil) is the best sneha.",
+      "ref": "च.सू. 13/13, 23-28"
+    }
+  ]
+}
