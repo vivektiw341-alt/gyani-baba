@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "subjects": [
+  {
+   "id": "module",
+   "name": "Subject Module (सभी विषय)",
+   "kw": "Subject Module All Subjects सभी विषय मॉड्यूल Jupiter",
+   "color": "#8a5a00"
+  },
   {
    "id": "charak",
    "name": "संहिता DPP (चरक–सुश्रुत)",
@@ -96,6 +102,12 @@
    "name": "Test Schedule (ETS 4.0)",
    "kw": "ETS Eklavya test series schedule micro test",
    "color": "#455a64"
+  },
+  {
+   "id": "gs",
+   "name": "General Studies (AMO / MOCH)",
+   "kw": "GS General Studies सामान्य अध्ययन AMO MOCH UPPSC",
+   "color": "#1f5f8b"
   }
  ],
  "pdfs": [
@@ -511,6 +523,34 @@
    "k": "N",
    "id": "1skYcqu7lxbPoU6pWJYduagcvZ6uhv2vo",
    "mb": 12.9
+  },
+  {
+   "s": "module",
+   "t": "Subject Module – All Subjects",
+   "k": "N",
+   "id": "1mwYYR385oIWkeoUmBOq9UNHqCzsrhtIb",
+   "mb": 15.7
+  },
+  {
+   "s": "modern",
+   "t": "Modern – All Subjects (Notes)",
+   "k": "N",
+   "id": "1xPGE0kDUw1tcwriKVpIxcxhL-e_iPZPY",
+   "mb": 27.0
+  },
+  {
+   "s": "gs",
+   "t": "AMO-MOCH G.S. Notes – हिंदी",
+   "k": "N",
+   "id": "1ROz9O6a8I68LDGFc5I9ek3XmZuHQ8Q2q",
+   "mb": 14.8
+  },
+  {
+   "s": "gs",
+   "t": "AMO-MOCH GS Notes – English",
+   "k": "N",
+   "id": "1K7VNGaGwXJ6SAsUUcEO5FyEB7hHc53ML",
+   "mb": 11.9
   }
  ]
 }
