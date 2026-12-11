@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayurveda Library Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: the institute's front desk — polite, quick, clear
+   LAYOUT: header, tabs (सहायता / Token से जवाब), chat with buttons, token lookup */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe3,#14120d);--paper:light-dark(#fff,#1e1b14);--ink:light-dark(#1f2a24,#efe9dc);--mut:light-dark(#5d6a62,#a9a291);--leaf:#0f4d3f;--leaf2:light-dark(#e3efe8,#20372f);--tur:#e9a23b;--line:light-dark(#e6ddc9,#3a3427);--me:light-dark(#dcf3d3,#24452f);--red:light-dark(#9c2a2a,#f08a7a)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(3vw,12px)}
+h1,h2{line-height:1.1;margin:0;text-wrap:balance}
+button,input,a{font-family:inherit}
+:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.top{background:var(--leaf);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:14px;padding-top:18px;padding-bottom:18px}
+.top .t{flex:1}
+.brand{font-size:13px;opacity:.85}
+.top h1{font-size:clamp(24px,5.5vw,36px);font-weight:800;margin-top:3px}
+.top h1 span{color:#f2b04a}
+.top p{margin:4px 0 0;font-size:15px;opacity:.92}
+.top svg{width:clamp(64px,14vw,96px);height:auto;flex:none}
+
+.tabs{display:flex;gap:6px;margin:14px 0 10px;background:var(--leaf2);padding:5px;border-radius:14px}
+.tabs button{flex:1;border:0;background:transparent;color:var(--ink);font:700 16px Mukta,system-ui,sans-serif;min-height:44px;border-radius:10px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--paper);box-shadow:0 1px 3px #0002}
+
+.chat{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:24px}
+#log{padding:14px;display:flex;flex-direction:column;gap:10px;min-height:50vh;max-height:66vh;overflow-y:auto}
+.msg{max-width:88%;padding:10px 14px;border-radius:16px;white-space:pre-line;animation:in .25s ease}
+.msg.bot{background:var(--leaf2);border-top-left-radius:4px;align-self:flex-start}
+.msg.me{background:var(--me);border-top-right-radius:4px;align-self:flex-end}
+.who{font-size:12px;font-weight:700;color:var(--leaf);margin-bottom:2px}
+@media (prefers-color-scheme:dark){.who{color:#8fd1b5}}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;white-space:normal}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:6px 16px;border-radius:12px;font:700 15px Mukta,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;text-align:left;line-height:1.25}
+.btn.o{background:var(--leaf);color:#fff}
+.btn.t{background:var(--tur);color:#2b1a00}
+.btn.g{background:var(--paper);color:var(--ink);border:1.5px solid var(--line)}
+.opts .btn{flex-direction:column;align-items:flex-start;gap:0}
+.btn small{display:block;font-weight:600;opacity:.8;font-size:12.5px}
+.btn:disabled{opacity:.5;cursor:default}
+.tok{display:block;font:800 24px/1.2 ui-monospace,Consolas,monospace;letter-spacing:2px;background:var(--paper);color:var(--leaf);border:2px dashed var(--tur);border-radius:12px;padding:8px 12px;margin:8px 0;text-align:center;user-select:all}
+@media (prefers-color-scheme:dark){.tok{color:#8fd1b5}}
+.bar{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line);background:var(--paper)}
+.bar input{flex:1;min-height:48px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;font:600 17px Mukta,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+.bar button{min-width:76px}
+.hint{font-size:13px;color:var(--mut);padding:0 14px 10px}
+
+.look{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:24px}
+.look h2{font-size:21px;margin-bottom:6px}
+.look p{margin:0 0 12px;color:var(--mut);font-size:15px}
+.lrow{display:flex;gap:8px;flex-wrap:wrap}
+.lrow input{flex:1 1 200px;min-height:50px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;font:800 19px ui-monospace,Consolas,monospace;letter-spacing:1px;text-transform:uppercase;background:var(--bg);color:var(--ink)}
+.mine{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:3px 12px;font:600 14px ui-monospace,Consolas,monospace;cursor:pointer;min-height:36px}
+.res{margin-top:16px}
+.card{border-radius:14px;padding:14px 16px;border-left:6px solid var(--c,var(--leaf));background:var(--leaf2);white-space:pre-line}
+.card.no{--c:var(--red)}
+.card.wait{--c:var(--tur)}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .opts{margin-top:12px}
+footer{border-top:1px solid var(--line);padding:16px 0 26px;font-size:14px;color:var(--mut)}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="t">
+    <div class="brand">Ayurveda Library · डॉ. विवेक तिवारी</div>
+    <h1>Ayurveda Library <span>Assistant</span></h1>
+    <p>ग्रुप लिंक, PDF और Doubt — सब एक जगह</p>
+  </div>
+  <svg viewBox="0 0 100 100" aria-hidden="true">
+    <rect x="8" y="18" width="70" height="50" rx="14" fill="#f2b04a"/>
+    <path d="M24 68 L20 86 L40 68Z" fill="#f2b04a"/>
+    <circle cx="28" cy="43" r="5" fill="#0f4d3f"/><circle cx="43" cy="43" r="5" fill="#0f4d3f"/><circle cx="58" cy="43" r="5" fill="#0f4d3f"/>
+    <rect x="52" y="44" width="40" height="34" rx="11" fill="#e3efe8"/>
+    <path d="M80 78 L86 92 L70 78Z" fill="#e3efe8"/>
+    <path d="M62 58h20M62 66h12" stroke="#0f4d3f" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+</div></header>
+
+<main class="wrap">
+  <div class="tabs" role="tablist">
+    <button id="tA" role="tab" aria-selected="true">💬 सहायता लें</button>
+    <button id="tB" role="tab" aria-selected="false">🔑 Token से जवाब देखें</button>
+  </div>
+
+  <section id="pA" class="chat" aria-label="चैट">
+    <div id="log" aria-live="polite"></div>
+    <div class="bar" id="bar" hidden>
+      <input id="inp" autocomplete="off" enterkeyhint="send" aria-label="यहाँ लिखें">
+      <button class="btn o" id="send" type="button">भेजें</button>
+    </div>
+    <div class="hint" id="hint"></div>
+  </section>
+
+  <section id="pB" class="look" hidden>
+    <h2>🔑 अपना जवाब देखें</h2>
+    <p>रिक्वेस्ट भेजते समय मिला Token डालें (जैसे <b>AL-7K2MPQ4X</b>)। जाँच के बाद आपका ग्रुप लिंक या PDF यहीं मिलेगा।</p>
+    <div class="lrow">
+      <input id="tokIn" placeholder="AL-XXXXXXXX" aria-label="Token" autocomplete="off" spellcheck="false">
+      <button class="btn o" id="look" type="button">देखें</button>
+    </div>
+    <div class="mine" id="mine"></div>
+    <div class="res" id="res" aria-live="polite"></div>
+  </section>
+</main>
+<footer><div class="wrap">कोई परेशानी हो तो Helpline (Call / WhatsApp): <a href="tel:8428420057"><b>8428420057</b></a> · सोम–शनि, सुबह 10 – शाम 6</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+/* ---- config ---- */
+const FORM='https://docs.google.com/forms/d/e/1FAIpQLSdz5opP6JYAnbjMsn7jp48B_AOLJcKOMIwk7-XMItdymdREog/';
+const EN={name:'entry.1561922845',mob:'entry.1820996751',req:'entry.1999662905',batch:'entry.49089277',rcpt:'entry.7118966',det:'entry.311222931',tok:'entry.1173091828'};
+const BATCHES=[
+ {id:'ARJUNA ADVANCE',n:'अर्जुन एडवांस बैच',g:'AIAPGET 2027 ग्रुप'},
+ {id:'ARJUNA NEXT',n:'अर्जुन NEXT बैच',g:'AIAPGET 2027 ग्रुप'},
+ {id:'INDIRA IMPACT',n:'इंदिरा इम्पैक्ट बैच',g:'AIAPGET 2028 ग्रुप'},
+ {id:'RUDRA SHAKTI',n:'रुद्र शक्ति बैच',g:'AIAPGET 2029 ग्रुप'},
+ {id:'ETS 4.0',n:'एकलव्य टेस्ट सीरीज़ (ETS 4.0)',g:'ETS 4.0 ग्रुप'}];
+const DOUBT_URL='../', PDF_URL='../pdf/';
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
+
+/* ---- tabs ---- */
+function tab(b){const a=b==='A';$('#tA').setAttribute('aria-selected',a);$('#tB').setAttribute('aria-selected',!a);$('#pA').hidden=!a;$('#pB').hidden=a;if(!a){chips();$('#tokIn').focus()}}
+$('#tA').onclick=()=>tab('A');$('#tB').onclick=()=>tab('B');
+
+/* ---- chat ---- */
+const log=$('#log'),inp=$('#inp');let st={},waitFor=null;
+function say(html,who){const d=document.createElement('div');d.className='msg '+(who||'bot');d.innerHTML=(who==='me'?'':'<div class="who">Library Assistant</div>')+html;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+const bot=(h,ms)=>new Promise(r=>setTimeout(()=>r(say(h)),ms??380));
+function ask(step,hint,ph,type){waitFor=step;$('#bar').hidden=false;inp.value='';inp.type='text';inp.inputMode=type||'text';inp.placeholder=ph||'यहाँ लिखें…';$('#hint').textContent=hint||'';setTimeout(()=>inp.focus(),50)}
+function noInput(){waitFor=null;$('#bar').hidden=true;$('#hint').textContent=''}
+function options(m,list){const o=document.createElement('div');o.className='opts';list.forEach(([label,cls,fn])=>{const b=document.createElement('button');b.type='button';b.className='btn '+(cls||'g');b.innerHTML=label;b.onclick=()=>{o.querySelectorAll('button').forEach(x=>x.disabled=true);say(esc(b.innerText.split('\n')[0]),'me');fn()};o.appendChild(b)});m.appendChild(o);log.scrollTop=log.scrollHeight}
+
+async function start(){log.innerHTML='';st={};noInput();
+ const m=await bot('🙏 नमस्कार! <b>Ayurveda Library Assistant</b> में आपका स्वागत है।\nबताइए, आज आपकी क्या सहायता करें?',120);
+ options(m,[
+  ['👥 ग्रुप में जुड़ना है<small>अपने बैच के ग्रुप का लिंक पाएँ</small>','o',group],
+  ['📄 PDF चाहिए<small>Notes / DPP / Books</small>','o',pdf],
+  ['❓ Doubt पूछना है<small>Library के ज्ञानी बाबा</small>','o',doubt]]);
+}
+
+/* -- group -- */
+async function group(){st={req:'GROUP'};
+ const m=await bot('आप Ayurveda Library के <b>किस बैच</b> में हैं? नीचे से चुनें।');
+ options(m,BATCHES.map(b=>[esc(b.n)+'<small>'+esc(b.g)+'</small>','g',()=>{st.batch=b.id;st.bn=b.n;askName()}]).concat([['↩ वापस','g',start]]));
+}
+async function askName(){await bot('ठीक है — <b>'+esc(st.bn)+'</b>।\nअब कृपया <b>अपना पूरा नाम</b> लिखें (जो Ayurveda Library ऐप में है)।');ask('name','अपना पूरा नाम','अपना नाम…')}
+async function askMob(){await bot('धन्यवाद, <b>'+esc(st.name.split(' ')[0])+'</b> जी।\nअब वह <b>मोबाइल नंबर</b> लिखें जिससे आपने <b>Ayurveda Library ऐप में लॉगिन / फ़ीस भुगतान</b> किया है। इसी से आपका बैच जाँचा जाएगा।');ask('mob','10 अंकों का मोबाइल नंबर','जैसे 98XXXXXXXX','numeric')}
+async function askRcpt(){await bot('अब अपनी <b>फ़ीस रसीद</b> देखें (ऐप में <b>Payment / Receipt</b> में मिलती है)।\nउस पर लिखा <b>Order ID / Transaction ID / Receipt No.</b> यहाँ लिखें।');ask('rcpt','रसीद पर लिखा Order ID / Transaction ID','Order ID / Receipt No.')}
+/* -- pdf -- */
+async function pdf(){st={req:'PDF'};
+ const m=await bot('📚 हमारी <b>PDF लाइब्रेरी</b> में बहुत-सी PDF पहले से रखी हैं — वहाँ सर्च करके <b>तुरंत</b> डाउनलोड कर सकते हैं।\nअगर आपकी PDF वहाँ नहीं है, तो उसकी रिक्वेस्ट भेजें।');
+ const a=document.createElement('div');a.className='opts';a.innerHTML='<a class="btn t" href="'+PDF_URL+'">📚 PDF लाइब्रेरी खोलें</a>';m.appendChild(a);
+ options(m,[['📝 PDF लाइब्रेरी में नहीं मिली — रिक्वेस्ट भेजें','o',async()=>{st.batch='';await bot('कृपया <b>अपना पूरा नाम</b> लिखें।');ask('name','अपना पूरा नाम','अपना नाम…')}],['↩ वापस','g',start]]);
+}
+async function askPdfName(){await bot('अब बताइए <b>कौन-सी PDF</b> चाहिए — विषय / किताब / टॉपिक का नाम साफ़-साफ़ लिखें।\n(जैसे — "चरक चिकित्सा DPP", "Kaumarbhritya notes")');ask('det','PDF का नाम / विषय','कौन-सी PDF…')}
+/* -- doubt -- */
+async function doubt(){const m=await bot('Doubt पूछने के लिए हमारे <b>Library के ज्ञानी बाबा</b> डेस्क पर जाएँ — वहाँ हर doubt का उत्तर श्लोक व संदर्भ सहित मिलता है।');
+ const a=document.createElement('div');a.className='opts';a.innerHTML='<a class="btn t" href="'+DOUBT_URL+'">🧘 ज्ञानी बाबा से पूछें</a>';m.appendChild(a);
+ options(m,[['↩ वापस','g',start]]);
+}
+
+/* -- input handling -- */
+async function onSend(){const v=inp.value.trim();if(!v||!waitFor)return;inp.value='';say(esc(v),'me');const s=waitFor;
+ if(s==='name'){if(v.length<3||/^\d+$/.test(v)){await bot('कृपया अपना <b>पूरा नाम</b> लिखें।');return}st.name=v.slice(0,80);
+   if(st.req==='GROUP')return askMob(); await bot('धन्यवाद, <b>'+esc(st.name.split(' ')[0])+'</b> जी।\nअब <b>Ayurveda Library ऐप वाला मोबाइल नंबर</b> लिखें (PDF केवल नामांकित विद्यार्थियों को दी जाती है)।');return ask('mob','10 अंकों का मोबाइल नंबर','जैसे 98XXXXXXXX','numeric')}
+ if(s==='mob'){const d=v.replace(/\D/g,'').slice(-10);if(!/^[6-9]\d{9}$/.test(d)){await bot('यह नंबर सही नहीं लग रहा। कृपया <b>10 अंकों</b> का मोबाइल नंबर लिखें।');return}st.mob=d;
+   return st.req==='GROUP'?askRcpt():askPdfName()}
+ if(s==='rcpt'){if(v.length<4){await bot('कृपया रसीद पर लिखा पूरा <b>Order ID / Transaction ID</b> लिखें।');return}st.rcpt=v.slice(0,80);st.det='';return finish()}
+ if(s==='det'){if(v.length<3){await bot('कृपया PDF का नाम थोड़ा साफ़ लिखें।');return}st.det=v.slice(0,300);st.rcpt='';return finish()}
+}
+function newTok(){const A='ABCDEFGHJKMNPQRSTUVWXYZ23456789',b=new Uint8Array(8);crypto.getRandomValues(b);return 'AL-'+[...b].map(x=>A[x%A.length]).join('')}
+async function finish(){noInput();st.tok=newTok();
+ const pairs=[[EN.name,st.name],[EN.mob,st.mob],[EN.req,st.req],[EN.batch,st.batch||''],[EN.rcpt,st.rcpt||''],[EN.det,st.det||''],[EN.tok,st.tok]];
+ const body=new URLSearchParams(pairs);let ok=true;
+ const w=await bot('⏳ आपकी रिक्वेस्ट भेजी जा रही है…');
+ try{await fetch(FORM+'formResponse',{method:'POST',mode:'no-cors',body})}catch(_){ok=false}
+ const mine=store.get('al_tokens',[]);if(!mine.includes(st.tok)){mine.unshift(st.tok);store.set('al_tokens',mine.slice(0,10))}
+ const what=st.req==='GROUP'?'ग्रुप लिंक':'PDF';
+ if(ok){w.innerHTML='<div class="who">Library Assistant</div>✅ आपकी रिक्वेस्ट मिल गई है। आपका <b>Token</b>:<span class="tok">'+st.tok+'</span>इसे सँभालकर रखें (screenshot ले लें)। आपका नंबर ऐप में जाँचने के बाद <b>लगभग 1–2 घंटे में</b> आपका '+what+' तैयार हो जाएगा।\nऊपर <b>“🔑 Token से जवाब देखें”</b> में यही Token डालकर देखें।'}
+ else{const u=FORM+'viewform?usp=pp_url&'+pairs.map(([k,x])=>k+'='+encodeURIComponent(x)).join('&');
+   w.innerHTML='<div class="who">Library Assistant</div>आपका <b>Token</b>:<span class="tok">'+st.tok+'</span>नेटवर्क की वजह से रिक्वेस्ट अपने-आप नहीं जा पाई। नीचे बटन दबाएँ, फ़ॉर्म में सब भरा मिलेगा — बस <b>Submit</b> दबाएँ।<div class="opts"><a class="btn t" target="_blank" rel="noopener" href="'+esc(u)+'">✅ रिक्वेस्ट भेजें</a></div>'}
+ options(w,[['📋 Token copy करें','g',async()=>{try{await navigator.clipboard.writeText(st.tok)}catch(_){}await bot('Token: <b>'+st.tok+'</b> ✔');options(log.lastChild,[['🏠 मुख्य मेन्यू','g',start]])}],['🏠 मुख्य मेन्यू','g',start]]);
+}
+$('#send').onclick=onSend;inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();onSend()}});
+
+/* ---- token lookup (replies are encrypted; only the Token opens them) ---- */
+const te=new TextEncoder();
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function keyFor(tok){const base=await crypto.subtle.importKey('raw',te.encode(tok),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',salt:te.encode('ayurveda-library-assistant'),iterations:150000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt'])}
+function chips(){const mine=store.get('al_tokens',[]);$('#mine').innerHTML=mine.length?'<span style="font-size:13px;color:var(--mut);align-self:center">आपके Tokens:</span>'+mine.map(t=>'<button class="chip" type="button" data-t="'+esc(t)+'">'+esc(t)+'</button>').join(''):'';
+ $('#mine').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{$('#tokIn').value=b.dataset.t;look()})}
+async function look(){const box=$('#res');let t=$('#tokIn').value.toUpperCase().replace(/[^A-Z0-9]/g,'');if(t.startsWith('AL'))t=t.slice(2);
+ if(t.length!==8){box.innerHTML='<div class="card no">कृपया पूरा Token डालें — <b>AL-</b> के बाद 8 अक्षर, जैसे <b>AL-7K2MPQ4X</b>।</div>';return}
+ const tok='AL-'+t;box.innerHTML='<div class="card wait">⏳ देख रहे हैं…</div>';
+ try{const r=await fetch('replies.json?'+Date.now());const data=await r.json();
+  const h=hex(await crypto.subtle.digest('SHA-256',te.encode('alr:'+tok)));const e=data.find(x=>x.h===h);
+  if(!e){box.innerHTML='<div class="card wait"><h3>⏳ जाँच चल रही है</h3>Token <b>'+tok+'</b> की रिक्वेस्ट अभी जाँची जा रही है (आमतौर पर 1–2 घंटे)। थोड़ी देर बाद फिर देखें।\nअगर रिक्वेस्ट भेजे 1 दिन से ज़्यादा हो गया है, तो Helpline 8428420057 पर Token बताएँ।</div>';return}
+  const k=await keyFor(tok);const p=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(e.iv)},k,unb64(e.ct))));
+  let o='<div class="card '+(p.ok?'':'no')+'"><h3>'+(p.ok?'✅ ':'⚠️ ')+esc(p.title||'')+'</h3>'+esc(p.msg||'');
+  if(p.link)o+='<div class="opts"><a class="btn t" target="_blank" rel="noopener" href="'+esc(p.link)+'">'+esc(p.label||'लिंक खोलें')+'</a></div>';
+  box.innerHTML=o+'</div>'}
+ catch(_){box.innerHTML='<div class="card no">जवाब खोलने में दिक्कत आई। Token दोबारा जाँचें या थोड़ी देर बाद कोशिश करें।</div>'}}
+$('#look').onclick=look;$('#tokIn').addEventListener('keydown',e=>{if(e.key==='Enter')look()});
+if(location.hash==='#token')tab('B');
+start();
+}
+</script>
+</body>
+</html>
