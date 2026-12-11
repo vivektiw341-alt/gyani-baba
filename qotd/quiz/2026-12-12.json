@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-12",
+  "day": 7,
+  "questions": [
+    {
+      "subject": "Modern · OBG",
+      "type": "One-liner",
+      "q": "प्रसवोत्तर काल (puerperium) में Lochia serosa सामान्यतः कितने दिनों तक रहता है?\nIn the puerperium, Lochia serosa normally lasts for how many days?",
+      "options": [
+        "प्रसव के 1–4 दिन तक\nDay 1–4 after delivery",
+        "10–15 दिन तक\nDay 10–15",
+        "5–9 दिन तक\nDay 5–9",
+        "3–6 सप्ताह तक\n3–6 weeks"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "Lochia rubra (लाल) 1–4 दिन, Lochia serosa (पीत-गुलाबी) 5–9 दिन और Lochia alba (श्वेत) 10–15 दिन तक रहता है।\nLochia rubra lasts day 1–4, lochia serosa day 5–9 and lochia alba day 10–15.\n\nसम्बन्धित विषय —\n• Lochia rubra — रक्त, decidua के टुकड़े, vernix, lanugo, meconium।\n• Lochia serosa — leucocytes, wound exudate, cervical mucus, कम RBC।\n• Lochia alba — अधिकतर leucocytes, epithelial cells, cholesterin crystals, mucus।\n• Lochia की प्रतिक्रिया alkaline होती है; दुर्गन्धयुक्त lochia — puerperal infection का संकेत।\n• Lochia rubra का 2 सप्ताह से अधिक रहना / पुनः लाल होना — subinvolution या retained bits।\n• Puerperium की अवधि — 6 सप्ताह; गर्भाशय लगभग 2 सप्ताह (10–14 दिन) में pelvic organ बन जाता है।\nSummary: Rubra 1–4, Serosa 5–9, Alba 10–15 days.",
+      "ref": "D.C. Dutta's Textbook of Obstetrics"
+    },
+    {
+      "subject": "क्रिया शारीर",
+      "type": "Statement based",
+      "q": "अष्टांग हृदय अनुसार कफ के भेदों के सम्बन्ध में कथन —\nStatements regarding types of Kapha as per Ashtanga Hridaya —\n\nकथन 1: अवलम्बक कफ उरस् में स्थित होकर त्रिक और हृदय का अवलम्बन करता है।\nStatement 1: Avalambaka Kapha, located in the chest, supports the trika and the heart.\nकथन 2: क्लेदक कफ आमाशय में स्थित होकर अन्नसंघात का क्लेदन करता है।\nStatement 2: Kledaka Kapha, located in the Amashaya, moistens the food mass.\nकथन 3: बोधक कफ कण्ठ में स्थित होकर रस का बोधन करता है।\nStatement 3: Bodhaka Kapha, located in the throat, perceives taste.\nकथन 4: तर्पक कफ शिर में तथा श्लेषक कफ सन्धियों में स्थित है।\nStatement 4: Tarpaka Kapha is in the head and Shleshaka Kapha in the joints.\n\nसही कथन चुनिए —\nChoose the correct statements —",
+      "options": [
+        "सभी कथन सही\nAll statements correct",
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "केवल 1, 2 और 4\nOnly 1, 2 and 4"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "कथन 3 गलत है — बोधक कफ का स्थान कण्ठ नहीं, रसना (जिह्वा) है, जहाँ वह रसबोधन करता है। शेष कथन सही हैं।\nStatement 3 is wrong — Bodhaka Kapha resides in the Rasana (tongue), not the throat; the rest are correct.\n\nसम्बन्धित विषय —\n• पञ्च कफ — अवलम्बक (उरस्), क्लेदक (आमाशय), बोधक (रसना), तर्पक (शिर/मूर्धा), श्लेषक (सन्धि)।\n• अवलम्बक कफ — प्रधान कफ स्थान; स्ववीर्य से त्रिक का तथा अन्नवीर्य (रस) से हृदय का अवलम्बन, और शेष कफ स्थानों का अम्बुकर्म द्वारा पोषण।\n• तर्पक कफ — इन्द्रियों (अक्ष) का तर्पण।\n• पञ्च पित्त — पाचक, रञ्जक, साधक, आलोचक, भ्राजक; पञ्च वात — प्राण, उदान, व्यान, समान, अपान।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 12/15-18): पाँचों कफ के नाम, स्थान व कर्म का विस्तृत वर्णन।\n• सुश्रुत (सु.सू. 21): श्लेष्मा के स्थान आमाशय, उरस्, शिर, कण्ठ, सन्धि; आमाशयस्थ श्लेष्मा का वर्णन कर उसे शेष श्लेष्म-स्थानों का अनुग्राहक बताया।\n• चरक: कफ के पाँच भेदों का नामशः वर्णन नहीं; कफ के सामान्य कर्म (च.सू. 18/51) बताए।\nSummary: Bodhaka Kapha – Rasana; correct statements 1, 2 and 4.",
+      "ref": "अ.हृ.सू. 12/15-18"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "55 वर्षीय पुरुष, जो नियमित मद्यपान करता है और अम्ल-लवण-कटु आहार लेता है, को पैरों की अंगुलियों व गुल्फ सन्धियों में कण्डू, दाह, वेदना, तोद, स्फुरण और आकुञ्चन है। त्वचा श्याव-रक्त / ताम्र वर्ण की है; गहरी धातुओं में विकृति नहीं है। चरक अनुसार इस अवस्था की प्रधान चिकित्सा क्या है?\nA 55-year-old man who drinks alcohol regularly and eats sour-salty-pungent food has itching, burning, pain, pricking, throbbing and contraction in the toes and ankle joints. The skin is dusky-red / coppery; deeper tissues are not involved. As per Charaka, what is the main treatment of this condition?",
+      "options": [
+        "विरेचन, आस्थापन बस्ति व स्नेहपान\nVirechana, Asthapana basti and Snehapana",
+        "अग्निकर्म\nAgnikarma",
+        "क्षारकर्म\nKsharakarma",
+        "आलेपन, अभ्यङ्ग, परिषेक व उपनाह\nAlepana, Abhyanga, Parisheka and Upanaha"
+      ],
+      "ans": 3,
+      "shloka": "बाह्यमालेपनाभ्यङ्गपरिषेकोपनाहनैः। विरेकास्थापनस्नेहपानैर्गम्भीरमाचरेत्॥ (च.चि. 29/43)",
+      "exp": "लक्षण उत्तान (त्वक्-मांसाश्रित) वातरक्त के हैं — कण्डू, दाह, रुक्, तोद, स्फुरण, कुञ्चन तथा श्याव-रक्त/ताम्र त्वचा। चरक ने उत्तान वातरक्त में बाह्य चिकित्सा — आलेपन, अभ्यङ्ग, परिषेक, उपनाह — तथा गम्भीर वातरक्त में विरेचन, आस्थापन और स्नेहपान बताया।\nThese are features of Uttana (superficial) Vatarakta; Charaka advises external measures (alepa, abhyanga, parisheka, upanaha) for Uttana and virechana, asthapana and snehapana for Gambhira.\n\nसम्बन्धित विषय —\n• 'त्वङ्मांसाश्रयमुत्तानं गम्भीरं त्वन्तराश्रयम्' (च.चि. 29/19) — वातरक्त के दो भेद।\n• उत्तान लक्षण (च.चि. 29/20): कण्डू, दाह, रुक्, आयाम, तोद, स्फुरण, कुञ्चन; त्वचा श्यावरक्त या ताम्र।\n• स्थान व आरम्भ (च.चि. 29/12): कर, पाद, अंगुलियाँ, सर्व सन्धियाँ; रोग हस्त-पाद मूल से आरम्भ होकर शरीर में फैलता है।\n• पर्याय — खुड, वातबलास, आढ्यवात।\n• वातोत्तर में सर्पि-तैल-वसा-मज्जा पान, अभ्यञ्जन, बस्ति, सुखोष्ण उपनाह (च.चि. 29/44); रक्तपित्तोत्तर में विरेचन, घृत-क्षीर पान, सेक, बस्ति (च.चि. 29/45)।\n• सामान्य चिकित्सा — स्नेहन के बाद मृदु विरेचन, बस्तिकर्म (च.चि. 29/41) तथा दोष-बल अनुसार रक्तमोक्षण।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 29): उत्तान व गम्भीर — दो भेद तथा पृथक् चिकित्सा।\n• सुश्रुत (सु.नि. 1; सु.चि. 5): वातरक्त का वर्णन वातव्याधि प्रकरण में; रोग प्रायः पाद से आरम्भ।\n• वाग्भट (अ.हृ.नि. 16; अ.हृ.चि. 22): चरक के समान उत्तान-गम्भीर भेद व चिकित्सा।\nSummary: Uttana Vatarakta → external therapy (Alepa, Abhyanga, Parisheka, Upanaha); Gambhira → Virechana, Asthapana, Snehapana.",
+      "ref": "च.चि. 29/12, 19-20, 41-45"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"रात्रिस्वभावप्रभवा मता या तां ... प्रवदन्ति तज्ज्ञाः\" — चरक के अनुसार निम्न में से किस निद्रा को 'भूतधात्री' कहा गया है?\nAs per Charaka, which type of sleep is called 'Bhutadhatri'?",
+      "options": [
+        "तमोभवा निद्रा\nTamobhava Nidra",
+        "श्लेष्मसमुद्भवा निद्रा\nShleshma-samudbhava Nidra",
+        "रात्रिस्वभावप्रभवा निद्रा\nRatri-svabhava-prabhava Nidra",
+        "आगन्तुकी निद्रा\nAgantuki Nidra"
+      ],
+      "ans": 2,
+      "shloka": "तमोभवा श्लेष्मसमुद्भवा च मनःशरीरश्रमसम्भवा च। आगन्तुकी व्याध्यनुवर्तिनी च रात्रिस्वभावप्रभवा च निद्रा॥\nरात्रिस्वभावप्रभवा मता या तां भूतधात्रीं प्रवदन्ति तज्ज्ञाः। तमोभवामाहुरघस्य मूलं शेषाः पुनर्व्याधिषु निर्दिशन्ति॥ (च.सू. 21/58-59)",
+      "exp": "रात्रि के स्वभाव से उत्पन्न (प्राकृत) निद्रा सभी प्राणियों का पोषण करती है, अतः उसे 'भूतधात्री' कहा गया है।\nSleep arising from the nature of night nourishes all beings, hence called 'Bhutadhatri'.\n\nसम्बन्धित विषय —\n• चरक अनुसार निद्रा के 7 भेद — तमोभवा, श्लेष्मसमुद्भवा, मनःश्रमसम्भवा, शरीरश्रमसम्भवा, आगन्तुकी, व्याध्यनुवर्तिनी, रात्रिस्वभावप्रभवा।\n• तमोभवा निद्रा — 'अघस्य मूलं' (पाप का मूल); शेष को व्याधियों में निर्दिष्ट किया।\n• निद्रानाश के हेतु (च.सू. 21/57): कार्य, काल, विकार, प्रकृति, वायु।\n• अतिनिद्रा निवारक (च.सू. 21/56): उपवास, असुख शय्या, सत्त्वौदार्य, तमोजय।\n• 'निद्रायत्तं सुखं दुःखं पुष्टिः कार्श्यं बलाबलम्। वृषता क्लीबता ज्ञानमज्ञानं जीवितं न च॥' (च.सू. 21/36)।\n• दिवास्वप्न ग्रीष्म ऋतु में सभी के लिए विहित।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 21/58-59): 7 प्रकार; प्राकृत निद्रा = भूतधात्री।\n• सुश्रुत (सु.शा. 4): निद्रा को 'वैष्णवी माया' कहा; तीन प्रकार — तामसी, स्वाभाविकी, वैकारिकी।\n• चक्रपाणि: भूतधात्री — जो भूतों (प्राणियों) का धारण-पोषण करे।\nSummary: Ratri-svabhava-prabhava Nidra = Bhutadhatri; Tamobhava = root of sin.",
+      "ref": "च.सू. 21/58-59"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "शार्ङ्गधर के अनुसार स्वर्णादि धातुओं के सामान्य शोधन में तप्त पत्रों के निषेचन हेतु निम्न में से कौन-सा द्रव्य नहीं बताया गया है?\nAs per Sharangdhara, which liquid is NOT mentioned for quenching heated metal sheets in Samanya Shodhana of metals?",
+      "options": [
+        "तिल तैल\nTila taila",
+        "त्रिफला क्वाथ\nTriphala kwatha",
+        "गोमूत्र\nGomutra",
+        "कुलत्थ क्वाथ\nKulattha kwatha"
+      ],
+      "ans": 1,
+      "shloka": "स्वर्णतारारताम्रायः पत्राण्यग्नौ प्रतापयेत्। निषिञ्चेत्तप्ततप्तानि तैले तक्रे च काञ्जिके॥ गोमूत्रे च कुलत्थानां कषाये च त्रिधा त्रिधा। एवं स्वर्णादिलोहानां विशुद्धिः सम्प्रजायते॥ (शा.सं.म.ख. 11/2-3)",
+      "exp": "शार्ङ्गधर ने सामान्य शोधन में पाँच निषेचन द्रव्य बताए — तैल, तक्र, काञ्जी, गोमूत्र और कुलत्थ कषाय; प्रत्येक में तीन-तीन बार (त्रिधा त्रिधा)। त्रिफला क्वाथ इनमें नहीं है।\nSharangdhara lists five quenching media — taila, takra, kanji, gomutra and kulattha kashaya — three times each; Triphala kwatha is not among them.\n\nसम्बन्धित विषय —\n• सामान्य शोधन — धातु पत्रों को अग्नि में तप्त कर क्रमशः द्रवों में बुझाना (निर्वाप/निषेचन)।\n• शार्ङ्गधर में प्रत्येक द्रव में 3-3 बार; कुछ परवर्ती रसग्रन्थों में 7-7 बार निषेचन का विधान मिलता है।\n• इसके बाद विशेष शोधन (धातु-विशिष्ट द्रव्यों से) किया जाता है।\n• शार्ङ्गधर (म.ख. 11/1) — स्वर्ण, तार (रजत), ताम्र, नाग, वङ्ग, तीक्ष्ण (लौह) — धातु शोधन-मारण के क्रम में।\n• वज्र आदि रत्नों के शोधन में अधिक बार (त्रिसप्तधा आदि) निर्वाप का विधान।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (म.ख. 11/2-3): पाँच द्रव, त्रिधा त्रिधा।\n• रसग्रन्थों (रसरत्नसमुच्चय, रसतरङ्गिणी) में भी सामान्य शोधन हेतु तैल, तक्र, गोमूत्र, काञ्जिक, कुलत्थ कषाय — यही पाँच द्रव्य मान्य।\nSummary: Samanya shodhana media = Taila, Takra, Kanji, Gomutra, Kulattha kashaya — not Triphala kwatha.",
+      "ref": "शा.सं.म.ख. 11/2-3"
+    },
+    {
+      "subject": "पञ्चकर्म · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 42 वर्षीय ट्रक चालक को दायें पैर में वेदना है जो स्फिक् (नितम्ब) से आरम्भ होकर क्रमशः कटि, पृष्ठ, ऊरु, जानु, जङ्घा व पाद तक जाती है। साथ में स्तम्भ, रुक्, तोद और बार-बार स्पन्दन है। चरक के आधार पर मिलान कीजिए —\nA 42-year-old truck driver has pain in the right leg beginning at the buttock and passing in order to the waist, back, thigh, knee, calf and foot, with stiffness, pain, pricking and repeated twitching. Based on Charaka, match the following —\n\n| सूची-I (प्रश्न) | सूची-II (उत्तर) |\n|---|---|\n| 1. व्याधि का नाम / Name of the disease | a. अन्तरा कण्डरा-गुल्फ / Between Kandara and Gulpha |\n| 2. वेदना का आरम्भ स्थान / Site where pain begins | b. 2 (वातज, वातकफज) / 2 (Vataja, Vata-Kaphaja) |\n| 3. चरक अनुसार सिरावेध स्थल / Site of Siravyadha as per Charaka | c. गृध्रसी / Gridhrasi |\n| 4. चरक अनुसार भेद / Types as per Charaka | d. स्फिक् / Sphik (buttock) |",
+      "options": [
+        "1-c, 2-d, 3-a, 4-b",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-d, 2-c, 3-a, 4-b",
+        "1-c, 2-d, 3-b, 4-a"
+      ],
+      "ans": 0,
+      "shloka": "स्फिक्पूर्वा कटिपृष्ठोरुजानुजङ्घापदं क्रमात्। गृध्रसी स्तम्भरुक्तोदैर्गृह्णाति स्पन्दते मुहुः॥ (च.चि. 28/56)",
+      "exp": "स्फिक् से आरम्भ होकर कटि-पृष्ठ-ऊरु-जानु-जङ्घा-पाद तक क्रमशः जाने वाली स्तम्भ-रुक्-तोद-स्पन्दनयुक्त वेदना गृध्रसी है। चरक ने इसके वातज व वातकफज दो भेद बताए तथा चिकित्सा में अन्तरा कण्डरा-गुल्फ सिरावेध, बस्ति और अग्निकर्म का निर्देश दिया।\nPain starting at the sphik and radiating down the leg with stiffness, pricking and twitching is Gridhrasi; Charaka describes Vataja and Vata-Kaphaja types and advises siravyadha between kandara and gulpha, basti and agnikarma.\n\nसम्बन्धित विषय —\n• वातकफज गृध्रसी में अतिरिक्त लक्षण — तन्द्रा, गौरव, अरोचक (च.चि. 28/57)।\n• चिकित्सा (च.चि. 28/101): 'अन्तरा कण्डरागुल्फं सिरा बस्त्यग्निकर्म च' — सिरावेध, बस्ति (निरूह-अनुवासन), अग्निकर्म।\n• गृध्रसी — 80 नानात्मज वातविकारों में परिगणित।\n• आधुनिक सहसम्बन्ध — Sciatica; SLR (Lasègue) test positive।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 28/56-57, 101): दो भेद; सिरावेध अन्तरा कण्डरा-गुल्फ।\n• सुश्रुत (सु.चि. 5/23): जानु सन्धि के समीप सिरावेध।\n• वाग्भट (अ.हृ.सू. 27): जानु से 4 अंगुल ऊपर या नीचे सिरावेध।\n• चक्रदत्त: पाद की कनिष्ठिका अंगुलि पर अग्निकर्म।\nSummary: 1-c (Gridhrasi), 2-d (Sphik), 3-a (Antara kandara-gulpha), 4-b (2 types).",
+      "ref": "च.चि. 28/56-57, 101; सु.चि. 5/23"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): मेदोरोग (स्थौल्य) में पुराण गुग्गुलु का प्रयोग श्रेष्ठ माना जाता है।\nAssertion (A): Purana (old) Guggulu is preferred in Medoroga (obesity).\nकारण (R): भावप्रकाश के अनुसार नवीन गुग्गुलु बृंहण व वृष्य है, जबकि पुराण गुग्गुलु अतिलेखन है।\nReason (R): As per Bhavaprakasha, fresh Guggulu is brimhana and vrishya, whereas old Guggulu is strongly lekhana (scraping).",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सही है परन्तु R गलत है\nA is true but R is false",
+        "A गलत है परन्तु R सही है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "नवीनो बृंहणो वृष्यः पुराणस्त्वतिलेखनः॥ (भा.प्र.नि. कर्पूरादि वर्ग)",
+      "exp": "पुराण गुग्गुलु अतिलेखन होने के कारण मेद का कर्षण करता है, इसलिए मेदोरोग में प्रयुक्त होता है; नवीन गुग्गुलु बृंहण है। अतः R, A की सही व्याख्या है।\nOld Guggulu is atilekhana and reduces meda, hence used in obesity; fresh Guggulu is brimhana — R correctly explains A.\n\nसम्बन्धित विषय —\n• Latin name — Commiphora wightii (C. mukul); Family — Burseraceae; प्रयोज्य अंग — निर्यास।\n• भावप्रकाश अनुसार गुग्गुलु के 5 भेद — महिषाक्ष, महानील, कुमुद, पद्म, हिरण्य।\n• गुग्गुलु सेवन काल में वर्ज्य — अम्ल, तीक्ष्ण, अजीर्ण, व्यवाय, श्रम, आतप, मद्य, रोष।\n• प्रमुख योग — योगराज गुग्गुलु, कैशोर गुग्गुलु, त्रिफला गुग्गुलु, काञ्चनार गुग्गुलु।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 25/40 अग्र्य): 'गुग्गुलुः मेदोऽनिलहराणाम्' — मेद व वात हरने वालों में श्रेष्ठ।\n• भावप्रकाश (कर्पूरादि वर्ग): नवीन — बृंहण, वृष्य; पुराण — अतिलेखन।\nSummary: Purana Guggulu is atilekhana, hence best in Medoroga — both true, R explains A.",
+      "ref": "भा.प्र.नि. कर्पूरादि वर्ग; च.सू. 25/40"
+    },
+    {
+      "subject": "Modern · PSM",
+      "type": "Statement based",
+      "q": "पेयजल के क्लोरीनीकरण (chlorination) के सम्बन्ध में कथन —\nStatements regarding chlorination of drinking water —\n\nकथन 1: एक घण्टे के contact period के बाद free residual chlorine 0.5 mg/L होना चाहिए।\nStatement 1: Free residual chlorine should be 0.5 mg/L after a contact period of one hour.\nकथन 2: सामान्य मात्रा में क्लोरीन spores तथा polio व hepatitis viruses को भी नष्ट कर देती है।\nStatement 2: In usual doses chlorine also destroys spores and viruses such as polio and hepatitis.\nकथन 3: Breakpoint वह बिन्दु है जहाँ ammonia व organic matter का oxidation पूर्ण होकर free residual chlorine प्रकट होने लगता है।\nStatement 3: Breakpoint is the point at which oxidation of ammonia and organic matter is complete and free residual chlorine begins to appear.\nकथन 4: ताज़ा bleaching powder में लगभग 33% available chlorine होता है।\nStatement 4: Fresh bleaching powder contains about 33% available chlorine.\n\nसही कथन चुनिए —\nChoose the correct statements —",
+      "options": [
+        "केवल 1, 3 और 4\nOnly 1, 3 and 4",
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "सभी कथन सही\nAll statements correct"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "कथन 2 गलत है — सामान्य मात्रा में क्लोरीन का spores तथा कुछ viruses (polio, viral hepatitis) पर प्रभाव नहीं होता, केवल उच्च मात्रा में होता है। शेष कथन सही हैं।\nStatement 2 is wrong — chlorine in usual doses has no effect on spores and certain viruses (polio, hepatitis) except in high doses.\n\nसम्बन्धित विषय —\n• क्लोरीनीकरण के सिद्धान्त — जल स्वच्छ (turbidity मुक्त) हो; chlorine demand ज्ञात हो; contact period न्यूनतम 1 घण्टा; free residual chlorine 0.5 mg/L।\n• Chlorine demand = दी गई क्लोरीन − 1 घण्टे बाद residual chlorine।\n• Chlorine की क्रिया — hypochlorous acid (HOCl, मुख्य जीवाणुनाशक) व hypochlorite ion; pH 7 के आसपास सर्वाधिक प्रभावी।\n• Orthotoluidine test — free व combined residual chlorine का मापन।\n• कुएँ के जल का शोधन — bleaching powder द्वारा (double pot method भी)।\n• Superchlorination व dechlorination — अत्यधिक दूषित जल हेतु।\nSummary: Correct — 1, 3, 4; chlorine does not kill spores/polio/hepatitis viruses in usual doses.",
+      "ref": "Park's Textbook of Preventive & Social Medicine"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार व्रण चिकित्सा के कुल कितने उपक्रम हैं?\nAs per Acharya Sushruta, how many Upakramas (therapeutic measures) are there for Vrana?",
+      "options": [
+        "36",
+        "60",
+        "64",
+        "7"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "सुश्रुत ने द्विव्रणीय चिकित्सा अध्याय में व्रण के 60 (षष्टि) उपक्रम बताए — अपतर्पण से आरम्भ होकर आहार और रक्षाविधान पर समाप्त।\nSushruta describes 60 (Shashti) Upakramas for Vrana, beginning with Apatarpana and ending with Ahara and Raksha-vidhana.\n\nसम्बन्धित विषय —\n• प्रथम उपक्रम — अपतर्पण; फिर आलेप, परिषेक, अभ्यङ्ग, स्वेद, विम्लापन, उपनाह, पाचन, विस्रावण, स्नेह, वमन, विरेचन, छेदन, भेदन, दारण, लेखन ...।\n• अन्तिम उपक्रम — आहार (59) तथा रक्षाविधान (60)।\n• व्रणशोथ के सप्त उपक्रम (सु.सू. 17) — विम्लापन, अवसेचन, उपनाह, पाटन, शोधन, रोपण, वैकृतापह।\n• सुश्रुत — व्रण के दो भेद: शारीर (निज) व आगन्तुज।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.चि. 1): 60 उपक्रम; डल्हण — विभिन्न आचार्य गणना भिन्न करते हैं पर संख्या 60 ही रहती है।\n• चरक (च.चि. 25): द्विव्रणीय चिकित्सा में व्रण के 36 उपक्रम।\nSummary: Sushruta — 60 vrana upakramas; Charaka — 36; vrana-shotha — 7 upakramas.",
+      "ref": "सु.चि. 1; सु.सू. 17; च.चि. 25"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "Match the following",
+      "q": "शार्ङ्गधर के अनुसार स्नेहपाक और उनके प्रयोग का सही मिलान कीजिए —\nMatch the types of Sneha-paka with their use as per Sharangdhara —\n\n| सूची-I (स्नेहपाक) | सूची-II (प्रयोग) |\n|---|---|\n| 1. मृदु पाक / Mridu paka | a. अभ्यङ्ग / Abhyanga |\n| 2. मध्यम पाक / Madhyama paka | b. दाहकारक, निष्प्रयोजन / Causes burning, useless |\n| 3. खर पाक / Khara paka | c. नस्य / Nasya |\n| 4. दग्ध पाक / Dagdha paka | d. सर्वकर्म (पान, बस्ति आदि) / All purposes (pana, basti etc.) |",
+      "options": [
+        "1-a, 2-d, 3-c, 4-b",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-d, 2-c, 3-a, 4-b"
+      ],
+      "ans": 1,
+      "shloka": "नस्यार्थं स्यान्मृदुः पाको मध्यमः सर्वकर्मसु। अभ्यङ्गार्थं खरः प्रोक्तो युञ्ज्यादेवं यथोचितम्॥ (शा.सं.म.ख. 9/18)",
+      "exp": "शार्ङ्गधर अनुसार मृदु पाक नस्य हेतु, मध्यम पाक सभी कर्मों (पान, बस्ति आदि) हेतु तथा खर पाक अभ्यङ्ग हेतु प्रयुक्त होता है। खर पाक के बाद होने वाला दग्ध पाक दाहकारक और निष्प्रयोजन है।\nMridu paka is for nasya, madhyama for all purposes and khara for abhyanga; dagdha paka (beyond khara) causes burning and is useless.\n\nसम्बन्धित विषय —\n• 'स्नेहपाकस्त्रिधा प्रोक्तो मृदुर्मध्यः खरस्तथा' (शा.म.ख. 9/15)।\n• मृदु पाक — कल्क ईषत् सरस; मध्यम पाक — कल्क नीरस व कोमल; खर पाक — कल्क ईषत् कठिन।\n• 'तदूर्ध्वं दग्धपाकः स्याद्दाहकृन्निष्प्रयोजनः' (शा.म.ख. 9/16)।\n• स्नेह सिद्धि लक्षण — कल्क की वर्ति बनना, अग्नि पर डालने से शब्द न होना; घृत में फेन शान्ति, तैल में फेनोद्गम; वर्ण-गन्ध-रस उत्पत्ति।\n• स्नेह कल्पना अनुपात — कल्क 1 : स्नेह 4 : द्रव 16।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (म.ख. 9/15-18): त्रिविध पाक व उनके प्रयोग; दग्ध पाक निषिद्ध।\n• चरक (च.क. 12): स्नेहपाक व सिद्धि लक्षणों का वर्णन।\nSummary: 1-c (Mridu–Nasya), 2-d (Madhyama–all), 3-a (Khara–Abhyanga), 4-b (Dagdha–useless).",
+      "ref": "शा.सं.म.ख. 9/15-18"
+    }
+  ]
+}
