@@ -159,13 +159,9 @@ async function start(){log.innerHTML='';st={};noInput();
 }
 
 /* -- group -- */
-async function group(){st={req:'GROUP'};
- const m=await bot('आप Ayurveda Library के <b>किस बैच</b> में हैं? नीचे से चुनें।');
- options(m,BATCHES.map(b=>[esc(b.n)+'<small>'+esc(b.g)+'</small>','g',()=>{st.batch=b.id;st.bn=b.n;askName()}]).concat([['↩ वापस','g',start]]));
-}
-async function askName(){await bot('ठीक है — <b>'+esc(st.bn)+'</b>।\nअब कृपया <b>अपना पूरा नाम</b> लिखें (जो Ayurveda Library ऐप में है)।');ask('name','अपना पूरा नाम','अपना नाम…')}
-async function askMob(){await bot('धन्यवाद, <b>'+esc(st.name.split(' ')[0])+'</b> जी।\nअब वह <b>मोबाइल नंबर</b> लिखें जिससे आपने <b>Ayurveda Library ऐप में लॉगिन / फ़ीस भुगतान</b> किया है। इसी से आपका बैच जाँचा जाएगा।');ask('mob','10 अंकों का मोबाइल नंबर','जैसे 98XXXXXXXX','numeric')}
-async function askRcpt(){await bot('अब अपनी <b>फ़ीस रसीद</b> देखें (ऐप में <b>Payment / Receipt</b> में मिलती है)।\nउस पर लिखा <b>Order ID / Transaction ID / Receipt No.</b> यहाँ लिखें।');ask('rcpt','रसीद पर लिखा Order ID / Transaction ID','Order ID / Receipt No.')}
+async function group(){st={req:'GROUP',batch:''};
+ await bot('ठीक है! आपका बैच आपके <b>रजिस्टर्ड मोबाइल नंबर</b> से Ayurveda Library ऐप में अपने-आप देख लिया जाएगा।\nकृपया <b>अपना पूरा नाम</b> लिखें (जो ऐप में है)।');ask('name','अपना पूरा नाम','अपना नाम…')}
+async function askMob(){await bot('धन्यवाद, <b>'+esc(st.name.split(' ')[0])+'</b> जी।\nअब वही <b>मोबाइल नंबर</b> लिखें जिससे आप <b>Ayurveda Library ऐप में रजिस्टर्ड</b> हैं। इसी नंबर से आपका कोर्स जाँचा जाएगा।');ask('mob','ऐप वाला 10 अंकों का मोबाइल नंबर','जैसे 98XXXXXXXX','numeric')}
 /* -- pdf -- */
 async function pdf(){st={req:'PDF'};
  const m=await bot('📚 हमारी <b>PDF लाइब्रेरी</b> में बहुत-सी PDF पहले से रखी हैं — वहाँ सर्च करके <b>तुरंत</b> डाउनलोड कर सकते हैं।\nअगर आपकी PDF वहाँ नहीं है, तो उसकी रिक्वेस्ट भेजें।');
@@ -184,8 +180,7 @@ async function onSend(){const v=inp.value.trim();if(!v||!waitFor)return;inp.valu
  if(s==='name'){if(v.length<3||/^\d+$/.test(v)){await bot('कृपया अपना <b>पूरा नाम</b> लिखें।');return}st.name=v.slice(0,80);
    if(st.req==='GROUP')return askMob(); await bot('धन्यवाद, <b>'+esc(st.name.split(' ')[0])+'</b> जी।\nअब <b>Ayurveda Library ऐप वाला मोबाइल नंबर</b> लिखें (PDF केवल नामांकित विद्यार्थियों को दी जाती है)।');return ask('mob','10 अंकों का मोबाइल नंबर','जैसे 98XXXXXXXX','numeric')}
  if(s==='mob'){const d=v.replace(/\D/g,'').slice(-10);if(!/^[6-9]\d{9}$/.test(d)){await bot('यह नंबर सही नहीं लग रहा। कृपया <b>10 अंकों</b> का मोबाइल नंबर लिखें।');return}st.mob=d;
-   return st.req==='GROUP'?askRcpt():askPdfName()}
- if(s==='rcpt'){if(v.length<4){await bot('कृपया रसीद पर लिखा पूरा <b>Order ID / Transaction ID</b> लिखें।');return}st.rcpt=v.slice(0,80);st.det='';return finish()}
+   if(st.req==='GROUP'){st.rcpt='';st.det='';return finish()}return askPdfName()}
  if(s==='det'){if(v.length<3){await bot('कृपया PDF का नाम थोड़ा साफ़ लिखें।');return}st.det=v.slice(0,300);st.rcpt='';return finish()}
 }
 function newTok(){const A='ABCDEFGHJKMNPQRSTUVWXYZ23456789',b=new Uint8Array(8);crypto.getRandomValues(b);return 'AL-'+[...b].map(x=>A[x%A.length]).join('')}
@@ -219,7 +214,8 @@ async function look(){const box=$('#res');let t=$('#tokIn').value.toUpperCase().
   if(!e){box.innerHTML='<div class="card wait"><h3>⏳ जाँच चल रही है</h3>Token <b>'+tok+'</b> की रिक्वेस्ट अभी जाँची जा रही है (आमतौर पर 1–2 घंटे)। थोड़ी देर बाद फिर देखें।\nअगर रिक्वेस्ट भेजे 1 दिन से ज़्यादा हो गया है, तो Helpline 8428420057 पर Token बताएँ।</div>';return}
   const k=await keyFor(tok);const p=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(e.iv)},k,unb64(e.ct))));
   let o='<div class="card '+(p.ok?'':'no')+'"><h3>'+(p.ok?'✅ ':'⚠️ ')+esc(p.title||'')+'</h3>'+esc(p.msg||'');
-  if(p.link)o+='<div class="opts"><a class="btn t" target="_blank" rel="noopener" href="'+esc(p.link)+'">'+esc(p.label||'लिंक खोलें')+'</a></div>';
+  const L=(p.links||[]).concat(p.link?[{link:p.link,label:p.label}]:[]);
+  if(L.length)o+='<div class="opts">'+L.map(x=>'<a class="btn t" target="_blank" rel="noopener" href="'+esc(x.link)+'">'+esc(x.label||'लिंक खोलें')+'</a>').join('')+'</div>';
   box.innerHTML=o+'</div>'}
  catch(_){box.innerHTML='<div class="card no">जवाब खोलने में दिक्कत आई। Token दोबारा जाँचें या थोड़ी देर बाद कोशिश करें।</div>'}}
 $('#look').onclick=look;$('#tokIn').addEventListener('keydown',e=>{if(e.key==='Enter')look()});
