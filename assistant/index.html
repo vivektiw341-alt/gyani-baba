@@ -77,7 +77,7 @@ footer a{color:inherit}
   <div class="t">
     <div class="brand">Ayurveda Library · डॉ. विवेक तिवारी</div>
     <h1>Ayurveda Library <span>Assistant</span></h1>
-    <p>ग्रुप लिंक, PDF और Doubt — सब एक जगह</p>
+    <p>ग्रुप लिंक, PDF, Doubt और Question Practice — सब एक जगह</p>
   </div>
   <svg viewBox="0 0 100 100" aria-hidden="true">
     <rect x="8" y="18" width="70" height="50" rx="14" fill="#f2b04a"/>
@@ -133,7 +133,7 @@ const BATCHES=[
  {id:'RUDRA PRIME',n:'RUDRA - PRIME 2028',g:'AIAPGET 2028 ग्रुप'},
  {id:'RUDRA SHAKTI',n:'RUDRA - SHAKTI 2029',g:'AIAPGET 2029 ग्रुप'},
  {id:'ETS 4.0',n:'Eklavya 4.0 Test Series',g:'ETS 4.0 ग्रुप'}];
-const DOUBT_URL='../', PDF_URL='../pdf/';
+const DOUBT_URL='../', PDF_URL='../pdf/', TG_URL='https://t.me/vivektiw8067';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
@@ -155,7 +155,8 @@ async function start(){log.innerHTML='';st={};noInput();
  options(m,[
   ['👥 ग्रुप में जुड़ना है<small>अपने बैच के ग्रुप का लिंक पाएँ</small>','o',group],
   ['📄 PDF चाहिए<small>Notes / DPP / Books</small>','o',pdf],
-  ['❓ Doubt पूछना है<small>Library के ज्ञानी बाबा</small>','o',doubt]]);
+  ['❓ Doubt पूछना है<small>Library के ज्ञानी बाबा</small>','o',doubt],
+  ['📝 Question Practice<small>Telegram ग्रुप — सबके लिए खुला</small>','o',tg]]);
 }
 
 /* -- group -- */
@@ -172,6 +173,12 @@ async function askPdfName(){await bot('अब बताइए <b>कौन-स�
 /* -- doubt -- */
 async function doubt(){const m=await bot('Doubt पूछने के लिए हमारे <b>Library के ज्ञानी बाबा</b> डेस्क पर जाएँ — वहाँ हर doubt का उत्तर श्लोक व संदर्भ सहित मिलता है।');
  const a=document.createElement('div');a.className='opts';a.innerHTML='<a class="btn t" href="'+DOUBT_URL+'">🧘 ज्ञानी बाबा से पूछें</a>';m.appendChild(a);
+ options(m,[['↩ वापस','g',start]]);
+}
+
+/* -- telegram practice group (open to all) -- */
+async function tg(){const m=await bot('📝 रोज़ाना <b>Question Practice</b> के लिए हमारा <b>Telegram ग्रुप</b> सभी के लिए खुला है — कोई जाँच नहीं, सीधे जुड़ें।');
+ const a=document.createElement('div');a.className='opts';a.innerHTML='<a class="btn t" target="_blank" rel="noopener" href="'+TG_URL+'">📲 Telegram ग्रुप जॉइन करें</a>';m.appendChild(a);
  options(m,[['↩ वापस','g',start]]);
 }
 
