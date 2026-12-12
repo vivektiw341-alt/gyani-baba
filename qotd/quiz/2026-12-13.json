@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-13",
+  "day": 8,
+  "questions": [
+    {
+      "subject": "रचना शारीर",
+      "type": "Match the following",
+      "q": "सुश्रुत के अनुसार रचना-भेद से मर्मों की संख्या का सही मिलान कीजिए —\nMatch the structural types of Marma with their number as per Sushruta —\n\n| सूची-I (मर्म प्रकार) | सूची-II (संख्या) |\n|---|---|\n| 1. मांस मर्म / Mamsa marma | a. 41 |\n| 2. सिरा मर्म / Sira marma | b. 27 |\n| 3. स्नायु मर्म / Snayu marma | c. 20 |\n| 4. सन्धि मर्म / Sandhi marma | d. 11 |",
+      "options": [
+        "1-a, 2-d, 3-b, 4-c",
+        "1-d, 2-a, 3-c, 4-b",
+        "1-d, 2-a, 3-b, 4-c",
+        "1-d, 2-b, 3-a, 4-c"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "सुश्रुत ने 107 मर्म बताए — मांस मर्म 11, सिरा मर्म 41, स्नायु मर्म 27, अस्थि मर्म 8 और सन्धि मर्म 20 (11+41+27+8+20 = 107)।\nSushruta describes 107 marmas — Mamsa 11, Sira 41, Snayu 27, Asthi 8 and Sandhi 20 (total 107).\n\nसम्बन्धित विषय —\n• स्थान-भेद: शाखा 44 (प्रत्येक शाखा में 11), उदर-उरस् 12, पृष्ठ 14, ऊर्ध्वजत्रु 37।\n• परिणाम-भेद: सद्यःप्राणहर 19, कालान्तरप्राणहर 33, विशल्यघ्न 3, वैकल्यकर 44, रुजाकर 8।\n• सबसे अधिक — सिरा मर्म (41); सबसे कम — अस्थि मर्म (8)।\n• विशल्यघ्न मर्म — उत्क्षेप (2) व स्थपनी (1)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.शा. 6): पञ्चविध रचना-भेद, कुल 107 मर्म।\n• वाग्भट (अ.हृ.शा. 4): धमनी मर्म को पृथक् मानकर षड्विध वर्गीकरण — मांस 10, सिरा 37, स्नायु 23, अस्थि 8, सन्धि 20, धमनी 9 (कुल 107)।\n• चरक (च.सि. 9): 107 मर्मों में त्रिमर्म — शिर, हृदय, बस्ति — को प्रधान माना।\nSummary: Mamsa 11, Sira 41, Snayu 27, Sandhi 20 → 1-d, 2-a, 3-b, 4-c.",
+      "ref": "सु.शा. 6; अ.हृ.शा. 4"
+    },
+    {
+      "subject": "Modern · Pharmacology",
+      "type": "Match the following",
+      "q": "औषधि और उसके विशिष्ट adverse effect का सही मिलान कीजिए —\nMatch the drug with its characteristic adverse effect —\n\n| सूची-I (Drug) | सूची-II (Adverse effect) |\n|---|---|\n| 1. Phenytoin | a. Optic neuritis (red-green colour blindness) |\n| 2. Chloramphenicol | b. Peripheral neuropathy |\n| 3. Ethambutol | c. Gingival hyperplasia |\n| 4. Isoniazid | d. Grey baby syndrome |",
+      "options": [
+        "1-c, 2-a, 3-d, 4-b",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-b, 2-d, 3-a, 4-c",
+        "1-c, 2-d, 3-b, 4-a"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "Phenytoin से gingival hyperplasia, chloramphenicol से नवजात में grey baby syndrome, ethambutol से optic neuritis तथा isoniazid से (pyridoxine की कमी द्वारा) peripheral neuropathy होती है।\nPhenytoin → gingival hyperplasia; chloramphenicol → grey baby syndrome in neonates; ethambutol → optic neuritis; isoniazid → peripheral neuropathy (pyridoxine deficiency).\n\nसम्बन्धित विषय —\n• Grey baby syndrome — नवजात में glucuronyl transferase की अपरिपक्वता से chloramphenicol का संचय; chloramphenicol से aplastic anaemia भी।\n• INH neuropathy — slow acetylators में अधिक; रोकथाम हेतु pyridoxine (Vit B6) दिया जाता है।\n• Ethambutol — red-green colour vision दोष प्रारम्भिक लक्षण; छोटे बच्चों में visual testing कठिन होने से सावधानी।\n• Phenytoin के अन्य effects — hirsutism, coarse facies, megaloblastic anaemia (folate कमी), osteomalacia, fetal hydantoin syndrome।\n• Rifampicin — मूत्र/आँसू का orange-red रंग; Pyrazinamide — hyperuricemia।\nSummary: 1-c, 2-d, 3-a, 4-b.",
+      "ref": "K.D. Tripathi, Essentials of Medical Pharmacology"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 30 वर्षीय पुरुष अपने बल से अधिक व्यायाम/परिश्रम (साहस) करता है, वेगों का धारण करता है और विषम आहार लेता है। अब उसे कास, अंसताप, स्वरभेद, ज्वर, पार्श्व व शिर में वेदना, रक्तयुक्त कफ का वमन, श्वास, अतिसार (वर्चोगद) तथा अरुचि है। चरक के आधार पर मिलान कीजिए —\nA 30-year-old man exerts beyond his strength, suppresses natural urges and eats irregularly. He now has cough, burning in the shoulders, hoarseness, fever, pain in the flanks and head, vomiting of blood-stained phlegm, dyspnoea, diarrhoea and anorexia. Based on Charaka, match the following —\n\n| सूची-I (प्रश्न) | सूची-II (उत्तर) |\n|---|---|\n| 1. व्याधि / Disease | a. 6 |\n| 2. चरक अनुसार शोष के आयतन (कारण) / Number of causes of Shosha | b. 4 |\n| 3. रोगी में वर्णित रूपों की संख्या (एकादश रूप) / Number of features described (Ekadasha rupa) | c. राजयक्ष्मा / Rajayakshma |\n| 4. षड्रूप राजयक्ष्मा में लक्षण संख्या / Features in Shadrupa Rajayakshma | d. 11 |",
+      "options": [
+        "1-c, 2-b, 3-d, 4-a",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-c, 2-b, 3-a, 4-d",
+        "1-d, 2-b, 3-c, 4-a"
+      ],
+      "ans": 0,
+      "shloka": "कासोंऽसतापो वैस्वर्यं ज्वरः पार्श्वशिरोरुजा। छर्दनं रक्तकफयोः श्वासवर्चोगदोऽरुचिः॥ रूपाण्येकादशैतानि यक्ष्मणः... (च.चि. 8/45-46)",
+      "exp": "साहस, सन्धारण, क्षय और विषमाशन — ये चार शोष (राजयक्ष्मा) के आयतन हैं। कास, अंसताप, वैस्वर्य, ज्वर, पार्श्वशूल, शिरोरुजा, रक्त-कफ छर्दन, श्वास, वर्चोगद, अरुचि — ये राजयक्ष्मा के एकादश रूप हैं; षड्रूप में 6 लक्षण हैं।\nSahasa, sandharana, kshaya and vishamashana are the four causes of Shosha; the listed 11 features are the Ekadasha rupa of Rajayakshma, while the Shadrupa form has 6.\n\nसम्बन्धित विषय —\n• षड्रूप (च.चि. 8/46): कास, ज्वर, पार्श्वशूल, स्वरभेद, वर्चोगद (अतिसार), अरुचि।\n• त्रिरूप: अंस-पार्श्व अभिताप, कर-पाद सन्ताप, सर्वाङ्ग ज्वर।\n• पूर्वरूप (च.चि. 8/33-38): प्रतिश्याय, दौर्बल्य; स्वप्न में केश, अस्थि, भस्म के ढेर पर चढ़ना, सूखे जलाशय-पर्वत-वन देखना।\n• चिकित्सा सूत्र — अग्नि व धातु-रक्षा, शुक्र-मल की रक्षा ('शुक्रायत्तं बलं पुंसां मलायत्तं हि जीवितम्'), बृंहण; यक्ष्मा में अतिशोधन वर्ज्य।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.नि. 6/3): चार आयतन — साहस, सन्धारण, क्षय, विषमाशन।\n• वाग्भट (अ.हृ.नि. 5): चरकवत् साहस, वेगसन्धारण, क्षय व विषमाशन को राजयक्ष्मा का कारण माना।\n• सुश्रुत (सु.उ. 41): शोष के अन्तर्गत व्यवायशोष, शोकशोष, व्यायामशोष, अध्वशोष, व्रणशोष आदि का वर्णन।\n• चक्रपाणि: क्षय के अनुलोम (रस से आरम्भ) व प्रतिलोम (शुक्र से आरम्भ) प्रकार की व्याख्या।\nSummary: Rajayakshma; 4 causes; 11 rupa; Shadrupa = 6 → 1-c, 2-b, 3-d, 4-a.",
+      "ref": "च.नि. 6/3; च.चि. 8/45-46"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "One-liner",
+      "q": "चरक के अनुसार अष्ट आहारविधिविशेषायतनों में निम्न में से कौन-सा सम्मिलित नहीं है?\nWhich of the following is NOT among the eight Aharavidhi Visheshayatana as per Charaka?",
+      "options": [
+        "राशि\nRashi",
+        "उपयोक्ता\nUpayokta",
+        "संयोग\nSamyoga",
+        "मात्रा\nMatra"
+      ],
+      "ans": 3,
+      "shloka": "तत्र खल्विमान्यष्टावाहारविधिविशेषायतनानि भवन्ति; तद्यथा- प्रकृतिकरणसंयोगराशिदेशकालोपयोगसंस्थोपयोक्त्रष्टमानि भवन्ति॥ (च.वि. 1/21)",
+      "exp": "आठ आहारविधिविशेषायतन हैं — प्रकृति, करण, संयोग, राशि, देश, काल, उपयोगसंस्था और उपयोक्ता। 'मात्रा' पृथक् आयतन नहीं है; मात्रा का विचार 'राशि' के अन्तर्गत होता है।\nThe eight are Prakriti, Karana, Samyoga, Rashi, Desha, Kala, Upayogasamstha and Upayokta; 'Matra' is not separate — quantity is covered under Rashi.\n\nसम्बन्धित विषय —\n• राशि — सर्वग्रह (समस्त आहार की एक साथ मात्रा) और परिग्रह (प्रत्येक द्रव्य की अलग मात्रा) (च.वि. 1/22)।\n• करण = संस्कार — तोयाग्निसन्निकर्ष, शौच, मन्थन, देश, काल, वासन, भावना, कालप्रकर्ष, भाजन आदि से गुणान्तराधान।\n• काल — नित्यग (ऋतु) और आवस्थिक (रोगावस्था)।\n• उपयोगसंस्था — आहार उपयोग के नियम (जीर्णे अश्नीयात् आदि); उपयोक्ता — जो आहार ग्रहण करता है, ओकसात्म्य उसी पर निर्भर।\n• विमान 1 में ही 'प्रकृति' = द्रव्य का स्वाभाविक गुण (जैसे माष गुरु, मुद्ग लघु)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.वि. 1/21-22): आठ आयतन व उनकी व्याख्या।\n• चक्रपाणि: 'उपयोक्ता' को अष्टम कहा गया क्योंकि शेष सात का फल उपयोक्ता पर निर्भर है।\n• चरक (च.वि. 1/24-25): आहार विधि के द्वादश नियम — उष्णम्, स्निग्धम्, मात्रावत्, जीर्णे, वीर्याविरुद्धम्, इष्टे देशे आदि।\nSummary: Matra is not an ayatana — it falls under Rashi.",
+      "ref": "च.वि. 1/21-22"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "Statement based",
+      "q": "भस्म परीक्षा के सम्बन्ध में कथन —\nStatements regarding Bhasma Pariksha —\n\nकथन 1: वारितर — भस्म को स्थिर जल पर छिड़कने से वह तैरती है।\nStatement 1: Varitara — bhasma sprinkled on still water floats.\nकथन 2: उनाम — वारितर भस्म पर चावल का दाना रखने पर भी भस्म तैरती रहती है।\nStatement 2: Unama — a rice grain placed on varitara bhasma still floats.\nकथन 3: रेखापूर्ण — अंगुष्ठ और तर्जनी के बीच मर्दन करने पर भस्म अंगुलियों की रेखाओं में भर जाती है।\nStatement 3: Rekhapurna — when rubbed between thumb and index finger, bhasma fills the finger furrows.\nकथन 4: निरुत्थ परीक्षा में भस्म को मित्रपञ्चक के साथ मर्दन कर पुट दिया जाता है।\nStatement 4: In Niruttha test, bhasma is triturated with Mitra-panchaka and subjected to puta.\n\nसही कथन चुनिए —\nChoose the correct statements —",
+      "options": [
+        "सभी कथन सही\nAll statements correct",
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 1 और 3\nOnly 1 and 3",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "कथन 4 गलत है — मित्रपञ्चक के साथ पुट देना 'अपुनर्भव' परीक्षा है। 'निरुत्थ' परीक्षा में भस्म को रजत (चाँदी) पत्र के साथ पुट दिया जाता है; यदि रजत का भार न बढ़े तो भस्म निरुत्थ है।\nStatement 4 is wrong — puta with Mitra-panchaka is the Apunarbhava test; in Niruttha the bhasma is heated with a silver leaf, whose weight must not increase.\n\nसम्बन्धित विषय —\n• मित्रपञ्चक — घृत, गुड़, मधु, गुञ्जा, टङ्कण; अपुनर्भव भस्म इनके साथ पुट देने पर पुनः धातु रूप में नहीं लौटती।\n• निश्चन्द्र — भस्म में चमक (चन्द्रिका) का अभाव; विशेषतः अभ्रक भस्म की परीक्षा।\n• अन्य परीक्षाएँ — वर्ण, रस (जिह्वा पर), दन्तग्रह (किरकिराहट न हो), सूक्ष्मत्व, श्लक्ष्णत्व।\n• परीक्षाओं का वर्गीकरण — अविनाशी (निश्चन्द्र, रेखापूर्ण, वारितर, उनाम) तथा विनाशी (अपुनर्भव, निरुत्थ)।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (र.र.स. 8): वारितर, रेखापूर्ण, अपुनर्भव, निरुत्थ आदि की परिभाषा।\n• रसतरङ्गिणी (र.त. 2): मित्रपञ्चक व भस्म परीक्षा का विस्तार; उनाम को वारितर का उत्कृष्ट रूप माना।\nSummary: Niruttha uses a silver leaf, not Mitra-panchaka → correct 1, 2 and 3.",
+      "ref": "र.र.स. 8; र.त. 2"
+    },
+    {
+      "subject": "शालाक्य तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "50 वर्षीय रोगी बताता है कि उसे आँखों के सामने मच्छर, मक्खियाँ, केश, जाल (मकड़ी का जाला), मण्डल व पताका जैसी आकृतियाँ दिखती हैं तथा बाहरी वस्तुएँ ऐसी लगती हैं मानो कोहरे या जल के नीचे रखी हों। सुश्रुत के अनुसार दोष किस पटल में स्थित है?\nA 50-year-old patient sees gnats, flies, hairs, nets/cobwebs, rings and flags before the eyes, and objects look as if seen through mist or under water. As per Sushruta, the doshas are located in which patala?",
+      "options": [
+        "तृतीय पटल\nThird patala",
+        "प्रथम पटल\nFirst patala",
+        "द्वितीय पटल\nSecond patala",
+        "चतुर्थ पटल\nFourth patala"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "सुश्रुत के अनुसार द्वितीय पटल में दोष होने पर मशक, मक्षिका, केश, जालक, मण्डल, पताका आदि मिथ्या रूप दिखते हैं और वस्तुएँ धूम्र/जल से आवृत-सी दिखती हैं।\nAs per Sushruta, doshas in the second patala produce false images of gnats, flies, hairs, nets, rings and flags, with objects appearing misty or under water.\n\nसम्बन्धित विषय —\n• प्रथम पटल — सभी रूप अव्यक्त (धुँधले) दिखते हैं।\n• तृतीय पटल — ऊपर की वस्तुएँ दिखती हैं, नीचे की नहीं; बड़ी वस्तुएँ भी वस्त्र से ढकी-सी; कर्ण-नेत्र युक्त व्यक्ति भी विकृत दिखते हैं।\n• चतुर्थ पटल — दृष्टि पूर्णतः अवरुद्ध = लिङ्गनाश।\n• तिमिर — दृष्टिगत रोग; उत्तरोत्तर अवस्था काच व लिङ्गनाश; कफज लिङ्गनाश में लेखन-वेध (शस्त्रकर्म) का विधान।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.उ. 1): दृष्टि के चार पटल — प्रथम तेजोजलाश्रित, द्वितीय मांसाश्रित, तृतीय मेदाश्रित, चतुर्थ अस्थ्याश्रित।\n• सुश्रुत (सु.उ. 7/3-6): पटलानुसार तिमिर के लक्षण।\n• वाग्भट (अ.हृ.उ. 12): तिमिर → काच → लिङ्गनाश की क्रमिक अवस्थाएँ।\nSummary: Gnats, flies, hairs, nets → Second patala.",
+      "ref": "सु.उ. 7/4; सु.उ. 1"
+    },
+    {
+      "subject": "अष्टांग हृदय",
+      "type": "श्लोक आधारित",
+      "q": "\"अन्नेन कुक्षेर्द्वावंशौ पानेनैकं प्रपूरयेत्। आश्रयं पवनादीनां ...\" — वाग्भट के अनुसार कुक्षि का कितना भाग वात आदि दोषों के आश्रय हेतु खाली छोड़ना चाहिए?\n\"Annena kuksher dvau amshau...\" — As per Vagbhata, what portion of the stomach should be left empty for Vata and other doshas?",
+      "options": [
+        "चतुर्थ भाग (1/4)\nOne-fourth",
+        "तृतीय भाग (1/3)\nOne-third",
+        "अर्ध भाग (1/2)\nOne-half",
+        "षष्ठ भाग (1/6)\nOne-sixth"
+      ],
+      "ans": 0,
+      "shloka": "अन्नेन कुक्षेर्द्वावंशौ पानेनैकं प्रपूरयेत्। आश्रयं पवनादीनां चतुर्थमवशेषयेत्॥ (अ.हृ.सू. 8/46-47)",
+      "exp": "वाग्भट कुक्षि को चार भागों में बाँटते हैं — दो भाग अन्न से, एक भाग पान (द्रव) से भरें और चौथा भाग वात आदि दोषों के आश्रय हेतु खाली रखें।\nVagbhata divides the stomach into four — two parts solid food, one part liquid, and the fourth left for Vata and other doshas.\n\nसम्बन्धित विषय —\n• मात्राशी सर्वकालं स्यात् — मात्रा अग्निबल पर निर्भर (अ.हृ.सू. 8/1-2)।\n• हीनमात्रा आहार — बल-वर्ण-उपचय हानि, वातज रोग; अतिमात्रा — सब दोषों का प्रकोप, अलसक-विसूचिका।\n• गुरु द्रव्य अर्धसौहित्य तक, लघु द्रव्य भी अतितृप्ति तक नहीं (च.सू. 5/7)।\n• अजीर्ण के भेद — आम, विदग्ध, विष्टब्ध, रसशेष।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.वि. 2/3): 'त्रिविधं कुक्षौ स्थापयेदवकाशांशमाहारस्य' — कुक्षि के तीन भाग: एक मूर्त आहार, एक द्रव, एक वात-पित्त-कफ हेतु।\n• वाग्भट (अ.हृ.सू. 8/46-47): चार भाग — 2 अन्न, 1 पान, 1 दोष।\n• चरक (च.सू. 5/3): 'मात्राशी स्यात्, आहारमात्रा पुनरग्निबलापेक्षिणी'।\nSummary: AH — 2 parts food, 1 liquid, 1/4 empty; Charaka — 1/3 each.",
+      "ref": "अ.हृ.सू. 8/46-47; च.वि. 2/3"
+    },
+    {
+      "subject": "Modern · Paediatrics",
+      "type": "One-liner",
+      "q": "निम्न में से कौन-सा Scurvy (Vitamin C deficiency) का radiological sign नहीं है?\nWhich of the following is NOT a radiological sign of Scurvy?",
+      "options": [
+        "Wimberger ring sign",
+        "Frankel's white line",
+        "Pelkan spur",
+        "Fraying and splaying of metaphysis (brush-like)"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "Metaphysis का fraying, splaying और cupping (brush-like) rickets का classical sign है, scurvy का नहीं।\nFraying and splaying (brush-like metaphysis) is the classical radiological sign of rickets, not scurvy.\n\nसम्बन्धित विषय —\n• Scurvy signs — Wimberger ring (epiphysis के चारों ओर sclerotic ring), Frankel line (dense zone of provisional calcification), Trümmerfeld zone (Frankel line के नीचे lucent band), Pelkan spur (metaphyseal spur), pencil-thin cortex, subperiosteal haemorrhage।\n• Scorbutic rosary — angular/sharp; Rachitic rosary — rounded, smooth (दोनों costochondral junction पर)।\n• Clinical scurvy — frog-leg posture, pseudoparalysis, bleeding gums (दाँत निकलने के बाद), perifollicular haemorrhage।\n• Rickets के अन्य signs — widened growth plate, Harrison's sulcus, craniotabes, wrist widening; Looser zones (osteomalacia)।\n• Note: Wimberger's sign (proximal medial tibial metaphysis destruction) — congenital syphilis; Wimberger ring — scurvy।\nSummary: Fraying/splaying = Rickets.",
+      "ref": "O.P. Ghai Essential Pediatrics; Nelson Textbook of Pediatrics"
+    },
+    {
+      "subject": "कौमारभृत्य",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): चरक के अनुसार वैवर्ण्य और दौर्गन्ध्य पित्तज स्तन्य दुष्टि के लक्षण हैं।\nAssertion (A): As per Charaka, discolouration and foul smell are features of Pittaja Stanya dushti.\nकारण (R): पित्त के गुणों में उष्ण, तीक्ष्ण और विस्र (आम-गन्धी) गुण सम्मिलित हैं।\nReason (R): The properties of Pitta include ushna, tikshna and visra (fleshy/foul odour).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "वैरस्यं फेनसङ्घातो रौक्ष्यं चेत्यनिलात्मके। पित्ताद्वैवर्ण्यदौर्गन्ध्ये स्नेहपैच्छिल्यगौरवम्॥ कफाद्भवति... (च.चि. 30/237-238)",
+      "exp": "चरक ने आठ स्तन्य दोष दोषानुसार बताए — पित्त से वैवर्ण्य व दौर्गन्ध्य। पित्त के 'विस्र' (दुर्गन्ध) और उष्ण-तीक्ष्ण गुण ही दुर्गन्ध व वर्ण-विकृति के कारण हैं, अतः R, A की सही व्याख्या है।\nCharaka attributes discolouration and foul smell of milk to Pitta; Pitta's visra (foul odour), ushna and tikshna qualities explain them, so R correctly explains A.\n\nसम्बन्धित विषय —\n• अष्ट स्तन्य दुष्टि — वातज: वैरस्य, फेनसङ्घात, रौक्ष्य; पित्तज: वैवर्ण्य, दौर्गन्ध्य; कफज: अतिस्नेह, पैच्छिल्य, गौरव।\n• शुद्ध स्तन्य परीक्षा (च.शा. 8): जल-पात्र में दुहने पर जल में मिल जाए (व्येति), प्राकृत वर्ण-गन्ध-रस-स्पर्श।\n• स्तन्यजनन महाकषाय (च.सू. 4): वीरण, शालि, षष्टिक, इक्षुवालिका, दर्भ, कुश, काश, गुन्द्र, इत्कट, कत्तृण।\n• स्तन्यशोधन महाकषाय: पाठा, महौषध, सुरदारु, मुस्ता, मूर्वा, गुडूची, वत्सकफल, किराततिक्त, कटुरोहिणी, सारिवा।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 30/237-250): आठ स्तन्य दुष्टि, दोषानुसार लक्षण व चिकित्सा।\n• वाग्भट (अ.हृ.सू. 1/11): 'पित्तं सस्नेहतीक्ष्णोष्णं लघु विस्रं सरं द्रवम्' — पित्त का विस्र गुण।\n• सुश्रुत (सु.शा. 10): दुष्ट स्तन्य के लक्षण — वातज जल में तैरता, पित्तज जल में पीत रेखा, कफज जल में डूबता।\nSummary: Both true; Pitta's visra-ushna qualities explain discoloured, foul-smelling milk.",
+      "ref": "च.चि. 30/237; अ.हृ.सू. 1/11"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "One-liner",
+      "q": "चरक के जीवनीय महाकषाय में निम्न में से कौन-सा द्रव्य सम्मिलित नहीं है?\nWhich of the following is NOT included in Charaka's Jivaniya Mahakashaya?",
+      "options": [
+        "जीवन्ती\nJivanti",
+        "शतावरी\nShatavari",
+        "मुद्गपर्णी\nMudgaparni",
+        "मधुक\nMadhuka"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "जीवनीय महाकषाय के दस द्रव्य हैं — जीवक, ऋषभक, मेदा, महामेदा, काकोली, क्षीरकाकोली, मुद्गपर्णी, माषपर्णी, जीवन्ती और मधुक। शतावरी इसमें सम्मिलित नहीं है।\nThe ten drugs of Jivaniya are Jivaka, Rishabhaka, Meda, Mahameda, Kakoli, Kshirakakoli, Mudgaparni, Mashaparni, Jivanti and Madhuka; Shatavari is not one of them.\n\nसम्बन्धित विषय —\n• जीवनीय — चरक के 50 महाकषायों में प्रथम; प्रत्येक महाकषाय में 10 द्रव्य (कुल 500)।\n• अष्टवर्ग — जीवक, ऋषभक, मेदा, महामेदा, काकोली, क्षीरकाकोली, ऋद्धि, वृद्धि (इनमें 6 जीवनीय में भी)।\n• अष्टवर्ग प्रतिनिधि (भावप्रकाश): जीवक-ऋषभक → विदारीकन्द; मेदा-महामेदा → शतावरी; काकोली-क्षीरकाकोली → अश्वगन्धा; ऋद्धि-वृद्धि → वाराहीकन्द।\n• मधुक (यष्टिमधु) — मधुर रस, शीत वीर्य; जीवनीय, सन्धानीय, वर्ण्य, कण्ठ्य आदि अनेक गणों में।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 4/9): जीवनीय महाकषाय के दस द्रव्य।\n• सुश्रुत (सु.सू. 38): समान द्रव्यों का 'काकोल्यादि गण' — जीवनीय, बृंहण, स्तन्यजनन।\n• भावप्रकाश (भा.प्र.नि. हरीतक्यादि वर्ग): अष्टवर्ग की दुर्लभता के कारण प्रतिनिधि द्रव्य।\nSummary: Shatavari is not in Jivaniya (it is the substitute for Meda-Mahameda).",
+      "ref": "च.सू. 4/9; सु.सू. 38"
+    }
+  ]
+}
