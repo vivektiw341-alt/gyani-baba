@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-14",
+  "day": 9,
+  "questions": [
+    {
+      "subject": "Modern · Surgery",
+      "type": "One-liner",
+      "q": "Charcot's triad (ज्वर सहित rigors, कामला और दक्षिण ऊर्ध्व उदर (RUQ) शूल) किस स्थिति का सूचक है?\nCharcot's triad (fever with rigors, jaundice and right upper quadrant pain) is indicative of?",
+      "options": [
+        "तीव्र पित्ताशयशोथ (Acute cholecystitis)\nAcute cholecystitis",
+        "तीव्र अग्न्याशयशोथ (Acute pancreatitis)\nAcute pancreatitis",
+        "आरोही पित्तवाहिनी शोथ (Ascending cholangitis)\nAscending cholangitis",
+        "अग्न्याशय शीर्ष का कर्कटार्बुद\nCarcinoma head of pancreas"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "Common bile duct में अवरोध (प्रायः पथरी) के साथ संक्रमण होने पर ascending cholangitis होता है, जिसमें ज्वर (rigors सहित), कामला और RUQ शूल — यह Charcot's triad मिलता है।\nObstruction of the CBD (usually a stone) with infection causes ascending cholangitis, presenting as Charcot's triad — fever with rigors, jaundice and RUQ pain.\n\nसम्बन्धित विषय —\n• Reynolds' pentad = Charcot's triad + hypotension (shock) + mental confusion → suppurative (toxic) cholangitis; तत्काल biliary decompression (ERCP) आवश्यक।\n• Charcot's triad (neurology) — nystagmus, intention tremor, scanning speech → Multiple sclerosis (भिन्न triad, भ्रमित न हों)।\n• Courvoisier's law: कामला के साथ palpable gallbladder हो तो कारण पथरी की अपेक्षा malignancy (जैसे carcinoma head of pancreas) अधिक सम्भव।\n• Murphy's sign → acute cholecystitis; Boas' sign → दाएँ scapula के नीचे hyperaesthesia (cholecystitis)।\n• Cullen's (periumbilical) व Grey Turner's (flank) ecchymosis → acute haemorrhagic pancreatitis।\n• Cholangitis का प्रमुख कारक जीवाणु — E. coli (gram-negative)।\nSummary: Charcot's triad = ascending cholangitis; add shock + confusion = Reynolds' pentad.",
+      "ref": "Bailey & Love's Short Practice of Surgery"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "Match the following",
+      "q": "सुश्रुत के षट् क्रियाकाल और उनके लक्षणों का सही मिलान कीजिए —\nMatch the Shat Kriyakala with their features as per Sushruta —\n\n| सूची-I (क्रियाकाल) | सूची-II (लक्षण) |\n|---|---|\n| 1. सञ्चय / Sanchaya | a. पूर्वरूप का प्रादुर्भाव / Appearance of prodromal features |\n| 2. प्रकोप / Prakopa | b. व्रणभाव, ज्वर-अतिसारादि का दीर्घकालानुबन्ध / Ulceration, chronicity of fever, diarrhoea etc. |\n| 3. स्थानसंश्रय / Sthanasamshraya | c. स्तब्धपूर्णकोष्ठता, पीतावभासता, मन्दोष्मता / Stiff-full abdomen, yellowish tinge, low warmth |\n| 4. भेद / Bheda | d. अम्लिका, पिपासा, परिदाह, अन्नद्वेष, हृदयोत्क्लेद / Sour eructation, thirst, burning, aversion to food, nausea |",
+      "options": [
+        "1-d, 2-c, 3-a, 4-b",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-c, 2-d, 3-b, 4-a",
+        "1-a, 2-d, 3-c, 4-b"
+      ],
+      "ans": 1,
+      "shloka": "सञ्चयं च प्रकोपं च प्रसरं स्थानसंश्रयम्। व्यक्तिं भेदं च यो वेत्ति दोषाणां स भवेद्भिषक्॥",
+      "exp": "सुश्रुत ने व्रणप्रश्न अध्याय में दोषों की छह अवस्थाएँ (क्रियाकाल) बताईं। सञ्चय में स्तब्धपूर्णकोष्ठता, पीतावभासता, मन्दोष्मता, अङ्गगौरव, आलस्य; प्रकोप में कोष्ठतोद-सञ्चरण, अम्लिका, पिपासा, परिदाह, अन्नद्वेष, हृदयोत्क्लेद; स्थानसंश्रय में पूर्वरूप; और भेद में व्रणभाव तथा ज्वर-अतिसारादि का दीर्घकालानुबन्ध होता है।\nSushruta describes six stages (Kriyakala) of dosha progression; Sanchaya shows stiff-full koshtha and yellowish tinge, Prakopa shows amlika, thirst, burning, Sthanasamshraya shows purvarupa and Bheda shows ulceration/chronicity.\n\nसम्बन्धित विषय —\n• क्रम: सञ्चय → प्रकोप → प्रसर → स्थानसंश्रय → व्यक्ति → भेद।\n• प्रसर: वात का विमार्गगमन व आटोप; पित्त का ओष, चोष, परिदाह, धूमायन; कफ का अरोचक, अविपाक, अङ्गसाद, छर्दि।\n• प्रसर के 15 प्रकार (वात, पित्त, कफ, रक्त के एकल व संयोग से)।\n• व्यक्ति = रूप (शोथ, अर्बुद, ग्रन्थि, विद्रधि, विसर्प आदि की स्पष्ट अभिव्यक्ति)।\n• 'सञ्चये च प्रकोपे च...' — उत्तरोत्तर अवस्था में व्याधि बलवान होती है; प्रथम अवस्था में ही चिकित्सा श्रेष्ठ।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 21): षट् क्रियाकाल का विस्तृत वर्णन — मूलतः व्रण के सन्दर्भ में, पर सभी रोगों पर लागू।\n• वाग्भट (अ.हृ.सू. 12): चय, प्रकोप, प्रशम — ऋतु अनुसार दोषावस्था; 'चयप्रकोपप्रशमाः' का वर्णन।\n• चरक (च.सू. 17): सञ्चय, प्रकोप व प्रशम का ऋतु-आधारित उल्लेख, पृथक् षट् क्रियाकाल नहीं।\nSummary: 1-c (Sanchaya), 2-d (Prakopa), 3-a (Sthanasamshraya = purvarupa), 4-b (Bheda).",
+      "ref": "सु.सू. 21/36"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "45 वर्षीय पुरुष ठण्डी हवा में यात्रा के बाद अचानक मुख का एक ओर टेढ़ा हो जाना, उसी ओर नेत्र पूरी तरह बन्द न होना, ग्रीवा व हनु में वेदना, वाक्-संग (बोलने में कठिनाई) तथा जल पीने पर मुख के कोने से जल गिरने की शिकायत लेकर आता है। चरक के अनुसार इस व्याधि में हितकर उपक्रम कौन-से हैं?\nA 45-year-old man, after travelling in cold wind, presents with sudden deviation of one side of the face, incomplete closure of the eye on that side, pain in the neck and jaw, difficulty in speech and dribbling of water from the angle of the mouth. As per Charaka, which measures are beneficial in this disease?",
+      "options": [
+        "तीक्ष्ण वमन, लङ्घन व रूक्ष स्वेद\nStrong emesis, fasting and dry fomentation",
+        "रक्तमोक्षण, शीत प्रदेह व तिक्त क्षीर\nBloodletting, cold application and bitter medicated milk",
+        "केवल विरेचन व संसर्जन क्रम\nOnly purgation followed by Samsarjana krama",
+        "नावन (नस्य), मूर्धतैल, तर्पण, नाडीस्वेद व आनूप मांस से उपनाह\nNasya, Murdhataila, Tarpana, Nadisweda and Upanaha with marshy-animal meat"
+      ],
+      "ans": 3,
+      "shloka": "अर्दिते नावनं मूर्ध्नि तैलं तर्पणमेव च। नाडीस्वेदोपनाहाश्चाप्यानूपपिशितैर्हिताः॥",
+      "exp": "मुख का एक ओर वक्र होना, नेत्र-निमीलन न होना, वाक्-संग, ग्रीवा-हनु वेदना — ये अर्दित (Facial palsy) के लक्षण हैं। चरक ने अर्दित में नावन (नस्य), मूर्धतैल, तर्पण, नाडीस्वेद और आनूप मांस से उपनाह को हितकर बताया है।\nDeviation of the face, inability to close the eye, speech difficulty and neck-jaw pain indicate Ardita (facial palsy); Charaka advises Nasya, Murdhataila, Tarpana, Nadisweda and Upanaha with marshy-animal meat.\n\nसम्बन्धित विषय —\n• अर्दित चरक के 80 वातज नानात्मज विकारों में सम्मिलित है।\n• सम्प्राप्ति: उच्च भाषण, कठोर भक्षण, हास्य, जृम्भा, भार वहन, विषम शयन आदि से कुपित वात मुख के अर्धभाग में स्थित होकर वक्रता उत्पन्न करता है।\n• अर्दित में नस्य सर्वप्रमुख उपक्रम (ऊर्ध्वजत्रुगत व्याधि)।\n• मूर्धतैल के 4 प्रकार: शिरोऽभ्यङ्ग, शिरःसेक (परिषेक), शिरःपिचु, शिरोबस्ति — उत्तरोत्तर बलवान।\n• आधुनिक तुल्य: Bell's palsy (LMN facial nerve palsy)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 28): अर्दित को वातज नानात्मज रोग मानकर नावन, मूर्धतैल, तर्पण, नाडीस्वेद, उपनाह का निर्देश।\n• सुश्रुत (सु.नि. 1): अर्दित के वातिक, पैत्तिक, श्लैष्मिक भेद; क्षीण, अनिमेषाक्ष, अव्यक्तभाषी, कम्पयुक्त तथा तीन वर्ष पुराना अर्दित असाध्य।\n• वाग्भट (अ.हृ.नि. 15; अ.हृ.चि. 21): अर्दित को वातव्याधि में मुखार्धगत रोग माना; चिकित्सा में नस्य, मूर्धतैल, श्रोत्र-अक्षि तर्पण।\nSummary: Ardita (facial palsy) → Nasya, Murdhataila, Tarpana, Nadisweda and Upanaha (Charaka).",
+      "ref": "च.चि. 28/99"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "रसरत्नसमुच्चय के अनुसार निम्न में से कौन-सा द्रव्य 'उपरस' वर्ग में नहीं आता?\nAs per Rasaratna Samuccaya, which of the following is NOT an Uparasa?",
+      "options": [
+        "हिङ्गुल\nHingula",
+        "कासीस\nKasisa",
+        "कङ्कुष्ठ\nKankushtha",
+        "गैरिक\nGairika"
+      ],
+      "ans": 0,
+      "shloka": "गन्धाश्मगैरिककासीसकाङ्क्षीतालशिलाञ्जनम्। कङ्कुष्ठं चेत्युपरसाश्चाष्टौ पारदकर्मणि॥",
+      "exp": "रसरत्नसमुच्चय ने 8 उपरस बताए — गन्धक, गैरिक, कासीस, काङ्क्षी (स्फटिका), ताल (हरताल), शिला (मनःशिला), अञ्जन और कङ्कुष्ठ। हिङ्गुल साधारण रस वर्ग में है, उपरस में नहीं।\nRRS lists 8 Uparasa — Gandhaka, Gairika, Kasisa, Kankshi (Sphatika), Tala (Haratala), Shila (Manahshila), Anjana and Kankushtha. Hingula belongs to Sadharana rasa, not Uparasa.\n\nसम्बन्धित विषय —\n• RRS वर्गीकरण: महारस (8), उपरस (8), साधारण रस (8)।\n• महारस: अभ्रक, वैक्रान्त, माक्षिक, विमल, शिलाजतु, सस्यक, चपल, रसक।\n• साधारण रस: कम्पिल्लक, गौरीपाषाण, नवसादर, कपर्द, वह्निजार, गिरिसिन्दूर, हिङ्गुल, मृद्दारशृङ्ग।\n• हिङ्गुल (HgS, cinnabar) से हिङ्गुलोत्थ पारद प्राप्त किया जाता है (ऊर्ध्वपातन)।\n• उपरसों का प्रयोग मुख्यतः पारदकर्म (जारण, बन्धन) में।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (र.र.स. 3/1): उपरस 8 — उपर्युक्त सूची; साधारण रस (र.र.स. 3/126-127) में हिङ्गुल।\n• रसतरंगिणी: उपरस वर्ग में भिन्न व्यवस्था; हिङ्गुल का पृथक् तरंग में वर्णन।\n• रसार्णव: रसक, गन्धक आदि को भिन्न रूप से 'उपरस' कहा — ग्रन्थानुसार वर्गीकरण भिन्न।\nSummary: As per RRS, Hingula is a Sadharana rasa, not an Uparasa.",
+      "ref": "र.र.स. 3/1"
+    },
+    {
+      "subject": "स्वस्थवृत्त",
+      "type": "श्लोक आधारित",
+      "q": "\"अभ्यङ्गमाचरेन्नित्यं स जराश्रमवातहा। ... शिरःश्रवणपादेषु तं विशेषेण शीलयेत्॥\" — अष्टांग हृदय के अनुसार अभ्यङ्ग किसमें वर्ज्य है?\n\"Abhyangam acharen nityam... shirah-shravana-padeshu tam visheshena shilayet\" — As per Ashtanga Hridaya, Abhyanga is contraindicated in?",
+      "options": [
+        "वातज शिरःशूल व पादशुष्कता\nVataja headache and dryness of feet",
+        "जरा व श्रम से पीड़ित\nThose afflicted by old age and fatigue",
+        "कफग्रस्त, कृतसंशुद्धि (शोधन के बाद) व अजीर्णी\nKapha-afflicted, just after Shodhana, and in indigestion",
+        "रूक्ष त्वचा वाले स्वस्थ व्यक्ति\nHealthy persons with dry skin"
+      ],
+      "ans": 2,
+      "shloka": "अभ्यङ्गमाचरेन्नित्यं स जराश्रमवातहा। दृष्टिप्रसादपुष्ट्यायुःस्वप्नसुत्वक्त्वदार्ढ्यकृत्॥ शिरःश्रवणपादेषु तं विशेषेण शीलयेत्। वर्ज्योऽभ्यङ्गः कफग्रस्तकृतसंशुद्ध्यजीर्णिभिः॥",
+      "exp": "वाग्भट ने अभ्यङ्ग को नित्य करने योग्य बताया, परन्तु कफग्रस्त (कफ प्रधान रोगी), कृतसंशुद्धि (वमन-विरेचनादि शोधन के तुरन्त बाद) और अजीर्ण में अभ्यङ्ग वर्ज्य है।\nVagbhata advises daily Abhyanga, but it is contraindicated in Kapha-afflicted persons, immediately after Shodhana and in indigestion.\n\nसम्बन्धित विषय —\n• अभ्यङ्ग के लाभ (अ.हृ.): जरा, श्रम व वातहर; दृष्टिप्रसाद, पुष्टि, आयु, सुस्वप्न, सुत्वक् व दार्ढ्य।\n• विशेष स्थान: शिर, श्रवण (कर्ण) व पाद।\n• दिनचर्या क्रम (अ.हृ.सू. 2): अभ्यङ्ग → व्यायाम → उद्वर्तन → स्नान।\n• उद्वर्तन: कफहर, मेदो-विलायन, अङ्गस्थिरता व त्वक्-प्रसादकर।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 2/8-9): शिर-श्रवण-पाद में विशेष; कफग्रस्त, कृतसंशुद्धि, अजीर्णी में वर्ज्य।\n• चरक (च.सू. 5): शिरस्तैल से केश-कपाल दृढ़ता; कर्णपूरण से हनु-मन्या-शिर-कर्ण शूल नाश; पादाभ्यङ्ग से पाद की खरता, स्तब्धता, रौक्ष्य, सुप्ति शान्त तथा दृष्टि-प्रसाद।\n• सुश्रुत (सु.चि. 24): अभ्यङ्ग दोषशमक, श्रमहर, दृष्टिप्रसादक; नवज्वर व अजीर्ण आदि में निषेध।\nSummary: Abhyanga is avoided in Kapha affliction, after Shodhana and in Ajirna (A.H.Su. 2/9).",
+      "ref": "अ.हृ.सू. 2/8-9"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): चरक के अनुसार पिप्पली का अतिमात्रा में (निरन्तर) प्रयोग नहीं करना चाहिए।\nAssertion (A): As per Charaka, Pippali should not be used excessively (continuously).\nकारण (R): पिप्पली रस में कटु होते हुए भी मधुर विपाकी, गुरु, नातिस्निग्ध-नात्युष्ण और प्रक्लेदी है; दीर्घकाल प्रयोग से दोष-सञ्चय करती है।\nReason (R): Though katu in rasa, Pippali is madhura in vipaka, guru, not very unctuous or hot, and prakledi; its prolonged use leads to accumulation of doshas.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "पिप्पल्यो हि कटुकाः सत्यो मधुरविपाका गुर्व्यो नात्यर्थं स्निग्धोष्णाः प्रक्लेदिन्यो भेषजाभिमताश्च, ताः सद्यः शुभाशुभकारिण्यो भवन्ति; आपातभद्राः प्रयोगसमसाद्गुण्यात्, दोषसञ्चयानुबन्धाः।",
+      "exp": "चरक ने रसविमान में पिप्पली, क्षार और लवण — इन तीन द्रव्यों का अतियोग निषिद्ध बताया। पिप्पली कटु होते हुए भी मधुर विपाकी, गुरु व प्रक्लेदी है, अतः तत्काल लाभ देती है पर दीर्घकाल प्रयोग से दोष-सञ्चय करती है। इसलिए R, A की सही व्याख्या है।\nCharaka forbids excessive use of three substances — Pippali, Kshara and Lavana. Pippali gives quick benefit but, being madhura vipaka, guru and prakledi, causes dosha accumulation on prolonged use; hence R explains A.\n\nसम्बन्धित विषय —\n• पिप्पली — Piper longum, कुल Piperaceae; पिप्पलीमूल = ग्रन्थिक।\n• आर्द्र पिप्पली कफकारक, शुष्क पिप्पली कफ-वातहर (भावप्रकाश)।\n• वर्धमान पिप्पली रसायन (च.चि. 1/3): पिप्पली की संख्या प्रतिदिन क्रमशः बढ़ाकर फिर घटाने का विधान।\n• क्षार का अतियोग: दृष्टि, पुंस्त्व, केश की हानि; लवण का अतियोग: खालित्य, पालित्य, वलि।\n• पिप्पली चरक में 'अग्र्य' — दीपनीय, पाचनीय, आनाहप्रशमन द्रव्यों में श्रेष्ठ (च.सू. 25)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.वि. 1/15-18): पिप्पली, क्षार, लवण — 'नातिउपयुञ्जीत'।\n• भावप्रकाश (हरीतक्यादि वर्ग): पिप्पली दीपनी, वृष्या, स्वादुपाका, रसायनी, अनुष्णा, कटुका, स्निग्धा; आर्द्रा कफप्रदा।\n• सुश्रुत (सु.सू. 46): पिप्पली कफ-वातहर, कटु रस, मधुर विपाक; आर्द्र पिप्पली श्लेष्मवर्धक।\nSummary: Both A and R are true; R correctly explains A (Ch.Vi. 1/15).",
+      "ref": "च.वि. 1/15"
+    },
+    {
+      "subject": "प्रसूति तन्त्र एवं स्त्री रोग · Clinical",
+      "type": "Clinical",
+      "q": "24 वर्षीय स्त्री को प्रत्येक मासिक चक्र में अत्यधिक वेदना होती है। आर्तव फेनिल (झागदार) होता है और अत्यन्त कठिनाई से निकलता है; रज के निकल जाने पर उसे लघुता (राहत) अनुभव होती है। रोगी वेगों के धारण की आदत बताती है। चरक के अनुसार निदान क्या है?\nA 24-year-old woman has severe pain with every menstrual cycle. The menstrual blood is frothy and expelled with great difficulty; she feels relief after the flow. She has a habit of suppressing natural urges. As per Charaka, what is the diagnosis?",
+      "options": [
+        "वातला योनिव्यापद्\nVatala yonivyapad",
+        "उदावर्तिनी योनिव्यापद्\nUdavartini yonivyapad",
+        "अरजस्का योनिव्यापद्\nArajaska yonivyapad",
+        "अचरणा योनिव्यापद्\nAcharana yonivyapad"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "वेग-धारण से ऊर्ध्वगामी (उदावृत) वायु योनि को पीडित कर रज को ऊपर की ओर धकेलता है; अतः फेनिल रज कठिनाई व वेदना से निकलता है और रज निकलने पर तत्क्षण सुख मिलता है — यह उदावर्तिनी योनिव्यापद् है।\nSuppression of urges makes Vata move upward, so frothy menstrual blood is expelled with pain and difficulty, with immediate relief after the flow — Udavartini yonivyapad (≈ spasmodic dysmenorrhoea).\n\nसम्बन्धित विषय —\n• चरक व सुश्रुत दोनों ने 20 योनिव्यापद् बताई।\n• वातज योनिव्यापद् (चरक): वातला, उदावर्तिनी, अचरणा, अतिचरणा, प्राक्चरणा, उपप्लुता, परिप्लुता, कर्णिनी — आदि वातप्रधान।\n• अरजस्का (पित्तज) — आर्तव का अभाव, कार्श्य, वैवर्ण्य।\n• चिकित्सा: वातानुलोमन, स्नेहन-स्वेदन, अनुवासन व उत्तरबस्ति; चरक ने उदावर्तिनी में त्रैवृत स्नेह का प्रयोग बताया।\n• आधुनिक तुल्य: Primary spasmodic dysmenorrhoea।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 30/25-26): वेगोदावर्तन से उदावर्तिनी; रज के निकलने पर तत्क्षण सुख।\n• सुश्रुत (सु.उ. 38): 'उदावर्ता' — फेनिल रज, कष्ट से स्राव; वातज 5 योनिरोगों में।\n• वाग्भट (अ.हृ.उ. 33): उदावर्तिनी को वातज योनिरोग माना, लक्षण चरकवत्।\nSummary: Painful, frothy, difficult menses with relief after flow = Udavartini yonivyapad.",
+      "ref": "च.चि. 30/25-26"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "Match the following",
+      "q": "शार्ङ्गधर के मान परिभाषा अनुसार सही मिलान कीजिए —\nMatch the units of measurement as per Sharangadhara's Mana paribhasha —\n\n| सूची-I (मान) | सूची-II (तुल्य मान) |\n|---|---|\n| 1. कुडव / Kudava | a. 2000 पल / 2000 Pala |\n| 2. तुला / Tula | b. 256 पल (4 आढक) / 256 Pala (4 Adhaka) |\n| 3. द्रोण / Drona | c. 4 पल / 4 Pala |\n| 4. भार / Bhara | d. 100 पल / 100 Pala |",
+      "options": [
+        "1-d, 2-c, 3-b, 4-a",
+        "1-c, 2-b, 3-d, 4-a",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-c, 2-d, 3-b, 4-a"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "शार्ङ्गधर मागध मान अनुसार: 2 प्रसृत = 1 कुडव (4 पल); 4 कुडव = 1 प्रस्थ; 4 प्रस्थ = 1 आढक; 4 आढक = 1 द्रोण (256 पल); 100 पल = 1 तुला; 20 तुला = 1 भार (2000 पल)।\nAs per Sharangadhara: Kudava = 4 Pala; Tula = 100 Pala; Drona = 4 Adhaka = 256 Pala; Bhara = 20 Tula = 2000 Pala.\n\nसम्बन्धित विषय —\n• क्रम: 1 पल = 4 कर्ष; 2 पल = 1 प्रसृत; 2 प्रसृत = 1 कुडव (अञ्जलि); 4 कुडव = 1 प्रस्थ (16 पल); 4 प्रस्थ = 1 आढक (64 पल); 4 आढक = 1 द्रोण; 2 द्रोण = 1 शूर्प; 2 शूर्प = 1 द्रोणी; 4 द्रोणी = 1 खारी।\n• 1 कर्ष = 1 तोला (≈ 12 g, CCRAS); 1 पल ≈ 48 g।\n• द्रव द्रव्यों में कुडव से आगे मान द्विगुण लिया जाता है (द्रवार्द्र-द्विगुण परिभाषा); आर्द्र (गीले) द्रव्य भी शुष्क से द्विगुण।\n• शार्ङ्गधर ने मागध मान (श्रेष्ठ) व कलिङ्ग मान दोनों बताए।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (शा.पू. 1): मागध मान — उपर्युक्त क्रम; परमाणु से आरम्भ।\n• चरक (च.क. 12): मान परिभाषा का वर्णन, मागध मान का अनुसरण; द्रोण = 4 आढक।\n• सुश्रुत: कलिङ्ग मान का प्रयोग — मानों में आंशिक भिन्नता।\nSummary: 1-c (Kudava 4 pala), 2-d (Tula 100 pala), 3-b (Drona 256 pala), 4-a (Bhara 2000 pala).",
+      "ref": "शा.पू. 1"
+    },
+    {
+      "subject": "Modern · Medicine",
+      "type": "Statement based",
+      "q": "Diabetes mellitus के निदान हेतु ADA मानदण्डों के सम्बन्ध में कथन —\nStatements regarding ADA diagnostic criteria for Diabetes mellitus —\nकथन 1 - Fasting plasma glucose ≥ 126 mg/dL\nStatement 1 - Fasting plasma glucose ≥ 126 mg/dL\nकथन 2 - HbA1c ≥ 6.5%\nStatement 2 - HbA1c ≥ 6.5%\nकथन 3 - 75 g OGTT के 2 घंटे बाद plasma glucose ≥ 200 mg/dL\nStatement 3 - 2-hour plasma glucose ≥ 200 mg/dL after 75 g OGTT\nकथन 4 - लक्षणयुक्त रोगी में random plasma glucose ≥ 180 mg/dL\nStatement 4 - Random plasma glucose ≥ 180 mg/dL in a symptomatic patient\nसही कथन चुनिए —\nChoose the correct statements —",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "ADA मानदण्ड: FPG ≥ 126 mg/dL (8 घंटे उपवास), HbA1c ≥ 6.5%, OGTT 2-h ≥ 200 mg/dL, अथवा classic लक्षणों के साथ random glucose ≥ 200 mg/dL। कथन 4 में 180 गलत है — सही मान 200 mg/dL है।\nADA criteria: FPG ≥126, HbA1c ≥6.5%, 2-h OGTT ≥200, or random ≥200 mg/dL with classic symptoms; statement 4 (180) is wrong.\n\nसम्बन्धित विषय —\n• Prediabetes: IFG = FPG 100–125 mg/dL; IGT = 2-h OGTT 140–199 mg/dL; HbA1c 5.7–6.4%।\n• लक्षण न हों तो निदान हेतु परीक्षण दोहराना आवश्यक (दो असामान्य परिणाम)।\n• Gestational DM (IADPSG/ADA one-step 75 g OGTT): fasting ≥ 92, 1-h ≥ 180, 2-h ≥ 153 mg/dL — कोई एक मान पर्याप्त। (भारत में DIPSI: 75 g, 2-h ≥ 140 mg/dL)।\n• Renal threshold for glucose ≈ 180 mg/dL — यही 180 का भ्रम उत्पन्न करता है।\n• Type 1 DM में autoantibodies: GAD65, ICA, IA-2, insulin autoantibodies।\nSummary: Correct = 1, 2 and 3; random glucose cut-off is 200 mg/dL, not 180.",
+      "ref": "Harrison's Principles of Internal Medicine (ADA Standards of Care)"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "One-liner",
+      "q": "चरक के अनुसार अतिस्थूल पुरुष के 'अष्ट दोषों' में निम्न में से कौन-सा सम्मिलित नहीं है?\nAs per Charaka, which of the following is NOT among the eight defects (Ashta dosha) of an obese person?",
+      "options": [
+        "जवोपरोध\nJavoparodha (reduced speed / agility)",
+        "कृच्छ्रव्यवायता\nKrichchhra-vyavayata (difficulty in sexual act)",
+        "अतिनिद्रा\nAtinidra (excessive sleep)",
+        "स्वेदाबाध\nSvedabadha (excessive sweating trouble)"
+      ],
+      "ans": 2,
+      "shloka": "तत्रातिस्थूलस्य तावदायुषो ह्रासो जवोपरोधः कृच्छ्रव्यवायता दौर्बल्यं दौर्गन्ध्यं स्वेदाबाधः क्षुदतिमात्रं पिपासातियोगश्चेति भवन्त्यष्टौ दोषाः।",
+      "exp": "चरक ने अतिस्थूल के आठ दोष बताए — आयु का ह्रास, जवोपरोध, कृच्छ्रव्यवायता, दौर्बल्य, दौर्गन्ध्य, स्वेदाबाध, क्षुद्-अतिमात्र और पिपासातियोग। अतिनिद्रा इस सूची में नहीं है।\nCharaka lists eight defects of the obese — reduced lifespan, reduced agility, difficult coitus, weakness, foul smell, excessive sweating, excessive hunger and excessive thirst; Atinidra is not among them.\n\nसम्बन्धित विषय —\n• अष्टौ निन्दित पुरुष: अतिदीर्घ, अतिह्रस्व, अतिलोम, अलोम, अतिकृष्ण, अतिगौर, अतिस्थूल, अतिकृश।\n• इनमें भी अतिस्थूल व अतिकृश विशेष निन्दित; अतिस्थूल अधिक निन्द्य माना गया।\n• स्थौल्य चिकित्सा: गुरु-अपतर्पण (गुरु च अपतर्पणं च); कार्श्य चिकित्सा: लघु-सन्तर्पण।\n• स्थौल्य में वात कोष्ठ में विशेष रूप से संचरित होकर अग्नि को बढ़ाता है — इसलिए क्षुद्-अतिमात्रता।\n• स्थौल्य हेतु त्रिफला, गुडूची, भद्रमुस्ता, तक्रारिष्ट, मधूदक, विडङ्ग, शिलाजतु आदि का प्रयोग।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 21/4): अतिस्थूल के 8 दोष; 'गुरु चातर्पणं चेष्टं स्थूलानां कर्शनं प्रति'।\n• सुश्रुत (सु.सू. 15): स्थौल्य को श्लेष्मल आहार व अव्यायाम-दिवास्वप्न जन्य; मेद केवल उदर में वृद्ध होकर रोग उत्पन्न करता है।\n• वाग्भट (अ.हृ.सू. 14): लङ्घन-बृंहण उपक्रम में स्थौल्य हेतु कर्शन चिकित्सा।\nSummary: Atinidra is not among the Ashta dosha of Atisthaulya (Ch.Su. 21/4).",
+      "ref": "च.सू. 21/4"
+    }
+  ]
+}
