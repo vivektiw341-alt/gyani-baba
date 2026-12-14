@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-15",
+  "day": 10,
+  "questions": [
+    {
+      "subject": "रसशास्त्र",
+      "type": "Statement based",
+      "q": "हिंगुल के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Hingula —\n\nकथन 1: रसरत्नसमुच्चय अनुसार हिंगुल 'साधारण रस' वर्ग में आता है।\nStatement 1: As per Rasaratna Samuccaya, Hingula belongs to the 'Sadharana Rasa' group.\nकथन 2: रासायनिक रूप से हिंगुल पारद का सल्फाइड (HgS) है।\nStatement 2: Chemically, Hingula is mercuric sulphide (HgS).\nकथन 3: हिंगुल रसरत्नसमुच्चय के 'महारस' वर्ग में सम्मिलित है।\nStatement 3: Hingula is included in the 'Maharasa' group of Rasaratna Samuccaya.\nकथन 4: हिंगुल के ऊर्ध्वपातन से प्राप्त पारद 'हिंगुलोत्थ (हिंगुलाकृष्ट) पारद' कहलाता है।\nStatement 4: Mercury obtained from Hingula by Urdhvapatana is called 'Hingulottha (Hingulakrishta) Parada'.\n\nसही कथन चुनिए —\nSelect the correct statements —",
+      "options": [
+        "केवल 1 और 3\nOnly 1 and 3",
+        "केवल 2 और 3\nOnly 2 and 3",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4",
+        "केवल 1, 2 और 4\nOnly 1, 2 and 4"
+      ],
+      "ans": 3,
+      "shloka": "कम्पिल्लश्चपलो गौरीपाषाणो नवसादरः। कपर्दो वह्निजारश्च गिरिसिन्दूरहिंगुलौ। मृद्दारशृङ्गमित्यष्टौ साधारणरसाः स्मृताः॥",
+      "exp": "रसरत्नसमुच्चय (र.र.स. 3) ने कम्पिल्लक, चपल, गौरीपाषाण, नवसादर, कपर्द, वह्निजार, गिरिसिन्दूर, हिंगुल और मृद्दारशृङ्ग को साधारण रस में गिना है — अतः कथन 1 सही, कथन 3 गलत। हिंगुल HgS (Cinnabar) है और इसके ऊर्ध्वपातन से प्राप्त शुद्ध पारद 'हिंगुलोत्थ पारद' कहलाता है — कथन 2 व 4 सही।\nRRS places Hingula among Sadharana Rasa (not Maharasa); it is HgS (cinnabar), and Parada extracted from it by Urdhvapatana is called Hingulottha Parada — hence 1, 2 and 4 are correct.\n\nसम्बन्धित विषय —\n• हिंगुल के भेद (र.र.स.): चर्मार, शुकतुण्ड व हंसपाद — हंसपाद श्रेष्ठ; रसतरङ्गिणी में खनिज (प्राकृतिक) व कृत्रिम भेद।\n• हिंगुल के पर्याय: दरद, म्लेच्छ, चूर्णपारद।\n• हिंगुल शोधन (रसतरङ्गिणी): आर्द्रक स्वरस अथवा निम्बू स्वरस की भावना।\n• हिंगुलोत्थ पारद को अनेक आचार्य शुद्ध पारद का सुगम स्रोत मानते हैं।\n• ऊर्ध्वपातन हेतु डमरु यन्त्र / विद्याधर यन्त्र का प्रयोग।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (र.र.स. 3): हिंगुल साधारण रस; महारस 8 (अभ्रक, वैक्रान्त, माक्षिक, विमल, शिलाजतु, सस्यक, चपल, रसक), उपरस 8 (गन्धक, गैरिक, कासीस, तुवरी, तालक, मनःशिला, अञ्जन, कंकुष्ठ)।\n• रसतरङ्गिणी (सदानन्द शर्मा): हिंगुल का पृथक् विस्तृत वर्णन, शोधन व हिंगुलोत्थ पारद निष्कासन विधि।\nSummary: Hingula = Sadharana Rasa (RRS), HgS; Urdhvapatana gives Hingulottha Parada → 1, 2, 4 correct.",
+      "ref": "र.र.स. 3"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 38 वर्षीय मन्दाग्नि वाला पुरुष, जो अतिसार से ठीक होने के तुरन्त बाद ही गुरु, स्निग्ध व अहितकर भोजन करने लगा, अब कभी अति पतला व कभी बंधा हुआ, आम युक्त, दुर्गन्धित, बार-बार मल त्याग, अरुचि, तृष्णा, आलस्य व दौर्बल्य की शिकायत करता है।\nPassage: A 38-year-old man with weak digestion, who resumed heavy, unctuous, unwholesome food immediately after recovering from diarrhoea, now complains of stools that are sometimes very loose and sometimes bound, with ama, foul smell, frequent evacuation, anorexia, thirst, lethargy and weakness.\n\nचरक के अनुसार मिलान कीजिए —\nMatch as per Charaka —\n\n| सूची-I | सूची-II |\n|---|---|\n| 1. व्याधि / Disease | a. अग्नि का अधिष्ठान, नाभि के ऊपर स्थित / Seat of Agni, above the umbilicus |\n| 2. ग्रहणी अंग / The organ Grahani | b. चार (वातज, पित्तज, कफज, सान्निपातिक) / Four (Vataja, Pittaja, Kaphaja, Sannipatika) |\n| 3. चरक अनुसार इसके भेद / Its types per Charaka | c. तक्र / Takra (buttermilk) |\n| 4. दीपन-ग्राही-लघु होने से श्रेष्ठ पथ्य / Best pathya, being Deepana-Grahi-Laghu | d. ग्रहणी दोष (ग्रहणी गद) / Grahani dosha (Grahani gada) |",
+      "options": [
+        "1-d, 2-a, 3-b, 4-c",
+        "1-d, 2-b, 3-a, 4-c",
+        "1-c, 2-a, 3-b, 4-d",
+        "1-a, 2-d, 3-c, 4-b"
+      ],
+      "ans": 0,
+      "shloka": "अग्न्यधिष्ठानमन्नस्य ग्रहणाद्ग्रहणी मता। नाभेरुपर्यह्यग्निबलेनोपष्टब्धोपबृंहिता॥ ... तक्रं तु ग्रहणीदोषे दीपनग्राहिलाघवात्॥",
+      "exp": "अतिसार निवृत्त होने के बाद भी मन्दाग्नि रहते हुए अहितकर आहार लेने से अग्नि दूषित होकर ग्रहणी को दूषित करती है; मल कभी अतिसृष्ट (पतला) कभी विबद्ध, आमयुक्त, बार-बार — यह ग्रहणी दोष (ग्रहणी गद) है। ग्रहणी अग्नि का अधिष्ठान है जो अन्न का ग्रहण (धारण) करती है और नाभि के ऊपर स्थित है (च.चि. 15/56)। चरक ने इसके चार भेद — वातज, पित्तज, कफज और सान्निपातिक — बताए (च.चि. 15/58) तथा दीपन, ग्राही व लघु होने से तक्र को श्रेष्ठ बताया (च.चि. 15/117)।\nImpaired Agni after diarrhoea, aggravated by unwholesome food, vitiates the Grahani, producing alternately loose and bound stools with ama — Grahani dosha. Grahani is the seat of Agni above the umbilicus; Charaka describes four types and praises Takra for being Deepana, Grahi and Laghu.\n\nसम्बन्धित विषय —\n• 'अतिसृष्टं विबद्धं वा द्रवं तदुपदिश्यते' — च.चि. 15/53, ग्रहणी गद में मल की प्रकृति।\n• पूर्वरूप: तृष्णा, आलस्य, बलक्षय, अन्न का विदाह, चिरपाक, कायगौरव।\n• चरक ने च.चि. 15 में 13 अग्नियों (1 जाठराग्नि + 5 भूताग्नि + 7 धात्वाग्नि) का वर्णन किया।\n• अग्र्य संग्रह: 'तक्राभ्यासो ग्रहणीदोषशोफार्शोघृतव्यापत्प्रशमनानाम्' (च.सू. 25/40)।\n• तक्र — मधुर विपाक होने से पित्त को दूषित नहीं करता, कषाय-उष्ण-विकासी-रूक्ष होने से कफ में, अम्ल होने से वात में हितकर।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 15): ग्रहणी के 4 भेद; 'ग्रहणीमाश्रितं रोगं...' — अग्नि दुष्टि मूल कारण; तक्र श्रेष्ठ।\n• सुश्रुत (सु.उ. 40): षष्ठी कला 'पित्तधरा' ही ग्रहणी है — आमाशय और पक्वाशय के मध्य स्थित।\n• वाग्भट (अ.हृ.नि. 8; अ.हृ.चि. 10): ग्रहणी को अग्नि का अधिष्ठान; चिकित्सा में तक्र प्रयोग (तक्रकल्प) विस्तार से।\n• माधवनिदान (मा.नि. 4): संग्रहग्रहणी और घटीयन्त्र ग्रहणी — अतिरिक्त भेदों का वर्णन।\nSummary: 1-d (Grahani dosha), 2-a (seat of Agni), 3-b (four types), 4-c (Takra).",
+      "ref": "च.चि. 15/53, 56, 58, 117"
+    },
+    {
+      "subject": "Modern · FMT",
+      "type": "Statement based",
+      "q": "Cadaveric spasm (instantaneous rigor) के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Cadaveric spasm (instantaneous rigor) —\n\nकथन 1: इसमें मृत्यु के बाद primary relaxation (प्रारम्भिक शिथिलता) की अवस्था नहीं होती।\nStatement 1: There is no stage of primary relaxation after death.\nकथन 2: यह प्रायः सम्पूर्ण शरीर की सभी मांसपेशियों को एक साथ प्रभावित करता है।\nStatement 2: It usually affects all the muscles of the whole body simultaneously.\nकथन 3: इसे मृत्यु के बाद कृत्रिम रूप से (artificially) उत्पन्न नहीं किया जा सकता।\nStatement 3: It cannot be produced artificially after death.\nकथन 4: डूबने (drowning) के मामलों में हाथ में घास/खरपतवार का कसकर पकड़ा होना इसका उदाहरण है।\nStatement 4: Weeds or grass tightly grasped in the hand in drowning cases are an example of it.\n\nसही कथन चुनिए —\nSelect the correct statements —",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 1, 3 और 4\nOnly 1, 3 and 4",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "Cadaveric spasm मृत्यु के क्षण ही उत्पन्न होने वाली मांसपेशियों की कठोरता है — इसमें primary relaxation नहीं होती, यह प्रायः केवल voluntary muscles के एक समूह (जैसे हाथ) तक सीमित रहती है (सम्पूर्ण शरीर नहीं — कथन 2 गलत), इसे कृत्रिम रूप से नहीं बनाया जा सकता, और डूबने में हाथ में घास/खरपतवार, आत्महत्या में हथियार की पकड़ इसके उदाहरण हैं।\nCadaveric spasm develops at the moment of death without primary flaccidity, usually involves only a group of voluntary muscles (e.g. hand), cannot be simulated, and is seen as weeds grasped in drowning or a weapon held in suicide — so 1, 3 and 4 are correct.\n\nसम्बन्धित विषय —\n• Medicolegal महत्त्व: मृत्यु के समय का अन्तिम कार्य (last act) दर्शाता है — suicide (हाथ में हथियार), homicide (हमलावर के बाल/कपड़ा), drowning (जीवित अवस्था में पानी में गिरने का प्रमाण)।\n• Predisposing: अचानक मृत्यु, तीव्र उत्तेजना, भय, थकान, सिर पर गोली, CNS injury।\n• Rigor mortis: Nysten's rule — सबसे पहले myocardium (involuntary), voluntary में सबसे पहले eyelids, फिर face, neck, trunk, upper limb, lower limb; अन्त में fingers/toes; उसी क्रम में समाप्त।\n• Rigor mortis में primary relaxation के बाद ही कठोरता आती है; कृत्रिम रूप से तोड़ने पर पुनः नहीं आती।\n• अन्य stiffness: Heat stiffness (protein coagulation, pugilistic attitude), Cold stiffness (fat solidification), Gas stiffness (putrefaction)।\nSummary: Cadaveric spasm — no primary relaxation, localised to a group of voluntary muscles, cannot be simulated; statements 1, 3, 4 correct.",
+      "ref": "Reddy's Essentials of Forensic Medicine & Toxicology"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"वक्ष्यन्ते कारणान्यष्टौ स्मृतिर्यैरुपजायते...\" — चरक के इस श्लोक में वर्णित स्मृति के आठ कारणों में निम्न में से कौन सम्मिलित नहीं है?\n\"Vakshyante karananyashtau smritir yair upajayate...\" — which of the following is NOT among the eight causes of Smriti (memory) described in this verse of Charaka?",
+      "options": [
+        "सादृश्य\nSadrishya (similarity)",
+        "प्रत्यक्ष\nPratyaksha (direct perception)",
+        "अभ्यास\nAbhyasa (repeated practice)",
+        "सत्त्वानुबन्ध\nSattvanubandha (concentration of mind)"
+      ],
+      "ans": 1,
+      "shloka": "वक्ष्यन्ते कारणान्यष्टौ स्मृतिर्यैरुपजायते। निमित्तरूपग्रहणात् सादृश्यात् सविपर्ययात्॥ सत्त्वानुबन्धादभ्यासाज्ज्ञानयोगात् पुनःश्रुतात्। दृष्टश्रुतानुभूतानां स्मरणात् स्मृतिरुच्यते॥",
+      "exp": "चरक ने स्मृति के आठ कारण बताए — निमित्तग्रहण, रूपग्रहण, सादृश्य, सविपर्यय (विपरीतता), सत्त्वानुबन्ध, अभ्यास, ज्ञानयोग और पुनःश्रुत। 'प्रत्यक्ष' एक प्रमाण है, स्मृति का कारण नहीं।\nCharaka lists eight causes of memory — Nimitta grahana, Rupa grahana, Sadrishya, Saviparyaya, Sattvanubandha, Abhyasa, Jnanayoga and Punahshruta; Pratyaksha is a pramana, not one of them.\n\nसम्बन्धित विषय —\n• स्मृति की परिभाषा: 'दृष्टश्रुतानुभूतानां स्मरणात् स्मृतिरुच्यते' — देखे, सुने व अनुभव किए हुए का स्मरण।\n• 'स्मृतिः सत्यं' — तत्त्वज्ञान से स्मृति, स्मृति से मोक्ष; स्मृति को मोक्ष का मार्ग कहा (च.शा. 1/146-147)।\n• स्मृतिभ्रंश — प्रज्ञापराध के तीन घटकों (धी, धृति, स्मृति विभ्रंश) में से एक (च.शा. 1/102)।\n• ज्ञानयोग = योगाभ्यास से उत्पन्न तत्त्वज्ञान; पुनःश्रुत = बार-बार सुनना।\n• मेध्य रसायन (मण्डूकपर्णी, यष्टीमधु, गुडूची, शंखपुष्पी) — स्मृति/मेधा वर्धक (च.चि. 1/3/30)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.शा. 1/148-149): स्मृति के 8 कारण।\n• चक्रपाणि (टीका): सविपर्यय = विपरीत वस्तु देखकर स्मरण (जैसे अत्यन्त कृश को देखकर स्थूल का स्मरण); सत्त्वानुबन्ध = मन की एकाग्रता।\n• न्याय सूत्र (गौतम): स्मृति के अनेक हेतु (प्रणिधान, निबन्ध, अभ्यास, लिङ्ग, लक्षण, सादृश्य आदि) — चरक का वर्णन इसी परम्परा के समान।\nSummary: Eight causes of Smriti (Ch.Sha. 1/148-149) — Pratyaksha is not among them.",
+      "ref": "च.शा. 1/148-149"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Match the following",
+      "q": "द्रव्य और उनके मुख्य प्रयोज्याङ्ग (प्रयुक्त अंग) का सही मिलान कीजिए —\nMatch the drugs with their main useful part (Prayojyanga) —\n\n| सूची-I (द्रव्य) | सूची-II (प्रयोज्याङ्ग) |\n|---|---|\n| 1. वासा / Vasa (Adhatoda vasica) | a. मूल / Root |\n| 2. अश्वगन्धा / Ashwagandha (Withania somnifera) | b. फल / Fruit |\n| 3. अर्जुन / Arjuna (Terminalia arjuna) | c. पत्र / Leaf |\n| 4. विडङ्ग / Vidanga (Embelia ribes) | d. त्वक् / Stem bark |",
+      "options": [
+        "1-a, 2-c, 3-d, 4-b",
+        "1-c, 2-a, 3-b, 4-d",
+        "1-d, 2-a, 3-c, 4-b",
+        "1-c, 2-a, 3-d, 4-b"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "वासा का पत्र (साथ में मूल व पुष्प), अश्वगन्धा का मूल, अर्जुन की त्वक् (छाल) और विडङ्ग का फल प्रमुख प्रयोज्याङ्ग हैं।\nThe main useful parts are — Vasa: leaf; Ashwagandha: root; Arjuna: stem bark; Vidanga: fruit.\n\nसम्बन्धित विषय —\n• वासा: कुल Acanthaceae; मुख्य घटक Vasicine (bronchodilator); रक्तपित्त व कास में श्रेष्ठ — 'वासायां विद्यमानायामाशायां जीवितस्य च। रक्तपित्ती क्षयी कासी किमर्थमवसीदति॥'\n• अश्वगन्धा: कुल Solanaceae; Withanolides; बल्य, रसायन, वाजीकर; अश्व (घोड़े) जैसी गन्ध व बल।\n• अर्जुन: कुल Combretaceae; हृद्य — Arjunolic acid; अर्जुन क्षीरपाक हृद्रोग में।\n• विडङ्ग: कुल Myrsinaceae (Primulaceae); Embelin; श्रेष्ठ कृमिघ्न — 'विडङ्गं कृमिघ्नानाम्' (च.सू. 25/40)।\n• अन्य प्रयोज्याङ्ग: कुटज — त्वक् व बीज (इन्द्रयव); बिल्व — बालफल (ग्राही); पुनर्नवा — मूल/पञ्चाङ्ग; ब्राह्मी — पञ्चाङ्ग।\n\nविभिन्न आचार्यों का मत —\n• भावप्रकाश निघण्टु: वासा — 'वासको वातकृत् स्वर्यः कफपित्तास्रनाशनः'; विडङ्ग — कृमिघ्न, कटु-तिक्त।\n• चरक (च.सू. 4): अश्वगन्धा बल्य व बृंहणीय महाकषाय में; विडङ्ग कृमिघ्न महाकषाय में।\n• चक्रदत्त (हृद्रोग चिकित्सा): अर्जुन त्वक् का क्षीरपाक व अर्जुन घृत का प्रयोग।\nSummary: Vasa–leaf, Ashwagandha–root, Arjuna–bark, Vidanga–fruit → 1-c, 2-a, 3-d, 4-b.",
+      "ref": "भा.प्र.नि. गुडूच्यादि व हरीतक्यादि वर्ग; द्रव्यगुण विज्ञान भाग-2 (प्रियव्रत शर्मा)"
+    },
+    {
+      "subject": "पञ्चकर्म · Clinical",
+      "type": "Clinical",
+      "q": "42 वर्षीय स्थूल, आलसी व्यक्ति, जो अधिक स्निग्ध, गुरु, शीत आहार लेता है और दिवास्वप्न करता है, को दोनों ऊरु (जांघों) में स्तब्धता, गुरुता, शीतता, जंघा-ऊरु में अत्यधिक ग्लानि तथा ऐसा अनुभव है मानो जांघें उसकी अपनी न हों। चरक के अनुसार इस रोगी के लिए सही कथन कौन-सा है?\nA 42-year-old obese, lazy person who takes excessive unctuous, heavy, cold food and sleeps by day has stiffness, heaviness and coldness of both thighs, marked fatigue of calves and thighs, and feels as if the thighs do not belong to him. As per Charaka, which statement is correct for this patient?",
+      "options": [
+        "तुरन्त स्नेहपान कराकर बस्ति देनी चाहिए\nImmediate Snehapana followed by Basti should be given",
+        "तीक्ष्ण विरेचन से ऊरुगत कफ का निर्हरण करना चाहिए\nStrong Virechana should be given to remove Kapha lodged in the thighs",
+        "स्नेहन, बस्ति, विरेचन व वमन वर्ज्य हैं; रूक्षण द्वारा कफ का क्षपण-शोषण करना चाहिए\nSnehana, Basti, Virechana and Vamana are contraindicated; Kapha should be reduced and dried by Rukshana",
+        "केवल वमन ही चिकित्सा है\nVamana alone is the treatment"
+      ],
+      "ans": 2,
+      "shloka": "तस्य न स्नेहनं कार्यं न बस्तिर्न विरेचनम्। न चैव वमनं यस्मात्तन्निबोधत कारणम्॥",
+      "exp": "जांघों में स्तम्भ, गुरुता, शीतता व 'अन्यनेय' (अपनी न लगना) की अनुभूति — यह ऊरुस्तम्भ है, जिसमें कफ-मेद-आम से आवृत वात ऊरु में स्थित होता है। चरक ने इसमें स्नेहन, बस्ति, विरेचन और वमन चारों का निषेध किया है (च.चि. 27/20) — स्नेहन-बस्ति कफ बढ़ाते हैं और विरेचन ऊरुगत कफ को नहीं निकाल पाता। चिकित्सा: नित्य संशमन, क्षपण, शोषण (च.चि. 27/25) — रूक्षण।\nStiff, heavy, cold thighs that feel foreign = Urustambha. Charaka forbids Snehana, Basti, Virechana and Vamana in it and advises constant Samshamana, Kshapana and Shoshana (Rukshana) of Kapha.\n\nसम्बन्धित विषय —\n• ऊरुस्तम्भ को 'आढ्यवात' भी कहते हैं; यह एकमात्र रोग जिसमें पञ्चकर्म निषिद्ध है।\n• रूक्ष आहार: यव, श्यामाक, कोद्रव, अलवण शाक (च.चि. 27/26)।\n• औषध: भल्लातक-पिप्पलीमूल-पिप्पली कल्क मधु के साथ (च.चि. 27/32); गोमूत्र में रात्रि भर रखा गुग्गुलु (च.चि. 27/36); क्षार, अरिष्ट, हरीतकी, पिप्पली।\n• बाह्य: गोमूत्र में पिसा सर्षप प्रलेप; वल्मीक मृत्तिका, करञ्ज, इष्टिका चूर्ण से रूक्ष उत्सादन।\n• व्यायाम: प्रातः कंकड़-बालू पर चलना, शीतल नदी में प्रतिस्रोत (धारा के विरुद्ध) तैरना (च.चि. 27/58-59)।\n• अति रूक्षण से वात प्रकोप हो तो स्नेह-स्वेद द्वारा प्रतिकार (च.चि. 27/40)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 27): पृथक् अध्याय; पञ्चकर्म निषेध, रूक्ष-कफक्षपण चिकित्सा।\n• सुश्रुत (सु.नि. 1; सु.चि. 5): 'आढ्यवात' नाम से वातव्याधि में वर्णन; स्नेहन वर्ज्य।\n• वाग्भट (अ.हृ.नि. 15): ऊरुस्तम्भ का वातव्याधि निदान में वर्णन; चिकित्सा में कफ-मेद क्षपण (रूक्षण)।\nSummary: Urustambha — all Shodhana (Snehana, Basti, Virechana, Vamana) contraindicated; treat with Rukshana/Kapha Kshapana.",
+      "ref": "च.चि. 27/17-20, 25"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत द्वारा वर्णित अष्ट व्रणवस्तुओं (व्रण के आश्रय स्थान) में निम्न में से कौन सम्मिलित नहीं है?\nWhich of the following is NOT among the eight Vrana-vastu (sites of ulcer) described by Sushruta?",
+      "options": [
+        "स्नायु\nSnayu (ligament/tendon)",
+        "कोष्ठ\nKoshtha (viscera)",
+        "मेद\nMeda (fat)",
+        "मर्म\nMarma (vital point)"
+      ],
+      "ans": 2,
+      "shloka": "त्वङ्मांससिरास्नाय्वस्थिसन्धिकोष्ठमर्माणीत्यष्टौ व्रणवस्तूनि।",
+      "exp": "सुश्रुत ने व्रण के आठ वस्तु (आश्रय) बताए — त्वक्, मांस, सिरा, स्नायु, अस्थि, सन्धि, कोष्ठ और मर्म। 'मेद' इनमें सम्मिलित नहीं है।\nSushruta lists eight sites of Vrana — skin, muscle, vessels, ligaments, bone, joint, viscera and vital points; Meda is not among them.\n\nसम्बन्धित विषय —\n• त्वक्गत व्रण सुखसाध्य; शेष वस्तुगत व्रण कृच्छ्रसाध्य (सु.सू. 22/4)।\n• व्रण की आकृतियाँ — आयत, चतुरस्र, वृत्त, त्रिपुटक — सुखसाध्य (सु.सू. 22/5)।\n• व्रणस्राव व्रणवस्तु और दोष के अनुसार भिन्न होता है — इसी कारण अध्याय का विषय व्रणस्राव विज्ञान।\n• व्रण चिकित्सा के 60 उपक्रम (सु.चि. 1)।\n• व्रण के 2 भेद — निज (शारीर) और आगन्तुज।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 22/3): अष्ट व्रणवस्तु।\n• चरक (च.चि. 25): व्रण चिकित्सा के 36 उपक्रम बताए (सुश्रुत के 60 के विपरीत)।\n• सुश्रुत में कोष्ठ = आमाशय, पक्वाशय आदि आशय/अन्तःअवयव — कोष्ठगत व्रण कृच्छ्रसाध्य।\nSummary: Eight Vrana-vastu = Twak, Mamsa, Sira, Snayu, Asthi, Sandhi, Koshtha, Marma — not Meda.",
+      "ref": "सु.सू. 22/3"
+    },
+    {
+      "subject": "Modern · PSM",
+      "type": "One-liner",
+      "q": "भारत के राष्ट्रीय कार्यक्रम अनुसार Vitamin A prophylaxis की प्रथम खुराक कब और कितनी दी जाती है?\nAs per India's national programme, when and how much is the first dose of Vitamin A prophylaxis given?",
+      "options": [
+        "9 माह पर, खसरा/MR टीके के साथ 1 लाख IU\nAt 9 months, 1 lakh IU along with Measles/MR vaccine",
+        "6 सप्ताह पर, 50,000 IU\nAt 6 weeks, 50,000 IU",
+        "जन्म के समय, 2 लाख IU\nAt birth, 2 lakh IU",
+        "16-24 माह पर, 2 लाख IU\nAt 16-24 months, 2 lakh IU"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "राष्ट्रीय टीकाकरण सारणी अनुसार Vitamin A की प्रथम खुराक 1 लाख IU, 9 माह पर Measles/MR के प्रथम टीके के साथ दी जाती है; फिर 16-18 माह पर 2 लाख IU (DPT booster/MR-2 के साथ) और उसके बाद प्रत्येक 6 माह पर 2 लाख IU, 5 वर्ष की आयु तक।\nThe first dose is 1 lakh IU at 9 months with Measles/MR-1; then 2 lakh IU at 16-18 months and every 6 months thereafter up to 5 years.\n\nसम्बन्धित विषय —\n• कुल 9 खुराक, कुल 17 लाख IU (1 + 8 × 2 लाख)।\n• Vitamin A का सबसे प्रारम्भिक लक्षण: Night blindness (रतौंधी); सबसे प्रारम्भिक नेत्र चिह्न: Conjunctival xerosis।\n• Bitot's spots — X1B; Keratomalacia — X3B; WHO classification of xerophthalmia (X1A से XF)।\n• Xerophthalmia चिकित्सा: निदान पर तुरन्त, अगले दिन और 2-4 सप्ताह बाद — 2 लाख IU (1 वर्ष से बड़े); 6-12 माह में 1 लाख IU; 6 माह से कम में 50,000 IU।\n• Vitamin A: oily solution, 1 ml = 1 लाख IU।\n• Measles में Vitamin A देने से mortality कम होती है।\nSummary: First Vitamin A dose = 1 lakh IU at 9 months with Measles/MR; total 9 doses up to 5 years.",
+      "ref": "Park's Textbook of Preventive & Social Medicine; National Immunization Schedule (MoHFW)"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): आसव निर्माण में औषध द्रव्यों का क्वाथ नहीं बनाया जाता।\nAssertion (A): In the preparation of Asava, a decoction (Kwatha) of the drugs is not prepared.\nकारण (R): शार्ङ्गधर के अनुसार अपक्व औषध और जल से सिद्ध मद्य 'आसव' है, जबकि क्वाथ से सिद्ध 'अरिष्ट' है।\nReason (R): As per Sharangadhara, the Madya prepared from uncooked drugs and water is 'Asava', whereas that prepared from Kwatha is 'Arishta'.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "यदपक्वौषधाम्बुभ्यां सिद्धं मद्यं स आसवः। अरिष्टः क्वाथसाध्यः स्यात्तयोर्मानं पलोन्मितम्॥",
+      "exp": "शार्ङ्गधर (म.ख. 10/2) के अनुसार अपक्व (बिना उबाले) औषध व जल से बना सन्धान आसव है और क्वाथ से बना अरिष्ट — इसलिए आसव में क्वाथ नहीं बनाया जाता; R, A की सही व्याख्या है।\nSharangadhara defines Asava as a fermented preparation from uncooked drugs and water and Arishta as one made from Kwatha — this directly explains why no decoction is made for Asava.\n\nसम्बन्धित विषय —\n• आसव-अरिष्ट की मात्रा (शार्ङ्गधर): 1 पल (व्यवहार में ≈ 40-48 ml)।\n• सन्धान कल्पना की परिभाषा: 'द्रवेषु चिरकालस्थं द्रव्यं यत् सन्धितं भवेत्। आसवारिष्टभेदैस्तु प्रोच्यते भेषजोचितम्॥' (शा.म.ख. 10/1)।\n• अन्य सन्धान: सीधु — इक्षुरस से (पक्व व अपक्व); सुरा — शालि-षष्टिक अन्न से; शुक्त/चुक्र — अम्ल सन्धान; काञ्जिक — धान्याम्ल।\n• सवीर्यता: आसव-अरिष्ट 'यथा यथा पुराणाः स्युः तथा तथा गुणवत्तराः' — पुराने होने पर अधिक गुणकारी।\n• संधान पूर्णता परीक्षा: जलती दीपशिखा का न बुझना, शब्द (बुदबुदाहट) बन्द होना, विशिष्ट गन्ध।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 25/49-50): 84 आसव योनि — 9 धान्य, 26 फल, 11 मूल, 20 सार, 10 पुष्प, 4 काण्ड, 2 पत्र, 1 त्वक्, 1 शर्करा।\n• सुश्रुत (सु.सू. 45): सुरा, मद्य, आसव, अरिष्ट आदि के गुणों का वर्णन मद्यवर्ग में।\n• भावप्रकाश: आसव-अरिष्ट की परिभाषा शार्ङ्गधरवत्।\nSummary: Asava = uncooked drugs + water; Arishta = Kwatha (Sharangadhara M.Kh. 10/2) → both true, R explains A.",
+      "ref": "शा.सं.म.ख. 10/1-2"
+    },
+    {
+      "subject": "प्रसूति तन्त्र एवं स्त्री रोग",
+      "type": "Match the following",
+      "q": "सुश्रुत के अनुसार गर्भ के मासानुमासिक विकास का सही मिलान कीजिए —\nMatch the month-wise development of the foetus as per Sushruta —\n\n| सूची-I (मास) | सूची-II (विकास) |\n|---|---|\n| 1. चतुर्थ मास / 4th month | a. ओज अस्थिर होता है / Ojas becomes unstable |\n| 2. पञ्चम मास / 5th month | b. बुद्धि की उत्पत्ति / Buddhi (intellect) develops |\n| 3. षष्ठ मास / 6th month | c. मन प्रतिबुद्धतर होता है / Manas becomes more awakened |\n| 4. अष्टम मास / 8th month | d. हृदय व्यक्त होने से चेतना धातु अभिव्यक्त, दौहृद / Heart manifests, consciousness expressed, Dauhrida |",
+      "options": [
+        "1-c, 2-d, 3-b, 4-a",
+        "1-d, 2-b, 3-c, 4-a",
+        "1-d, 2-c, 3-b, 4-a",
+        "1-a, 2-c, 3-b, 4-d"
+      ],
+      "ans": 2,
+      "shloka": "पञ्चमे मनः प्रतिबुद्धतरं भवति, षष्ठे बुद्धिः, सप्तमे सर्वाङ्गप्रत्यङ्गविभागः प्रव्यक्ततरः, अष्टमेऽस्थिरीभवत्योजः।",
+      "exp": "सुश्रुत के अनुसार चतुर्थ मास में गर्भहृदय के व्यक्त होने से चेतना धातु अभिव्यक्त होती है, इसलिए गर्भ इन्द्रियार्थों की इच्छा करता है और स्त्री 'द्विहृदया/दौहृदिनी' कहलाती है; पञ्चम में मन प्रतिबुद्धतर, षष्ठ में बुद्धि, सप्तम में सर्वाङ्ग-प्रत्यङ्ग विभाग प्रव्यक्ततर और अष्टम में ओज अस्थिर होता है।\nPer Sushruta: 4th month — heart and consciousness manifest (Dauhrida); 5th — mind more awakened; 6th — intellect; 8th — Ojas unstable.\n\nसम्बन्धित विषय —\n• तृतीय मास: हस्त, पाद व शिर की पाँच पिण्डकाएँ बनती हैं, अङ्ग-प्रत्यङ्ग विभाग सूक्ष्म।\n• अष्टम मास में ओज माता-गर्भ के बीच संचरण करता है — इस मास में जन्मा शिशु निरोज होने से प्रायः जीवित नहीं रहता; 'नैर्ऋत भाग' — अष्टम मास अप्रशस्त।\n• नवम से द्वादश मास तक प्रसव काल; इसके बाद गर्भ विकारी।\n• दौहृद की पूर्ति न होने पर गर्भ में विकृति (कुब्ज, कुणि, खञ्ज, जड, वामन आदि); दौहृद पूर्ति से वीर्यवान, दीर्घायु पुत्र।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.शा. 3/18): चतुर्थ में चेतना/दौहृद, पञ्चम में मन, षष्ठ में बुद्धि।\n• चरक (च.शा. 4/24): अष्टम मास में ओज का माता और गर्भ के बीच बार-बार आवागमन — अतः अष्टम मास अप्रशस्त।\n• वाग्भट (अ.हृ.शा. 1): अष्टम मास में ओज अस्थिर — सुश्रुतवत्।\n• डल्हण: 'मन प्रतिबुद्धतर' — चतुर्थ में व्यक्त चेतना पञ्चम में अधिक प्रबुद्ध।\nSummary: 4th–Hridaya/Chetana (Dauhrida), 5th–Manas, 6th–Buddhi, 8th–Ojas asthira → 1-d, 2-c, 3-b, 4-a.",
+      "ref": "सु.शा. 3/18 (मासानुमासिक गर्भवृद्धि)"
+    }
+  ]
+}
