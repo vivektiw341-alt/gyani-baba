@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-16",
+  "day": 11,
+  "questions": [
+    {
+      "subject": "स्वस्थवृत्त",
+      "type": "Match the following",
+      "q": "अष्टांग हृदय अनुसार अधारणीय वेग और उनके धारण से उत्पन्न रोगों की चिकित्सा का सही मिलान कीजिए —\nMatch the suppressed natural urge with the treatment advised for its suppression as per Ashtanga Hridaya —\n\n| सूची-I (वेग) | सूची-II (चिकित्सा) |\n|---|---|\n| 1. क्षवथु / Sneezing | a. लघु, स्निग्ध, उष्ण व अल्प भोजन / Light, unctuous, warm food in small quantity |\n| 2. क्षुधा / Hunger | b. स्वप्न, मद्य व प्रिय कथा / Sleep, wine and pleasing talk |\n| 3. निद्रा / Sleep | c. तीक्ष्ण धूम, अञ्जन, नावन, अर्कविलोकन / Strong smoking, collyrium, nasya, looking at the sun |\n| 4. बाष्प (अश्रु) / Tears | d. स्वप्न (निद्रा) व संवाहन / Sleep and gentle massage |",
+      "options": [
+        "1-c, 2-d, 3-a, 4-b",
+        "1-a, 2-c, 3-b, 4-d",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-b, 2-a, 3-d, 4-c"
+      ],
+      "ans": 2,
+      "shloka": "निद्राया मोहमूर्धाक्षिगौरवालस्यजृम्भिकाः। अङ्गमर्दश्च तत्रेष्टः स्वप्नः संवाहनानि च॥",
+      "exp": "वाग्भट (अ.हृ.सू. 4) ने प्रत्येक वेगधारणजन्य रोग की विशिष्ट चिकित्सा बताई — क्षवथु धारण (शिरःशूल, इन्द्रियदौर्बल्य, मन्यास्तम्भ, अर्दित) में तीक्ष्ण धूम, अञ्जन, नावन व अर्कविलोकन; क्षुधा धारण (अङ्गभङ्ग, अरुचि, ग्लानि, कार्श्य, शूल, भ्रम) में लघु-स्निग्ध-उष्ण-अल्प भोजन; निद्रा धारण (मोह, मूर्धा-अक्षि गौरव, आलस्य, जृम्भा, अङ्गमर्द) में स्वप्न व संवाहन; तथा बाष्प धारण (पीनस, अक्षिरोग, हृद्रोग, मन्यास्तम्भ, अरुचि, भ्रम, गुल्म) में स्वप्न, मद्य व प्रिय कथा।\nVagbhata prescribes: sneezing — teekshna dhuma, anjana, navana, arka-vilokana; hunger — light, unctuous, warm, small meals; sleep — sleep and samvahana; tears — sleep, wine and pleasant conversation.\n\nसम्बन्धित विषय —\n• शुक्र वेगधारण: स्रवण, गुह्यवेदना, श्वयथु, ज्वर, हृद्व्यथा, मूत्रसङ्ग, अङ्गभङ्ग, वृद्धि, अश्मरी, षण्ढता; चिकित्सा — ताम्रचूड (कुक्कुट), सुरा, शालि, बस्ति, अभ्यङ्ग, अवगाह, बस्तिशोधक द्रव्यों से सिद्ध क्षीर, प्रिय स्त्री।\n• जृम्भा धारण: 'जृम्भायाः क्षववद्रोगाः' — क्षवथुवत् रोग; सर्व वातघ्न विधि।\n• तृष्णा धारण: शोष, अङ्गसाद, बाधिर्य, सम्मोह, भ्रम, हृद्रोग — 'शीतः सर्वो विधिः'।\n• श्रमश्वास धारण: गुल्म, हृद्रोग, सम्मोह — विश्राम व वातघ्न क्रिया।\n• अ.हृ. में 13 अधारणीय वेग; उदीरण (बलपूर्वक प्रवर्तन) भी निषिद्ध।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 7): क्षवथु धारण में ऊर्ध्वजत्रुगत अभ्यङ्ग, स्वेद, धूम, नस्य, वातघ्न आहार व भोजनोत्तर घृत; निद्रा धारण में स्वप्न व संवाहन — वाग्भट के समान।\n• चरक (च.सू. 7/27-29): धारणीय वेग — लोभ, शोक, भय, क्रोध, मान, निर्लज्जता, ईर्ष्या, अतिराग, अभिध्या आदि मानसिक वेग।\n• सुश्रुत (सु.उ. 55 — उदावर्त प्रतिषेध): वेगधारण को उदावर्त का प्रमुख कारण माना; 13 प्रकार के उदावर्त।\nSummary: Kshavathu–c, Kshudha–a, Nidra–d, Bashpa–b → 1-c, 2-a, 3-d, 4-b.",
+      "ref": "अ.हृ.सू. 4"
+    },
+    {
+      "subject": "Modern · Paediatrics",
+      "type": "Match the following",
+      "q": "विकासात्मक माइलस्टोन (developmental milestones) और उनकी सामान्य आयु का सही मिलान कीजिए —\nMatch the developmental milestones with the usual age of attainment —\n\n| सूची-I (Milestone) | सूची-II (आयु / Age) |\n|---|---|\n| 1. Social smile | a. 2 माह / 2 months |\n| 2. Neck holding (head control) | b. 3 माह / 3 months |\n| 3. Transfers objects from one hand to other | c. 6 माह / 6 months |\n| 4. Pincer grasp | d. 9 माह / 9 months |",
+      "options": [
+        "1-a, 2-b, 3-c, 4-d",
+        "1-b, 2-a, 3-c, 4-d",
+        "1-a, 2-c, 3-b, 4-d",
+        "1-a, 2-b, 3-d, 4-c"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Social smile लगभग 2 माह, गर्दन पर नियन्त्रण (neck holding) 3 माह, वस्तु को एक हाथ से दूसरे हाथ में स्थानान्तरण 6 माह तथा pincer grasp (अंगूठा-तर्जनी पकड़) लगभग 9 माह पर विकसित होती है।\nSocial smile appears at ~2 months, head control at 3 months, transfer of objects at 6 months and pincer grasp at ~9 months.\n\nसम्बन्धित विषय —\n• Gross motor: sits with support 5-6 माह, sits without support 8 माह, stands holding furniture 9 माह, walks alone ~13 माह, runs 18 माह।\n• Fine motor: bidextrous reach 4 माह, unidextrous reach 6 माह, mature pincer grasp 12 माह, tower of 2 cubes 15 माह।\n• Social/adaptive: recognises mother 3 माह, stranger anxiety 6-7 माह, waves bye-bye 9 माह।\n• Language: cooing 3 माह, monosyllables 6 माह, bisyllables (mama/dada) 9 माह, 1-2 meaningful words 12 माह, 2-word sentences 2 वर्ष।\n• Primitive reflexes: Moro reflex 3-6 माह तक लुप्त; persistence = cerebral damage का संकेत।\n• Rule of thumb: जन्म भार 5 माह पर दुगुना, 1 वर्ष पर तिगुना, 2 वर्ष पर चौगुना।\nSummary: Social smile 2 mo, neck holding 3 mo, transfer 6 mo, pincer grasp 9 mo → 1-a, 2-b, 3-c, 4-d.",
+      "ref": "Ghai Essential Pediatrics"
+    },
+    {
+      "subject": "कौमारभृत्य · Clinical",
+      "type": "Clinical",
+      "q": "6 माह के शिशु की माता मल-मूत्र त्याग के बाद उसकी गुदा को ठीक से नहीं धोती और शिशु को नियमित स्नान भी नहीं कराती। शिशु के गुदा प्रदेश में तीव्र कण्डू है; खुजलाने से शीघ्र ही स्फोट व स्राव होकर सभी व्रण मिलकर एक घोर व्रण बन गए हैं। सुश्रुत के अनुसार निदान और कारणभूत दोष क्या है?\nThe mother of a 6-month-old infant does not wash the anal region properly after defecation/urination and does not bathe the sweating baby regularly. The baby has intense itching around the anus; scratching quickly produces vesicles and discharge, and the lesions merge into one severe ulcer. As per Sushruta, what is the diagnosis and the causative dosha?",
+      "options": [
+        "अहिपूतन — वात-पित्त\nAhiputana — Vata-Pitta",
+        "अहिपूतन — रक्त-कफ\nAhiputana — Rakta-Kapha",
+        "वृषणकच्छु — कफ-रक्त\nVrishana-kachchhu — Kapha-Rakta",
+        "पारिगर्भिक — कफ\nParigarbhika — Kapha"
+      ],
+      "ans": 1,
+      "shloka": "शकृन्मूत्रसमायुक्तेऽधौतेऽपाने शिशोर्भवेत्। स्विन्नस्यास्नाप्यमानस्य कण्डू रक्तकफोद्भवा॥ कण्डूयनात्ततः क्षिप्रं स्फोटाः स्रावश्च जायते। एकीभूतं व्रणैर्घोरं तं विद्यादहिपूतनम्॥",
+      "exp": "मल-मूत्र युक्त, बिना धोए अपान (गुदा) प्रदेश में तथा स्वेदयुक्त व स्नान न कराए गए शिशु में रक्त-कफ से कण्डू उत्पन्न होती है; खुजलाने से स्फोट, स्राव और व्रण मिलकर 'अहिपूतन' बनता है (सु.नि. 13 — क्षुद्ररोग)।\nIn an infant whose anal region remains unwashed and soiled with faeces and urine, Rakta and Kapha produce itching; scratching leads to vesicles, discharge and confluent ulceration — Ahiputana (a Kshudra roga per Sushruta), comparable to napkin (diaper) dermatitis.\n\nसम्बन्धित विषय —\n• अहिपूतन सुश्रुत के 44 क्षुद्ररोगों में से एक (सु.नि. 13)।\n• इसके तुरन्त बाद वर्णित 'वृषणकच्छु' — अस्नान व मलिनता से वृषण पर कण्डू-स्फोट-स्राव; श्लेष्म-रक्त प्रकोप से।\n• चिकित्सा सिद्धान्त: शिशु की गुदा की स्वच्छता, धात्री के स्तन्य का शोधन, त्रिफला/कषाय द्रव्य क्वाथ से प्रक्षालन, रसाञ्जन आदि का लेप व व्रणरोपण।\n• Modern correlate: Napkin (diaper) dermatitis — ammonia, friction, moisture; candidal superinfection में satellite lesions।\n• Parigarbhika (परिभव) — गर्भिणी माता का स्तन्य पीने से; वृषणकच्छु — वृषण पर; अतः विकल्प भिन्न हैं।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.नि. 13): अहिपूतन — रक्त-कफज, क्षुद्ररोग।\n• वाग्भट (अ.हृ.उ. 2 — बालामय प्रतिषेध): इसे 'गुदकुट्ट' नाम से वर्णित किया; मूल कारण मल-स्वेद युक्त गुदा।\n• माधवनिदान (क्षुद्ररोग निदान): सुश्रुत का ही श्लोक उद्धृत।\nSummary: Unwashed, soiled anus + no bathing → itching from Rakta-Kapha → Ahiputana (Su.Ni. 13).",
+      "ref": "सु.नि. 13"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Statement based",
+      "q": "चरक तिस्रैषणीय अध्याय के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Charaka's Tistraishaniya Adhyaya —\n\nकथन 1: त्रय उपस्तम्भ — आहार, स्वप्न (निद्रा) और ब्रह्मचर्य हैं।\nStatement 1: The three Upastambhas (sub-pillars of life) are Ahara, Swapna (sleep) and Brahmacharya.\nकथन 2: त्रिविध बल — सहज, कालज और युक्तिकृत है।\nStatement 2: The three types of Bala are Sahaja, Kalaja and Yuktikrita.\nकथन 3: त्रिविध औषध — दैवव्यपाश्रय, युक्तिव्यपाश्रय और सत्त्वावजय है।\nStatement 3: The three types of therapy are Daivavyapashraya, Yuktivyapashraya and Sattvavajaya.\nकथन 4: त्रय रोगमार्ग — शाखा, मर्मास्थिसन्धि और कोष्ठ हैं।\nStatement 4: The three Rogamargas are Shakha, Marma-asthi-sandhi and Koshtha.",
+      "options": [
+        "केवल कथन 1 और 2 सही\nOnly statements 1 and 2 are correct",
+        "केवल कथन 2, 3 और 4 सही\nOnly statements 2, 3 and 4 are correct",
+        "केवल कथन 1 और 3 सही\nOnly statements 1 and 3 are correct",
+        "सभी कथन (1, 2, 3 व 4) सही\nAll statements (1, 2, 3 and 4) are correct"
+      ],
+      "ans": 3,
+      "shloka": "त्रय उपस्तम्भा इति — आहारः, स्वप्नो, ब्रह्मचर्यमिति। ... त्रिविधं बलमिति — सहजं, कालजं, युक्तिकृतं च।",
+      "exp": "चरक सूत्रस्थान 11 (तिस्रैषणीय) में 'त्रिक' का वर्णन है — त्रय उपस्तम्भ (आहार, स्वप्न, ब्रह्मचर्य), त्रिविध बल (सहज, कालज, युक्तिकृत), त्रिविध औषध (दैवव्यपाश्रय, युक्तिव्यपाश्रय, सत्त्वावजय) तथा त्रय रोगमार्ग (शाखा, मर्मास्थिसन्धि, कोष्ठ) — चारों कथन सही हैं।\nCharaka Sutrasthana 11 enumerates these triads: three Upastambhas, three types of Bala, three types of Aushadha and three Rogamargas — all four statements are correct.\n\nसम्बन्धित विषय —\n• तीन एषणा: प्राणैषणा, धनैषणा, परलोकैषणा — प्रथम प्राणैषणा।\n• त्रीणि आयतनानि (रोग के कारण): असात्म्येन्द्रियार्थसंयोग, प्रज्ञापराध, परिणाम (काल)।\n• चतुर्विध परीक्षा: आप्तोपदेश, प्रत्यक्ष, अनुमान, युक्ति — 'युक्ति' प्रमाण केवल चरक ने स्वीकारा।\n• त्रिविध रोग: निज, आगन्तु, मानस; त्रिविध भिषक्: छद्मचर (भिषक्छद्मचर), सिद्धसाधित, वैद्यगुणयुक्त (सद्वैद्य)।\n• शाखा = रक्तादि धातु व त्वक् (बाह्य मार्ग); कोष्ठ = महास्रोतस् (आभ्यन्तर मार्ग); मध्यम मार्ग = मर्म-अस्थि-सन्धि (शिर, हृदय, बस्ति आदि)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 1/46): आयुर्वेद के त्रिस्तम्भ (त्रिदण्ड) — सत्त्व, आत्मा, शरीर।\n• वाग्भट (अ.हृ.सू. 7/52): 'आहारशयनाब्रह्मचर्यैर्युक्त्या प्रयोजितैः। शरीरं धार्यते नित्यमागारमिव धारणैः॥' — उपस्तम्भ को घर के स्तम्भ के समान बताया।\n• चक्रपाणि: 'उपस्तम्भ' — मुख्य स्तम्भ (वात-पित्त-कफ) को सहारा देने वाले उप-स्तम्भ।\n• सुश्रुत: रोगों का त्रिविध वर्गीकरण आध्यात्मिक, आधिभौतिक, आधिदैविक (सु.सू. 24)।\nSummary: All four triads (Upastambha, Bala, Aushadha, Rogamarga) are correctly stated per Ch.Su. 11.",
+      "ref": "च.सू. 11/35, 36, 48, 54"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "श्लोक आधारित",
+      "q": "\"माक्षिकस्य त्रयो भागा भागैकं सैन्धवस्य च। मातुलुङ्गद्रवैर्वाऽथ जम्बीरोत्थद्रवैः पचेत्॥\" — स्वर्णमाक्षिक के इस शोधन में पाक किस पात्र में और कब तक किया जाता है?\n\"Makshikasya trayo bhaga bhagaikam saindhavasya cha...\" — In this Shodhana of Swarna Makshika, in which vessel and up to what stage is the heating done?",
+      "options": [
+        "मृत्पात्र में — धूम निकलना बन्द होने तक\nIn an earthen pot — till fumes stop",
+        "लोहपात्र में, लौहदर्वी से चलाते हुए — रक्त (लोहित) वर्ण होने तक\nIn an iron pan, stirring with an iron ladle — till it turns red",
+        "ताम्रपात्र में — कृष्ण वर्ण होने तक\nIn a copper vessel — till it turns black",
+        "काचकूपी में — शीर्ष पर सिन्दूर जमने तक\nIn a glass bottle — till sublimate forms at the neck"
+      ],
+      "ans": 1,
+      "shloka": "माक्षिकस्य त्रयो भागा भागैकं सैन्धवस्य च। मातुलुङ्गद्रवैर्वाऽथ जम्बीरोत्थद्रवैः पचेत्॥ लोहपात्रे पचेत्तावल्लौहदर्व्या च चालयेत्। ...",
+      "exp": "स्वर्णमाक्षिक के 3 भाग और सैन्धव लवण 1 भाग को मातुलुङ्ग अथवा जम्बीर स्वरस के साथ लोहपात्र में, लौहदर्वी से चलाते हुए, तब तक पकाया जाता है जब तक सम्पूर्ण द्रव्य लोहित (रक्त/सिन्दूराभ) वर्ण का न हो जाए; फिर जल से प्रक्षालन कर शुद्ध माक्षिक प्राप्त होता है।\nThree parts Swarna Makshika with one part Saindhava are heated with Matulunga or Jambira juice in an iron pan, stirred with an iron ladle, until the whole mass turns red; it is then washed with water.\n\nसम्बन्धित विषय —\n• माक्षिक : सैन्धव = 3 : 1; द्रव — मातुलुङ्ग (बीजपूर) या जम्बीर स्वरस।\n• स्वर्णमाक्षिक = Copper pyrite (CuFeS₂); रजत माक्षिक = विमल समान (Iron pyrite) — भेद।\n• रसरत्नसमुच्चय वर्गीकरण में स्वर्णमाक्षिक 'महारस' वर्ग में।\n• मारण: शुद्ध माक्षिक को गन्धक के साथ कुलत्थ क्वाथ/मातुलुङ्ग स्वरस में मर्दन कर पुट।\n• उपयोग: पाण्डु, कामला, जीर्ण ज्वर, रक्तज विकार, रसायन; मात्रा ½-1 रत्ती (व्यवहार में 125-250 mg)।\n\nविभिन्न आचार्यों का मत —\n• रसेन्द्रसारसंग्रह / रसामृत (3/68-69): उपर्युक्त 3:1 विधि — 'यावत् सर्वं सुलोहितम्' तक पाक, फिर जल से प्रक्षालन।\n• रसेन्द्रचिन्तामणि: 'सिन्दूराभं भवेद्यावत्' — सिन्दूर समान वर्ण होने तक आयस पात्र में पाक।\n• रसरत्नसमुच्चय / रसेन्द्रचूडामणि: एरण्ड तैल व मातुलुङ्ग स्वरस में दोलायन्त्र स्वेदन द्वारा शोधन।\n• रसजलनिधि: ताम्रवर्ण होने तक पाक का उल्लेख।\nSummary: Makshika 3 : Saindhava 1 with citron/lemon juice, heated in an iron pan with iron ladle till red-hot/red colour, then washed.",
+      "ref": "रसेन्द्रसारसंग्रह; रसामृत 3/68-69"
+    },
+    {
+      "subject": "Modern · OBG",
+      "type": "One-liner",
+      "q": "Modified Bishop score (pre-induction cervical scoring) में निम्न में से कौन-सा parameter सम्मिलित नहीं है?\nWhich of the following parameters is NOT included in the (modified) Bishop score?",
+      "options": [
+        "Cervical dilatation\nग्रीवा का विस्फारण",
+        "Cervical effacement\nग्रीवा का समतलीकरण",
+        "Station of the presenting part\nप्रस्तुत भाग का स्टेशन",
+        "Fetal heart rate\nभ्रूण हृदय गति"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "Bishop score में 5 parameters हैं — cervical dilatation, effacement (या modified/Calder में cervical length), station of head, consistency और position of cervix; fetal heart rate इसमें सम्मिलित नहीं है।\nThe Bishop score assesses dilatation, effacement (cervical length in the Calder modification), station, consistency and position of the cervix; fetal heart rate is not part of it.\n\nसम्बन्धित विषय —\n• अधिकतम score 13; ≥6 (विशेषतः ≥8) favourable — induction सफल होने की सम्भावना अधिक।\n• Unfavourable cervix (<6) में cervical ripening — PGE2 gel (dinoprostone), misoprostol (PGE1), Foley catheter।\n• Effacement व dilatation प्रत्येक के 0-3 अंक; consistency व position के 0-2 अंक।\n• Induction की अन्य विधियाँ: ARM (amniotomy), oxytocin infusion, membrane sweeping।\n• Fetal heart rate — partograph व CTG में मूल्यांकन होता है, Bishop score में नहीं।\nSummary: Bishop score = dilatation, effacement, station, consistency, position — not FHR.",
+      "ref": "D.C. Dutta's Textbook of Obstetrics"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार 'पञ्चाङ्गी' बन्ध का प्रयोग किस प्रदेश में किया जाता है?\nAs per Sushruta, on which region is the 'Panchangi' bandage applied?",
+      "options": [
+        "जत्रु के ऊर्ध्व भाग में\nAbove the clavicle (Jatru-urdhva region)",
+        "हनु, शङ्ख व गण्ड प्रदेश में\nOn the jaw, temples and cheeks",
+        "चिबुक, नासा, ओष्ठ, अंस व बस्ति में\nOn the chin, nose, lips, shoulders and basti",
+        "अपाङ्ग (नेत्र के बाह्य कोण) में\nOn the outer canthi of the eyes"
+      ],
+      "ans": 0,
+      "shloka": "पञ्चाङ्गीं जत्रुण ऊर्ध्वम्",
+      "exp": "सुश्रुत (सु.सू. 18) ने 14 बन्ध बताए और प्रत्येक का स्थान निर्धारित किया — पञ्चाङ्गी बन्ध जत्रु (clavicle) के ऊर्ध्व भाग में बाँधा जाता है; खट्वा — हनु, शङ्ख, गण्ड में; गोफण — चिबुक, नासा, ओष्ठ, अंस, बस्ति में; चीन — अपाङ्ग में।\nSushruta lists 14 bandhas with specific sites: Panchangi above the clavicle; Khatva on jaw, temples and cheeks; Gophana on chin, nose, lips, shoulders and basti; China on the outer canthi.\n\nसम्बन्धित विषय —\n• 14 बन्ध: कोश, दाम, स्वस्तिक, अनुवेल्लित, प्रतोली (मुतोली), मण्डल, स्थगिका, यमक, खट्वा, चीन, विबन्ध, वितान, गोफण, पञ्चाङ्गी।\n• कोश — अङ्गुष्ठ-अङ्गुलि पर्व; दाम — सम्बाध (संकुचित) अङ्ग; स्वस्तिक — सन्धि, कूर्च, भ्रू, स्तनान्तर, तल, कर्ण।\n• अनुवेल्लित — शाखाओं (हाथ-पैर) पर; प्रतोली — ग्रीवा व मेढ्र; मण्डल — वृत्त (गोल) अङ्ग।\n• स्थगिका — अङ्गुष्ठ, अङ्गुलि व मेढ्र के अग्र; यमक — यमल (जुड़वाँ) व्रण; विबन्ध — पृष्ठ, उदर, उर; वितान — मूर्धा (शिर)।\n• बन्ध के तीन प्रकार — गाढ, सम, शिथिल (स्थान व दोषानुसार)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 18/17-18): 14 बन्धविशेष व उनके स्थान।\n• वाग्भट (अ.हृ.सू. 29): 'उत्सङ्ग' बन्ध जोड़कर 15 बन्ध बताए।\n• डल्हण: पञ्चाङ्गी — पाँच अङ्गों (पट्टियों/शाखाओं) वाला बन्ध, शिर-ग्रीवा प्रदेश हेतु।\nSummary: Panchangi bandha is applied above the clavicle (Su.Su. 18).",
+      "ref": "सु.सू. 18/17-18"
+    },
+    {
+      "subject": "रोग निदान · Clinical",
+      "type": "Clinical",
+      "q": "30 वर्षीय पुरुष को शीतल वायु के सम्पर्क में आने के बाद अचानक त्वचा पर बर्र (ततैया) के दंश जैसे उभरे हुए शोथ (wheals) हो गए हैं। साथ में अत्यधिक कण्डू, तोद (सुई चुभने जैसी पीड़ा), छर्दि, ज्वर और विदाह है। माधवनिदान के अनुसार निदान और प्रधान दोष क्या है?\nA 30-year-old man develops sudden raised swellings like wasp stings on the skin after exposure to cold wind, with intense itching, pricking pain, vomiting, fever and burning. As per Madhava Nidana, what is the diagnosis and the predominant dosha?",
+      "options": [
+        "उदर्द — कफाधिक\nUdarda — Kapha predominant",
+        "कोठ — पित्त-कफ\nKotha — Pitta-Kapha",
+        "शीतपित्त — वाताधिक\nSheetapitta — Vata predominant",
+        "शीतपित्त — पित्ताधिक\nSheetapitta — Pitta predominant"
+      ],
+      "ans": 2,
+      "shloka": "शीतमारुतसंस्पर्शात्प्रदुष्टौ कफमारुतौ। पित्तेन सह सम्भूय बहिरन्तर्विसर्पतः॥ वरटीदष्टसंस्थानः शोथः सञ्जायते बहिः। सकण्डूतोदबहुलश्छर्दिज्वरविदाहवान्॥",
+      "exp": "शीत मारुत के स्पर्श से दूषित कफ-वात, पित्त के साथ मिलकर बाहर-भीतर फैलते हैं; वरटी (बर्र) दंश जैसा शोथ, कण्डू, तोदबहुलता, छर्दि, ज्वर व विदाह — यह शीतपित्त है; माधव के अनुसार शीतपित्त में वात अधिक तथा उदर्द में कफ अधिक होता है।\nContact with cold wind vitiates Kapha and Vata which, combined with Pitta, produce wasp-sting-like wheals with itching, pricking pain, vomiting, fever and burning — Sheetapitta, in which Vata predominates (Udarda is Kapha-predominant).\n\nसम्बन्धित विषय —\n• उदर्द: उत्सङ्ग (उभरे), राग, कण्डू युक्त मण्डल; शिशिर ऋतु में वृद्धि; कफाधिक्य।\n• कोठ: असम्यक् वमन / छर्दि निग्रह आदि से; रक्तवर्ण, कण्डूयुक्त मण्डल जो क्षणिक उत्पन्न-नष्ट होते हैं (उत्कोठ — पुनः पुनः)।\n• पूर्वरूप: पिपासा, अरुचि, हृल्लास, देहसाद, अङ्गगौरव, रक्तलोचनता।\n• तोद, विदाह व छर्दि शीतपित्त में विशिष्ट — उदर्द से भेदक।\n• चिकित्सा: कटु तैल से अभ्यङ्ग, उष्ण जल स्नान, पटोल-निम्ब-वासा क्वाथ से वमन, त्रिफला-गुग्गुलु से विरेचन; हरिद्रा खण्ड प्रसिद्ध योग।\n• Modern correlate: Urticaria (cold urticaria) — histamine mediated।\n\nविभिन्न आचार्यों का मत —\n• माधव (मा.नि. 50): शीतपित्त, उदर्द, कोठ का पृथक् अध्याय — शीतपित्त वाताधिक, उदर्द कफाधिक।\n• चरक (च.सू. 20): उदर्द को कफज नानात्मज विकारों में; च.सू. 4 में उदर्दप्रशमन महाकषाय।\n• भावप्रकाश (म.ख.): माधव का अनुसरण; चक्रदत्त में शीतपित्त-उदर्द-कोठ की संयुक्त चिकित्सा।\n• चक्रपाणि: कोठ — वरटीदंशवत् शोथ, कण्डू व लोहित वर्ण, क्षणिक उत्पाद-विनाश।\nSummary: Cold-wind exposure + wasp-sting-like wheals with toda, chhardi, jwara, vidaha → Sheetapitta (Vata-predominant).",
+      "ref": "मा.नि. 50"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): गुडूची उष्णवीर्य होते हुए भी पित्तशामक है।\nAssertion (A): Guduchi, though Ushna virya, pacifies Pitta.\nकारण (R): गुडूची का विपाक मधुर तथा रस तिक्त-कषाय प्रधान है।\nReason (R): Guduchi has Madhura vipaka and a predominantly Tikta-Kashaya rasa.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "गुडूची कटुका तिक्ता स्वादुपाका रसायनी। संग्राहिणी कषायोष्णा लघ्वी बल्याग्निदीपिनी॥",
+      "exp": "गुडूची उष्णवीर्य होने से वात-कफ शामक है, किन्तु मधुर विपाक तथा तिक्त-कषाय रस के कारण पित्त का भी शमन करती है — इसी से त्रिदोषशामक है; अतः R, A की सही व्याख्या है।\nGuduchi is Ushna virya (Vata-Kapha pacifying), yet its Madhura vipaka and Tikta-Kashaya rasa make it Pitta-pacifying too — hence tridoshashamaka; R correctly explains A.\n\nसम्बन्धित विषय —\n• Tinospora cordifolia; कुल Menispermaceae; पर्याय — अमृता, अमृतवल्ली, छिन्नरुहा, कुण्डली, मधुपर्णी।\n• प्रयोज्याङ्ग: काण्ड (stem); गुडूची सत्व प्रसिद्ध।\n• निम्ब पर चढ़ी गुडूची (निम्ब-गुडूची) श्रेष्ठ मानी जाती है।\n• कर्म: रसायन, संग्राही, दीपन, ज्वरघ्न, दाहशामक, प्रमेहघ्न; वातरक्त व जीर्ण ज्वर में प्रमुख।\n• Active principles: Tinosporin, berberine, giloin; immunomodulator।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 25/40): 'अमृता सांग्राहिकवातहरदीपनीयश्लेष्मशोणितविबन्धप्रशमनानाम्' — अग्र्य द्रव्य।\n• चरक (च.सू. 4): अमृता वयःस्थापन महाकषाय में।\n• भावप्रकाश (गुडूच्यादि वर्ग): कटु-तिक्त-कषाय, स्वादुपाक, उष्ण, लघु, रसायन, संग्राही।\n• आयुर्वेदीय भेषज संहिता / आधुनिक द्रव्यगुण (API): गुण गुरु-स्निग्ध बताए — भावप्रकाश के 'लघ्वी' से भिन्न।\nSummary: Madhura vipaka + Tikta-Kashaya rasa make Ushna-virya Guduchi Pitta-shamaka → R explains A.",
+      "ref": "भा.प्र.नि. गुडूच्यादि वर्ग; च.सू. 25/40"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "One-liner",
+      "q": "शार्ङ्गधर के अनुसार अवलेह के सुपक्व (सिद्धि) लक्षणों में निम्न में से कौन-सा सम्मिलित नहीं है?\nAs per Sharangadhara, which of the following is NOT a sign of properly prepared (Siddha) Avaleha?",
+      "options": [
+        "तन्तुमत्त्व (तार बनना)\nTantumatva (thread formation)",
+        "जल में डालने पर तैरना\nFloating when put in water",
+        "दबाने पर मुद्रा (अंगुली का निशान) बनना\nFinger impression (Mudra) on pressing",
+        "गन्ध, वर्ण व रस की उत्पत्ति\nDevelopment of proper smell, colour and taste"
+      ],
+      "ans": 1,
+      "shloka": "सुपक्वे तन्तुमत्त्वं स्यादवलेहोऽप्सु मज्जति। खरत्वं पीडिते मुद्रा गन्धवर्णरसोद्भवः॥",
+      "exp": "शार्ङ्गधर (म.ख. 8) के अनुसार सुपक्व अवलेह में तन्तुमत्त्व, जल में डूबना (अप्सु मज्जति — तैरना नहीं), खरत्व, दबाने पर मुद्रा तथा गन्ध-वर्ण-रस की उत्पत्ति होती है; अतः 'जल में तैरना' सिद्धि लक्षण नहीं है।\nPer Sharangadhara, a well-cooked Avaleha forms threads, SINKS in water, is firm, retains a finger impression on pressing and develops proper smell, colour and taste — floating is not a sign of siddhi.\n\nसम्बन्धित विषय —\n• परिभाषा: 'क्वाथादीनां पुनः पाकाद् घनत्वं सा रसक्रिया। सोऽवलेहश्च लेहः स्यात्...' (शा.म.ख. 8/1)।\n• अनुपात (जहाँ योग में न दिया हो): सिता (शर्करा) चूर्ण से 4 गुना, गुड 2 गुना, द्रव 4 गुना — 'सिता चतुर्गुणा कार्या चूर्णाच्च द्विगुणो गुडः। द्रवं चतुर्गुणं दद्यात्' (शा.म.ख. 8/2)।\n• अनुपान: 'दुग्धमिक्षुरसो यूषः पञ्चमूलकषायकम्। वासाक्वाथो यथायोग्यमनुपानं प्रशस्यते॥'\n• सवीर्यता अवधि (शार्ङ्गधर): गुटिका व अवलेह — 1 वर्ष।\n• उदाहरण: च्यवनप्राश, अगस्त्य हरीतकी, कुटजावलेह, वासावलेह, ब्राह्म रसायन।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (म.ख. 8/3): तन्तुमत्त्व, अप्सु मज्जन, खरत्व, पीडिते मुद्रा, गन्ध-वर्ण-रसोद्भव।\n• भैषज्यरत्नावली: अतिरिक्त लक्षण — दर्वीप्रलेप (करछी पर चिपकना), क्षिप्तो न प्लवते, खरस्पर्श, सुखमर्द्य।\n• चरक: 'लेह' कल्पना अनेक योगों में (च्यवनप्राश — च.चि. 1/1/62-74) परन्तु सिद्धि लक्षणों का पृथक् संग्रह नहीं।\nSummary: Siddha Avaleha sinks in water (apsu majjati); floating is NOT a sign of proper cooking.",
+      "ref": "शा.सं.म.ख. 8/1-3"
+    }
+  ]
+}
