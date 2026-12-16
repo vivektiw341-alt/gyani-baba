@@ -348,5 +348,25 @@
   "status": "rejected",
   "first": "2026-12-12",
   "disc": false
+ },
+ "60682e366854e6d6c2bc38b7ef0f3992d015df2e93f251b00a64bd4319739432": {
+  "status": "hardcopy_only",
+  "first": "2026-12-16",
+  "disc": false
+ },
+ "9af85f7b7b23f736026a104eaca44e3399d77ce0252728e0b9d8449d5674497d": {
+  "status": "hardcopy_only",
+  "first": "2026-12-16",
+  "disc": false
+ },
+ "a6a5348674aad5fe2eee12e83dd39c5d4eb2c4ae46ebd20515e649636dad32ef": {
+  "status": "hardcopy_only",
+  "first": "2026-12-16",
+  "disc": false
+ },
+ "f5bf5d2c6bbd0462049569353eb0578e5f5ea3fcfa71c0c371753635108af2b6": {
+  "status": "hardcopy_only",
+  "first": "2026-12-16",
+  "disc": false
  }
 }
