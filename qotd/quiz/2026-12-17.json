@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-17",
+  "day": 12,
+  "questions": [
+    {
+      "subject": "चरक संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"कटुकः कटुकः पाके वीर्योष्णश्चित्रको मतः। तद्वद् ____ प्रभावात्तु विरेचयति मानवम्॥\" — चरक के इस श्लोक में रिक्त स्थान पर कौन-सा द्रव्य है, जो चित्रक के समान रस-विपाक-वीर्य होते हुए भी प्रभाव से विरेचन करता है?\n\"Chitraka is katu in rasa, katu in vipaka and ushna in virya; likewise ____ , but by prabhava it purges a man.\" — Which drug fills the blank in this verse of Charaka?",
+      "options": [
+        "त्रिवृत्\nTrivrit",
+        "दन्ती\nDanti",
+        "आरग्वध\nAragvadha",
+        "कटुकी\nKatuki"
+      ],
+      "ans": 1,
+      "shloka": "रसवीर्यविपाकानां सामान्यं यत्र लक्ष्यते। विशेषः कर्मणां चैव प्रभावस्तस्य स स्मृतः॥ कटुकः कटुकः पाके वीर्योष्णश्चित्रको मतः। तद्वद्दन्ती प्रभावात्तु विरेचयति मानवम्॥",
+      "exp": "चित्रक और दन्ती दोनों रस में कटु, विपाक में कटु और वीर्य में उष्ण हैं; फिर भी दन्ती विरेचन करती है और चित्रक नहीं — रस-वीर्य-विपाक समान होने पर भी कर्म का यह विशेष 'प्रभाव' है (च.सू. 26/67-68)।\nChitraka and Danti share katu rasa, katu vipaka and ushna virya, yet only Danti purges — this specific action despite identical rasa-virya-vipaka is Prabhava (Ch.Su. 26/67-68).\n\nसम्बन्धित विषय —\n• प्रभाव की परिभाषा: 'रसवीर्यविपाकानां सामान्यं यत्र लक्ष्यते। विशेषः कर्मणां चैव प्रभावः' (च.सू. 26/67)।\n• चरक के अन्य प्रभाव उदाहरण (च.सू. 26/69-70): विष का विषघ्न होना; ऊर्ध्वभागहर (वमन) व अनुलोमन (विरेचन) कर्म; मणियों का धारण से विविध कर्म।\n• 'प्रभावस्त्वचिन्त्य उच्यते' — प्रभाव तर्क से अचिन्त्य है; रस, गुण, वीर्य, विपाक 'चिन्त्य' हैं।\n• बलाबल क्रम: रस < विपाक < वीर्य < प्रभाव — समान बल होने पर प्रभाव सबसे बलवान (च.सू. 26/72)।\n• दन्ती (Baliospermum montanum) — मूल विरेचनार्थ; दन्ती-द्रवन्ती कल्प (च.क. 12) में इसके 48 योग।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 26/67-72): प्रभाव = समान रस-वीर्य-विपाक में कर्म विशेष; उदाहरण चित्रक-दन्ती।\n• सुश्रुत (सु.सू. 40-41): प्रभाव शब्द स्पष्ट रूप से नहीं; 'द्रव्य प्राधान्य' मानते हुए 'अचिन्त्य वीर्य' से समान भाव; वीर्य को प्रधान माना।\n• वाग्भट (अ.हृ.सू. 9/26): 'रसादिसाम्ये यत् कर्म विशिष्टं तत् प्रभावजम्' — उदाहरण: दन्ती रसादि में चित्रक तुल्य होकर भी विरेचक; मधुक व मृद्वीका, घृत व क्षीर के उदाहरण भी।\n• चक्रपाणि: प्रभाव = द्रव्य की 'शक्ति', जो द्रव्य के समस्त स्वरूप पर आश्रित है।\nSummary: Danti equals Chitraka in rasa, vipaka and virya, but purges by Prabhava (Ch.Su. 26/68).",
+      "ref": "च.सू. 26/67-68"
+    },
+    {
+      "subject": "Modern · Pharmacology",
+      "type": "Match the following",
+      "q": "विषाक्तता (poisoning/overdose) और उसके विशिष्ट antidote का सही मिलान कीजिए —\nMatch the poisoning/overdose with its specific antidote —\n\n| सूची-I (Poisoning) | सूची-II (Antidote) |\n|---|---|\n| 1. Heparin overdose | a. Atropine |\n| 2. Paracetamol poisoning | b. Fomepizole |\n| 3. Methanol poisoning | c. Protamine sulphate |\n| 4. Organophosphate poisoning | d. N-acetylcysteine |",
+      "options": [
+        "1-c, 2-b, 3-d, 4-a",
+        "1-d, 2-c, 3-b, 4-a",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-c, 2-d, 3-b, 4-a"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "Protamine sulphate (धनात्मक/basic protein) heparin (ऋणात्मक/acidic) से बंधकर उसे निष्क्रिय करता है; N-acetylcysteine glutathione की पूर्ति कर paracetamol के विषैले metabolite NAPQI को निष्क्रिय करता है; Fomepizole alcohol dehydrogenase को रोककर methanol से formic acid बनना रोकता है; Atropine organophosphate विषाक्तता के muscarinic लक्षणों को रोकता है।\nProtamine (basic) neutralises heparin (acidic); NAC replenishes glutathione to detoxify NAPQI; fomepizole inhibits alcohol dehydrogenase; atropine blocks muscarinic effects of OP poisoning.\n\nसम्बन्धित विषय —\n• 1 mg protamine ≈ 100 units heparin को निष्क्रिय करता है; LMWH पर आंशिक प्रभाव।\n• Warfarin overdose — Vitamin K1 (phytonadione), तत्काल हेतु prothrombin complex concentrate / FFP।\n• Organophosphate — Atropine (atropinisation तक) + Pralidoxime (2-PAM, cholinesterase reactivator; ageing से पहले); carbamate में pralidoxime प्रायः नहीं।\n• Paracetamol — Rumack-Matthew nomogram (4 घंटे का plasma level); NAC 8-10 घंटे के भीतर सर्वाधिक प्रभावी।\n• Methanol — ethanol भी ADH inhibitor; haemodialysis; folinic acid; ophthalmic toxicity (optic neuritis/blindness)।\n• Benzodiazepine — Flumazenil; Opioid — Naloxone; Iron — Desferrioxamine; Digoxin — Digibind (Fab fragments); Cyanide — Hydroxocobalamin / Amyl nitrite-sodium nitrite-sodium thiosulphate; Lead — Calcium disodium EDTA, DMSA।\nSummary: Heparin–Protamine, Paracetamol–NAC, Methanol–Fomepizole, OP–Atropine → 1-c, 2-d, 3-b, 4-a.",
+      "ref": "KD Tripathi — Essentials of Medical Pharmacology"
+    },
+    {
+      "subject": "शल्य तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "35 वर्षीय पुरुष को मूत्रत्याग के समय अत्यधिक वेदना होती है। वेदना से पीड़ित वह दाँत किटकिटाता (दन्तान् खादति) है, काँपता है, मेढ्र (शिश्न) को मसलता है, नाभि को दबाता है, लगातार कराहता है; मूत्रत्याग के समय अधोवायु व मल भी निकल जाता है और मूत्र बूँद-बूँद आता है। सुश्रुत के अनुसार निदान तथा अश्मरी का स्वरूप क्या होगा?\nA 35-year-old man has severe pain during micturition. In agony he grinds his teeth, trembles, squeezes his penis, presses his umbilicus and cries constantly; flatus and faeces escape while straining and urine dribbles drop by drop. As per Sushruta, what is the diagnosis and the nature of the calculus?",
+      "options": [
+        "श्लेष्मज अश्मरी — श्वेत, स्निग्ध, महत्, मधूकपुष्प वर्ण\nKaphaja ashmari — white, smooth, large, colour of Madhuka flower",
+        "पित्तज अश्मरी — रक्त-पीत-कृष्ण, भल्लातक अस्थि सदृश\nPittaja ashmari — reddish-yellow-black, like Bhallataka seed",
+        "वातज अश्मरी — श्याव, परुष, विषम, खर, कदम्बपुष्पवत् कण्टकाचित\nVataja ashmari — dusky, rough, irregular, hard, studded with spikes like a Kadamba flower",
+        "शुक्राश्मरी — केवल बालकों में, शुक्र वेगधारण से\nShukrashmari — only in children, from suppression of semen"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "वेदना की तीव्रता से दाँत किटकिटाना, कम्पन, मेढ्र मर्दन, नाभि पीडन, निरन्तर क्रन्दन, मूत्रत्याग के समय वायु व मल का निकलना तथा बूँद-बूँद मूत्र — ये सुश्रुत द्वारा वर्णित वातज अश्मरी के लक्षण हैं; इसकी अश्मरी श्याव, परुष, विषम, खर और कदम्बपुष्प की भाँति काँटों से युक्त होती है (सु.नि. 3)।\nTeeth grinding, trembling, squeezing the penis, pressing the navel, constant crying, passage of flatus and faeces with straining and dribbling urine describe Vataja ashmari; its stone is dusky, rough, irregular, hard and spiky like a Kadamba flower (Su.Ni. 3).\n\nसम्बन्धित विषय —\n• सुश्रुत अनुसार अश्मरी 4 प्रकार — श्लेष्मज, पित्तज, वातज और शुक्रज; सभी में कफ आधार ('सर्वाः श्लेष्माश्रयाः')।\n• श्लेष्मज: श्वेत, स्निग्ध, महती, मधूकपुष्प वर्ण; बस्ति में भारीपन, शीतता, छेदन-भेदन जैसी वेदना। प्रायः बालकों में।\n• पित्तज: रक्त-पीत-कृष्ण, भल्लातक अस्थि सदृश; मधुवर्ण; बस्ति में दाह-ऊष्मा।\n• शुक्राश्मरी: केवल वयस्कों (पुरुषों) में, शुक्र वेगधारण से; मूत्रकृच्छ्र, बस्ति वेदना, वृषण शोथ।\n• श्लेष्म, पित्त, वात अश्मरी प्रायः बालकों में (अल्पबस्ति, सुग्रह होने से)।\n• चिकित्सा क्रम (सु.चि. 7): प्रारम्भ में घृत, क्षार, कषाय, क्षीर व उत्तर बस्ति; असफल होने पर अश्मरी हरण शस्त्रकर्म — 'अप्रतीकार्य वैद्यस्य' मृत्यु तुल्य, अतः राजा की अनुमति लेकर।\n• Modern correlate: Vesical calculus — calcium oxalate (mulberry, spiky) stone; terminal haematuria, pain referred to tip of penis.\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.नि. 3): अश्मरी अष्ट महागदों में; 4 भेद (वातज, पित्तज, कफज, शुक्रज)।\n• चरक (च.चि. 26 — मूत्रकृच्छ्र प्रकरण): अश्मरी व शर्करा को मूत्रकृच्छ्र के 8 भेदों के अन्तर्गत वर्णित किया; शर्करा = अश्मरी का भग्न रूप।\n• वाग्भट (अ.हृ.नि. 9): सुश्रुत के समान 4 भेद; अश्मरी को 'महागद' माना।\nSummary: Agonising dysuria with teeth grinding, rubbing penis, pressing navel, passage of flatus → Vataja ashmari (dusky, rough, spiky like Kadamba flower).",
+      "ref": "सु.नि. 3"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "Statement based",
+      "q": "शिलाजतु के भेदों के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding the types of Shilajatu —\n\nकथन 1: चरक ने शिलाजतु के 4 भेद — स्वर्ण, रजत, ताम्र व आयस (लौह) — बताए हैं।\nStatement 1: Charaka described 4 types of Shilajatu — Swarna, Rajata, Tamra and Ayasa (Lauha).\nकथन 2: सुश्रुत ने शिलाजतु के 6 भेद बताए हैं, जिनमें त्रपु और सीस शिलाजतु भी सम्मिलित हैं।\nStatement 2: Sushruta described 6 types of Shilajatu, including Trapu and Sisa Shilajatu.\nकथन 3: रसरत्नसमुच्चय ने शिलाजतु के 2 भेद — गोमूत्रगन्धी व कर्पूरगन्धी — बताए हैं।\nStatement 3: Rasaratna Samuccaya described 2 types — Gomutragandhi and Karpuragandhi.\nकथन 4: रसरत्नसमुच्चय के अनुसार शिलाजतु 'उपरस' वर्ग में आता है।\nStatement 4: As per Rasaratna Samuccaya, Shilajatu belongs to the 'Uparasa' group.\n\nसही कथन चुनिए —\nSelect the correct statements —",
+      "options": [
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 1 और 4\nOnly 1 and 4",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 0,
+      "shloka": "हेमाद्याः सूर्यसन्तप्ताः स्रवन्ति गिरिधातवः। जत्वाभं मृदु मृत्स्नाच्छं यन्मलं तच्छिलाजतु॥",
+      "exp": "चरक ने ग्रीष्म में सूर्य-ताप से पर्वतों के स्वर्ण आदि धातुओं से स्रवित होने वाले जतु-सदृश मल को शिलाजतु कहा और 4 भेद (स्वर्ण, रजत, ताम्र, आयस) बताए (च.चि. 1/3/49-50); सुश्रुत ने त्रपु व सीस जोड़कर 6 भेद बताए (सु.चि. 13); रसरत्नसमुच्चय ने गोमूत्रगन्धी व कर्पूरगन्धी — 2 भेद बताए। रसरत्नसमुच्चय में शिलाजतु 'महारस' वर्ग में है, उपरस में नहीं — अतः कथन 4 असत्य।\nCharaka: 4 types; Sushruta: 6 (adds Trapu and Sisa); RRS: 2 (Gomutragandhi, Karpuragandhi). In RRS Shilajatu is a Maharasa, not an Uparasa — statement 4 is false.\n\nसम्बन्धित विषय —\n• RRS के 8 महारस: अभ्रक, वैक्रान्त, माक्षिक, विमल, शिलाजतु, सस्यक, चपल, रसक।\n• गोमूत्रगन्धी शिलाजतु — कृष्ण वर्ण, गोमूत्र गन्ध, औषधि हेतु श्रेष्ठ; ससत्व व निःसत्व दो उपभेद। कर्पूरगन्धी — श्वेत वर्ण (आधुनिक मत से potassium nitrate सदृश), मूत्रकृच्छ्र-अश्मरी में।\n• शिलाजतु परीक्षा: अग्नि में डालने पर लिङ्गाकार होकर निर्धूम जलना; जल में डालने पर तन्तु रूप में नीचे जाकर घुलना।\n• शोधन: त्रिफला क्वाथ / गोदुग्ध आदि में घोलकर आतप में सुखाना (सूर्यतापी विधि) या अग्नितापी विधि।\n• चरक: 'न सोऽस्ति रोगो भुवि साध्यरूपः शिलाह्वयं यं न जयेत् प्रसह्य' (च.चि. 1/3/64); प्रमेह, मेदोरोग, अश्मरी में श्रेष्ठ।\n• सेवन काल में कुलत्थ और कपोत (मांस) वर्ज्य।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 1/3/49-50): 4 भेद; रसायन प्रयोग हेतु।\n• सुश्रुत (सु.चि. 13): 6 भेद — स्वर्ण, रजत, ताम्र, त्रपु, सीस, आयस; प्रत्येक के रस भिन्न (स्वर्ण-मधुर-तिक्त, आयस-तिक्त-लवण आदि)।\n• रसरत्नसमुच्चय: 2 भेद — गोमूत्रगन्धी (ससत्व व निःसत्व), कर्पूरगन्धी; महारस वर्ग में।\n• रसतरंगिणी: स्वर्ण, रजत, ताम्र, लौह, नाग व वङ्ग — 6 भेद।\nSummary: Charaka 4, Sushruta 6, RRS 2 types; RRS places Shilajatu among Maharasa → statements 1, 2, 3 correct.",
+      "ref": "च.चि. 1/3/49-50; सु.चि. 13; र.र.स. 2"
+    },
+    {
+      "subject": "क्रिया शारीर",
+      "type": "Match the following",
+      "q": "चरक के अनुसार शरीर में धातु/मलों के अञ्जलि प्रमाण का सही मिलान कीजिए —\nMatch the body constituents with their quantity in Anjali as per Charaka —\n\n| सूची-I (द्रव्य) | सूची-II (अञ्जलि प्रमाण) |\n|---|---|\n| 1. शोणित (रक्त) / Shonita (blood) | a. 5 अञ्जलि / 5 Anjali |\n| 2. श्लेष्मा / Shleshma (Kapha) | b. 3 अञ्जलि / 3 Anjali |\n| 3. पित्त / Pitta | c. 8 अञ्जलि / 8 Anjali |\n| 4. वसा / Vasa | d. 6 अञ्जलि / 6 Anjali |",
+      "options": [
+        "1-d, 2-c, 3-a, 4-b",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-c, 2-d, 3-b, 4-a"
+      ],
+      "ans": 2,
+      "shloka": "दशोदकस्याञ्जलयः शरीरे स्वेनाञ्जलिप्रमाणेन, नव पूर्वस्याहारपरिणामधातोर्यं 'रस' इत्याचक्षते, अष्टौ शोणितस्य, सप्त पुरीषस्य, षट् श्लेष्मणः, पञ्च पित्तस्य, चत्वारो मूत्रस्य, त्रयो वसायाः, द्वौ मेदसः, एको मज्ज्ञः, मस्तिष्कस्यार्धाञ्जलिः, शुक्रस्य तावदेव प्रमाणं, तावदेव श्लैष्मिकस्यौजस इति।",
+      "exp": "चरक ने शरीरसंख्या शारीर में व्यक्ति की अपनी अञ्जलि से द्रव भावों का प्रमाण बताया — शोणित 8, श्लेष्मा 6, पित्त 5 और वसा 3 अञ्जलि (च.शा. 7/15)।\nCharaka quantifies the body's fluid constituents in the person's own Anjali — blood 8, Kapha 6, Pitta 5, Vasa 3 Anjali (Ch.Sha. 7/15).\n\nसम्बन्धित विषय —\n• पूर्ण क्रम: उदक 10 > रस 9 > रक्त 8 > पुरीष 7 > श्लेष्मा 6 > पित्त 5 > मूत्र 4 > वसा 3 > मेद 2 > मज्जा 1 > मस्तिष्क ½ = शुक्र ½ = श्लैष्मिक (पर) ओज ½ अञ्जलि।\n• क्रमशः एक-एक घटता क्रम — स्मरण सूत्र: 10 (उदक) से 1 (मज्जा) तक, फिर अर्धाञ्जलि के तीन।\n• 'स्वेनाञ्जलिप्रमाणेन' — प्रमाण व्यक्ति की अपनी अञ्जलि से; यह प्रमाण भी 'प्रकृतिस्थ' अवस्था का, वृद्धि-क्षय से परिवर्तनशील।\n• पर ओज: 8 बिन्दु (हृदय में) — च.सू. 17 (चक्रपाणि); अपर ओज: अर्धाञ्जलि।\n• शार्ङ्गधर मान: 1 अञ्जलि = 1 कुडव = 4 पल (≈192 ml)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.शा. 7/15): उपरोक्त अञ्जलि प्रमाण; 'पर ओज' अष्टबिन्दु व 'अपर ओज' अर्धाञ्जलि (चक्रपाणि)।\n• चक्रपाणि: 'स्वेनाञ्जलिप्रमाणेन' — प्रत्येक व्यक्ति का प्रमाण उसकी अपनी अञ्जलि से, अतः शरीरानुपाती।\n• सुश्रुत: अञ्जलि प्रमाण का वर्णन नहीं करते; रक्त को 'पञ्चम भूत' व धातुओं में प्रधान माना (सु.सू. 14)।\nSummary: Shonita 8, Shleshma 6, Pitta 5, Vasa 3 Anjali → 1-c, 2-d, 3-a, 4-b.",
+      "ref": "च.शा. 7/15"
+    },
+    {
+      "subject": "प्रसूति तन्त्र एवं स्त्री रोग",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): चरक के अनुसार नवम मास में गर्भिणी को मधुर औषध सिद्ध तैल से अनुवासन बस्ति देनी चाहिए तथा उसी तैल का पिचु योनि में रखना चाहिए।\nAssertion (A): As per Charaka, in the ninth month the pregnant woman should be given Anuvasana basti with oil processed with Madhura drugs, and a tampon (pichu) of the same oil should be placed in the vagina.\nकारण (R): इसका उद्देश्य गर्भस्थान व गर्भमार्ग का स्नेहन करना है, जिससे सुखप्रसव हो।\nReason (R): Its purpose is to lubricate the uterus and the birth passage, facilitating easy delivery.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "नवमे तु खल्वेनां मासे मधुरौषधसिद्धेन तैलेनानुवासयेत्, अतश्चैवास्यास्तैलात् पिचुं योनौ प्रणयेद्गर्भस्थानमार्गस्नेहनार्थम्।",
+      "exp": "चरक ने मासानुमासिक गर्भिणी परिचर्या में नवम मास में मधुर औषध सिद्ध तैल से अनुवासन तथा उसी तैल का योनि पिचु बताया है, जिसका प्रयोजन स्वयं 'गर्भस्थानमार्गस्नेहनार्थम्' कहा गया है — अतः A व R दोनों सत्य और R सही व्याख्या (च.शा. 8/32)।\nCharaka prescribes anuvasana with madhura-processed oil and a vaginal pichu of the same oil in the 9th month, explicitly 'to lubricate the uterus and birth passage' — both true, R explains A (Ch.Sha. 8/32).\n\nसम्बन्धित विषय —\n• चरक मासानुमासिक आहार (च.शा. 8/32): 1 — अनुपसंस्कृत क्षीर; 2 — मधुर औषध सिद्ध क्षीर; 3 — मधु-सर्पि युक्त क्षीर; 4 — क्षीर नवनीत अक्ष मात्रा (1 कर्ष); 5 — क्षीरसर्पि; 6 व 7 — मधुर औषध सिद्ध क्षीरसर्पि; 8 — सर्पिष्मती क्षीरयवागू; 9 — अनुवासन व योनि पिचु।\n• परिणाम: 'एवं... गर्भिणी स्निग्धा, बलवती, सुखमनुपद्रवा प्रसूयते' — कुक्षि, कटि, पार्श्व, पृष्ठ मृदु होते हैं, वात अनुलोम होता है, मल-मूत्र सुखपूर्वक निकलते हैं।\n• सूतिकागार प्रवेश — नवम मास के आरम्भ में।\n• गर्भिणी में शोधन (वमन, विरेचन) सामान्यतः निषिद्ध; अष्टम-नवम मास में बस्ति ही विधेय।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.शा. 8/32): अष्टम मास में सर्पिष्मती क्षीरयवागू; नवम मास में तैल अनुवासन व योनि पिचु।\n• सुश्रुत (सु.शा. 10/4): अष्टम मास में बदरोदक में बला, अतिबला, शतपुष्पा, पलल, पयस, दधि, मस्तु, तैल, लवण, मदनफल, मधु व घृत मिलाकर आस्थापन, फिर पयस व मधुर कषाय सिद्ध तैल से अनुवासन।\n• वाग्भट (अ.सं.शा. 3; अ.हृ.शा. 1): अनुवासन घृत/तैल से; नवम मास में मांसरस-ओदन आदि आहार।\n• हारीत: मासानुसार भिन्न आहार (पञ्चम में पायस आदि)।\nSummary: Charaka — 9th month anuvasana with madhura-siddha taila and vaginal pichu of the same oil, 'garbhasthana-marga-snehanartham' → A and R true, R explains A.",
+      "ref": "च.शा. 8/32"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 62 वर्षीय पुरुष, जो रूक्ष व अल्प आहार लेता है और रात्रि जागरण करता है, प्रातः उठने पर पाता है कि उसके शरीर का दायाँ आधा भाग (हाथ व पैर) अकर्मण्य और संज्ञाहीन (विचेतन) हो गया है; सन्धिबन्ध शिथिल हैं। अन्य कोई दोष-लक्षण नहीं हैं, केवल वात के लक्षण हैं।\nPassage: A 62-year-old man who takes dry, scanty food and keeps awake at night wakes to find the right half of his body (arm and leg) powerless and devoid of sensation, with loosened joints. Only features of Vata are present, without association of other doshas.\n\nमिलान कीजिए —\nMatch the following —\n\n| सूची-I | सूची-II |\n|---|---|\n| 1. व्याधि / Disease | a. स्नेहयुक्त स्वेदन व विरेचन / Swedana with snehana, and Virechana |\n| 2. चरक अनुसार चिकित्सा सूत्र / Line of treatment per Charaka | b. साध्य / Curable |\n| 3. सुश्रुत अनुसार अन्य दोष से संसृष्ट होने पर साध्यता / Prognosis per Sushruta when associated with another dosha | c. असाध्य (विवर्ज्य) / Incurable (to be rejected) |\n| 4. क्षयहेतुक (धातुक्षय जन्य) होने पर / When caused by dhatu-kshaya | d. पक्षाघात / Pakshaghata (hemiplegia) |",
+      "options": [
+        "1-d, 2-b, 3-a, 4-c",
+        "1-a, 2-d, 3-c, 4-b",
+        "1-d, 2-a, 3-c, 4-b",
+        "1-d, 2-a, 3-b, 4-c"
+      ],
+      "ans": 3,
+      "shloka": "गृहीत्वाऽर्धं तनोर्वायुः शिराः स्नायूर्विशोष्य च। पक्षमन्यतरं हन्ति सन्धिबन्धान् विमोक्षयन्॥ कृत्स्नोऽर्धकायस्तस्य स्यादकर्मण्यो विचेतनः।",
+      "exp": "वायु शरीर के अर्ध भाग को ग्रहण कर शिरा-स्नायुओं का शोषण करता है, सन्धिबन्धों को शिथिल कर एक पक्ष को नष्ट करता है — सम्पूर्ण अर्धकाय अकर्मण्य व विचेतन हो जाता है; यह पक्षाघात है (च.चि. 28/53-54)। चरक का चिकित्सा सूत्र: 'स्वेदनं स्नेहसंयुक्तं पक्षाघाते विरेचनम्' (च.चि. 28/100)। सुश्रुत: 'शुद्धवातहतं पक्षं कृच्छ्रसाध्यतमं विदुः। साध्यमन्येन संसृष्टमसाध्यं क्षयहेतुकम्' (सु.नि. 1/63)।\nVata seizing one half of the body dries the vessels and ligaments and loosens the joints, rendering that half powerless and insensate — Pakshaghata. Charaka: snehana-yukta swedana and virechana. Sushruta: pure-vata hemiplegia is very difficult, associated with another dosha curable, due to kshaya incurable.\n\nसम्बन्धित विषय —\n• पक्षाघात के पर्याय: पक्षवध, एकाङ्गरोग (सुश्रुत: 'एकाङ्गरोगं तं केचित्'); सर्वाङ्ग में होने पर 'सर्वाङ्गरोग'।\n• पक्षाघात एक नानात्मज वातव्याधि है; अर्दित भी अर्धमुख का पक्षाघात सदृश रोग।\n• चिकित्सा में मृदु विरेचन (स्नेह विरेचन), अनुवासन-निरूह बस्ति, नस्य, मूर्धतैल, अभ्यङ्ग, पिण्ड स्वेद; महामाष तैल, बलातैल, क्षीरबला तैल आदि।\n• Modern correlate: Hemiplegia (stroke — CVA); 'wakes up with weakness' → often ischaemic stroke.\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 28/53-54, 100): पक्षाघात लक्षण; चिकित्सा — स्नेहयुक्त स्वेदन व विरेचन।\n• सुश्रुत (सु.नि. 1/60-63): शुद्धवातज — कृच्छ्रसाध्यतम; अन्य दोष संसृष्ट — साध्य; क्षयहेतुक — असाध्य।\n• वाग्भट (अ.हृ.नि. 15/41): 'शुद्धवातहतः पक्षः कृच्छ्रसाध्यतमो मतः। कृच्छ्रस्त्वन्येन संसृष्टो विवर्ज्यः क्षयहेतुकः॥' — अन्य दोष संसृष्ट को सुश्रुत 'साध्य' व वाग्भट 'कृच्छ्र' कहते हैं; यही प्रमुख भेद है।\n• माधव निदान: सुश्रुत का मत उद्धृत।\nSummary: Pakshaghata; Charaka — sneha-yukta swedana + virechana; Sushruta — with another dosha curable, kshaya-janya incurable → 1-d, 2-a, 3-b, 4-c.",
+      "ref": "च.चि. 28/53-54, 100; सु.नि. 1/63"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार प्रतिसारणीय क्षार प्रयोग के बाद 'सम्यक् दग्ध' का लक्षण क्या है?\nAs per Sushruta, what is the sign of 'Samyak dagdha' (proper cauterisation) after application of Pratisaraniya kshara?",
+      "options": [
+        "पक्व तालफल समान वर्ण\nColour like a ripe Tala (palm) fruit",
+        "पक्व जाम्बव (जामुन) समान कृष्ण वर्ण व सन्नता (अवसाद)\nBlack colour like a ripe Jambu (Jamun) fruit with slight depression",
+        "ताम्र वर्ण, तोद, कण्डू व जाड्य\nCoppery colour, pricking pain, itching and numbness",
+        "दाह, पाक, राग, स्राव व अङ्गमर्द\nBurning, suppuration, redness, discharge and body ache"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "सुश्रुत के क्षारपाकविधि अध्याय के अनुसार क्षार से सम्यक् दग्ध होने पर स्थान पक्व जाम्बव (जामुन) फल के समान कृष्ण वर्ण का और कुछ अवसन्न (सन्नता) हो जाता है, साथ ही विकार का उपशम, लाघव व स्राव का अभाव होता है (सु.सू. 11)।\nPer Sushruta, properly kshara-cauterised tissue turns black like a ripe Jamun fruit with slight depression; the disease subsides, with lightness and no discharge (Su.Su. 11).\n\nसम्बन्धित विषय —\n• हीन दग्ध: ताम्र वर्णता, तोद, कण्डू, जाड्य व व्याधि वृद्धि।\n• अति दग्ध: दाह, पाक, राग, स्राव, अङ्गमर्द, क्लम, पिपासा, मूर्च्छा, मृत्यु तक।\n• क्षार निर्वापण (neutralisation): अम्लवर्ग (काञ्जी आदि) से परिषेक; तिल-मधुक कल्क घृत सहित लेप — 'क्षारो हि अम्लसंयोगात् माधुर्यं याति'।\n• क्षार 2 प्रकार — पानीय व प्रतिसारणीय; प्रतिसारणीय 3 — मृदु, मध्य, तीक्ष्ण।\n• क्षार के गुण: नातितीक्ष्ण-नातिमृदु, श्लक्ष्ण, पिच्छिल, शीघ्रग, सित (श्वेत), शिखरी, सुखनिर्वाप्य, अविष्यन्दी, नातिरुक्।\n• क्षार 'शस्त्रानुशस्त्राणां प्रधानतम' — छेदन, भेदन, लेखन करने व त्रिदोषघ्न होने से।\n• प्रयोग के बाद 'वाक्शत मात्रा' (100 मात्रा काल) तक प्रतीक्षा।\n• तुलना: अग्निकर्म में सम्यक् दग्ध (मांस दग्ध) — तालफल वर्ण, अनवगाढ, सुसंस्थित (सु.सू. 12)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 11): क्षार उपयोग, गुण, दोष, सम्यक्-हीन-अति दग्ध लक्षण व चिकित्सा विस्तार से।\n• वाग्भट (अ.हृ.सू. 30): सम्यक् क्षार दग्ध — 'पक्वजम्बूसवर्णता' व सन्नता; निर्वापण हेतु अम्ल व मधुर-शीत लेप — सुश्रुत के समान।\n• चरक: क्षार के अति प्रयोग का निषेध — 'पिप्पली क्षार लवण नात्युपयुञ्जीत' (च.वि. 1) — दृष्टि, पुंस्त्व व केशों की हानि।\nSummary: Proper kshara burn = black like ripe Jamun with slight depression; hina = coppery, itching; ati = burning, suppuration (Su.Su. 11).",
+      "ref": "सु.सू. 11"
+    },
+    {
+      "subject": "Modern · PSM",
+      "type": "One-liner",
+      "q": "Chandler's index किसका सूचक (measure) है?\nChandler's index is a measure of —",
+      "options": [
+        "Ascaris lumbricoides के प्रति ग्राम मल में अण्डों की संख्या\nNumber of Ascaris eggs per gram of stool",
+        "रक्त में malaria parasite density\nMalaria parasite density in blood",
+        "समुदाय में hookworm के प्रति ग्राम मल में औसत अण्डों की संख्या\nAverage number of hookworm eggs per gram of stool in the community",
+        "समुदाय में microfilaria rate\nMicrofilaria rate in the community"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "Chandler's index सम्पूर्ण जाँचे गए समुदाय (संक्रमित व असंक्रमित दोनों) में प्रति ग्राम मल में hookworm अण्डों की औसत संख्या है — यह समुदाय में hookworm के 'worm load' व public-health महत्त्व का सूचक है।\nChandler's index is the average number of hookworm eggs per gram of faeces for the entire population examined — an indicator of hookworm burden in the community.\n\nसम्बन्धित विषय —\n• Interpretation: < 200 — low (minor public-health problem); 200-250 — potentially dangerous; 250-300 — dangerous / increasing concern; > 300 — major public-health problem.\n• Hookworm (Ancylostoma duodenale, Necator americanus) — infective form filariform larva; skin penetration (ground itch); iron-deficiency (microcytic hypochromic) anaemia।\n• Treatment: Albendazole 400 mg single dose; National Deworming Day (10 Feb & 10 Aug) — 1-19 वर्ष के बच्चों को albendazole।\n• अन्य indices: Malaria — Annual Parasite Incidence (API), Slide Positivity Rate, Spleen rate; Filaria — microfilaria rate, filarial endemicity rate; Aedes — House index, Container index, Breteau index; Anopheles — man-hour density।\n• Sullivan's index — life expectancy free of disability; Pearl index — contraceptive failure per 100 woman-years।\nSummary: Chandler's index = average hookworm eggs per gram of stool in the community; >300 indicates a major public-health problem.",
+      "ref": "Park's Textbook of Preventive and Social Medicine"
+    },
+    {
+      "subject": "पञ्चकर्म",
+      "type": "Statement based",
+      "q": "अष्टांग हृदय अनुसार नस्य (मर्श व प्रतिमर्श) के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Nasya (Marsha and Pratimarsha) as per Ashtanga Hridaya —\n\nकथन 1: मर्श नस्य की उत्तम मात्रा 10 बिन्दु है।\nStatement 1: The maximum (uttama) dose of Marsha nasya is 10 drops.\nकथन 2: प्रतिमर्श नस्य की मात्रा 2 बिन्दु है।\nStatement 2: The dose of Pratimarsha nasya is 2 drops.\nकथन 3: प्रतिमर्श नस्य जन्म से मृत्यु पर्यन्त (आजन्ममरण) बस्ति की भाँति हितकर है।\nStatement 3: Pratimarsha nasya is beneficial from birth till death, like basti.\nकथन 4: 5 वर्ष के बालक को मर्श नस्य दिया जा सकता है।\nStatement 4: Marsha nasya can be given to a 5-year-old child.\n\nसही कथन चुनिए —\nSelect the correct statements —",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 1,
+      "shloka": "न नस्यमूनसप्ताब्दे नातीताशीतिवत्सरे। ... आजन्ममरणं शस्तः प्रतिमर्शस्तु बस्तिवत्॥",
+      "exp": "वाग्भट ने मर्श नस्य की मात्रा 10 (उत्तम), 8 (मध्यम) व 6 (हीन) बिन्दु तथा प्रतिमर्श की 2 बिन्दु बताई; प्रतिमर्श 'आजन्ममरणं शस्तः... बस्तिवत्' (अ.हृ.सू. 20/32)। किन्तु 7 वर्ष से कम व 80 वर्ष से अधिक आयु में (मर्श) नस्य निषिद्ध है — 'न नस्यमूनसप्ताब्दे नातीताशीतिवत्सरे' — अतः कथन 4 असत्य।\nVagbhata: Marsha 10/8/6 drops (uttama/madhyama/hina), Pratimarsha 2 drops, and pratimarsha is wholesome from birth to death like basti. Nasya (marsha) is contraindicated below 7 and above 80 years — statement 4 is false.\n\nसम्बन्धित विषय —\n• वाग्भट अनुसार नस्य के 3 प्रकार — विरेचन, बृंहण, शमन; स्नेह नस्य के 2 भेद — मर्श व प्रतिमर्श।\n• प्रतिमर्श के 14 (15) काल — प्रातः उठकर, दन्तधावन, गृह से बाहर निकलते समय, व्यायाम, व्यवाय, मार्ग गमन के बाद, मल-मूत्र त्याग, कवल, अञ्जन, भोजन व वमन के बाद, दिवास्वप्न व सायं।\n• प्रतिमर्श मात्रा का दूसरा मानक: इतना स्नेह कि हल्का सूँघने पर मुख में आ जाए ('ईषदुच्छिङ्घतः स्नेहो यावद्वक्त्रं प्रपद्यते' — सु.चि. 40)।\n• बिन्दु = तर्जनी के दो पर्व स्नेह में डुबोकर निकालने पर गिरने वाली बूँद।\n• नस्य काल (अ.हृ.): कफ में पूर्वाह्न, पित्त में मध्याह्न, वात में अपराह्न।\n• नस्य निषेध: भुक्तभक्त, अजीर्णी, पीतस्नेह, स्नातशिरा, नवप्रतिश्याय, गर्भिणी, सूतिका आदि।\n• अ.हृ.: 'न चोनाष्टादशे धूमः कवलो नोनपञ्चमे' — धूम 18 वर्ष से पूर्व नहीं, कवल 5 वर्ष से पूर्व नहीं।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 20): मर्श 10/8/6 बिन्दु; प्रतिमर्श 2 बिन्दु, आजन्ममरण।\n• सुश्रुत (सु.चि. 40): नस्य 5 प्रकार — नस्य, शिरोविरेचन, प्रतिमर्श, अवपीड, प्रध्मन; प्रतिमर्श की मात्रा — हल्का सूँघने पर मुख में आने तक।\n• चरक (च.सि. 9): नस्य 3 प्रकार — रेचन, तर्पण, शमन; नावन, अवपीड, ध्मापन, धूम, प्रतिमर्श — 5 भेद (कर्म अनुसार)।\n• शार्ङ्गधर: नस्य 2 प्रकार — रेचन (कर्षण) व स्नेहन (बृंहण); मर्श व प्रतिमर्श स्नेहन के भेद।\nSummary: Marsha 10 drops (uttama), Pratimarsha 2 drops and lifelong; no nasya below 7 years → statements 1, 2, 3 correct.",
+      "ref": "अ.हृ.सू. 20"
+    }
+  ]
+}
