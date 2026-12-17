@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<title>Spin &amp; Win · Ayurveda Quiz Challenge · Ayurveda Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800;900&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#23267A;--navy2:#15174F;--gold:#FFD43B;--red:#C0392B;--green:#1B7A2E;--ink:#1B1D3A}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(ellipse at 50% 20%,#3B3FB0 0%,#23267A 50%,#15174F 100%) fixed;color:#fff;font:15px/1.45 Montserrat,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+body:before{content:"";position:fixed;inset:0;background-image:radial-gradient(circle,rgba(255,212,59,.28) 1.4px,transparent 2px);background-size:26px 26px;pointer-events:none}
+.wrap{position:relative;max-width:480px;margin:0 auto;padding:14px 16px 28px;min-height:100%}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.brand{display:flex;align-items:center;gap:10px;justify-content:center}
+.brand img{width:48px;height:48px;border-radius:50%;background:#fff;object-fit:contain;flex:none}
+.brand b{font-family:"Playfair Display",serif;font-weight:900;font-size:21px;line-height:1.05;text-shadow:1px 1px 0 #E0B800,2px 2px 0 #15174F}
+.brand b span{color:var(--gold);display:block;font-size:17px}
+.kicker{text-align:center;margin-top:12px;font-family:Anton,sans-serif;font-size:30px;letter-spacing:1px;line-height:1;color:#fff;text-shadow:2px 2px 0 var(--red)}
+.badge{display:block;width:max-content;margin:8px auto 0;background:var(--gold);color:var(--navy2);border-radius:99px;padding:3px 18px;font-family:Anton,sans-serif;font-size:20px;letter-spacing:2px;box-shadow:0 3px 0 #9C7C00}
+.card{background:#fff;color:var(--ink);border-radius:18px;padding:18px;margin-top:16px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+.card h2{margin:0 0 4px;font-size:18px;font-weight:900;color:var(--navy)}
+.muted{color:#5a5d7a;font-size:13px}
+label{display:block;font-weight:800;font-size:13px;margin:12px 0 4px;color:var(--navy)}
+input{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:2px solid #d5d7ee;border-radius:10px;color:var(--ink)}
+.err{color:var(--red);font-size:13px;font-weight:700;min-height:18px;margin-top:6px}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:14px;font-family:Anton,sans-serif;font-size:22px;letter-spacing:1.5px;background:var(--red);color:#fff;box-shadow:0 5px 0 #7E1F16;margin-top:12px}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #7E1F16}
+.btn.gold{background:var(--gold);color:var(--navy2);box-shadow:0 5px 0 #9C7C00}
+.btn.green{background:#25D366;color:#073B1C;box-shadow:0 5px 0 #138A42}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);box-shadow:none;font-size:17px}
+.rules{display:flex;gap:8px;margin-top:14px}
+.rules div{flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:8px 4px;text-align:center;font-size:11px;font-weight:800;letter-spacing:.5px}
+.rules b{display:block;font-family:Anton,sans-serif;font-size:22px;color:var(--gold);font-weight:400;letter-spacing:1px}
+.wheelbox{position:relative;width:min(88vw,360px);aspect-ratio:1;margin:22px auto 0}
+.wheelbox svg{position:absolute;inset:0;width:100%;height:100%}
+#wheel{transition:transform 4.2s cubic-bezier(.12,.8,.15,1);transform-origin:50% 50%}
+.hub{position:absolute;left:50%;top:50%;width:22%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#fff;border:4px solid var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.hub img{width:86%;height:86%;object-fit:contain}
+.wheelbox svg.pointer{position:absolute;inset:auto;left:50%;top:-18px;transform:translateX(-50%);width:13%;height:auto;filter:drop-shadow(0 3px 2px rgba(0,0,0,.4));z-index:2}
+.landed{text-align:center;margin-top:14px;min-height:64px}
+.landed small{display:block;font-size:12px;font-weight:800;letter-spacing:2px;color:var(--gold)}
+.landed strong{font-family:Anton,sans-serif;font-size:34px;letter-spacing:1.5px}
+.qtop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.subj{background:var(--gold);color:var(--navy2);font-weight:900;border-radius:99px;padding:3px 12px;font-size:13px;letter-spacing:1px}
+.clock{font-family:Anton,sans-serif;font-size:30px;letter-spacing:1px}
+.clock.low{color:#FF6B5E}
+.bar{height:10px;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#FF9F1C);width:100%;transition:width 1s linear}
+.qnum{font-size:12px;font-weight:800;letter-spacing:1.5px;color:var(--gold);margin-top:14px}
+.qtext{font-size:18px;font-weight:800;line-height:1.35;margin-top:4px}
+.opts{display:grid;gap:10px;margin-top:14px}
+.opt{border:0;background:#fff;color:var(--ink);text-align:left;font-size:16px;font-weight:700;border-radius:12px;padding:13px 14px;box-shadow:0 4px 0 rgba(0,0,0,.25);display:flex;gap:10px;align-items:center}
+.opt em{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:#ECEEFB;color:var(--navy);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:13px}
+.opt.ok{background:#2ECC71;color:#fff}.opt.ok em{background:#fff;color:#1B7A2E}
+.opt.no{background:#FF6B5E;color:#fff}.opt.no em{background:#fff;color:var(--red)}
+.opt:disabled{cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;margin-top:16px}
+.dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25)}
+.dots i.ok{background:#2ECC71}.dots i.no{background:#FF6B5E}.dots i.cur{background:var(--gold)}
+.result{text-align:center}
+.score{font-family:Anton,sans-serif;font-size:84px;line-height:1;color:var(--gold);text-shadow:4px 4px 0 var(--red);margin-top:6px}
+.score span{font-size:36px;color:#fff;text-shadow:none}
+.ticket{position:relative;background:#fff;color:var(--ink);border-radius:18px;padding:16px 16px 14px;margin-top:16px;border:3px dashed var(--gold);text-align:left}
+.ticket .row{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #eceef6;padding:6px 0;font-size:14px}
+.ticket .row:last-child{border:0}
+.ticket .row span{color:#5a5d7a;font-weight:700}
+.ticket .row b{font-weight:900;text-align:right}
+.code{font-family:Anton,sans-serif;font-size:28px;letter-spacing:3px;color:var(--red)}
+.gift{display:flex;align-items:center;gap:12px;background:var(--gold);color:var(--navy2);border-radius:16px;padding:12px 14px;margin-top:14px;text-align:left;font-weight:800;font-size:14px;line-height:1.35}
+.gift svg{flex:none}
+.rev{margin-top:12px}
+.rev .item{background:#fff;color:var(--ink);border-radius:12px;padding:12px;margin-top:10px;border-left:6px solid #2ECC71;text-align:left}
+.rev .item.bad{border-left-color:#FF6B5E}
+.rev .q{font-weight:800}
+.rev .a{font-size:14px;margin-top:4px}
+.rev .x{font-size:13px;color:#5a5d7a;margin-top:4px}
+.foot{text-align:center;margin-top:20px;font-size:12px;opacity:.75}
+[hidden]{display:none!important}
+.confetti{position:fixed;top:-12px;width:9px;height:14px;border-radius:2px;pointer-events:none;animation:fall linear forwards;z-index:5}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){#wheel{transition-duration:.01s}.confetti{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><img src="logo.png" alt="Ayurveda Library logo"><b>Ayurveda Library<span>Online Classes</span></b></div>
+  <div class="kicker">AYURVEDA QUIZ CHALLENGE</div>
+  <span class="badge">SPIN &amp; WIN</span>
+
+  <!-- Screen 1: details -->
+  <section id="s-start">
+    <div class="rules"><div><b>10</b>QUESTIONS</div><div><b>60</b>SECONDS</div><div><b>🎁</b>GIFT HAMPER</div></div>
+    <div class="card">
+      <h2>Enter your details to play</h2>
+      <div class="muted">Spin the wheel, get your subject and answer 10 questions in 60 seconds.</div>
+      <label for="nm">Full name</label>
+      <input id="nm" autocomplete="name" placeholder="e.g. Dr. Riya Sharma">
+      <label for="ph">Mobile number</label>
+      <input id="ph" inputmode="numeric" maxlength="10" autocomplete="tel" placeholder="10-digit mobile number">
+      <div class="err" id="err"></div>
+      <button class="btn" id="go">LET'S SPIN →</button>
+    </div>
+  </section>
+
+  <!-- Screen 2: wheel -->
+  <section id="s-wheel" hidden>
+    <div class="wheelbox">
+      <svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="149" fill="#FFD43B"/><circle cx="150" cy="150" r="142" fill="#0F5320"/><g id="bulbs"></g></svg>
+      <svg viewBox="0 0 300 300" id="wheel" role="img" aria-label="Subject wheel"></svg>
+      <div class="hub"><img src="logo.png" alt=""></div>
+      <svg class="pointer" viewBox="0 0 40 46" aria-hidden="true"><path d="M4 3 L36 3 L20 42 Z" fill="#C0392B" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="landed" id="landed" aria-live="polite"></div>
+    <button class="btn gold" id="spin">SPIN THE WHEEL</button>
+    <button class="btn" id="startq" hidden>START QUIZ · 60 SEC</button>
+  </section>
+
+  <!-- Screen 3: quiz -->
+  <section id="s-quiz" hidden>
+    <div class="qtop"><span class="subj" id="qsubj"></span><span class="clock" id="clock">60</span></div>
+    <div class="bar"><i id="barfill"></i></div>
+    <div class="qnum" id="qnum"></div>
+    <div class="qtext" id="qtext"></div>
+    <div class="opts" id="opts"></div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <!-- Screen 4: result -->
+  <section id="s-result" class="result" hidden>
+    <div class="kicker" style="font-size:24px;margin-top:18px" id="rhead">WELL PLAYED!</div>
+    <div class="score" id="rscore"></div>
+    <div class="ticket">
+      <div class="row"><span>Name</span><b id="rname"></b></div>
+      <div class="row"><span>Mobile</span><b id="rphone"></b></div>
+      <div class="row"><span>Subject</span><b id="rsubj"></b></div>
+      <div class="row"><span>Time taken</span><b id="rtime"></b></div>
+      <div class="row"><span>Played on</span><b id="rdate"></b></div>
+      <div class="row"><span>Gift code</span><b class="code" id="rcode"></b></div>
+    </div>
+    <div class="gift">
+      <svg viewBox="0 0 80 72" width="54" height="48" aria-hidden="true"><rect x="6" y="28" width="68" height="40" rx="4" fill="#C0392B"/><rect x="2" y="18" width="76" height="14" rx="3" fill="#E74C3C"/><rect x="34" y="18" width="12" height="50" fill="#fff"/><path d="M40 18 C28 2 12 6 18 16 C22 20 34 19 40 18 Z" fill="#fff"/><path d="M40 18 C52 2 68 6 62 16 C58 20 46 19 40 18 Z" fill="#fff"/></svg>
+      <div>Show this screen at the <b>Ayurveda Library stall (A4–A5)</b> to collect your <b>Gift Hamper</b>!</div>
+    </div>
+    <button class="btn green" id="wa">SEND RESULT ON WHATSAPP</button>
+    <button class="btn ghost" id="revbtn">REVIEW ANSWERS</button>
+    <div class="rev" id="rev" hidden></div>
+  </section>
+
+  <div class="foot">Ayurveda Library Online Classes · Varanasi · AIAPGET • PSC • BAMS UG / NExT</div>
+</div>
+
+<script>
+const SUBJECTS=[
+ {k:"charak",n:"CHARAK",c:"#C0392B"},
+ {k:"sushrut",n:"SUSHRUT",c:"#2E3192"},
+ {k:"dravya",n:"DRAVYAGUNA",c:"#1B7A2E"},
+ {k:"rasa",n:"RASA SHASTRA",c:"#D35400"},
+ {k:"kaya",n:"KAYA CHIKITSA",c:"#8E44AD"},
+ {k:"shalya",n:"SHALYA",c:"#16A085"},
+ {k:"ah",n:"ASHTANGA",c:"#B7950B"},
+ {k:"mix",n:"MYSTERY",c:"#E91E63"}
+];
+// q: question, o: options, a: index of correct option, x: short explanation
+const BANK={
+charak:[
+ {q:"How many Sthanas are there in Charaka Samhita?",o:["6","8","5","7"],a:1,x:"Charaka Samhita has 8 Sthanas."},
+ {q:"Total number of chapters in Charaka Samhita?",o:["120","150","186","100"],a:0,x:"Charaka Samhita has 120 chapters."},
+ {q:"Who supplemented (completed) the Charaka Samhita?",o:["Chakrapani","Dridhabala","Jejjata","Agnivesha"],a:1,x:"Dridhabala completed the missing portions of Charaka Samhita."},
+ {q:"Agnivesha Tantra was composed by a disciple of:",o:["Dhanvantari","Kashyapa","Punarvasu Atreya","Bharadvaja"],a:2,x:"Agnivesha was a disciple of Punarvasu Atreya."},
+ {q:"Number of Mahakashayas (groups of 10 drugs) in Charaka Samhita:",o:["40","45","50","60"],a:2,x:"Charaka describes 50 Mahakashayas of 10 drugs each."},
+ {q:"Which one is NOT among the Trayo Upastambha?",o:["Ahara","Nidra","Brahmacharya","Vyayama"],a:3,x:"Trayo Upastambha are Ahara, Nidra and Brahmacharya."},
+ {q:"Number of Adharaniya Vegas (urges not to be suppressed) per Charaka:",o:["10","13","14","12"],a:1,x:"Charaka lists 13 Adharaniya Vegas."},
+ {q:"Number of chapters in Charaka Chikitsa Sthana:",o:["30","28","40","12"],a:0,x:"Chikitsa Sthana has 30 chapters."},
+ {q:"Best (Uttama) Sneha according to Charaka:",o:["Taila","Vasa","Majja","Ghrita"],a:3,x:"Charaka calls Sarpi (Ghrita) the best among Snehas."},
+ {q:"The Ayurveda Dipika commentary on Charaka Samhita is by:",o:["Dalhana","Chakrapanidatta","Arunadatta","Gangadhara"],a:1,x:"Ayurveda Dipika was written by Chakrapanidatta."}
+],
+sushrut:[
+ {q:"Total chapters in Sushruta Samhita including Uttara Tantra:",o:["120","150","186","176"],a:2,x:"120 chapters in 5 Sthanas + 66 in Uttara Tantra = 186."},
+ {q:"Number of Yantras (blunt instruments) per Sushruta:",o:["101","20","108","64"],a:0,x:"Sushruta describes 101 Yantras."},
+ {q:"Number of Shastras (sharp instruments) per Sushruta:",o:["101","20","24","14"],a:1,x:"Sushruta describes 20 Shastras."},
+ {q:"Number of Marmas according to Sushruta:",o:["107","108","100","210"],a:0,x:"Sushruta describes 107 Marmas."},
+ {q:"Number of Asthi (bones) according to Sushruta:",o:["360","300","206","210"],a:1,x:"Sushruta counts 300 bones (Charaka counts 360)."},
+ {q:"According to Sushruta, which is superior to Kshara?",o:["Shastra","Jalauka","Agni","Bheshaja"],a:2,x:"Sushruta states Agni is superior to Kshara."},
+ {q:"Pradhana (best) Yantra according to Sushruta:",o:["Simhamukha","Kankamukha","Kakamukha","Sandamsha"],a:1,x:"Kankamukha Yantra is considered the best."},
+ {q:"Number of Vrana Upakramas (Shashti Upakrama):",o:["40","50","60","64"],a:2,x:"Sushruta describes 60 Upakramas for Vrana."},
+ {q:"Nibandha Sangraha commentary on Sushruta Samhita is by:",o:["Chakrapani","Dalhana","Hemadri","Indu"],a:1,x:"Dalhana wrote Nibandha Sangraha."},
+ {q:"Number of Jalauka types described by Sushruta:",o:["6","10","12","8"],a:2,x:"12 types: 6 Savisha and 6 Nirvisha."}
+],
+dravya:[
+ {q:"Botanical name of Ashwagandha:",o:["Withania somnifera","Asparagus racemosus","Tinospora cordifolia","Bacopa monnieri"],a:0,x:"Ashwagandha is Withania somnifera."},
+ {q:"Botanical name of Guduchi:",o:["Terminalia chebula","Tinospora cordifolia","Emblica officinalis","Centella asiatica"],a:1,x:"Guduchi is Tinospora cordifolia."},
+ {q:"Which Rasa is absent in Amalaki?",o:["Amla","Madhura","Lavana","Kashaya"],a:2,x:"Amalaki has all Rasas except Lavana."},
+ {q:"Triphala contains Haritaki, Bibhitaki and:",o:["Pippali","Amalaki","Musta","Guduchi"],a:1,x:"Triphala = Haritaki + Bibhitaki + Amalaki."},
+ {q:"Trikatu contains Shunthi, Maricha and:",o:["Pippali","Chitraka","Vacha","Ajamoda"],a:0,x:"Trikatu = Shunthi + Maricha + Pippali."},
+ {q:"Main alkaloid of Sarpagandha:",o:["Berberine","Reserpine","Piperine","Vasicine"],a:1,x:"Reserpine is the key alkaloid of Rauwolfia serpentina."},
+ {q:"How many Vipaka are accepted by Charaka?",o:["2","3","5","6"],a:1,x:"Charaka accepts 3 Vipakas: Madhura, Amla, Katu."},
+ {q:"Number of Gurvadi Gunas:",o:["10","41","20","24"],a:2,x:"There are 20 Gurvadi (Sharira) Gunas."},
+ {q:"Vatari is a synonym of:",o:["Eranda","Rasna","Nirgundi","Bala"],a:0,x:"Eranda is called Vatari."},
+ {q:"Rasa Panchaka includes Rasa, Guna, Virya, Vipaka and:",o:["Karma","Prabhava","Dosha","Dhatu"],a:1,x:"The fifth component is Prabhava."}
+],
+rasa:[
+ {q:"Number of Parada Samskaras:",o:["8","12","18","16"],a:2,x:"18 Samskaras of Parada are described."},
+ {q:"Kajjali is prepared from Parada and:",o:["Hingula","Gandhaka","Haratala","Manahshila"],a:1,x:"Kajjali = Parada + Gandhaka."},
+ {q:"Hingula is the ore of:",o:["Lead","Iron","Mercury","Copper"],a:2,x:"Hingula (cinnabar) is mercuric sulphide."},
+ {q:"Abhraka is chemically:",o:["Mica","Talc","Borax","Alum"],a:0,x:"Abhraka is Mica."},
+ {q:"Tankana is:",o:["Alum","Borax","Gypsum","Saltpetre"],a:1,x:"Tankana is Borax."},
+ {q:"Swarna Makshika is:",o:["Iron pyrite","Copper pyrite","Galena","Zinc blende"],a:1,x:"Swarna Makshika is Copper pyrite (chalcopyrite)."},
+ {q:"Mandura is:",o:["Iron rust","Copper ash","Tin ash","Silver ash"],a:0,x:"Mandura is Lauha Kitta (iron rust)."},
+ {q:"Varitara test of Bhasma checks whether it:",o:["Shines","Floats on water","Is tasteless","Is fine between fingers"],a:1,x:"Varitara: the Bhasma floats on water."},
+ {q:"Rasaratna Samuchchaya was written by:",o:["Sharangadhara","Rasa Vagbhata","Nagarjuna","Yashodhara"],a:1,x:"Its author is Rasa Vagbhata."},
+ {q:"Number of Maharasa in Rasaratna Samuchchaya:",o:["8","6","9","10"],a:0,x:"8 Maharasas are described."}
+],
+kaya:[
+ {q:"Total types of Prameha:",o:["10","20","18","6"],a:1,x:"20 types: Kaphaja 10, Pittaja 6, Vataja 4."},
+ {q:"Madhumeha is a type of:",o:["Kaphaja Prameha","Pittaja Prameha","Vataja Prameha","Sannipataja Prameha"],a:2,x:"Madhumeha is one of the 4 Vataja Pramehas."},
+ {q:"Amavata was first described as a separate disease by:",o:["Charaka","Sushruta","Madhavakara","Vagbhata"],a:2,x:"Madhavakara described Amavata in Madhava Nidana."},
+ {q:"Best Shodhana for Pitta Dosha:",o:["Vamana","Virechana","Basti","Nasya"],a:1,x:"Virechana is the best for Pitta."},
+ {q:"Best treatment for Vata Dosha:",o:["Basti","Vamana","Virechana","Raktamokshana"],a:0,x:"Basti is the best for Vata."},
+ {q:"Total types of Kushtha (Mahakushtha + Kshudrakushtha):",o:["11","7","18","20"],a:2,x:"7 Mahakushtha + 11 Kshudrakushtha = 18."},
+ {q:"Number of Pandu types per Charaka:",o:["4","5","6","8"],a:1,x:"Charaka describes 5 types of Pandu."},
+ {q:"Which is NOT a Medhya Rasayana of Charaka?",o:["Mandukaparni","Yashtimadhu","Shankhapushpi","Ashwagandha"],a:3,x:"The 4 Medhya Rasayanas: Mandukaparni, Yashtimadhu, Guduchi, Shankhapushpi."},
+ {q:"Number of Jwara types per Charaka (Nija + Agantuja):",o:["5","7","8","13"],a:2,x:"Charaka describes 8 types of Jwara."},
+ {q:"Tamaka Shwasa is described by Charaka as:",o:["Sadhya","Yapya","Asadhya","Sukhasadhya"],a:1,x:"Charaka calls Tamaka Shwasa Yapya."}
+],
+shalya:[
+ {q:"Kshara Sutra therapy is mainly used in:",o:["Bhagandara","Ashmari","Vidradhi","Granthi"],a:0,x:"Kshara Sutra is the classic treatment of Bhagandara (fistula-in-ano)."},
+ {q:"Number of Bhagandara types per Sushruta:",o:["4","5","6","8"],a:1,x:"Sushruta describes 5 types of Bhagandara."},
+ {q:"Treatment modalities of Arsha per Sushruta:",o:["2","3","4","5"],a:2,x:"4: Bheshaja, Kshara, Agni and Shastra Karma."},
+ {q:"Number of Ashmari types per Sushruta:",o:["3","4","5","6"],a:1,x:"Sushruta describes 4 types of Ashmari."},
+ {q:"Ashtavidha Shastra Karma means how many surgical procedures?",o:["6","7","8","10"],a:2,x:"8 procedures: Chedana, Bhedana, Lekhana, Vedhana, Eshana, Aharana, Visravana, Sivana."},
+ {q:"Number of Bandha (bandage) types per Sushruta:",o:["14","15","12","10"],a:0,x:"Sushruta describes 14 Bandhas."},
+ {q:"Raktamokshana by Jalauka is best for which Dosha?",o:["Vata","Pitta","Kapha","All equally"],a:1,x:"Jalauka is preferred in Pitta Dushti."},
+ {q:"Shringa (horn) is used for Raktamokshana in:",o:["Vata","Pitta","Kapha","Rakta"],a:0,x:"Shringa for Vata, Jalauka for Pitta, Alabu for Kapha."},
+ {q:"Two types of Kshara by mode of use are Paniya and:",o:["Tikshna","Pratisaraniya","Mridu","Madhya"],a:1,x:"Paniya (internal) and Pratisaraniya (external)."},
+ {q:"Trividha Karma of surgery is Purva, Pradhana and:",o:["Uttara","Paschat","Antya","Shesha"],a:1,x:"Purva, Pradhana and Paschat Karma."}
+],
+ah:[
+ {q:"Ashtanga Hridaya was written by:",o:["Vagbhata","Charaka","Sushruta","Madhava"],a:0,x:"Author is Vagbhata."},
+ {q:"Number of Sthanas in Ashtanga Hridaya:",o:["5","6","8","7"],a:1,x:"Ashtanga Hridaya has 6 Sthanas."},
+ {q:"Total chapters in Ashtanga Hridaya:",o:["120","150","186","100"],a:0,x:"It has 120 chapters."},
+ {q:"Sarvangasundara commentary on Ashtanga Hridaya is by:",o:["Hemadri","Arunadatta","Dalhana","Chakrapani"],a:1,x:"Arunadatta wrote Sarvangasundara."},
+ {q:"Ayurveda Rasayana commentary on Ashtanga Hridaya is by:",o:["Hemadri","Arunadatta","Indu","Gayadasa"],a:0,x:"Hemadri wrote Ayurveda Rasayana."},
+ {q:"Vagbhata advises waking up in:",o:["Pratah kala","Brahma Muhurta","Sunrise","Madhyahna"],a:1,x:"Dinacharya begins with waking in Brahma Muhurta."},
+ {q:"Which Anjana is advised daily in Dinacharya?",o:["Rasanjana","Sauviranjana","Pushpanjana","Srotonjana"],a:1,x:"Sauviranjana daily; Rasanjana once a week."},
+ {q:"Which Ritu belongs to Adana Kala?",o:["Varsha","Sharad","Grishma","Hemanta"],a:2,x:"Adana Kala: Shishira, Vasanta, Grishma."},
+ {q:"Number of Gandusha types per Ashtanga Hridaya:",o:["2","3","4","5"],a:2,x:"4 types: Snigdha, Shamana, Shodhana, Ropana."},
+ {q:"Number of Nasya types per Vagbhata:",o:["2","3","4","5"],a:1,x:"3 types: Virechana, Brimhana, Shamana."}
+]
+};
+const $=id=>document.getElementById(id);
+const KEY="al-spinwin-expo-2026";
+let store=null;try{store=window.localStorage}catch(e){}
+const save=v=>{try{store&&store.setItem(KEY,JSON.stringify(v))}catch(e){}};
+const load=()=>{try{return store?JSON.parse(store.getItem(KEY)||"null"):null}catch(e){return null}};
+const show=id=>{["s-start","s-wheel","s-quiz","s-result"].forEach(s=>$(s).hidden=s!==id);window.scrollTo(0,0)};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+let player={},subject=null,qs=[],qi=0,answers=[],tLeft=60,timer=null,t0=0,rot=0,spun=false;
+
+// ---- wheel ----
+(function drawWheel(){
+ const w=$("wheel"),cx=150,R=140,n=SUBJECTS.length,seg=360/n;let h="";
+ SUBJECTS.forEach((s,i)=>{
+  const a0=(-90-seg/2+seg*i)*Math.PI/180,a1=a0+seg*Math.PI/180;
+  const x0=cx+R*Math.cos(a0),y0=cx+R*Math.sin(a0),x1=cx+R*Math.cos(a1),y1=cx+R*Math.sin(a1);
+  h+=`<path d="M${cx} ${cx} L${x0.toFixed(1)} ${y0.toFixed(1)} A${R} ${R} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)} Z" fill="${s.c}" stroke="#fff" stroke-width="2"/>`;
+  const ang=-90+seg*i, flip=(ang%360+360)%360>90&&(ang%360+360)%360<270;
+  const r=R*0.63, fs=s.n.length>9?10:12;
+  h+=flip?`<text x="${cx-r}" y="${cx+4}" transform="rotate(${ang+180} ${cx} ${cx})" fill="#fff" font-family="Montserrat" font-weight="900" font-size="${fs}" text-anchor="middle">${s.n}</text>`
+         :`<text x="${cx+r}" y="${cx+4}" transform="rotate(${ang} ${cx} ${cx})" fill="#fff" font-family="Montserrat" font-weight="900" font-size="${fs}" text-anchor="middle">${s.n}</text>`;
+ });
+ w.innerHTML=h;
+ let b="";for(let k=0;k<24;k++){const a=k*15*Math.PI/180;b+=`<circle cx="${(150+146*Math.cos(a)).toFixed(1)}" cy="${(150+146*Math.sin(a)).toFixed(1)}" r="3.2" fill="#fff"/>`}
+ document.getElementById("bulbs").innerHTML=b;
+})();
+
+function spin(){
+ if(spun)return;spun=true;$("spin").disabled=true;
+ const n=SUBJECTS.length,seg=360/n,idx=Math.floor(Math.random()*n);
+ const jitter=(Math.random()-.5)*seg*0.6;
+ rot+=360*6+(360-idx*seg)-((rot%360))+jitter;
+ $("wheel").style.transform=`rotate(${rot}deg)`;
+ $("landed").innerHTML="";
+ setTimeout(()=>{
+  subject=SUBJECTS[idx];
+  $("landed").innerHTML=`<small>YOUR SUBJECT</small><strong>${subject.n}</strong>`;
+  $("spin").hidden=true;$("startq").hidden=false;
+ },4300);
+}
+
+// ---- quiz ----
+function buildQs(){
+ if(subject.k==="mix"){const all=[];Object.keys(BANK).forEach(k=>BANK[k].forEach(q=>all.push(q)));return shuffle(all).slice(0,10)}
+ return shuffle(BANK[subject.k]).slice(0,10);
+}
+function startQuiz(){
+ qs=buildQs().map(q=>{const order=shuffle(q.o.map((t,i)=>i));return{q:q.q,o:order.map(i=>q.o[i]),a:order.indexOf(q.a),x:q.x}});
+ qi=0;answers=[];tLeft=60;t0=Date.now();
+ $("qsubj").textContent=subject.n;$("dots").innerHTML=qs.map(()=>"<i></i>").join("");
+ show("s-quiz");renderQ();tick();timer=setInterval(tick,1000);
+}
+function tick(){
+ const el=Math.floor((Date.now()-t0)/1000);tLeft=Math.max(0,60-el);
+ $("clock").textContent=tLeft;$("clock").classList.toggle("low",tLeft<=10);
+ $("barfill").style.width=(tLeft/60*100)+"%";
+ if(tLeft<=0)finish();
+}
+function renderQ(){
+ const q=qs[qi];$("qnum").textContent=`QUESTION ${qi+1} OF ${qs.length}`;$("qtext").textContent=q.q;
+ $("opts").innerHTML=q.o.map((t,i)=>`<button class="opt" data-i="${i}"><em>${"ABCD"[i]}</em><span>${t}</span></button>`).join("");
+ [...$("dots").children].forEach((d,i)=>{d.className=i<answers.length?(answers[i]===qs[i].a?"ok":"no"):(i===qi?"cur":"")});
+}
+$("opts").addEventListener("click",e=>{
+ const b=e.target.closest(".opt");if(!b||b.disabled)return;
+ const i=+b.dataset.i,q=qs[qi];answers.push(i);
+ [...$("opts").children].forEach(x=>{x.disabled=true;const k=+x.dataset.i;if(k===q.a)x.classList.add("ok");else if(k===i)x.classList.add("no")});
+ setTimeout(()=>{qi++;if(qi>=qs.length)finish();else renderQ()},450);
+});
+function finish(){
+ if(timer){clearInterval(timer);timer=null}
+ if(!$("s-quiz").hidden||!load()){
+  const score=answers.filter((a,i)=>a===qs[i].a).length;
+  const taken=Math.min(60,Math.round((Date.now()-t0)/1000));
+  const code="AL-"+(Math.abs(hash(player.phone+Date.now()))%9000+1000);
+  const res={name:player.name,phone:player.phone,subject:subject.n,score,total:qs.length,taken,date:new Date().toLocaleString("en-IN",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}),code,
+   review:qs.map((q,i)=>({q:q.q,c:q.o[q.a],y:answers[i]!==undefined?q.o[answers[i]]:"Not answered",ok:answers[i]===q.a,x:q.x}))};
+  save(res);showResult(res,true);
+ }
+}
+function hash(s){let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return h}
+function showResult(r,fresh){
+ $("rhead").textContent=r.score>=8?"OUTSTANDING!":r.score>=5?"WELL PLAYED!":"GOOD TRY!";
+ $("rscore").innerHTML=`${r.score}<span>/${r.total}</span>`;
+ $("rname").textContent=r.name;$("rphone").textContent=r.phone.replace(/^(\d{2})\d{5}(\d{3})$/,"$1xxxxx$2");
+ $("rsubj").textContent=r.subject;$("rtime").textContent=r.taken+" sec";$("rdate").textContent=r.date;$("rcode").textContent=r.code;
+ $("rev").innerHTML=r.review.map((v,i)=>`<div class="item ${v.ok?"":"bad"}"><div class="q">${i+1}. ${v.q}</div><div class="a">${v.ok?"✅":"❌"} Your answer: <b>${v.y}</b>${v.ok?"":` · Correct: <b>${v.c}</b>`}</div><div class="x">${v.x}</div></div>`).join("");
+ $("wa").onclick=()=>{const t=`Spin & Win – Ayurveda Quiz Challenge%0AName: ${encodeURIComponent(r.name)}%0AMobile: ${r.phone}%0ASubject: ${encodeURIComponent(r.subject)}%0AScore: ${r.score}/${r.total} in ${r.taken} sec%0AGift code: ${r.code}`;window.open("https://wa.me/918428420057?text="+t,"_blank")};
+ show("s-result");
+ if(fresh&&r.score>=5)confetti();
+}
+function confetti(){const cs=["#FFD43B","#C0392B","#2ECC71","#fff","#3B82F6"];for(let i=0;i<70;i++){const d=document.createElement("i");d.className="confetti";d.style.left=Math.random()*100+"vw";d.style.background=cs[i%5];d.style.animationDuration=(2+Math.random()*2.5)+"s";d.style.animationDelay=Math.random()*.6+"s";document.body.appendChild(d);setTimeout(()=>d.remove(),5500)}}
+
+// ---- start ----
+$("go").onclick=()=>{
+ const name=$("nm").value.trim(),phone=$("ph").value.replace(/\D/g,"");
+ if(name.length<2){$("err").textContent="Please enter your name.";return}
+ if(!/^[6-9]\d{9}$/.test(phone)){$("err").textContent="Please enter a valid 10-digit mobile number.";return}
+ $("err").textContent="";player={name,phone};show("s-wheel");
+};
+$("spin").onclick=spin;
+$("startq").onclick=startQuiz;
+$("revbtn").onclick=()=>{$("rev").hidden=!$("rev").hidden;$("revbtn").textContent=$("rev").hidden?"REVIEW ANSWERS":"HIDE ANSWERS"};
+const prev=load();if(prev&&prev.code)showResult(prev,false);
+</script>
+</body>
+</html>
