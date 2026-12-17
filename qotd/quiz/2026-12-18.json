@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-18",
+  "day": 13,
+  "questions": [
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Match the following",
+      "q": "द्रव्य और उनके प्रमुख सक्रिय घटक (active principle) का सही मिलान कीजिए —\nMatch the drugs with their principal active constituents —\n\n| सूची-I (द्रव्य) | सूची-II (सक्रिय घटक) |\n|---|---|\n| 1. गुग्गुलु / Guggulu | a. वासिसीन / Vasicine |\n| 2. वासा / Vasa | b. पिक्रोसाइड (कुटकिन) / Picroside (Kutkin) |\n| 3. कालमेघ / Kalmegha | c. गुग्गुलस्टेरोन / Guggulsterone |\n| 4. कटुकी / Katuki | d. एन्ड्रोग्राफोलाइड / Andrographolide |",
+      "options": [
+        "1-c, 2-a, 3-b, 4-d",
+        "1-a, 2-c, 3-d, 4-b",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-d, 2-a, 3-c, 4-b"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "गुग्गुलु (Commiphora wightii) का मुख्य सक्रिय घटक गुग्गुलस्टेरोन (Z व E isomers) है; वासा (Adhatoda vasica) का वासिसीन (quinazoline alkaloid — bromhexine/ambroxol इसी से व्युत्पन्न); कालमेघ (Andrographis paniculata) का एन्ड्रोग्राफोलाइड (diterpene lactone); कटुकी (Picrorhiza kurroa) का पिक्रोसाइड/कुटकिन (iridoid glycosides)।\nGuggulu — guggulsterone; Vasa — vasicine (parent of bromhexine/ambroxol); Kalmegha — andrographolide; Katuki — picrosides (kutkin).\n\nसम्बन्धित विषय —\n• अन्य उच्च-उपयोगी घटक: सर्पगन्धा — Reserpine; हरिद्रा — Curcumin; अश्वगन्धा — Withanolides (Withaferin A); ब्राह्मी — Bacosides; शुण्ठी — Gingerols/Shogaols; अर्जुन — Arjunolic acid; पुनर्नवा — Punarnavine; कुटज — Conessine; वत्सनाभ — Aconitine; कुचला — Strychnine, Brucine; अहिफेन — Morphine।\n• गुग्गुलस्टेरोन FXR antagonist — hypolipidaemic कर्म का आधार; पुराण गुग्गुलु लेखन हेतु श्रेष्ठ।\n• वासा — रक्तपित्त की श्रेष्ठ औषध; vasicine — bronchodilator व oxytocic गुण।\n• कालमेघ व कटुकी — दोनों तिक्त रस, यकृत रोग (hepatoprotective) में प्रयुक्त; कटुकी भेदनीय (Ch.) भी।\n\nविभिन्न आचार्यों का मत —\n• चरक: कटुकी (कटुका) को भेदनीय महाकषाय में; वासा को रक्तपित्त में श्रेष्ठ (च.चि. 4)।\n• भावप्रकाश निघण्टु: वासा — 'वासायां विद्यमानायामाशायां जीवितस्य च। रक्तपित्ती क्षयी कासी किमर्थमवसीदति॥' (रक्तपित्त, क्षय, कास में)।\n• भावप्रकाश: गुग्गुलु — नवीन बृंहण व वृष्य, पुराण अतिलेखन।\n• कालमेघ परवर्ती (आधुनिक निघण्टु) काल का द्रव्य; प्राचीन संहिताओं में स्पष्ट वर्णन नहीं — 'भूनिम्ब' नाम से कुछ ग्रन्थों में।\nSummary: Guggulu–guggulsterone, Vasa–vasicine, Kalmegha–andrographolide, Katuki–picroside → 1-c, 2-a, 3-d, 4-b.",
+      "ref": "API (Ayurvedic Pharmacopoeia of India); भावप्रकाश निघण्टु"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 32 वर्षीय पुरुष को 2 दिन से बलवान ज्वर है। साथ में लालाप्रसेक, हृल्लास, अरोचक, क्षुधानाश, अविपाक, मुख-वैरस्य, गुरुगात्रता, तन्द्रा व आलस्य है; मूत्र अधिक है। रोगी को तृष्णा भी है।\nPassage: A 32-year-old man has had high fever for 2 days with salivation, nausea, anorexia, loss of hunger, indigestion, distaste in mouth, heaviness of body, drowsiness, lassitude and increased urination. He is also thirsty.\n\nचरक के अनुसार मिलान कीजिए —\nMatch as per Charaka —\n\n| सूची-I | सूची-II |\n|---|---|\n| 1. ज्वर की अवस्था / Stage of jwara | a. लङ्घन / Langhana |\n| 2. आदौ (प्रथम) उपक्रम / First line of treatment | b. षडङ्ग पानीय / Shadanga paniya |\n| 3. तृष्णा शमन हेतु जल / Water for thirst | c. आम (तरुण) ज्वर / Ama (taruna) jwara |\n| 4. जिन ज्वरों में लङ्घन निषिद्ध है / Jwara in which langhana is contraindicated | d. क्षय, अनिल, भय, क्रोध, काम, शोक, श्रम जन्य / Due to kshaya, vata, fear, anger, desire, grief, exertion |",
+      "options": [
+        "1-a, 2-c, 3-b, 4-d",
+        "1-c, 2-a, 3-b, 4-d",
+        "1-c, 2-b, 3-a, 4-d",
+        "1-c, 2-a, 3-d, 4-b"
+      ],
+      "ans": 1,
+      "shloka": "ज्वरे लङ्घनमेवादावुपदिष्टमृते ज्वरात्। क्षयानिलभयक्रोधकामशोकश्रमोद्भवात्॥",
+      "exp": "लालाप्रसेक, हृल्लास, अरोचक, अविपाक, गुरुगात्रता, तन्द्रा, आलस्य, बहुमूत्रता व बलवान ज्वर — ये आम ज्वर के लिङ्ग हैं (च.चि. 3/133-135)। ज्वर में आदौ लङ्घन ही उपदिष्ट है, सिवाय क्षय, अनिल, भय, क्रोध, काम, शोक व श्रम से उत्पन्न ज्वर के (च.चि. 3/139-140)। तृष्णा में मुस्त, पर्पट, उशीर, चन्दन, उदीच्य, नागर से सिद्ध 'शृतशीत' जल — षडङ्ग पानीय (च.चि. 3/145)।\nSalivation, nausea, anorexia, indigestion, heaviness, drowsiness and high fever indicate Ama jwara. Langhana is the first measure except in fevers due to kshaya, vata, fear, anger, desire, grief and exertion; Shadanga paniya relieves thirst.\n\nसम्बन्धित विषय —\n• तरुण ज्वर में षड् उपक्रम (च.चि. 3/142-143): लङ्घन, स्वेदन, काल, यवागू, तिक्त रस, अविपक्व दोषों का पाचन।\n• वात-कफज ज्वर में तृष्णा होने पर उष्ण जल; पित्तज/मद्यज में शृतशीत जल (षडङ्ग)।\n• षडङ्ग पानीय: मुस्त, पर्पटक, उशीर, चन्दन, उदीच्य (सुगन्धबाला), नागर (शुण्ठी) — दीपन-पाचन, स्रोतस शोधन, तृष्णा-ज्वरहर।\n• लङ्घन के सम्यक् लक्षण: वात-मूत्र-पुरीष का सम्यक् विसर्ग, लाघव, क्षुधा-तृष्णा की उत्पत्ति, हृदय-उद्गार-कण्ठ-आस्य की शुद्धि, तन्द्रा-क्लम नाश।\n• पच्यमान ज्वर: ज्वर वेग अधिक, तृष्णा, प्रलाप, श्वास, भ्रम, मल प्रवृत्ति व उत्क्लेश; निराम ज्वर में क्षुधा, लाघव, मल-प्रवृत्ति।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 3/139-145): आदौ लङ्घन, क्षयादि जन्य में निषेध; षडङ्ग पानीय।\n• वाग्भट (अ.हृ.चि. 1/1-2): 'आमाशयस्थो हत्वाग्निं सामो मार्गान् पिधापयन्। विदधाति ज्वरं दोषस्तस्माल्लङ्घनमाचरेत्॥' — आमाशय में स्थित साम दोष के कारण प्रथम लङ्घन।\n• सुश्रुत (सु.उ. 39): नवज्वर में लङ्घन व आम पाचन, आम अवस्था में कषाय/औषध निषेध पर बल।\n• चक्रपाणि: 'ऋते ज्वरात्' में क्षयादि जन्य ज्वर धातुक्षय/वातप्रधान होने से लङ्घन से और बढ़ते हैं।\nSummary: Ama jwara → Langhana first (not in kshaya/vata/bhaya/krodha/kama/shoka/shrama jwara) → Shadanga paniya for thirst → 1-c, 2-a, 3-b, 4-d.",
+      "ref": "च.चि. 3/133-145"
+    },
+    {
+      "subject": "अगद तन्त्र",
+      "type": "One-liner",
+      "q": "आचार्य चरक के अनुसार विष चिकित्सा के कुल कितने उपक्रम हैं?\nAccording to Acharya Charaka, how many upakramas (therapeutic measures) are described for the treatment of poisoning?",
+      "options": [
+        "24",
+        "20",
+        "18",
+        "10"
+      ],
+      "ans": 0,
+      "shloka": "मन्त्रारिष्टोत्कर्तननिष्पीडनचूषणाग्निपरिषेकाः। अवगाहरक्तमोक्षणवमनविरेकोपधानानि॥ हृदयावरणाञ्जननस्यधूमलेहौषधप्रशमनानि। प्रतिसारणं प्रतिविषं संज्ञासंस्थापनं लेपः॥ मृतसञ्जीवनमेव च विंशतिरेते चतुर्भिरधिकाः स्युः॥",
+      "exp": "चरक ने विष को 'अष्टवेगं दशगुणं चतुर्विंशत्युपक्रमम्' कहा है — 8 वेग, 10 गुण और 24 उपक्रम (च.चि. 23/7); उपक्रमों की सूची च.चि. 23/35-37 में 'विंशतिरेते चतुर्भिरधिकाः' (20 + 4 = 24)।\nCharaka describes visha as having 8 vegas, 10 gunas and 24 upakramas; the list (Ch.Chi. 23/35-37) ends with 'twenty plus four'.\n\nसम्बन्धित विषय —\n• 24 उपक्रम: मन्त्र, अरिष्ट (बन्धन), उत्कर्तन, निष्पीडन, चूषण, अग्नि, परिषेक, अवगाह, रक्तमोक्षण, वमन, विरेचन, उपधान, हृदयावरण, अञ्जन, नस्य, धूम, लेह, औषध, प्रशमन, प्रतिसारण, प्रतिविष, संज्ञासंस्थापन, लेप, मृतसञ्जीवन।\n• 'उपधान' — शिर पर काक-पद आकार का छेदन कर रक्त/मांस रखना; 'हृदयावरण' — विष के हृदय तक पहुँचने से पूर्व घृत, मधु, अगद आदि पिलाना।\n• विष के 10 गुण (चरक): लघु, रूक्ष, आशु, विशद, व्यवायी, तीक्ष्ण, विकाशी, सूक्ष्म, उष्ण, अनिर्देश्य रस — ये ओज के 10 गुणों के विपरीत।\n• 'प्रतिविष' — स्थावर विष में जङ्गम विष और जङ्गम में स्थावर विष का प्रयोग।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 23): 24 उपक्रम; विष वेग 8।\n• सुश्रुत (सु.क. 4-5): सर्प विष के 7 वेग (दर्वीकर, मण्डली, राजिमान् — प्रत्येक के पृथक्-पृथक् लक्षण); प्रत्येक वेग की पृथक् चिकित्सा; विष के 10 गुण (सु.क. 2) चरक के समान।\n• वाग्भट (अ.हृ.उ. 35-36): विष के 10 गुण; सर्प विष के 7 वेग सुश्रुत के अनुसार।\nSummary: Charaka — 24 upakramas of visha chikitsa (8 vegas, 10 gunas).",
+      "ref": "च.चि. 23/7, 35-37"
+    },
+    {
+      "subject": "Modern · Surgery",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): Parkland formula (4 ml × भार kg × %TBSA, Ringer lactate) से गणना किए गए 24 घंटे के द्रव का आधा भाग जलने (burn) के समय से प्रथम 8 घंटों में दिया जाता है।\nAssertion (A): Half of the 24-hour fluid calculated by the Parkland formula (4 ml × body weight in kg × %TBSA, Ringer lactate) is given in the first 8 hours from the time of burn.\nकारण (R): Burn के बाद capillary permeability बढ़ने से द्रव की हानि (fluid shift) प्रारम्भिक घंटों में सर्वाधिक होती है।\nReason (R): Due to increased capillary permeability after burns, fluid loss (fluid shift) is maximum in the early hours.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है, R असत्य है\nA is true, R is false",
+        "A असत्य है, R सत्य है\nA is false, R is true"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Parkland formula: 4 ml × kg × %TBSA crystalloid (RL) प्रथम 24 घंटे में; आधा प्रथम 8 घंटे में (burn के समय से, अस्पताल पहुँचने के समय से नहीं) और शेष आधा अगले 16 घंटे में। कारण — burn के बाद inflammatory mediators से capillary leak प्रारम्भिक घंटों में सर्वाधिक होता है, अतः R, A की सही व्याख्या है।\nParkland: 4 ml/kg/%TBSA RL in 24 h — half in first 8 h from time of injury, rest over next 16 h; early maximal capillary leak explains front-loading.\n\nसम्बन्धित विषय —\n• Rule of nines (adult): Head & neck 9%, प्रत्येक upper limb 9%, प्रत्येक lower limb 18%, anterior trunk 18%, posterior trunk 18%, perineum 1%।\n• बच्चों में Lund and Browder chart अधिक सटीक; हथेली (palm with fingers) ≈ 1% TBSA।\n• Fluid resuscitation आवश्यक: adult >15% TBSA, child >10% TBSA।\n• Adequacy का सर्वोत्तम सूचक: urine output — adult 0.5 ml/kg/h, child 1 ml/kg/h।\n• Muir and Barclay formula: %TBSA × wt/2 = एक aliquot (colloid) — 4-4-4-6-6-12 घंटे के periods।\n• Curling's ulcer — burns में stress ulcer (duodenum); Cushing's ulcer — head injury।\n• Marjolin's ulcer — पुराने burn scar में squamous cell carcinoma।\nSummary: Half of Parkland fluid in first 8 h from burn because capillary leak is maximal early — both true, R explains A.",
+      "ref": "Bailey & Love's Short Practice of Surgery"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"न नक्तं दधि भुञ्जीत न चाप्यघृतशर्करम्। नामुद्गयूषं नाक्षौद्रं नोष्णं नामलकैर्विना॥\" — चरक के अनुसार इस दधि सेवन विधि का त्याग करने वाले को निम्न में से कौन-सा रोग होना नहीं बताया गया है?\n\"Curd should not be taken at night, nor without ghee and sugar, nor without green-gram soup, nor without honey, nor hot, nor without amalaki.\" — As per Charaka, which disease is NOT mentioned as a result of violating this rule?",
+      "options": [
+        "वीसर्प\nVisarpa",
+        "पाण्डु\nPandu",
+        "कामला\nKamala",
+        "अर्श\nArsha"
+      ],
+      "ans": 3,
+      "shloka": "न नक्तं दधि भुञ्जीत न चाप्यघृतशर्करम्। नामुद्गयूषं नाक्षौद्रं नोष्णं नामलकैर्विना॥ ज्वरासृक्पित्तवीसर्पकुष्ठपाण्ड्वामयभ्रमान्। प्राप्नुयात्कामलां चोग्रां विधिं हित्वा दधिप्रियः॥",
+      "exp": "दधि सेवन विधि का त्याग करने वाला 'दधिप्रिय' ज्वर, असृक्पित्त (रक्तपित्त), वीसर्प, कुष्ठ, पाण्डु, भ्रम तथा उग्र कामला को प्राप्त होता है (च.सू. 7/61-62)। अर्श इस सूची में नहीं है।\nOne who disregards the rules of curd intake suffers from jwara, raktapitta, visarpa, kushtha, pandu, bhrama and severe kamala (Ch.Su. 7/61-62); Arsha is not listed.\n\nसम्बन्धित विषय —\n• दधि सेवन के 6 नियम: रात्रि में नहीं; घृत-शर्करा रहित नहीं; मुद्गयूष रहित नहीं; मधु रहित नहीं; उष्ण नहीं; आमलक रहित नहीं।\n• दधि के गुण (च.सू. 27): रोचन, दीपन, वृष्य, स्नेहन, बलवर्धन, विपाक में अम्ल, उष्ण, वातघ्न, मङ्गल्य, बृंहण; शोथ, मेद, कफ, पित्त, रक्त को बढ़ाने वाला।\n• 'शरद्ग्रीष्मवसन्तेषु प्रायशो दधि गर्हितम्' — शरद, ग्रीष्म व वसन्त ऋतु में दधि प्रायः निन्दित।\n• दधि की 5 अवस्थाएँ (परवर्ती ग्रन्थ): मन्द, स्वादु, स्वाद्वम्ल, अम्ल, अत्यम्ल; मन्द दधि त्रिदोषकर।\n• दधि मात्राशितीय में 'नित्य सेवन न करने योग्य' द्रव्यों में भी (च.सू. 5)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 7/61-62): उपरोक्त 6 नियम व 7 रोग।\n• वाग्भट (अ.हृ.सू. 5): दधि रात्रि में, उष्ण करके, वसन्त-ग्रीष्म-शरद में, मुद्गसूप-मधु-घृत-सिता-आमलक रहित, नित्य तथा मन्द (अपक्व) दधि वर्जित — ज्वर, असृक्पित्त, वीसर्प, कुष्ठ, पाण्डु, भ्रम उत्पन्न करता है।\n• सुश्रुत (सु.सू. 45 — दधि वर्ग): दधि के प्रकार (मन्द, स्वादु, स्वाद्वम्ल, अम्ल, अत्यम्ल) व विभिन्न पशुओं के दधि के गुण।\nSummary: Violating curd rules → jwara, raktapitta, visarpa, kushtha, pandu, bhrama, kamala; not Arsha (Ch.Su. 7/61-62).",
+      "ref": "च.सू. 7/61-62"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "रसशास्त्र अनुसार कपोत पुट में कितने वनोपल (आरण्य उपले) प्रयुक्त होते हैं?\nAs per Rasashastra, how many vanopala (wild cow-dung cakes) are used in Kapota puta?",
+      "options": [
+        "16 वनोपल\n16 vanopala",
+        "8 वनोपल\n8 vanopala",
+        "50 वनोपल\n50 vanopala",
+        "100 वनोपल\n100 vanopala"
+      ],
+      "ans": 1,
+      "shloka": "रसादिद्रव्यपाकानां प्रमाणज्ञापनं पुटम्। नेष्टो न्यूनाधिकः पाकः सुपक्वं हितमौषधम्॥",
+      "exp": "कपोत पुट एक लघु (मृदु/स्वल्प) पुट है जिसमें शराव सम्पुट को केवल 8 वनोपलों के बीच रखकर अग्नि दी जाती है; इसका प्रयोग अल्प ताप वाले मारण (जैसे रजत व स्वर्ण के मारण) हेतु होता है (र.र.स. 10)।\nKapota puta is a small (mild) puta in which the sealed sharava-samputa is heated with only 8 vanopala; used for mild-heat marana such as of rajata and swarna.\n\nसम्बन्धित विषय —\n• पुट की परिभाषा (र.र.स. 10/47): 'रसादिद्रव्यपाकानां प्रमाणज्ञापनं पुटम्' — न्यूनाधिक पाक इष्ट नहीं, सुपक्व औषध ही हितकर।\n• महापुट — सबसे बड़ा पुट, लगभग 1500 वनोपल।\n• गजपुट — सवा राजहस्त (≈ 30 अंगुल प्रति राजहस्त) लम्बा-चौड़ा-गहरा गर्त; लगभग 1000 वनोपल; ऊपर-नीचे आधे-आधे उपले।\n• अर्धगजपुट — गजपुट का आधा माप।\n• वराह पुट — 1 अरत्नि प्रमाण का गर्त।\n• कुक्कुट पुट — 2 वितस्ति प्रमाण का गर्त।\n• लावक पुट — सबसे छोटा पुट; मृदु द्रव्यों (जैसे गन्धक) हेतु।\n• र.र.स. 10 में कुल लगभग 10 प्रकार के पुट वर्णित।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (र.र.स. 10/47-66): पुट के प्रकार — महापुट, गजपुट, वराह, कुक्कुट, कपोत, गोवर, भाण्ड, बालुका, भूधर, लावक पुट।\n• रसप्रकाशसुधाकर (र.प्र.सु. 10): पुट प्रकारों में उपलों की संख्या के कुछ भिन्न मत।\n• रसतरङ्गिणी (सदानन्द शर्मा): पुट विवरण र.र.स. के अनुसार; आधुनिक में electric muffle furnace से ताप-मानकीकरण।\nSummary: Kapota puta uses 8 vanopala — a mild puta.",
+      "ref": "र.र.स. 10/47-66"
+    },
+    {
+      "subject": "शालाक्य तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "55 वर्षीय रोगी को एक नेत्र में अत्यधिक वेदना है, मानो नेत्र को उखाड़ा जा रहा हो और अरणि से मथा जा रहा हो; साथ में उसी ओर के अर्ध शिर में तोद-भेदयुक्त वेदना है। निदान वातज अधिमन्थ किया गया, परन्तु रोगी मिथ्याचार करता रहा। सुश्रुत के अनुसार यह दृष्टि का नाश कितने समय में करता है?\nA 55-year-old patient has severe pain in one eye as if it were being torn out and churned with an arani (fire-stick), with pricking, splitting pain in the same half of the head. Diagnosed as Vataja Adhimantha, he continues improper regimen. As per Sushruta, within how long does it destroy vision?",
+      "options": [
+        "7 रात्रि में\nIn 7 nights",
+        "5 रात्रि में\nIn 5 nights",
+        "6 रात्रि में\nIn 6 nights",
+        "सद्य (तत्काल)\nImmediately"
+      ],
+      "ans": 2,
+      "shloka": "हन्याद्दृष्टिं सप्तरात्रात् कफोत्थोऽधीमन्थोऽसृक्सम्भवः पञ्चरात्रात्। षड्रात्राद्वै मारुतोत्थो निहन्यान्मिथ्याचारात् पैत्तिकः सद्य एव॥",
+      "exp": "सुश्रुत के अनुसार मिथ्याचार से अधिमन्थ दृष्टि का नाश करता है — कफज 7 रात्रि में, रक्तज 5 रात्रि में, वातज 6 रात्रि में तथा पित्तज सद्य (तत्काल) (सु.उ. 6/20)।\nPer Sushruta, neglected Adhimantha destroys vision — kaphaja in 7 nights, raktaja in 5, vataja in 6 and pittaja immediately.\n\nसम्बन्धित विषय —\n• अधिमन्थ सामान्य लक्षण: नेत्र में उत्पाटन (उखाड़ने) व मन्थन जैसी तीव्र वेदना, अर्ध शिर में वेदना — अभिष्यन्द की उपेक्षा से अधिमन्थ बनता है।\n• अधिमन्थ 4 प्रकार: वातज, पित्तज, कफज, रक्तज; सभी सर्वगत नेत्ररोग।\n• सुश्रुत के 17 सर्वगत नेत्ररोग: 4 अभिष्यन्द, 4 अधिमन्थ, शोथयुक्त पाक, अशोथ पाक, हताधिमन्थ, वातपर्यय, शुष्काक्षिपाक, अन्यतोवात, अम्लाध्युषित, सिरोत्पात, सिराहर्ष।\n• हताधिमन्थ — वातज अधिमन्थ की उपेक्षा से दृष्टि का नाश, असाध्य।\n• Modern correlate: Acute congestive (angle-closure) glaucoma — severe eye pain, hemicranial headache, rapid vision loss।\n• सुश्रुत के कुल नेत्ररोग 76।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.उ. 6/20): कफज 7, रक्तज 5, वातज 6 रात्रि, पित्तज सद्य।\n• सुश्रुत (सु.उ. 1): अधिमन्थ सर्वगत रोगों में; हताधिमन्थ असाध्य।\n• वाग्भट (अ.हृ.उ. 15 — सर्वाक्षिरोग विज्ञानीय): अधिमन्थ को अभिष्यन्द की उपेक्षा से उत्पन्न बताया; उपेक्षा से दृष्टिनाश।\nSummary: Vataja Adhimantha, if neglected, destroys vision in 6 nights (Su.U. 6/20).",
+      "ref": "सु.उ. 6/20"
+    },
+    {
+      "subject": "स्वस्थवृत्त",
+      "type": "Statement based",
+      "q": "चरक अनुसार धूमपान के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Dhumapana as per Charaka —\nकथन 1: प्रायोगिक धूम के नेत्र (नलिका) की लम्बाई 36 अंगुल होती है।\nStatement 1: The length of the dhuma-netra (pipe) for Prayogika dhuma is 36 angula.\nकथन 2: स्नैहिक धूम का नेत्र 32 अंगुल होता है।\nStatement 2: The netra for Snaihika dhuma is 32 angula.\nकथन 3: वैरेचनिक धूम का नेत्र 24 अंगुल होता है।\nStatement 3: The netra for Vairechanika dhuma is 24 angula.\nकथन 4: प्रायोगिक धूम दिन में 3-4 बार पीना चाहिए।\nStatement 4: Prayogika dhuma should be taken 3-4 times a day.\nसही कथन चुनिए —\nChoose the correct statements —",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "केवल 1, 3 और 4\nOnly 1, 3 and 4",
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3"
+      ],
+      "ans": 3,
+      "shloka": "चतुर्विंशतिकं नेत्रं स्वाङ्गुलीभिर्विरेचने। द्वात्रिंशदङ्गुलं स्नेहे प्रयोगेऽध्यर्धमिष्यते॥",
+      "exp": "चरक के अनुसार धूम नेत्र स्वयं की अंगुलियों से — वैरेचनिक 24, स्नैहिक 32 तथा प्रायोगिक 'अध्यर्ध' अर्थात् 24 का डेढ़ गुना = 36 अंगुल (च.सू. 5)। कथन 4 असत्य — प्रायोगिक धूम दिन में 2 बार, स्नैहिक 1 बार तथा वैरेचनिक 3-4 बार।\nPer Charaka, netra length: vairechanika 24, snaihika 32 and prayogika 1½ × 24 = 36 angula. Statement 4 is false — prayogika is taken twice daily, snaihika once and vairechanika 3-4 times.\n\nसम्बन्धित विषय —\n• धूमपान के 8 काल (चरक): स्नान, जिह्वानिर्लेखन, क्षवथु, दन्तधावन, नस्य, अञ्जन, निद्रा के अन्त में व भोजन के बाद।\n• एक बार में 3-3 कश (3 पर्याय), एक नासा बन्द कर दूसरी से।\n• शिर, नासा, नेत्र रोग में नासा से धूमपान; कण्ठ रोग में मुख से; नासा से लिया धूम मुख से ही निकालें — मुख से लिया धूम नासा से न निकालें (नेत्र हानि)।\n• धूमवर्ति की लम्बाई (चरक): 12 अंगुल।\n• धूमपान अयोग्य: विरिक्त, आस्थापित, रक्तपित्त, शोक, गर्भिणी, श्रम, मद, आम, पित्त, रात्रि जागरण, मूर्च्छा, तृष्णा, क्षीण आदि।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 5): 3 प्रकार — प्रायोगिक, स्नैहिक, वैरेचनिक।\n• सुश्रुत (सु.चि. 40): 5 प्रकार — प्रायोगिक, स्नैहिक, वैरेचनिक, कासघ्न, वामनीय; कासघ्न व वामनीय नेत्र 16 अंगुल।\n• वाग्भट (अ.हृ.सू. 21): 3 प्रकार — स्निग्ध (मृदु), मध्य (प्रायोगिक), तीक्ष्ण (विरेचन)।\nSummary: Charaka's netra — prayogika 36, snaihika 32, vairechanika 24 angula; prayogika twice a day → only 1, 2, 3 correct.",
+      "ref": "च.सू. 5/49"
+    },
+    {
+      "subject": "Modern · Medicine",
+      "type": "One-liner",
+      "q": "निम्न में से कौन-सा Horner's syndrome का लक्षण नहीं है?\nWhich of the following is NOT a feature of Horner's syndrome?",
+      "options": [
+        "Mydriasis (पुतली का फैलना)",
+        "Partial ptosis (आंशिक पलक-पात)",
+        "Miosis (पुतली का सिकुड़ना)",
+        "Anhidrosis (स्वेद का अभाव)"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Horner's syndrome में oculosympathetic pathway के बाधित होने से उसी ओर miosis (mydriasis नहीं), partial ptosis (Müller's muscle paralysis), anhidrosis तथा apparent enophthalmos होते हैं।\nInterruption of the oculosympathetic pathway causes ipsilateral miosis (not mydriasis), partial ptosis, anhidrosis and apparent enophthalmos.\n\nसम्बन्धित विषय —\n• Sympathetic pathway: 3-neuron — hypothalamus → ciliospinal centre of Budge (C8-T2) → superior cervical ganglion → pupil dilator, Müller's muscle।\n• प्रमुख कारण: Pancoast tumour (lung apex), carotid artery dissection, lateral medullary (Wallenberg) syndrome, syringomyelia, neck surgery/trauma।\n• Congenital Horner's — iris heterochromia (प्रभावित आँख की iris हल्की)।\n• Cocaine test: Horner pupil फैलता नहीं; Apraclonidine test: Horner pupil फैल जाता है (reversal of anisocoria)।\n• Anisocoria अँधेरे में अधिक स्पष्ट (dilation lag)।\n• Ptosis + mydriasis → Third (oculomotor) nerve palsy — Horner से भेद।\nSummary: Horner's = ptosis + miosis + anhidrosis (± enophthalmos); mydriasis is not a feature.",
+      "ref": "Harrison's Principles of Internal Medicine"
+    },
+    {
+      "subject": "पञ्चकर्म",
+      "type": "Match the following",
+      "q": "द्वादश प्रसृतिक बस्ति में द्रव्यों के प्रमाण का सही मिलान कीजिए —\nMatch the quantities of ingredients in Dvadasha Prasritika Basti —\n\n| सूची-I (द्रव्य) | सूची-II (प्रमाण) |\n|---|---|\n| 1. मधु / Madhu | a. 3 प्रसृत / 3 prasrita |\n| 2. स्नेह / Sneha | b. 4 प्रसृत / 4 prasrita |\n| 3. कल्क / Kalka | c. 1 प्रसृत / 1 prasrita |\n| 4. क्वाथ / Kwatha | d. 2 प्रसृत / 2 prasrita |",
+      "options": [
+        "1-a, 2-d, 3-c, 4-b",
+        "1-d, 2-a, 3-b, 4-c",
+        "1-d, 2-a, 3-c, 4-b",
+        "1-c, 2-a, 3-d, 4-b"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "द्वादश प्रसृतिक (12 प्रसृत) निरूह बस्ति में: मधु 2 प्रसृत, सैन्धव 1 अक्ष (कर्ष), स्नेह 3 प्रसृत, कल्क 1 प्रसृत, क्वाथ 4 प्रसृत तथा आवाप (प्रक्षेप) 2 प्रसृत — कुल 2+3+1+4+2 = 12 प्रसृत (सु.चि. 38)।\nIn Dvadasha prasritika basti: honey 2 prasrita, saindhava 1 aksha, sneha 3, kalka 1, kwatha 4 and avapa 2 prasrita — total 12 prasrita.\n\nसम्बन्धित विषय —\n• 1 प्रसृत = 2 पल (≈ 96 ml); 12 प्रसृत ≈ 1150-1200 ml।\n• निरूह द्रव्य मिलाने का क्रम: मधु → सैन्धव → स्नेह → कल्क → क्वाथ → आवाप; प्रत्येक को भली-भाँति मथकर।\n• चरक अनुसार निरूह मात्रा (च.सि. 3): 1 वर्ष में ½ प्रसृत, प्रति वर्ष ½ प्रसृत वृद्धि — 12 वर्ष में 6 प्रसृत; फिर प्रति वर्ष 1 प्रसृत — 18 वर्ष में 12 प्रसृत, 70 वर्ष तक 12 प्रसृत।\n• दोषानुसार मधु व सैन्धव की मात्रा में परिवर्तन (वात में स्नेह अधिक, कफ में मधु-सैन्धव अधिक)।\n• निरूह के सम्यक् योग लक्षण: क्रमशः मल, पित्त, कफ, वात का निर्गमन, लाघव, रुचि, अग्निवृद्धि।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.चि. 38): द्वादश प्रसृत बस्ति का वर्णन — उपरोक्त प्रमाण।\n• चरक (च.सि. 3): आयु अनुसार निरूह मात्रा, अधिकतम 12 प्रसृत।\n• वाग्भट (अ.हृ.सू. 19): निरूह द्रव्यों के मिश्रण का क्रम — मधु, लवण, स्नेह, कल्क, क्वाथ।\nSummary: Madhu 2, Sneha 3, Kalka 1, Kwatha 4 prasrita → 1-d, 2-a, 3-c, 4-b.",
+      "ref": "सु.चि. 38"
+    }
+  ]
+}
