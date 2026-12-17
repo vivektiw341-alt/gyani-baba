@@ -373,5 +373,10 @@
   "status": "hardcopy_only",
   "first": "2026-12-16",
   "disc": false
+ },
+ "ecc2660670fab5ae1ec146cb277402db92adb448f2b5bb516ef672b0f2b60a54": {
+  "status": "hardcopy_only",
+  "first": "2026-12-17",
+  "disc": false
  }
 }
