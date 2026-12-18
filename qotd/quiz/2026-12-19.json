@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-19",
+  "day": 14,
+  "questions": [
+    {
+      "subject": "स्वस्थवृत्त",
+      "type": "Match the following",
+      "q": "चरक अनुसार विरुद्ध आहार के प्रकार और उनके उदाहरण का सही मिलान कीजिए —\nMatch the types of Viruddha ahara with their examples as per Charaka —\n\n| सूची-I | सूची-II |\n|---|---|\n| 1. मात्रा विरुद्ध / Matra viruddha | a. घृत पान के पश्चात् शीत द्रव्य सेवन / Cold things after taking ghee |\n| 2. उपचार विरुद्ध / Upachara viruddha | b. अम्ल द्रव्य का दुग्ध के साथ सेवन / Sour things with milk |\n| 3. क्रम विरुद्ध / Krama viruddha | c. मधु व घृत समान मात्रा में / Honey and ghee in equal quantity |\n| 4. संयोग विरुद्ध / Samyoga viruddha | d. मल-मूत्र त्याग किए बिना या क्षुधा न होने पर भोजन / Eating without voiding stool-urine or without hunger |",
+      "options": [
+        "1-c, 2-a, 3-d, 4-b",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-b, 2-a, 3-d, 4-c",
+        "1-a, 2-c, 3-d, 4-b"
+      ],
+      "ans": 0,
+      "shloka": "यच्चापि देशकालाग्निमात्रासात्म्यानिलादिभिः। संस्कारतो वीर्यतश्च कोष्ठावस्थाक्रमैरपि॥ परिहारोपचाराभ्यां पाकात्संयोगतोऽपि च। विरुद्धं तच्च न हितं हृत्सम्पद्विधिभिश्च यत्॥",
+      "exp": "चरक ने 18 प्रकार के विरुद्ध बताए हैं (च.सू. 26/86-101)। मधु-घृत समान मात्रा में = मात्रा विरुद्ध; घृत पान के बाद शीत द्रव्य = उपचार विरुद्ध; मल-मूत्र त्याग किए बिना या बिना क्षुधा के भोजन = क्रम विरुद्ध; अम्ल के साथ दुग्ध = संयोग विरुद्ध। अतः 1-c, 2-a, 3-d, 4-b।\nCharaka describes 18 types of viruddha: equal honey-ghee is matra viruddha, cold after ghee is upachara viruddha, eating without voiding/hunger is krama viruddha and sour with milk is samyoga viruddha.\n\nसम्बन्धित विषय —\n• 18 विरुद्ध: देश, काल, अग्नि, मात्रा, सात्म्य, दोष, संस्कार, वीर्य, कोष्ठ, अवस्था, क्रम, परिहार, उपचार, पाक, संयोग, हृत् (हृद्य), सम्पद्, विधि।\n• संस्कार विरुद्ध: एरण्ड की सलाई पर भूना मयूर मांस।\n• विरुद्ध आहार जन्य रोग (च.सू. 26/102-103): षाण्ढ्य, आन्ध्य, वीसर्प, दकोदर, विस्फोट, उन्माद, भगन्दर, मूर्च्छा, मद, आध्मान, गलग्रह, पाण्डु, आमविष, किलास, कुष्ठ, ग्रहणी, शोथ, अम्लपित्त, ज्वर, पीनस, सन्तानदोष व मृत्यु।\n• चिकित्सा: वमन, विरेचन (संशोधन), शमन तथा पूर्व में ही हितकर द्रव्यों का सेवन।\n• सात्म्य होने पर, अल्प मात्रा में, दीप्ताग्नि, तरुण, स्निग्ध, व्यायामी व बलवान व्यक्ति में विरुद्ध आहार प्रायः हानि नहीं करता।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 26/86-105): 18 प्रकार के विरुद्ध, उनसे उत्पन्न रोग व चिकित्सा।\n• सुश्रुत (सु.सू. 20 — हिताहितीय): संयोग विरुद्ध के अनेक उदाहरण (जैसे मत्स्य के साथ दुग्ध आदि) तथा विरुद्ध से उत्पन्न व्याधियाँ।\n• वाग्भट (अ.हृ.सू. 7 — अन्नरक्षा): विरुद्ध आहार को 'विष-गर' के समान बताया; उदाहरण — कांस्य पात्र में दस दिन रखा घृत, मधु व घृत समान मात्रा, उष्ण मधु।\nSummary: Matra — equal honey+ghee; Upachara — cold after ghee; Krama — eating without voiding/hunger; Samyoga — sour with milk → 1-c, 2-a, 3-d, 4-b.",
+      "ref": "च.सू. 26/86-101"
+    },
+    {
+      "subject": "Modern · FMT",
+      "type": "One-liner",
+      "q": "Rule of Haase के अनुसार 7 माह के गर्भ (fetus) की लम्बाई (crown-heel length) लगभग कितनी होगी?\nAccording to Rule of Haase, what is the approximate crown-heel length of a 7-month fetus?",
+      "options": [
+        "49 cm",
+        "28 cm",
+        "35 cm",
+        "42 cm"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "Rule of Haase: प्रथम 5 माह में लम्बाई (cm) = माह²; 5 माह के बाद लम्बाई (cm) = माह × 5। अतः 7 माह = 7 × 5 = 35 cm।\nRule of Haase: up to 5 months, length (cm) = month²; after 5 months, length (cm) = month × 5. Hence 7 months = 35 cm.\n\nसम्बन्धित विषय —\n• 3 माह = 9 cm, 4 माह = 16 cm, 5 माह = 25 cm, 6 माह = 30 cm, 8 माह = 40 cm, पूर्ण अवधि (9-10 माह) ≈ 50 cm।\n• Rule of Haase का प्रयोग मृत भ्रूण/गर्भपात के मामलों में गर्भ की आयु (age of fetus) ज्ञात करने हेतु।\n• Femur के lower end का ossification centre लगभग 36 सप्ताह (9 माह) पर — full-term/maturity का सूचक।\n• Viability: सामान्यतः 210 दिन (7 माह) के बाद गर्भ को viable माना जाता है।\n• MTP Act (2021 संशोधन): 20 सप्ताह तक एक RMP की राय; 20-24 सप्ताह तक (विशेष श्रेणियों में) दो RMP की राय।\nSummary: Rule of Haase — month² (first 5 months), month × 5 (after 5 months) → 7 months = 35 cm.",
+      "ref": "Reddy's Essentials of Forensic Medicine & Toxicology"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): रससिन्दूर (कूपीपक्व रसायन) का निर्माण वालुका यन्त्र में किया जाता है।\nAssertion (A): Rasasindura (a kupipakva rasayana) is prepared in Valuka yantra.\nकारण (R): रससिन्दूर निर्माण में पारद व गन्धक से बनी कज्जली प्रयुक्त होती है।\nReason (R): Kajjali made of parada and gandhaka is used in the preparation of Rasasindura.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सही है परन्तु R गलत है\nA is true but R is false",
+        "A गलत है परन्तु R सही है\nA is false but R is true"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "दोनों कथन सत्य हैं। रससिन्दूर कज्जली से कूपी में भरकर वालुका यन्त्र में क्रमाग्नि (मृदु-मध्य-तीव्र) देकर बनाया जाता है। परन्तु वालुका यन्त्र प्रयोग का कारण कज्जली नहीं, बल्कि कूपी को क्रमिक व समान रूप से ताप पहुँचाना है — अतः R, A की व्याख्या नहीं है।\nBoth statements are true; Rasasindura is made by filling kajjali in a glass flask and heating in Valuka yantra with gradual fire. But Valuka yantra is used to give uniform, gradual heat to the kupi, not because kajjali is used — so R does not explain A.\n\nसम्बन्धित विषय —\n• कूपीपक्व रसायन के उदाहरण: रससिन्दूर, मकरध्वज, स्वर्णवङ्ग, मल्लसिन्दूर, तालसिन्दूर।\n• अग्नि क्रम: मृदु → मध्यम → तीव्र अग्नि; कूपी के मुख पर शलाका से अवरोध हटाना, अन्त में कार्क (मुद्रण)।\n• रससिन्दूर कूपी के कण्ठ (ग्रीवा) भाग में ऊर्ध्वस्थ (sublimate) प्राप्त होता है; मकरध्वज में स्वर्ण भी मिलाया जाता है।\n• अन्य यन्त्र: दोला यन्त्र — स्वेदन (शोधन); डमरू यन्त्र — ऊर्ध्वपातन (हिंगुल से पारद); खल्व यन्त्र — मर्दन; पातन यन्त्र — पारद पातन।\n• कज्जली: पारद व गन्धक का मर्दन कर बनी कज्जल सदृश, निश्चन्द्र, सूक्ष्म, श्लक्ष्ण कृष्ण चूर्ण।\n\nविभिन्न आचार्यों का मत —\n• रसतरङ्गिणी (र.त. 6): रससिन्दूर की निर्माण विधि, कूपीपक्व पद्धति व मात्रा।\n• रसरत्नसमुच्चय (र.र.स. 9): वालुका यन्त्र, दोला यन्त्र, डमरू यन्त्र आदि यन्त्रों का वर्णन।\n• शार्ङ्गधर (शा.म.ख. 12): रस योगों हेतु कज्जली निर्माण व पारद-गन्धक संयोग।\nSummary: A true (Valuka yantra for kupipakva), R true (kajjali used), but R does not explain A.",
+      "ref": "र.त. 6; र.र.स. 9"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 35 वर्षीय पुरुष, जो दिवास्वप्न करता है और गुरु, स्निग्ध व मधुर आहार अधिक लेता है, के दोनों पैरों पर पिडकाएँ हैं जो श्याव वर्ण की हैं, जिनमें अत्यधिक कण्डू है और जिनसे बहुत स्राव होता है।\nPassage: A 35-year-old man who sleeps in the day and takes heavy, unctuous, sweet food has eruptions on both legs that are blackish-brown, intensely itchy and exude profusely.\n\nचरक के अनुसार मिलान कीजिए —\nMatch as per Charaka —\n\n| सूची-I | सूची-II |\n|---|---|\n| 1. रोग / Disease | a. सर्पि (घृतपान) / Ghee intake |\n| 2. प्रधान दोष / Predominant dosha | b. विचर्चिका / Vicharchika |\n| 3. इस दोष-प्रधान कुष्ठ में अग्रिम शोधन / First shodhana in such kushtha | c. वमन / Vamana |\n| 4. वातोत्तर कुष्ठ में प्रथम उपक्रम / First line in vata-predominant kushtha | d. कफ / Kapha |",
+      "options": [
+        "1-b, 2-c, 3-d, 4-a",
+        "1-a, 2-d, 3-c, 4-b",
+        "1-b, 2-d, 3-a, 4-c",
+        "1-b, 2-d, 3-c, 4-a"
+      ],
+      "ans": 3,
+      "shloka": "वातोत्तरेषु सर्पिर्वमनं श्लेष्मोत्तरेषु कुष्ठेषु। पित्तोत्तरेषु मोक्षो रक्तस्य विरेचनं चाग्रे॥",
+      "exp": "कण्डू युक्त, श्याव, बहुस्रावी पिडका — 'सकण्डूः पिडका श्यावा बहुस्रावा विचर्चिका' (च.चि. 7/26)। चरक ने विचर्चिका को 'कफप्राया' (कफ प्रधान) बताया है (च.चि. 7/30)। श्लेष्मोत्तर कुष्ठ में वमन, वातोत्तर में सर्पि, पित्तोत्तर में रक्तमोक्षण व विरेचन (च.चि. 7/39)।\nItchy, blackish, profusely exuding eruptions indicate Vicharchika, which Charaka calls kapha-predominant. Kapha-predominant kushtha gets vamana first; vata-predominant gets ghee; pitta-predominant gets bloodletting and virechana.\n\nसम्बन्धित विषय —\n• चरक के 7 महाकुष्ठ: कपाल (वात), औदुम्बर (पित्त), मण्डल (कफ), ऋष्यजिह्व, पुण्डरीक, सिध्म, काकणक (त्रिदोष)।\n• 11 क्षुद्र कुष्ठ: एककुष्ठ, चर्माख्य, किटिभ, विपादिका, अलसक (वात-कफ प्रधान); दद्रु, शतारु, पामा, विस्फोट, चर्मदल (पित्त-कफ प्रधान); विचर्चिका (कफ प्रधान)।\n• कुष्ठ में पुनः पुनः शोधन (च.चि. 7/41): प्रत्येक पक्ष (15 दिन) में वमन, प्रत्येक मास विरेचन, प्रत्येक तीसरे दिन नस्य, प्रत्येक 6 मास में रक्तमोक्षण।\n• अल्प दोष में प्रच्छान, अधिक दोष में सिराव्यध द्वारा रक्तमोक्षण (च.चि. 7/40)।\n• दोष ऊर्ध्व भाग में उत्क्लिष्ट हों तो वमन; अधो भाग हेतु विरेचन (त्रिवृत्, दन्ती, त्रिफला)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 7/26, 30, 39): विचर्चिका — कण्डू, श्याव पिडका, बहुस्राव; कफप्राय।\n• सुश्रुत (सु.नि. 5): विचर्चिका को राजि (रेखा) युक्त, अति कण्डू व रुजा युक्त, रूक्ष बताया; पादों में होने पर इसे विपादिका कहा।\n• वाग्भट (अ.हृ.नि. 14): चरक का अनुसरण करते हुए विचर्चिका को स्रावयुक्त, कण्डूयुक्त श्याव पिडका बताया।\n• माधव निदान (मा.नि. 49): चरक व सुश्रुत दोनों के मत उद्धृत।\nSummary: Itchy, blackish, exuding eruptions → Vicharchika (kapha-praya) → Vamana first; vatottara → sarpi → 1-b, 2-d, 3-c, 4-a.",
+      "ref": "च.चि. 7/26, 30, 39"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Statement based",
+      "q": "पञ्चमूल के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Panchamula —\n\nकथन 1: बृहत् पञ्चमूल में बिल्व, अग्निमन्थ, श्योनाक, पाटला और गम्भारी सम्मिलित हैं।\nStatement 1: Brihat panchamula includes Bilva, Agnimantha, Shyonaka, Patala and Gambhari.\nकथन 2: लघु पञ्चमूल में शालपर्णी, पृश्निपर्णी, बृहती, कण्टकारी और गोक्षुर सम्मिलित हैं।\nStatement 2: Laghu panchamula includes Shalaparni, Prishniparni, Brihati, Kantakari and Gokshura.\nकथन 3: तृण पञ्चमूल पित्तशामक एवं मूत्रल है।\nStatement 3: Trina panchamula is pitta-pacifying and diuretic.\nकथन 4: बृहत् पञ्चमूल शीतवीर्य है और पित्तप्रधान रोगों में श्रेष्ठ है।\nStatement 4: Brihat panchamula is sheeta virya and best in pitta-predominant diseases.",
+      "options": [
+        "केवल 1 और 2 सही हैं\nOnly 1 and 2 are correct",
+        "केवल 2, 3 और 4 सही हैं\nOnly 2, 3 and 4 are correct",
+        "1, 2, 3 और 4 सभी सही हैं\nAll 1, 2, 3 and 4 are correct",
+        "केवल 1, 2 और 3 सही हैं\nOnly 1, 2 and 3 are correct"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "कथन 1, 2, 3 सही हैं। कथन 4 गलत है — बृहत् (महत्) पञ्चमूल उष्णवीर्य और कफ-वातशामक है, पित्तशामक नहीं।\nStatements 1, 2 and 3 are correct. Statement 4 is wrong — Brihat panchamula is ushna virya and pacifies kapha-vata, not pitta.\n\nसम्बन्धित विषय —\n• दशमूल = बृहत् पञ्चमूल + लघु पञ्चमूल; त्रिदोषशामक, विशेषतः वातहर, शोथहर।\n• बृहत् पञ्चमूल के सभी द्रव्य वृक्ष हैं और मूल (मूलत्वक्) प्रयुक्त होता है।\n• लघु पञ्चमूल वातपित्तशामक, बृंहण व बल्य है; इसके द्रव्य क्षुप/लता हैं।\n• तृण पञ्चमूल (भावप्रकाश): कुश, काश, शर, दर्भ, इक्षु — मूत्रकृच्छ्र, अश्मरी, रक्तपित्त में प्रयोग।\n• कण्टक पञ्चमूल व वल्ली पञ्चमूल भी सुश्रुत ने बताए हैं।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 38): पाँच पञ्चमूल — कनीयस् (लघु), महत् (बृहत्), वल्लीज, कण्टकज व तृण पञ्चमूल; सुश्रुत के तृण पञ्चमूल में कुश, काश, नल, दर्भ, काण्डेक्षु।\n• भावप्रकाश (भा.प्र.नि. गुडूच्यादि वर्ग): महत् पञ्चमूल — उष्ण, कफवातहर; लघु पञ्चमूल — वातपित्तहर, बृंहण।\n• चरक (च.सू. 4 व 25): शोथहर, अनुवासनोपग आदि गणों में पञ्चमूल द्रव्यों का प्रयोग; श्वास-कास में दशमूल का प्रयोग।\nSummary: Brihat panchamula — ushna, kapha-vata hara (statement 4 false) → only 1, 2, 3 correct.",
+      "ref": "सु.सू. 38; भा.प्र.नि. गुडूच्यादि वर्ग"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Match the following",
+      "q": "चरक कल्पस्थान अनुसार द्रव्य और उनसे निर्मित योगों की संख्या का सही मिलान कीजिए —\nMatch the drugs with the number of formulations described from them in Charaka Kalpasthana —\n\n| सूची-I | सूची-II |\n|---|---|\n| 1. मदनफल / Madanaphala | a. 110 |\n| 2. श्यामा-त्रिवृत् / Shyama-Trivrit | b. 12 |\n| 3. वत्सक (कुटज) / Vatsaka (Kutaja) | c. 133 |\n| 4. चतुरङ्गुल (आरग्वध) / Chaturangula (Aragvadha) | d. 18 |",
+      "options": [
+        "1-a, 2-c, 3-d, 4-b",
+        "1-c, 2-a, 3-b, 4-d",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-c, 2-d, 3-a, 4-b"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "चरक कल्पस्थान में 12 द्रव्यों से कुल 600 योग बताए गए हैं (च.क. 12)। मदनफल से 133, श्यामा-त्रिवृत् से 110, वत्सक (कुटज) से 18 तथा चतुरङ्गुल (आरग्वध) से 12 योग।\nCharaka Kalpasthana describes 600 formulations from 12 drugs: Madanaphala 133, Shyama-Trivrit 110, Vatsaka (Kutaja) 18 and Chaturangula (Aragvadha) 12.\n\nसम्बन्धित विषय —\n• 6 वमन द्रव्य (च.क. 1-6): मदनफल, जीमूतक, इक्ष्वाकु, धामार्गव, वत्सक (कुटज), कृतवेधन।\n• 6 विरेचन द्रव्य (च.क. 7-12): श्यामा-त्रिवृत्, चतुरङ्गुल (आरग्वध), तिल्वक, सुधा (स्नुही), सप्तला-शङ्खिनी, दन्ती-द्रवन्ती।\n• अन्य संख्याएँ: जीमूतक 39, इक्ष्वाकु 45, धामार्गव 60, कृतवेधन 60, तिल्वक 16, सुधा 20।\n• अग्र्य (च.सू. 25/40): मदनफल — वमन, आस्थापन व अनुवासन उपयोगी द्रव्यों में श्रेष्ठ; त्रिवृत् — सुखविरेचन में; चतुरङ्गुल — मृदुविरेचन में; स्नुक्पय — तीक्ष्णविरेचन में श्रेष्ठ।\n• सबसे अधिक योग मदनफल से (133) तथा सबसे कम चतुरङ्गुल से (12)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.क. 1/13; च.क. 12): 'सर्वेषां वमनद्रव्याणां मदनफलानि श्रेष्ठतमान्याचक्षते' — मदनफल श्रेष्ठ वमन द्रव्य।\n• सुश्रुत (सु.सू. 43, 44): वमन हेतु मदनफल तथा विरेचन हेतु त्रिवृत् मूल को श्रेष्ठ माना।\n• वाग्भट (अ.हृ.क. 1, 2): वमन कल्प में मदनफल तथा विरेचन कल्प में त्रिवृत् को प्रधान माना।\nSummary: Madanaphala 133, Trivrit 110, Vatsaka 18, Chaturangula 12 → 1-c, 2-a, 3-d, 4-b (total 600 yogas).",
+      "ref": "च.क. 12"
+    },
+    {
+      "subject": "प्रसूति तन्त्र एवं स्त्री रोग · Clinical",
+      "type": "Clinical",
+      "q": "28 वर्षीय स्त्री ने रजःस्राव काल में उपवास, रूक्ष आहार व वेगधारण किया। तब से आर्तव नहीं आया; उदर में एक पिण्ड है जो गर्भ के समान लक्षण देता है, परन्तु वह अङ्गों से नहीं, पूरा का पूरा (पिण्डित रूप में) देर-देर से स्पन्दित होता है और शूल युक्त है। चरक अनुसार निदान व चिकित्सा काल क्या है?\nA 28-year-old woman fasted, took dry food and suppressed urges during menstruation. Since then she has amenorrhoea and an abdominal mass with signs like pregnancy, but it moves as a whole lump (not by limbs), at long intervals, with pain. As per Charaka, what is the diagnosis and the time of treatment?",
+      "options": [
+        "गर्भ — प्रसव की प्रतीक्षा करें\nPregnancy — wait for delivery",
+        "रक्तगुल्म — दस मास व्यतीत होने पर चिकित्सा\nRaktagulma — treat after ten months have passed",
+        "रक्तगुल्म — तत्काल भेदन व रक्तमोक्षण\nRaktagulma — immediate bhedana and bloodletting",
+        "उपविष्टक गर्भ — बृंहण चिकित्सा\nUpavishtaka garbha — nourishing therapy"
+      ],
+      "ans": 1,
+      "shloka": "यः स्पन्दते पिण्डित एव नाङ्गैश्चिरात् सशूलः समगर्भलिङ्गः। स रौधिरः स्त्रीभव एव गुल्मो मासे व्यतीते दशमे चिकित्स्यः॥",
+      "exp": "ऋतुकाल में उपवास, रूक्ष आहार, भय, वेगधारण आदि से स्त्री में रक्तगुल्म होता है (च.चि. 5/18)। यह गर्भ के समान लिङ्ग देता है, पर अङ्गों से नहीं, पिण्डित रूप में विलम्ब से स्पन्दित होता है व शूलयुक्त होता है; इसकी चिकित्सा दशम मास बीतने पर करनी चाहिए (च.चि. 5/19) — ताकि गर्भ से भेद निश्चित हो सके।\nFasting, dry food, fear and suppression of urges during menses cause Raktagulma in women. It mimics pregnancy but moves as a whole lump, with pain; Charaka advises treating it only after the tenth month, to exclude pregnancy.\n\nसम्बन्धित विषय —\n• गुल्म के 5 भेद (च.नि. 3): वातज, पित्तज, कफज, सन्निपातज व रक्तज; रक्तगुल्म केवल स्त्रियों में।\n• गुल्म के 5 स्थान: दोनों पार्श्व, हृदय, नाभि व बस्ति।\n• सभी गुल्मों में वात की प्रधानता — गुल्म चिकित्सा में वातानुलोमन प्रमुख।\n• गर्भ में अङ्ग-प्रत्यङ्ग से स्पन्दन होता है; रक्तगुल्म में पूरा पिण्ड एक साथ स्पन्दित होता है — यही प्रमुख भेदक लक्षण।\n• दशम मास के बाद स्नेहन-स्वेदन व विरेचन आदि से रक्त का भेदन/प्रवर्तन कराने वाली चिकित्सा।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 5/18-19): रक्तगुल्म केवल स्त्रीभव; दशम मास बीतने पर चिकित्सा।\n• सुश्रुत (सु.उ. 42): रक्तगुल्म को स्त्रियों का रोग बताया, गर्भ लक्षणों के समान; आर्तव दुष्टि को कारण माना।\n• वाग्भट (अ.हृ.नि. 11; अ.हृ.चि. 14): चरक का अनुसरण — गर्भवत् लक्षण, काल प्रतीक्षा के बाद भेदन चिकित्सा।\nSummary: Pregnancy-like mass moving as a whole lump with pain after faulty menstrual regimen → Raktagulma; treat after 10th month (Ch.Chi. 5/19).",
+      "ref": "च.चि. 5/18-19"
+    },
+    {
+      "subject": "Modern · Paediatrics",
+      "type": "Statement based",
+      "q": "IMNCI के अनुसार fast breathing (तीव्र श्वसन) की सीमाओं के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding cut-offs for fast breathing as per IMNCI —\n\nकथन 1: 2 माह से कम आयु के शिशु में श्वसन दर 60/मिनट या अधिक fast breathing है।\nStatement 1: In an infant below 2 months, a respiratory rate of 60/min or more is fast breathing.\nकथन 2: 2 माह से 12 माह आयु में श्वसन दर 50/मिनट या अधिक fast breathing है।\nStatement 2: From 2 to 12 months, a respiratory rate of 50/min or more is fast breathing.\nकथन 3: 12 माह से 5 वर्ष आयु में श्वसन दर 50/मिनट या अधिक fast breathing है।\nStatement 3: From 12 months to 5 years, a respiratory rate of 50/min or more is fast breathing.",
+      "options": [
+        "केवल 1 और 2 सही हैं\nOnly 1 and 2 are correct",
+        "केवल 2 और 3 सही हैं\nOnly 2 and 3 are correct",
+        "1, 2 और 3 सभी सही हैं\nAll 1, 2 and 3 are correct",
+        "केवल 1 सही है\nOnly 1 is correct"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "IMNCI के अनुसार fast breathing: < 2 माह — ≥ 60/min; 2-12 माह — ≥ 50/min; 12 माह-5 वर्ष — ≥ 40/min। अतः कथन 3 गलत है।\nAs per IMNCI, fast breathing is ≥60/min below 2 months, ≥50/min at 2-12 months and ≥40/min at 12 months-5 years; so statement 3 is wrong.\n\nसम्बन्धित विषय —\n• श्वसन दर पूरे 1 मिनट तक, शिशु के शान्त रहने पर गिननी चाहिए; young infant में ≥ 60 आने पर पुनः गिनें।\n• General danger signs (2 माह-5 वर्ष): पी/स्तनपान न कर पाना, सब कुछ वमन कर देना, आक्षेप (convulsions), सुस्त/अचेत होना — तुरन्त refer।\n• IMNCI आयु वर्ग: young infant (0-2 माह) तथा child (2 माह-5 वर्ष)।\n• Diarrhoea: low osmolarity ORS (245 mOsm/L) + Zinc — 6 माह से कम 10 mg/दिन, 6 माह-5 वर्ष 20 mg/दिन, 14 दिन तक।\n• Pneumonia (fast breathing) में oral Amoxicillin।\nSummary: Fast breathing — <2 m ≥60, 2-12 m ≥50, 12 m-5 y ≥40 → only statements 1 and 2 are correct.",
+      "ref": "IMNCI Module (MoHFW); Ghai Essential Pediatrics"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "श्लोक आधारित",
+      "q": "\"चूर्णे गुडः समो देयः ... पिबेच्चतुर्गुणैरेव चूर्णमालोडितं द्रवैः॥\" — शार्ङ्गधर के अनुसार चूर्ण में मिलाई जाने वाली शर्करा तथा चूर्ण पीने हेतु द्रव की मात्रा क्रमशः कितनी है?\n\"Churne gudah samo deyah ... pibecchaturgunaireva churnamaloditam dravaih\" — As per Sharangdhara, what are the quantities of sugar added to churna and of liquid for drinking churna, respectively?",
+      "options": [
+        "सम, द्विगुण\nEqual, double",
+        "द्विगुण, द्विगुण\nDouble, double",
+        "सम, चतुर्गुण\nEqual, four times",
+        "द्विगुण, चतुर्गुण\nDouble, four times"
+      ],
+      "ans": 3,
+      "shloka": "चूर्णे गुडः समो देयः शर्करा द्विगुणा मता। चूर्णेषु भर्जितं हिङ्गु देयं नोत्क्लेदकृद्भवेत्॥ लिहेच्चूर्णं द्रवैः सर्वैर्घृताद्यैर्द्विगुणोन्मितैः। पिबेच्चतुर्गुणैरेव चूर्णमालोडितं द्रवैः॥",
+      "exp": "शार्ङ्गधर के अनुसार चूर्ण में गुड़ सम मात्रा में और शर्करा द्विगुण मात्रा में मिलानी चाहिए; हिङ्गु भूनकर मिलाएँ ताकि उत्क्लेश न हो। घृत आदि द्रवों से चाटना हो तो द्रव द्विगुण, और पीना हो तो चूर्ण को चतुर्गुण द्रव में घोलकर (शा.म.ख. 6)।\nAs per Sharangdhara, jaggery is added in equal and sugar in double quantity to churna; hingu is fried before adding. For licking, liquids like ghee are double; for drinking, churna is mixed with four times liquid.\n\nसम्बन्धित विषय —\n• चूर्ण की परिभाषा: 'अत्यन्तशुष्कं यद्द्रव्यं सुपिष्टं वस्त्रगालितम्' — इसे रज/क्षोद भी कहते हैं।\n• चूर्ण की मात्रा: 1 कर्ष (मध्यम मात्रा)।\n• भावना: चूर्ण को द्रव से तब तक भावित करें जब तक वह पूर्णतः आर्द्र न हो जाए।\n• सवीर्यता अवधि (शा.पू. 1/51-53): चूर्ण — 2 मास; गुटिका व अवलेह — 1 वर्ष; घृत-तैल — 1 वर्ष + 4 मास = 16 मास ('घृततैलाद्याश्चतुर्मासाधिकात्' — 'वत्सरात्परम्' से सम्बद्ध); आसव-अरिष्ट, धातु भस्म व रस — जितने पुराने उतने गुणकारी।\n• स्वरस मात्रा ½ पल, कल्क 1 कर्ष (शा.म.ख. 1, 5)।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (शा.म.ख. 6): चूर्ण कल्पना — गुड़ सम, शर्करा द्विगुण, लेहन हेतु द्रव द्विगुण, पान हेतु चतुर्गुण।\n• चरक (च.सू. 4/7): पञ्चविध कषाय कल्पना (स्वरस, कल्क, शृत, शीत, फाण्ट) — चूर्ण को पृथक् कल्पना के रूप में नहीं गिना।\n• सुश्रुत: अनेक योगों में चूर्ण का मधु/घृत/उष्णोदक अनुपान के साथ प्रयोग।\nSummary: Sharangdhara — sugar double, jaggery equal; licking liquids double; drinking liquids four times.",
+      "ref": "शा.म.ख. 6"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार योग्या (शस्त्रकर्म अभ्यास) में 'लेखन' कर्म का अभ्यास किस पर कराया जाता है?\nAs per Sushruta, on what is 'Lekhana' (scraping) practised in Yogya (practical training)?",
+      "options": [
+        "सरोम (बालयुक्त) विस्तृत चर्म पर\nOn a broad sheet of hairy skin/leather",
+        "घुण-भक्षित काष्ठ पर\nOn worm/moth-eaten wood",
+        "पनस फल की मज्जा पर\nOn the pulp of jackfruit",
+        "मृत पशु की सिराओं पर\nOn veins of dead animals"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "सुश्रुत योग्यासूत्रीय अध्याय (सु.सू. 9) में लेखन कर्म का अभ्यास सरोम (बालयुक्त) विस्तृत चर्म पर बताया गया है। एषण का अभ्यास घुण-भक्षित काष्ठ, वंश, नल पर; आहरण का पनस, बिल्व आदि फल-मज्जा व मृत पशु के दाँतों पर; व्यधन का मृत पशु की सिराओं व उत्पलनाल पर।\nSushruta (Su.Su. 9) prescribes practice of lekhana on a broad hairy skin; eshana on worm-eaten wood, bamboo and reeds; aharana on fruit pulp (jackfruit, bilva) and teeth of dead animals; vyadhana on veins of dead animals and lotus stalks.\n\nसम्बन्धित विषय —\n• छेदन: पुष्पफल, अलाबु, कालिन्दक, त्रपुस, एर्वारुक आदि पर (उत्कर्तन-परिकर्तन भी)।\n• भेदन: जल व पंक से भरे दृति (मशक), बस्ति आदि पर।\n• विस्रावण: मधूच्छिष्ट (मोम) लेपित शाल्मली फलक पर।\n• सीवन: पतले-मोटे वस्त्र के किनारों व मृदु चर्म पर; बन्धन: पुस्तमय पुरुष (पुतले) के अङ्गों पर।\n• कर्णसन्धि बन्ध: मृदु मांस खण्ड व उत्पलनाल पर; क्षार व अग्निकर्म: मृदु मांस खण्डों पर; बस्ति-पीडन: घट के पार्श्व स्रोत व अलाबु मुख पर।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 9): शस्त्रकर्मों का अभ्यास (योग्या) अनिवार्य — 'योग्याकरण' के बिना शिष्य को कर्म में प्रवृत्त नहीं करना।\n• सुश्रुत (सु.सू. 3/48): 'यस्तु केवलशास्त्रज्ञः कर्मस्वपरिनिष्ठितः। स मुह्यत्यातुरं प्राप्य प्राप्य भीरुरिवाहवम्॥' — केवल शास्त्रज्ञ, कर्म में अनभ्यस्त वैद्य रोगी के समक्ष मोहित हो जाता है।\n• सुश्रुत: शास्त्र व कर्म दोनों का ज्ञाता 'उभयज्ञ' वैद्य दो पहियों वाले रथ के समान कार्यसमर्थ होता है।\nSummary: Yogya (Su.Su. 9) — Lekhana practised on a broad hairy skin.",
+      "ref": "सु.सू. 9"
+    }
+  ]
+}
