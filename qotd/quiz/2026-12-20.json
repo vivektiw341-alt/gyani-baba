@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-20",
+  "day": 15,
+  "questions": [
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार शल्य निर्हरण (शल्य निकालने) के कुल कितने उपाय हैं?\nAccording to Acharya Sushruta, how many methods (upaya) of extraction of Shalya (foreign body) are there?",
+      "options": [
+        "8",
+        "12",
+        "15",
+        "24"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "सुश्रुत ने शल्यापनयनीय अध्याय में शल्य निर्हरण के 15 उपाय बताए हैं — स्वभाव, पाचन, भेदन, दारण, पीडन, प्रमार्जन, निर्ध्मापन, वमन, विरेचन, प्रक्षालन, प्रतिमर्श, प्रवाहण, आचूषण, अयस्कान्त और हर्ष।\nSushruta describes 15 methods of extracting a Shalya — Svabhava, Pachana, Bhedana, Darana, Pidana, Pramarjana, Nirdhmapana, Vamana, Virechana, Prakshalana, Pratimarsha, Pravahana, Achushana, Ayaskanta and Harsha.\n\nसम्बन्धित विषय —\n• शल्य निर्हरण के दो मार्ग — अनुलोम और प्रतिलोम।\n• प्रतिलोम: जिस मार्ग से शल्य प्रविष्ट हुआ, उसी मार्ग से निकालना — प्रवेश स्थान के समीप स्थित (अर्वाचीन) शल्य हेतु।\n• अनुलोम: प्रवेश मार्ग से भिन्न (दूसरी ओर से) निकालना — गहराई में स्थित (पराचीन) शल्य हेतु।\n• स्वभाव — नेत्र में गया शल्य अश्रु द्वारा, क्षवथु द्वारा नासा से, उद्गार/वमन आदि शारीरिक वेगों द्वारा स्वतः निकलना।\n• अयस्कान्त (चुम्बक) — लौह शल्य को आकर्षित कर निकालने हेतु।\n• आचूषण — मुख या शृङ्ग द्वारा चूषण कर (जैसे विष, दुष्ट रक्त, वायु)।\n• शल्य दो प्रकार — शारीर (दन्त, रोम, नख आदि, दोष-मल) और आगन्तुज।\n• सुश्रुत अनुसार यन्त्र 101 — इनमें हस्त को 'प्रधानतम यन्त्र' कहा गया है, क्योंकि हस्त के बिना यन्त्र-कर्म सम्भव नहीं।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 27): शल्य निर्हरण के 15 उपाय; अनुलोम-प्रतिलोम दो मार्ग।\n• सुश्रुत (सु.सू. 26): शल्य की परिभाषा — जो शरीर को पीड़ा दे वह शल्य; शारीर व आगन्तुज भेद।\n• वाग्भट (अ.हृ.सू. 28 — शल्याहरणविधि): सुश्रुत का अनुसरण करते हुए शल्य की गति, लक्षण व निर्हरण विधि का वर्णन।\nSummary: Sushruta — 15 methods of shalya extraction (Svabhava ... Ayaskanta, Harsha); two routes — Anuloma and Pratiloma.",
+      "ref": "सु.सू. 27"
+    },
+    {
+      "subject": "Modern · OBG",
+      "type": "Statement based",
+      "q": "Eclampsia में Magnesium sulphate (Pritchard regimen) के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Magnesium sulphate (Pritchard regimen) in Eclampsia —\nकथन 1 - Loading dose: 4 g (20%) IV धीरे-धीरे, साथ में 10 g (50%) IM — प्रत्येक नितम्ब में 5 g।\nStatement 1 - Loading dose: 4 g (20%) IV slowly, plus 10 g (50%) IM — 5 g in each buttock.\nकथन 2 - Maintenance dose: 5 g (50%) IM प्रत्येक 4 घण्टे पर, बारी-बारी से नितम्बों में।\nStatement 2 - Maintenance dose: 5 g (50%) IM every 4 hours in alternate buttocks.\nकथन 3 - Serum magnesium का therapeutic स्तर 8–12 mEq/L है।\nStatement 3 - The therapeutic serum magnesium level is 8–12 mEq/L.\nकथन 4 - Patellar reflex अनुपस्थित हो, श्वसन दर < 16/min हो या मूत्र निर्गम < 30 ml/hour हो, तो अगली खुराक रोक दी जाती है।\nStatement 4 - The next dose is withheld if the patellar reflex is absent, respiratory rate is < 16/min or urine output is < 30 ml/hour.",
+      "options": [
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 1, 2 और 4\nOnly 1, 2 and 4",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "सभी कथन (1, 2, 3 व 4)\nAll statements (1, 2, 3 and 4)"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "कथन 1, 2 व 4 सही हैं। कथन 3 गलत है — MgSO4 का therapeutic स्तर 4–7 mEq/L है; 8–12 mEq/L पर patellar reflex लुप्त हो जाता है (toxicity का प्रथम संकेत)।\nStatements 1, 2 and 4 are correct. Statement 3 is wrong — the therapeutic level is 4–7 mEq/L; at 8–12 mEq/L the patellar reflex is lost (first sign of toxicity).\n\nसम्बन्धित विषय —\n• Pritchard regimen (IM): कुल loading dose = 14 g (4 g IV + 10 g IM)।\n• Zuspan regimen (IV): 4–6 g IV loading, फिर 1–2 g/hour IV infusion।\n• Loading के 15 मिनट बाद भी convulsion हो तो 2 g (50%) IV अतिरिक्त।\n• चिकित्सा प्रसव या अन्तिम convulsion — जो बाद में हो — के 24 घण्टे बाद तक जारी।\n• Toxicity क्रम: 8–12 mEq/L patellar reflex लुप्त, flushing, somnolence → 15–17 mEq/L muscular paralysis, respiratory difficulty → 30–35 mEq/L cardiac arrest।\n• Antidote: Calcium gluconate 1 g (10% का 10 ml) IV धीरे-धीरे, लगभग 10 मिनट में।\n• Eclampsia में convulsion नियन्त्रण हेतु drug of choice — MgSO4 (diazepam/phenytoin से श्रेष्ठ)।\n• Hourly monitoring: knee jerk, respiratory rate, urine output (catheter द्वारा)।\nSummary: Pritchard — 4 g IV + 10 g IM loading, 5 g IM 4-hourly; therapeutic level 4–7 mEq/L (not 8–12) → only 1, 2 and 4 correct.",
+      "ref": "Williams Obstetrics; D.C. Dutta's Textbook of Obstetrics"
+    },
+    {
+      "subject": "कौमारभृत्य · Clinical",
+      "type": "Clinical",
+      "q": "Passage: प्रसव के तुरन्त बाद जन्मा शिशु न रो रहा है और न ही श्वास ले रहा है; वह निश्चेष्ट है। अपरा (placenta) निकालने की क्रिया साथ-साथ चल रही है।\nPassage: A baby just delivered is neither crying nor breathing and lies limp. The procedure for expelling the placenta is going on simultaneously.\n\nचरक के अनुसार जातमात्र बालक परिचर्या का सही मिलान कीजिए —\nMatch the care of the newborn as per Charaka —\n\n| सूची-I | सूची-II |\n|---|---|\n| 1. प्राणप्रत्यागमन हेतु प्रथम उपक्रम / First measure to revive breathing | a. सैन्धव युक्त सर्पि से प्रच्छर्दन (वमन) / Emesis with ghee mixed with rock salt |\n| 2. तालु, ओष्ठ, कण्ठ व जिह्वा का प्रमार्जन / Cleaning palate, lips, throat and tongue | b. कर्णमूल में दो पत्थरों का संघट्टन; शीत/उष्ण जल से मुखपरिषेक / Striking two stones near the ear root; sprinkling cold or hot water on the face |\n| 3. शिरस्तालु (मूर्धा) पर / Over the anterior fontanelle | c. स्नेहयुक्त कार्पास पिचु से आच्छादन / Covering with a cotton swab soaked in unctuous medium |\n| 4. मुख-प्रमार्जन के पश्चात् / After cleaning the mouth | d. कटे नख वाली, स्वच्छ कार्पास लिपटी अङ्गुली से / With a finger having trimmed nail, wrapped in clean cotton |",
+      "options": [
+        "1-b, 2-d, 3-c, 4-a",
+        "1-b, 2-c, 3-d, 4-a",
+        "1-a, 2-d, 3-c, 4-b",
+        "1-d, 2-b, 3-a, 4-c"
+      ],
+      "ans": 0,
+      "shloka": "अश्मनोः सङ्घट्टनं कर्णयोर्मूले, शीतोदकेनोष्णोदकेन वा मुखपरिषेकः, ... यावत् प्राणानां प्रत्यागमनम्॥",
+      "exp": "चरक के अनुसार अपरा-पातन के साथ ही जातमात्र कुमार के लिए प्राणप्रत्यागमन (श्वास पुनः लाने) हेतु कर्णमूल में दो पत्थरों का संघट्टन, शीत या उष्ण जल से मुखपरिषेक तथा कृष्णकपालिका शूर्प से वीजन — जब तक प्राण न लौट आएँ (च.शा. 8/42)। इसके बाद कटे नख वाली, कार्पास लिपटी अङ्गुली से तालु-ओष्ठ-कण्ठ-जिह्वा प्रमार्जन, शिरस्तालु पर स्नेहयुक्त पिचु तथा सैन्धव युक्त सर्पि से प्रच्छर्दन (च.शा. 8/43)।\nAs per Charaka, along with placenta expulsion, breathing is revived by striking two stones near the ear root, sprinkling cold or hot water on the face and fanning with a winnowing basket until breath returns. Then the palate, lips, throat and tongue are cleaned with a cotton-wrapped finger, an oily swab is placed on the fontanelle and emesis is induced with ghee and rock salt.\n\nसम्बन्धित विषय —\n• नाभिनाल छेदन (च.शा. 8/44): नाभिबन्धन से 8 अङ्गुल छोड़कर, स्वर्ण-रजत-लौह के तीक्ष्ण अर्धधार शस्त्र से; नाल को सूत्र से बाँधकर कण्ठ में लटकाना।\n• क्रम (चरक): प्राणप्रत्यागमन → स्नान → मुख-प्रमार्जन व मूर्धा पर पिचु → प्रच्छर्दन → नाभिनाल छेदन → जातकर्म (मधु-सर्पि प्राशन, मन्त्रपूर्वक)।\n• जातकर्म में प्रथम मधु-सर्पि प्राशन; फिर दक्षिण स्तन से स्तन्यपान (च.शा. 8/46)।\n• अनुचित नाल-छेदन से नाभि में आयाम, उत्तुण्डिता, पिण्डलिका, विनामिका आदि विकार (च.शा. 8/45)।\n• आधुनिक संदर्भ: न रोने वाले शिशु में यही सिद्धान्त — tactile stimulation व airway clearance (neonatal resuscitation)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.शा. 8/42-44): प्रथम प्राणप्रत्यागमन (अश्मसंघट्टन, मुखपरिषेक, शूर्प-वीजन); नाल छेदन 8 अङ्गुल पर।\n• सुश्रुत (सु.शा. 10): जात कुमार का उल्ब परिमार्जन, सैन्धव-सर्पि से मुख विशोधन, मूर्धा पर घृताक्त पिचु, फिर नाभिनाल को 8 अङ्गुल पर बाँधकर छेदन।\n• वाग्भट (अ.हृ.उ. 1): 'जातमात्रं विशोध्योल्बाद् बालं सैन्धवसर्पिषा' — उल्ब विशोधन, प्रसव-क्लेशित शिशु पर बलातैल परिषेक, कर्णमूल में अश्म-वादन।\n• काश्यप (का.सं. खिल): जातकर्म व प्राणप्रत्यागमन के विस्तृत संस्कार।\nSummary: Charaka — revive breath (stones at ear root, water on face) → clean mouth with cotton finger → oily swab on fontanelle → emesis with saindhava-ghee → 1-b, 2-d, 3-c, 4-a.",
+      "ref": "च.शा. 8/42-43"
+    },
+    {
+      "subject": "पदार्थ विज्ञान",
+      "type": "Match the following",
+      "q": "चरक के 41 गुणों के वर्ग और उनकी संख्या का सही मिलान कीजिए —\nMatch the groups of Charaka's 41 Gunas with their number —\n\n| सूची-I (गुण वर्ग) | सूची-II (संख्या) |\n|---|---|\n| 1. सार्थ (इन्द्रियार्थ / वैशेषिक) गुण / Artha (sense-object) gunas | a. 10 |\n| 2. गुर्वादि (शारीर) गुण / Gurvadi (physical) gunas | b. 6 |\n| 3. परादि (सामान्य) गुण / Paradi (general) gunas | c. 20 |\n| 4. आध्यात्मिक गुण (बुद्धि से प्रयत्न पर्यन्त) / Adhyatmika gunas (Buddhi to Prayatna) | d. 5 |",
+      "options": [
+        "1-c, 2-d, 3-a, 4-b",
+        "1-d, 2-c, 3-b, 4-a",
+        "1-b, 2-c, 3-a, 4-d",
+        "1-d, 2-c, 3-a, 4-b"
+      ],
+      "ans": 3,
+      "shloka": "सार्था गुर्वादयो बुद्धिः प्रयत्नान्ताः परादयः। गुणाः प्रोक्ताः ...॥",
+      "exp": "च.सू. 1/49 के अनुसार गुण — सार्थ (शब्द, स्पर्श, रूप, रस, गन्ध = 5), गुर्वादि (20), बुद्धि तथा प्रयत्नान्त (इच्छा, द्वेष, सुख, दुःख, प्रयत्न) = 6 आध्यात्मिक, और परादि (10)। कुल 5 + 20 + 6 + 10 = 41।\nAs per Ch. Su. 1/49 — Artha 5, Gurvadi 20, Buddhi with Iccha-Dvesha-Sukha-Dukha-Prayatna 6, Paradi 10; total 41.\n\nसम्बन्धित विषय —\n• 10 परादि गुण: परत्व, अपरत्व, युक्ति, संख्या, संयोग, विभाग, पृथक्त्व, परिमाण, संस्कार, अभ्यास (च.सू. 26)।\n• 20 गुर्वादि: गुरु-लघु, शीत-उष्ण, स्निग्ध-रूक्ष, मन्द-तीक्ष्ण, स्थिर-सर, मृदु-कठिन, विशद-पिच्छिल, श्लक्ष्ण-खर, सूक्ष्म-स्थूल, सान्द्र-द्रव (10 युग्म)।\n• 'प्रयत्नादि कर्म चेष्टितमुच्यते' — प्रयत्न से आरम्भ होने वाली चेष्टा ही कर्म है (च.सू. 1/49)।\n• गुण की परिभाषा: 'समवायी तु निश्चेष्टः कारणं गुणः' (च.सू. 1/51)।\n• गुर्वादि को शारीर गुण, शब्दादि को वैशेषिक (इन्द्रियार्थ) गुण भी कहा जाता है।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 1/49): 41 गुण।\n• कणाद (वैशेषिक सूत्र): सूत्र में स्पष्टतः 17 गुण गिनाए।\n• प्रशस्तपाद (वैशेषिक भाष्य): 7 और जोड़कर 24 गुण (गुरुत्व, द्रवत्व, स्नेह, संस्कार, धर्म, अधर्म, शब्द)।\n• सुश्रुत (सु.सू. 46): द्रव्यों के गुणकर्म में 20 गुर्वादि गुणों का प्रयोग; वाग्भट (अ.हृ.सू. 1/18) भी 20 गुर्वादि गुण गिनाते हैं।\nSummary: Charaka's 41 gunas = 5 artha + 20 gurvadi + 6 adhyatmika + 10 paradi → 1-d, 2-c, 3-a, 4-b.",
+      "ref": "च.सू. 1/49"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "रसशास्त्र अनुसार औषधि प्रयोग हेतु उत्तम (श्रेष्ठ) मण्डूर कितने वर्ष से अधिक पुराना होना चाहिए?\nAs per Rasashastra, the best quality Mandura for medicinal use should be older than how many years?",
+      "options": [
+        "60 वर्ष\n60 years",
+        "100 वर्ष\n100 years",
+        "80 वर्ष\n80 years",
+        "12 वर्ष\n12 years"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "मण्डूर (लौह किट्ट) जितना पुराना हो उतना श्रेष्ठ — 100 वर्ष से अधिक पुराना उत्तम, 80 वर्ष का मध्यम तथा 60 वर्ष का अधम। 60 वर्ष से कम पुराना मण्डूर विषवत् माना गया है, अतः औषधि में त्याज्य। उत्तम मण्डूर पुराने ग्राम से संगृहीत हो।\nMandura (iron slag/rust) improves with age — over 100 years is best, 80 years moderate and 60 years inferior. Mandura less than 60 years old is like poison and should be avoided. It should be collected from an old village.\n\nसम्बन्धित विषय —\n• मण्डूर = लौह किट्ट (लोहे का मल/जंग) — लौह के समान गुण, परन्तु मृदु; बालक, वृद्ध व सुकुमार में भी प्रयोज्य।\n• शोधन: मण्डूर को तपाकर गोमूत्र / त्रिफला क्वाथ में बार-बार निषेचन।\n• मुख्य प्रयोग: पाण्डु, कामला, शोथ, यकृत्-प्लीहा वृद्धि, परिणाम शूल।\n• प्रमुख योग: पुनर्नवा मण्डूर (पाण्डु, शोथ), मण्डूर वटक, धात्री लौह / नवायस (पाण्डु)।\n• लौह के भेद (र.र.स.): मुण्ड, तीक्ष्ण, कान्त — कान्त लौह सर्वश्रेष्ठ।\n\nविभिन्न आचार्यों का मत —\n• रसजलनिधि (भाग 3): 100 वर्ष से अधिक पुराना मण्डूर उत्तम, 80 वर्ष मध्यम, 60 वर्ष अधम; इससे कम विषवत्।\n• चरक (च.चि. 16 — पाण्डु चिकित्सा): पाण्डु में मण्डूर व लौह युक्त योग (जैसे नवायस चूर्ण, मण्डूर वटक)।\n• भैषज्य रत्नावली: पुनर्नवा मण्डूर — शोथ, पाण्डु, उदर, प्लीहा हेतु।\nSummary: Best Mandura is more than 100 years old (80 years — moderate, 60 years — inferior).",
+      "ref": "रसजलनिधि (भाग 3)"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Statement based",
+      "q": "चरक के षड्विरेचनशताश्रितीय प्रकरण के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Charaka's description of Shadvirechana-shatashritiya —\nकथन 1 - चरक ने वमन सहित विरेचन के कुल 600 योग बताए हैं।\nStatement 1 - Charaka described a total of 600 purgative formulations (including emetics).\nकथन 2 - छः विरेचनाश्रयों में 'सार' (heartwood) सम्मिलित है।\nStatement 2 - 'Sara' (heartwood) is included in the six Virechanashrayas.\nकथन 3 - पाँच कषाय योनियाँ मधुर, अम्ल, कटु, तिक्त व कषाय हैं — लवण रस इनमें नहीं है।\nStatement 3 - The five Kashaya yonis are Madhura, Amla, Katu, Tikta and Kashaya — Lavana is not included.\nकथन 4 - पञ्चविध कषाय कल्पना — स्वरस, कल्क, शृत, शीत और फाण्ट।\nStatement 4 - The five forms of Kashaya kalpana are Svarasa, Kalka, Shrita, Shita and Phanta.",
+      "options": [
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "केवल 1, 3 और 4\nOnly 1, 3 and 4",
+        "सभी कथन (1, 2, 3 व 4)\nAll statements (1, 2, 3 and 4)"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "कथन 1, 3 व 4 सही हैं। कथन 2 गलत है — छः विरेचनाश्रय हैं: क्षीर, मूल, त्वक्, पत्र, पुष्प, फल; 'सार' इनमें नहीं है।\nStatements 1, 3 and 4 are correct. Statement 2 is wrong — the six virechanashrayas are latex, root, bark, leaf, flower and fruit; heartwood is not one of them.\n\nसम्बन्धित विषय —\n• चरक सूत्र 4 का संग्रह: 600 विरेचन योग, 6 विरेचनाश्रय, 5 कषाय योनि, 5 कषाय कल्पना, 50 महाकषाय, 500 कषाय (50 × 10)।\n• 600 योग का विभाजन: मदनफल 133, कृष्ण (श्याम) त्रिवृत् 110, धामार्गव 60 आदि।\n• लवण रस कषाय योनि में नहीं — क्योंकि लवण से कषाय (क्वाथ) कल्पना नहीं बनती।\n• पञ्चविध कल्पना में उत्तरोत्तर लघु: स्वरस सबसे गुरु (बलवान), फाण्ट सबसे लघु।\n• अन्तिम महाकषाय: संज्ञास्थापन, प्रजास्थापन, वयःस्थापन।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 4/3-7): 6 आश्रय, 5 योनि, 5 कल्पना।\n• शार्ङ्गधर (शा.म. 1): स्वरस, कल्क, क्वाथ, हिम, फाण्ट — पञ्चविध कषाय कल्पना (शृत = क्वाथ, शीत = हिम)।\n• सुश्रुत (सु.सू. 38): महाकषाय के स्थान पर 37 द्रव्य-गणों का वर्णन।\n• वाग्भट (अ.हृ.सू. 15): 33 शोधनादि गण।\nSummary: 600 yogas, 6 ashraya (no sara), 5 kashaya yoni (no lavana), 5 kalpana → only 1, 3 and 4 correct.",
+      "ref": "च.सू. 4/3-7"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "32 वर्षीय पुरुष को विदग्ध, गुरु आहार के बाद अतिसार हुआ। मल आमयुक्त, दुर्गन्धित, पिच्छिल है; उदर में गौरव, आटोप व अरुचि है। चिकित्सक ने पहले ही दिन ग्राही (स्तम्भन) औषध देकर अतिसार रोक दिया। चरक के अनुसार आमातिसार में ऐसे अकाल स्तम्भन से कौन-से रोग उत्पन्न हो सकते हैं?\nA 32-year-old man developed diarrhoea after improperly digested, heavy food. Stools contain ama, are foul and slimy, with heaviness, gurgling and anorexia. The physician gave a binding (stambhana) drug on the first day itself. As per Charaka, which diseases may arise from such premature stambhana in Amatisara?",
+      "options": [
+        "अपस्मार, उन्माद, मूर्च्छा, भ्रम\nEpilepsy, insanity, syncope, vertigo",
+        "कास, श्वास, हिक्का, स्वरभेद\nCough, dyspnoea, hiccup, hoarseness",
+        "तिमिर, कर्णनाद, शिरःशूल, प्रतिश्याय\nBlurred vision, tinnitus, headache, coryza",
+        "दण्डक, अलसक, आध्मान, ग्रहणी, अर्श, शोथ, पाण्डु, प्लीहा, कुष्ठ, गुल्म, उदर, ज्वर\nDandaka, Alasaka, flatulence, Grahani, piles, oedema, anaemia, splenic disease, Kushtha, Gulma, Udara, fever"
+      ],
+      "ans": 3,
+      "shloka": "न तु संग्रहणं देयं पूर्वमामातिसारिणे। विबध्यमानाः प्राग्दोषा जनयन्त्यामयान् बहून्॥ दण्डकालसकाध्मानग्रहण्यर्शोगदांस्तथा। शोथपाण्ड्वामयप्लीहकुष्ठगुल्मोदरज्वरान्॥",
+      "exp": "चरक के अनुसार आमातिसार में संचित दोषों को प्रारम्भ में ही संग्राही औषध से नहीं रोकना चाहिए; रुके हुए दोष दण्डक, अलसक, आध्मान, ग्रहणी, अर्श, शोथ, पाण्डु, प्लीहा, कुष्ठ, गुल्म, उदर व ज्वर उत्पन्न करते हैं (च.चि. 19/15-16)।\nCharaka forbids binding therapy at first in Amatisara; the obstructed doshas produce Dandaka, Alasaka, flatulence, Grahani, piles, oedema, anaemia, splenic disease, Kushtha, Gulma, Udara and fever.\n\nसम्बन्धित विषय —\n• विदग्ध आहार से मूर्च्छित संचित दोष अतिसार उत्पन्न करें तो उन्हें और प्रवृत्त होने देना चाहिए (च.चि. 19/14)।\n• बहु दोष होने पर हरीतकी आदि मृदु अनुलोमन द्वारा दोष निकालना; अल्प दोष में लङ्घन प्रशस्त।\n• लङ्घन के बाद पाचन, फिर दीपन-पाचन युक्त पेया, यवागू; अन्त में (पक्वावस्था में) स्तम्भन।\n• कफातिसार में प्रथम लङ्घन व पाचन (च.चि. 19)।\n• आम मल की परीक्षा: आम मल गुरु होने से जल में डूबता है, पक्व मल तैरता है।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 19/14-16): आमातिसार में प्रारम्भिक संग्रहण निषिद्ध; दोष-प्रवर्तन, लङ्घन, पाचन।\n• सुश्रुत (सु.उ. 40): 'मज्जत्यामा गुरुत्वाद्विट् पक्वा तूत्प्लवते जले' — जल परीक्षा द्वारा आम-पक्व भेद; आमातिसार में भी प्रथम लङ्घन।\n• माधव निदान (मा.नि. अतिसार निदान): सुश्रुत की जल-परीक्षा का उद्धरण; अतिसार के 6 भेद।\n• वाग्भट (अ.हृ.चि. 9): आमावस्था में लङ्घन व पाचन, ग्राही औषध केवल पक्वावस्था में।\nSummary: Premature stambhana in Amatisara retains doshas → Dandaka, Alasaka, Adhmana, Grahani, Arsha, Shotha, Pandu, Pliha, Kushtha, Gulma, Udara, Jvara.",
+      "ref": "च.चि. 19/15-16"
+    },
+    {
+      "subject": "अष्टांग हृदय",
+      "type": "श्लोक आधारित",
+      "q": "\"शुक्रात् तत्स्रवणं गुह्यवेदनाश्वयथुज्वराः। हृद्व्यथामूत्रसङ्गाङ्गभङ्गवृद्ध्यश्मषण्ढताः॥\" — अष्टांग हृदय के अनुसार शुक्र वेग धारण से निम्न में से कौन-सा उत्पन्न नहीं होता?\n\"Shukrat tatsravanam guhyavedana-shvayathu-jvarah...\" — As per Ashtanga Hridaya, which of the following does NOT result from suppression of the urge of semen?",
+      "options": [
+        "अर्दित\nArdita (facial palsy)",
+        "अश्मरी\nAshmari (calculus)",
+        "वृद्धि\nVriddhi (scrotal enlargement)",
+        "षण्ढता\nShandhata (impotence)"
+      ],
+      "ans": 0,
+      "shloka": "शुक्रात् तत्स्रवणं गुह्यवेदनाश्वयथुज्वराः। हृद्व्यथामूत्रसङ्गाङ्गभङ्गवृद्ध्यश्मषण्ढताः॥ ताम्रचूडसुराशालिबस्त्यभ्यङ्गावगाहनम्। बस्तिशुद्धिकरैः सिद्धं भजेत् क्षीरं प्रियाः स्त्रियः॥",
+      "exp": "शुक्र वेग धारण से — शुक्रस्रवण, गुह्य वेदना, श्वयथु, ज्वर, हृद्व्यथा, मूत्रसङ्ग, अङ्गभङ्ग, वृद्धि, अश्मरी व षण्ढता। अर्दित क्षवथु (छींक) वेग धारण का लक्षण है।\nSuppressing semen causes seminal discharge, genital pain, swelling, fever, cardiac distress, urinary retention, body ache, scrotal enlargement, calculus and impotence. Ardita results from suppressing sneezing.\n\nसम्बन्धित विषय —\n• शुक्र वेग धारण चिकित्सा: ताम्रचूड (कुक्कुट मांस), सुरा, शालि, बस्ति, अभ्यङ्ग, अवगाहन, बस्तिशोधक द्रव्यों से सिद्ध क्षीर, प्रिय स्त्री।\n• क्षवथु वेग धारण: शिरोऽर्ति, इन्द्रिय दौर्बल्य, मन्यास्तम्भ, अर्दित — चिकित्सा: तीक्ष्ण धूम, अञ्जन, नावन, अर्कविलोकन, स्नेह-स्वेद।\n• वाग्भट के 13 अधारणीय वेग: अधोवात, शकृत्, मूत्र, क्षवथु, तृट्, क्षुधा, निद्रा, कास, श्रमश्वास, जृम्भा, अश्रु, छर्दि, रेतस्।\n• चरक में उद्गार वेग है, कास व श्रमश्वास नहीं; वाग्भट ने कास व श्रमश्वास जोड़े।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 4/10-11): उपर्युक्त 10 लक्षण व चिकित्सा।\n• चरक (च.सू. 7): 'मेढ्रे वृषणयोः शूलमङ्गमर्दो हृदि व्यथा। भवेत् प्रतिहते शुक्रे विबद्धं मूत्रमेव च॥' — चिकित्सा: अभ्यङ्ग, अवगाह, मदिरा, ताम्रचूड, शालि, पय, निरूह, मैथुन।\n• सुश्रुत (सु.उ. 55 — उदावर्त): शुक्रज उदावर्त में मूत्रमार्ग व वृषण में शूल, शुक्राश्मरी, शुक्रस्राव।\nSummary: Ardita is due to kshavathu suppression, not shukra vega dharana.",
+      "ref": "अ.हृ.सू. 4/10-11"
+    },
+    {
+      "subject": "Modern · PSM",
+      "type": "One-liner",
+      "q": "निम्न में से किस रोग में herd immunity द्वारा असुरक्षित (unvaccinated) व्यक्तियों को सुरक्षा नहीं मिलती?\nIn which of the following diseases does herd immunity NOT protect unvaccinated individuals?",
+      "options": [
+        "Measles\nखसरा",
+        "Tetanus\nधनुस्तम्भ (टिटनेस)",
+        "Diphtheria\nडिफ्थीरिया",
+        "Poliomyelitis\nपोलियो"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "Tetanus व्यक्ति से व्यक्ति में नहीं फैलता — Clostridium tetani के spores मिट्टी/पर्यावरण से घाव में प्रवेश करते हैं; अतः herd immunity लागू नहीं होती, प्रत्येक व्यक्ति का व्यक्तिगत टीकाकरण आवश्यक है।\nTetanus is not transmitted from person to person — spores enter wounds from soil; hence herd immunity does not apply and each person must be individually immunised.\n\nसम्बन्धित विषय —\n• Herd immunity = समुदाय के पर्याप्त प्रतिशत के immune होने से संक्रमण की श्रृंखला टूटना; यह केवल person-to-person फैलने वाले रोगों में।\n• Herd immunity के घटक: clinical/subclinical infection, immunization, herd structure (Park)।\n• Tetanus का रोग होने के बाद भी immunity नहीं बनती — recovery के बाद भी टीकाकरण आवश्यक।\n• Neonatal tetanus elimination: प्रति जिला < 1 प्रति 1000 live births; India को 2015 में maternal & neonatal tetanus elimination प्रमाणित।\n• UIP: गर्भवती को Td-1 व Td-2 (4 सप्ताह अन्तराल), पूर्व 3 वर्ष में 2 डोज़ प्राप्त हों तो Td-booster।\n• Measles में herd immunity threshold अत्यधिक (~95%) — क्योंकि R0 अधिक।\nSummary: Tetanus is non-communicable person-to-person → no herd immunity.",
+      "ref": "Park's Textbook of Preventive and Social Medicine"
+    },
+    {
+      "subject": "रोग निदान",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): अष्टांग हृदय के अनुसार उपशय को 'सात्म्य' भी कहा जाता है और इसका विपरीत 'अनुपशय' व्याधि-असात्म्य कहलाता है।\nAssertion (A): As per Ashtanga Hridaya, Upashaya is also called 'Satmya', and its opposite, Anupashaya, is called Vyadhi-asatmya.\nकारण (R): हेतु, व्याधि या दोनों के विपरीत अथवा विपरीतार्थकारी औषध, अन्न और विहार का सुखावह उपयोग उपशय है।\nReason (R): The comforting use of medicine, food and regimen that is opposite to the cause, the disease or both, or acts in an opposite way (viparitarthakari), is Upashaya.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "हेतुव्याधिविपर्यस्तविपर्यस्तार्थकारिणाम्। औषधान्नविहाराणामुपयोगं सुखावहम्॥ विद्यादुपशयं व्याधेः स हि सात्म्यमिति स्मृतः। विपरीतोऽनुपशयो व्याध्यसात्म्याभिसञ्ज्ञितः॥",
+      "exp": "दोनों सत्य हैं तथा R, A की व्याख्या है — उपशय रोगी के लिए सुखावह (अनुकूल) है, इसीलिए वाग्भट इसे 'सात्म्य' कहते हैं; जो सुखावह न हो वह अनुपशय = व्याधि-असात्म्य (अ.हृ.नि. 1/6-7)।\nBoth are true and R explains A — Upashaya is comforting (suitable) to the patient, hence called Satmya; its opposite is Anupashaya or Vyadhi-asatmya.\n\nसम्बन्धित विषय —\n• निदान पञ्चक: निदान, पूर्वरूप, रूप, उपशय, सम्प्राप्ति।\n• उपशय के 18 भेद: हेतु विपरीत, व्याधि विपरीत, हेतु-व्याधि (उभय) विपरीत तथा इन तीनों के विपरीतार्थकारी — प्रत्येक औषध, अन्न व विहार में (6 × 3 = 18)।\n• उदाहरण — हेतु विपरीत औषध: शीतज ज्वर में शुण्ठी; व्याधि विपरीत औषध: अतिसार में पाठा, कुष्ठ में खदिर; उभय विपरीत: वातज शोथ में दशमूल।\n• विपरीतार्थकारी उदाहरण: छर्दि में मदनफल से वमन, पित्तज विदह्यमान शोथ में उष्ण उपनाह।\n• गूढलिङ्ग व्याधि के निदान में उपशय-अनुपशय का विशेष उपयोग ('गूढलिङ्गं व्याधिमुपशयानुपशयाभ्यां परीक्षेत')।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.नि. 1/10): 'उपशयः पुनर्हेतुव्याधिविपरीतानां विपरीतार्थकारिणां चौषधाहारविहाराणामुपयोगः सुखानुबन्धः'।\n• चक्रपाणि (च.नि. 1/10 टीका): उपशय के 18 भेदों का उदाहरण सहित वर्णन।\n• वाग्भट (अ.हृ.नि. 1/6-7): उपशय = सात्म्य; अनुपशय = व्याधि-असात्म्य।\n• माधवकर (मा.नि. 1): वाग्भट का ही श्लोक; मधुकोश टीका में 18 भेद।\nSummary: Upashaya = comforting use of hetu/vyadhi/ubhaya-viparita or viparitarthakari aushadha-anna-vihara; hence called satmya → A and R true, R explains A.",
+      "ref": "अ.हृ.नि. 1/6-7"
+    }
+  ]
+}
