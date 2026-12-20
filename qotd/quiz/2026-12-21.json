@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-21",
+  "day": 16,
+  "questions": [
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"व्रणं कषायः सन्धत्ते रक्तं स्कन्दयते हिमम्। तथा सम्पाचयेद्भस्म दाहः सङ्कोचयेत् सिराः॥\" — सुश्रुत के रक्तस्तम्भन (रक्त निवारण) के चतुर्विध उपायों के सन्दर्भ में निम्न में से कौन-सा युग्म गलत है?\n\"Vranam kashayah sandhatte...\" — In the context of Sushruta's four methods of arresting haemorrhage, which of the following pairs is INCORRECT?",
+      "options": [
+        "सन्धान — कषाय द्रव्य\nSandhana — astringent drugs",
+        "स्कन्दन — हिम (शीत उपचार)\nSkandana — cold applications",
+        "पाचन — दाह (अग्निकर्म)\nPachana — cauterisation",
+        "सिरा सङ्कोच — दाह (अग्निकर्म)\nContraction of vessels — cauterisation"
+      ],
+      "ans": 2,
+      "shloka": "चतुर्विधं यदेतद्धि रुधिरस्य निवारणम्। सन्धानं स्कन्दनं चैव पाचनं दहनं तथा॥ व्रणं कषायः सन्धत्ते रक्तं स्कन्दयते हिमम्। तथा सम्पाचयेद्भस्म दाहः सङ्कोचयेत् सिराः॥",
+      "exp": "सुश्रुत ने अति रक्तस्राव रोकने के चार उपाय बताए — सन्धान, स्कन्दन, पाचन और दहन। कषाय द्रव्य व्रण का सन्धान करते हैं, हिम रक्त का स्कन्दन (जमाव) करता है, भस्म (क्षार) पाचन करती है तथा दाह (अग्निकर्म) सिराओं का सङ्कोच करता है। अतः 'पाचन — दाह' युग्म गलत है; पाचन भस्म/क्षार से होता है।\nSushruta describes four methods to stop excessive bleeding — Sandhana, Skandana, Pachana and Dahana. Astringents unite the wound, cold coagulates the blood, ash/alkali causes pachana, and cautery contracts the vessels. Hence 'Pachana — cautery' is the wrong pair; pachana is by bhasma/kshara.\n\nसम्बन्धित विषय —\n• क्रम: पहले सन्धान (कषाय), फिर स्कन्दन (हिम), फिर पाचन (भस्म/क्षार); इनसे भी न रुके तो अन्तिम उपाय दहन (अग्निकर्म)।\n• यह प्रसंग रक्तमोक्षण/सिरावेध के बाद अतिप्रवृत्त रक्त के निवारण का है (सु.सू. 14 — शोणितवर्णनीय)।\n• अति रक्तस्राव से धातुक्षय, अग्निमांद्य और प्रबल वातप्रकोप होता है — अतः रक्त को 'जीव' मानकर उसकी रक्षा का निर्देश।\n• सुश्रुत ने रक्त को चतुर्थ दोष के समान महत्त्व दिया — 'देहस्य रुधिरं मूलं रुधिरेणैव धार्यते'।\n• शुद्ध रक्त के लक्षण: इन्द्रगोप-सदृश वर्ण, असंहत (न जमा हुआ), अविवर्ण।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 14): चतुर्विध रक्त निवारण — सन्धान, स्कन्दन, पाचन, दहन।\n• वाग्भट (अ.हृ.सू. 27 — सिराव्यध विधि): अतिप्रवृत्त रक्त में शीत, कषाय, क्षार व अग्निकर्म का यही क्रम अपनाते हैं।\n• डल्हण (सु.सू. 14 टीका): 'भस्म' से क्षार/भस्म दोनों का ग्रहण; पाचन से व्रणमुख का पाक होकर रक्त रुकता है।\nSummary: Sandhana — kashaya, Skandana — hima, Pachana — bhasma/kshara, Dahana — contracts siras; so 'Pachana — dahana' is incorrect.",
+      "ref": "सु.सू. 14/39-40"
+    },
+    {
+      "subject": "Modern · Pharmacology",
+      "type": "Statement based",
+      "q": "Aminoglycosides (जैसे Gentamicin, Amikacin) के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Aminoglycosides (e.g. Gentamicin, Amikacin) —\n\nकथन 1: Ototoxicity और nephrotoxicity इनके प्रमुख adverse effects हैं।\nStatement 1: Ototoxicity and nephrotoxicity are their major adverse effects.\nकथन 2: ये neuromuscular blockade उत्पन्न कर सकते हैं, विशेषतः muscle relaxants के साथ या myasthenia gravis में।\nStatement 2: They can produce neuromuscular blockade, especially with muscle relaxants or in myasthenia gravis.\nकथन 3: ये anaerobic bacteria के विरुद्ध अत्यधिक प्रभावी हैं।\nStatement 3: They are highly effective against anaerobic bacteria.\nकथन 4: इनकी concentration-dependent killing व post-antibiotic effect के कारण once-daily dosing सम्भव है।\nStatement 4: Their concentration-dependent killing and post-antibiotic effect allow once-daily dosing.\n\nसही कथन चुनिए —\nChoose the correct statements —",
+      "options": [
+        "केवल 1, 2 और 4\nOnly 1, 2 and 4",
+        "केवल 1 और 3\nOnly 1 and 3",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "कथन 3 गलत है — aminoglycosides का bacterial cell में प्रवेश oxygen-dependent active transport से होता है, अतः anaerobes पर ये प्रभावहीन हैं। शेष तीनों कथन सही हैं।\nStatement 3 is false — entry of aminoglycosides into bacteria needs oxygen-dependent active transport, so they are ineffective against anaerobes. The other three statements are true.\n\nसम्बन्धित विषय —\n• Mechanism: 30S ribosome से बँधकर protein synthesis रोकना तथा mRNA misreading — bactericidal।\n• Ototoxicity: vestibular — Streptomycin, Gentamicin; cochlear (बहरापन) — Amikacin, Kanamycin, Neomycin।\n• Nephrotoxicity सबसे अधिक — Neomycin (अतः केवल topical/oral gut sterilisation हेतु); सबसे कम — Streptomycin।\n• Gram-negative aerobes पर प्रभावी; beta-lactams के साथ synergism (cell wall क्षति से प्रवेश बढ़ता है)।\n• Polar होने के कारण oral absorption नगण्य; CSF में अल्प प्रवेश; गुर्दे से अपरिवर्तित उत्सर्जन — renal failure में dose घटाएँ।\n• NM blockade का उपचार: IV calcium gluconate / neostigmine।\n• गर्भावस्था में वर्जित — fetal ototoxicity (Streptomycin से congenital deafness)।\n• Streptomycin — प्रथम aminoglycoside; TB (first-line, अब कम प्रयुक्त), plague, tularaemia।\nSummary: Aminoglycosides are oto-/nephrotoxic, may cause NM blockade and are dosed once daily, but are inactive against anaerobes.",
+      "ref": "K.D. Tripathi, Essentials of Medical Pharmacology"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "25 वर्षीय युवक को बार-बार ऐसे दौरे आते हैं जिनमें वह संज्ञाहीन होकर गिर जाता है। दौरे के समय मुख से पीत फेन निकलता है और शरीर, मुख व नेत्र पीतवर्ण हो जाते हैं। दौरे से पहले उसे पीले या रक्तवर्ण रूप दिखाई देते हैं, तीव्र तृष्णा व दाह होता है और उसे सारा संसार अग्नि से व्याप्त दिखता है।\nA 25-year-old man has recurrent fits in which he falls unconscious. During the fit yellow froth comes from the mouth and the body, face and eyes turn yellowish. Before the fits he sees yellow or blood-red objects, has severe thirst and burning, and sees the world as if engulfed in fire.\n\nचरक के अनुसार इस रोगी में मुख्यतः कौन-सा शोधन उपक्रम अपनाना चाहिए?\nAs per Charaka, which shodhana procedure should mainly be adopted in this patient?",
+      "options": [
+        "बस्ति\nBasti",
+        "विरेचन\nVirechana",
+        "वमन\nVamana",
+        "शिरोविरेचन (नस्य)\nShirovirechana (Nasya)"
+      ],
+      "ans": 1,
+      "shloka": "वातिकं बस्तिभूयिष्ठैः पैत्तं प्रायो विरेचनैः। श्लैष्मिकं वमनप्रायैरपस्मारमुपाचरेत्॥",
+      "exp": "पीत फेन, पीत अङ्ग-मुख-नेत्र, पीत/रक्त रूप-दर्शन, तृष्णा, उष्णता और संसार को अग्निव्याप्त देखना — ये पैत्तिक अपस्मार के लक्षण हैं (च.चि. 10/10)। चरक के अनुसार वातिक अपस्मार में प्रायः बस्ति, पैत्तिक में प्रायः विरेचन और श्लैष्मिक में प्रायः वमन (च.चि. 10/15)। अतः उत्तर — विरेचन।\nYellow froth, yellowish body-face-eyes, seeing yellow/red forms, thirst, heat and seeing the world on fire are features of Paittika Apasmara (Ch. Chi. 10/10). Charaka advises mainly Basti for vatika, Virechana for paittika and Vamana for shlaishmika apasmara (Ch. Chi. 10/15). Hence Virechana.\n\nसम्बन्धित विषय —\n• परिभाषा: 'स्मृतेरपगमं प्राहुरपस्मारं भिषग्विदः। तमःप्रवेशं बीभत्सचेष्टं धीसत्त्वसम्प्लवात्॥' (च.चि. 10/3) — स्मृति का नाश, तमःप्रवेश, बीभत्स चेष्टा।\n• भेद (चरक): 4 — वातिक, पैत्तिक, श्लैष्मिक, सान्निपातिक (च.चि. 10/8); सान्निपातिक असाध्य।\n• वेग: दोष 15 दिन, 12 दिन या 1 मास के अन्तर पर वेग उत्पन्न करते हैं (च.चि. 10/13)।\n• वातिक: कम्प, दन्तखादन, फेनवमन, श्वास, परुष-अरुण-कृष्ण रूप दर्शन; श्लैष्मिक: शुक्ल फेन, शुक्ल रूप दर्शन, देर से प्रत्यागमन।\n• प्रमुख घृत: पञ्चगव्य घृत (च.चि. 10/17), महापञ्चगव्य घृत (10/18-24), ब्राह्मी घृत (10/25) — ब्राह्मी स्वरस, वचा, कुष्ठ, शङ्खपुष्पी।\n• पैत्तिक अपस्मार हेतु आमलकी स्वरस व मधुक युक्त घृत (च.चि. 10/31)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 10): 4 भेद; शोधन — वात में बस्ति, पित्त में विरेचन, कफ में वमन; फिर संशमन घृत।\n• सुश्रुत (सु.उ. 61): अपस्मार के 4 भेद; उत्तरतन्त्र में अपस्मार प्रतिषेध।\n• वाग्भट (अ.हृ.उ. 7): 4 भेद; चरक के समान दोषानुसार शोधन तथा पुराण घृत का प्रयोग।\n• माधव (मा.नि. 21): पैत्तिक में पीत फेन, पीत-रक्त रूप दर्शन व तृष्णा — चरक के अनुरूप।\nSummary: Yellow froth, yellow/red vision, thirst and heat = Paittika Apasmara → mainly Virechana (vata — basti, kapha — vamana).",
+      "ref": "च.चि. 10/10, 15"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "One-liner",
+      "q": "निम्न में से कौन-सा युग्म (द्रव्य — botanical source) गलत है?\nWhich of the following pairs (Dravya — botanical source) is INCORRECT?",
+      "options": [
+        "कट्फल — Myrica esculenta\nKatphala — Myrica esculenta",
+        "भार्ङ्गी — Clerodendrum serratum\nBharngi — Clerodendrum serratum",
+        "पाषाणभेद — Bergenia ligulata\nPashanabheda — Bergenia ligulata",
+        "मेषशृङ्गी — Holarrhena antidysenterica\nMeshashringi — Holarrhena antidysenterica"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "मेषशृङ्गी का botanical source Gymnema sylvestre (कुल Asclepiadaceae/Apocynaceae) है; Holarrhena antidysenterica कुटज है। शेष तीनों युग्म सही हैं।\nThe botanical source of Meshashringi is Gymnema sylvestre; Holarrhena antidysenterica is Kutaja. The other three pairs are correct.\n\nसम्बन्धित विषय —\n• मेषशृङ्गी (Gymnema sylvestre): लोकनाम 'गुड़मार' — पत्र चबाने पर कुछ समय तक मधुर रस की अनुभूति नष्ट (gymnemic acid); प्रमेह/मधुमेह में प्रयोग; फल मेढ़े के सींग जैसे — इसी से नाम।\n• कुटज (Holarrhena antidysenterica, Apocynaceae): अतिसार/प्रवाहिका में श्रेष्ठ; बीज = इन्द्रयव; alkaloid conessine।\n• कट्फल (Myrica esculenta, Myricaceae): प्रयोज्याङ्ग त्वक्; कास, श्वास, प्रतिश्याय; कट्फल चूर्ण का प्रधमन नस्य।\n• भार्ङ्गी (Clerodendrum serratum, Verbenaceae/Lamiaceae): प्रयोज्याङ्ग मूल; श्वास-कास में — भार्ङ्गी गुड़, भार्ङ्गी शर्करा प्रसिद्ध योग।\n• पाषाणभेद (Bergenia ligulata, Saxifragaceae): प्रयोज्याङ्ग मूल/प्रकन्द; अश्मरी व मूत्रकृच्छ्र में — अश्मरीभेदन।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 4): पाषाणभेद को मूत्रविरेचनीय महाकषाय में रखा।\n• भावप्रकाश निघण्टु: मेषशृङ्गी के पर्याय — 'विषाणिका', 'अजशृङ्गी'; कट्फल को 'सोमवल्क' भी कहा।\n• पाषाणभेद के botanical source पर मतभेद — कुछ विद्वान Aerva lanata, Coleus amboinicus आदि को भी स्थानीय पाषाणभेद मानते हैं; API में Bergenia ligulata स्वीकृत।\nSummary: Meshashringi = Gymnema sylvestre (gurmar), not Holarrhena (Kutaja).",
+      "ref": "द्रव्यगुण विज्ञान भाग-2 (प्रियव्रत शर्मा); API"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Match the following",
+      "q": "चरक के अनुसार स्रोतस् और उनके मूल का सही मिलान कीजिए —\nMatch the Srotas with their Mula (roots) as per Charaka —\n\n| सूची-I (स्रोतस्) | सूची-II (मूल) |\n|---|---|\n| 1. उदकवह / Udakavaha | a. वृक्क व वपावहन / Kidneys and omentum |\n| 2. मेदोवह / Medovaha | b. बस्ति व वङ्क्षण / Bladder and groins |\n| 3. अस्थिवह / Asthivaha | c. तालु व क्लोम / Palate and kloma |\n| 4. मूत्रवह / Mutravaha | d. मेद व जघन / Fat and hip region |",
+      "options": [
+        "1-c, 2-a, 3-d, 4-b",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-a, 2-c, 3-d, 4-b",
+        "1-c, 2-a, 3-b, 4-d"
+      ],
+      "ans": 0,
+      "shloka": "उदकवहानां स्रोतसां तालुमूलं क्लोम च ... मेदोवहानां स्रोतसां वृक्कौ मूलं वपावहनं च, अस्थिवहानां स्रोतसां मेदो मूलं जघनं च ... मूत्रवहानां स्रोतसां बस्तिर्मूलं वङ्क्षणौ च",
+      "exp": "चरक विमानस्थान 5/8 के अनुसार — उदकवह का मूल तालु व क्लोम, मेदोवह का वृक्क व वपावहन, अस्थिवह का मेद व जघन तथा मूत्रवह का बस्ति व वङ्क्षण।\nAs per Ch. Vi. 5/8 — Udakavaha: talu and kloma; Medovaha: vrikka and vapavahana; Asthivaha: meda and jaghana; Mutravaha: basti and vankshana.\n\nसम्बन्धित विषय —\n• प्राणवह — हृदय, महास्रोतस्; अन्नवह — आमाशय, वाम पार्श्व; रसवह — हृदय, दश धमनी।\n• रक्तवह — यकृत्, प्लीहा; मांसवह — स्नायु, त्वक्; मज्जवह — अस्थि, सन्धि।\n• शुक्रवह — वृषण, शेफ; पुरीषवह — पक्वाशय, स्थूलगुद; स्वेदवह — मेद, लोमकूप।\n• ध्यान दें: 'मेद' दो स्रोतसों का मूल है — अस्थिवह और स्वेदवह; 'हृदय' भी दो का — प्राणवह और रसवह।\n• चरक ने 13 स्रोतस् गिनाए (च.वि. 5/7); मन व बुद्धि आदि हेतु भी स्रोतस् की बात कही।\n• स्रोतोदुष्टि के 4 प्रकार: अतिप्रवृत्ति, सङ्ग, सिराग्रन्थि, विमार्गगमन (च.वि. 5/24)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.वि. 5/8): 13 स्रोतस् व उनके मूल (ऊपर)।\n• सुश्रुत (सु.शा. 9/12): 11 योगवह स्रोतस् युग्म — मेदोवह का मूल कटि व वृक्क; मूत्रवह का बस्ति व मेढ्र; शुक्रवह का स्तन व वृषण; आर्तववह (गर्भाशय, आर्तववाहिनी धमनी) अतिरिक्त; अस्थि, मज्जा, स्वेदवह का वर्णन नहीं।\n• सुश्रुत में भी उदकवह का मूल तालु व क्लोम — चरक के समान।\nSummary: Udaka — talu-kloma; Medo — vrikka-vapavahana; Asthi — meda-jaghana; Mutra — basti-vankshana → 1-c, 2-a, 3-d, 4-b.",
+      "ref": "च.वि. 5/8"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): शार्ङ्गधर के अनुसार वटी निर्माण में सिता (शर्करा) चूर्ण से चतुर्गुण मात्रा में मिलाई जाती है।\nAssertion (A): As per Sharangadhara, in preparing Vati, sita (sugar) is added in four times the quantity of the churna.\nकारण (R): वटी निर्माण में गुड़ चूर्ण के समान मात्रा में मिलाया जाता है।\nReason (R): In preparing Vati, jaggery is added in a quantity equal to the churna.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सही है परन्तु R गलत है\nA is true but R is false",
+        "A गलत है परन्तु R सही है\nA is false but R is true"
+      ],
+      "ans": 2,
+      "shloka": "सिता चतुर्गुणा देया वटीषु द्विगुणो गुडः। चूर्णे चूर्णसमः कार्यो गुग्गुलुर्मधु तत्समम्॥",
+      "exp": "शार्ङ्गधर के अनुसार वटी में सिता चूर्ण से चतुर्गुण तथा गुड़ द्विगुण मिलाया जाता है; गुग्गुलु व मधु चूर्ण के समान। अतः A सही है, परन्तु R गलत है (गुड़ समान नहीं, द्विगुण)।\nAs per Sharangadhara, sita is four times and guda twice the churna in vati; guggulu and madhu are equal to the churna. So A is true but R is false (guda is double, not equal).\n\nसम्बन्धित विषय —\n• वटी के पर्याय: गुटिका, वटिका, मोदक, पिण्डी, गुड, वर्ति (शा.म.ख. 7)।\n• निर्माण के दो प्रकार: (1) अग्निसिद्ध — गुड़/सिता/गुग्गुलु को अग्नि पर पकाकर उसमें चूर्ण मिलाना; (2) अग्निरहित — चूर्ण को द्रव (स्वरस, क्वाथ, मधु आदि) से भावना/मर्दन कर गोली बनाना।\n• प्रमाण सारांश: सिता 4 गुना, गुड़ 2 गुना, गुग्गुलु = चूर्ण, मधु = चूर्ण।\n• सवीर्यता अवधि (शार्ङ्गधर): गुटिका व अवलेह — 1 वर्ष; चूर्ण — 2 मास; घृत-तैल — 16 मास (वत्सरात्परम् + चतुर्मासाधिकात्)।\n• गुग्गुलु कल्प हेतु गुग्गुलु का पूर्व शोधन (त्रिफला क्वाथ/दुग्ध में स्वेदन) आवश्यक।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (शा.सं.म.ख. 7): वटी कल्पना का स्वतन्त्र अध्याय व उपर्युक्त अनुपात।\n• चरक व सुश्रुत: गुटिका/मोदक रूप योगों का प्रयोग, परन्तु वटी निर्माण के मानक अनुपात का पृथक् विधान नहीं।\n• आधुनिक (API/AFI): वटी के disintegration time, hardness, friability आदि गुणवत्ता मानक निर्धारित।\nSummary: Vati — sita 4×, guda 2×, guggulu and madhu equal to churna; so A true, R false.",
+      "ref": "शा.सं.म.ख. 7"
+    },
+    {
+      "subject": "शल्य तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 45 वर्षीय कृश, दुर्बल व भीरु (डरपोक) पुरुष। कुछ माह पूर्व एक पका हुआ शोथ उपेक्षित रहा; अब वहाँ एक सूक्ष्म मुख से निरन्तर पूयस्राव होता है। एषणी से परीक्षण पर गहरी गति (track) मिलती है जो एक मर्म के समीप जाती है।\nPassage: A 45-year-old emaciated, weak and timid man. A ripe swelling was neglected a few months ago; now pus discharges continuously through a small opening. Probing with an eshani reveals a deep track running close to a marma.\n\nसुश्रुत के अनुसार सही मिलान कीजिए —\nMatch correctly as per Sushruta —\n\n| सूची-I | सूची-II |\n|---|---|\n| 1. व्याधि / Disease | a. त्रिदोषज (सान्निपातिक) / Tridoshaja |\n| 2. इसके कुल भेद / Total types | b. नाडीव्रण / Nadivrana (sinus) |\n| 3. असाध्य भेद / Incurable type | c. क्षारसूत्र द्वारा छेदन / Cutting with Ksharasutra |\n| 4. इस रोगी हेतु चिकित्सा / Treatment for this patient | d. पाँच / Five |",
+      "options": [
+        "1-b, 2-a, 3-d, 4-c",
+        "1-b, 2-d, 3-a, 4-c",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-b, 2-d, 3-c, 4-a"
+      ],
+      "ans": 1,
+      "shloka": "कृशदुर्बलभीरूणां नाडी मर्माश्रिता च या। क्षारसूत्रेण तां छिन्द्यान्न तु शस्त्रेण बुद्धिमान्॥",
+      "exp": "पक्व शोथ की उपेक्षा से पूय भीतर गति बनाकर नाडी (नली) के समान बहता है — यह नाडीव्रण है (सु.नि. 10)। सुश्रुत के अनुसार नाडीव्रण 5 प्रकार का — वातज, पित्तज, कफज, सान्निपातिक, शल्यज; इनमें त्रिदोषज असाध्य, शेष चार यत्नसाध्य (सु.चि. 17)। कृश, दुर्बल, भीरु रोगी अथवा मर्माश्रित नाडी में शस्त्र नहीं, क्षारसूत्र से छेदन करना चाहिए (सु.चि. 17/29)।\nWhen a ripe swelling is neglected, pus burrows inward and flows like a tube — Nadivrana (Su. Ni. 10). It is of 5 types — vata, pitta, kapha, sannipata and shalyaja; the tridoshaja is incurable, the other four curable with effort (Su. Chi. 17). In emaciated, weak or timid patients, or when the sinus lies near a marma, it should be cut with ksharasutra, not with a knife (Su. Chi. 17/29).\n\nसम्बन्धित विषय —\n• 'नाडी त्रिदोषप्रभवा न सिध्येच्छेषाश्चतस्रः खलु यत्नसाध्याः' (सु.चि. 17)।\n• क्षारसूत्र विधि: एषणी से गति खोजकर क्षारयुक्त सूत्र उसमें पिरोना, दोनों सिरों को कसकर बाँधना; सूत्र ढीला/क्षीण होने पर बदलना — जब तक नाडी कट न जाए।\n• शल्यज नाडीव्रण: भीतर रुके शल्य (बाह्य पदार्थ) से; शल्य निकाले बिना शमन नहीं।\n• आधुनिक मानक क्षारसूत्र: 21 लेप — 11 स्नुही क्षीर, 7 स्नुही क्षीर + अपामार्ग क्षार, 3 स्नुही क्षीर + हरिद्रा।\n• एषणी — नाडीव्रण की गति जानने का यन्त्र; गण्डूपद-मुख एषणी।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.चि. 17): नाडीव्रण में क्षारसूत्र का स्पष्ट निर्देश; अर्श चिकित्सा में भी सूत्रबन्धन।\n• चक्रदत्त (भगन्दर चिकित्सा): स्नुही क्षीर व हरिद्रा से भावित क्षारसूत्र निर्माण की विधि बताई।\n• वाग्भट (अ.हृ.): नाडीव्रण-भगन्दर में सुश्रुत के समान शस्त्र, क्षार व सूत्र चिकित्सा का अनुसरण।\nSummary: Neglected ripe swelling → Nadivrana; 5 types; tridoshaja incurable; in weak/timid patients or near marma → ksharasutra → 1-b, 2-d, 3-a, 4-c.",
+      "ref": "सु.चि. 17/29; सु.नि. 10"
+    },
+    {
+      "subject": "क्रिया शारीर",
+      "type": "Statement based",
+      "q": "अष्टांग हृदय अनुसार पित्त के भेदों के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding types of Pitta as per Ashtanga Hridaya —\n\nकथन 1: रञ्जक पित्त का स्थान आमाशय है।\nStatement 1: The seat of Ranjaka pitta is Amashaya.\nकथन 2: साधक पित्त हृदय में स्थित होकर बुद्धि, मेधा, अभिमान आदि द्वारा अभिप्रेत अर्थों की साधना करता है।\nStatement 2: Sadhaka pitta, seated in the heart, accomplishes desired objectives through intellect, retention and self-esteem.\nकथन 3: आलोचक पित्त दृष्टि (नेत्र) में स्थित होकर रूप का आलोचन (ग्रहण) करता है।\nStatement 3: Alochaka pitta, seated in the eyes, perceives form.\nकथन 4: भ्राजक पित्त का स्थान यकृत् है।\nStatement 4: The seat of Bhrajaka pitta is the liver.\n\nसही कथन चुनिए —\nChoose the correct statements —",
+      "options": [
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4",
+        "केवल 2 और 3\nOnly 2 and 3",
+        "केवल 1 और 4\nOnly 1 and 4",
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3"
+      ],
+      "ans": 3,
+      "shloka": "आमाशयाश्रयं पित्तं रञ्जकं रसरञ्जनात्। बुद्धिमेधाभिमानाद्यैरभिप्रेतार्थसाधनात्॥ साधकं हृद्गतं पित्तं रूपालोचनतः स्मृतम्। दृक्स्थमालोचकं त्वक्स्थं भ्राजकं भ्राजनात्त्वचः॥",
+      "exp": "वाग्भट के अनुसार रञ्जक पित्त आमाशय में, साधक हृदय में, आलोचक दृष्टि में तथा भ्राजक त्वचा में स्थित है। भ्राजक का स्थान यकृत् नहीं, त्वक् है — अतः कथन 4 गलत; 1, 2, 3 सही।\nAs per Vagbhata, Ranjaka pitta is in Amashaya, Sadhaka in the heart, Alochaka in the eyes and Bhrajaka in the skin. Bhrajaka is in the skin, not the liver — so statement 4 is false; 1, 2, 3 are true.\n\nसम्बन्धित विषय —\n• पाचक पित्त: पक्वाशय व आमाशय के मध्य (ग्रहणी प्रदेश); पञ्चभूतात्मक होते हुए भी तेजस् प्रधान; शेष पित्तों का अनुग्राहक।\n• रञ्जक: रस का रञ्जन कर रक्त बनाना; साधक: बुद्धि, मेधा, अभिमान; आलोचक: रूप-दर्शन; भ्राजक: त्वचा की कान्ति तथा अभ्यङ्ग-लेप आदि का पाचन।\n• पित्त के पाँच (पाचक, रञ्जक, साधक, आलोचक, भ्राजक) की तुलना — कफ के पाँच (अवलम्बक, क्लेदक, बोधक, तर्पक, श्लेषक) तथा वात के पाँच (प्राण, उदान, व्यान, समान, अपान)।\n• पित्त के गुण: सस्नेह, तीक्ष्ण, उष्ण, लघु, विस्र, सर, द्रव (अ.हृ.सू. 1/11)।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 12/10-14): रञ्जक पित्त — आमाशय।\n• सुश्रुत (सु.सू. 21/10): रञ्जक पित्त (रञ्जकाग्नि) — यकृत् व प्लीहा; पाचक — पक्वामाशय मध्य; आलोचक — दृष्टि; भ्राजक — त्वक्; साधक — हृदय।\n• चरक: पित्त के पाँच नामित भेदों का वर्णन नहीं; पित्तान्तर्गत अग्नि के कर्मों का सामान्य वर्णन (च.सू. 12)।\n• भेल: आलोचक पित्त के दो भेद — चक्षुर्वैशेषिक व बुद्धिवैशेषिक।\nSummary: AH — Ranjaka in amashaya, Sadhaka in hridaya, Alochaka in drishti, Bhrajaka in twak (not yakrit) → only 1, 2, 3 correct.",
+      "ref": "अ.हृ.सू. 12/10-14"
+    },
+    {
+      "subject": "Modern · Medicine",
+      "type": "One-liner",
+      "q": "Argyll Robertson pupil (pupil light reflex अनुपस्थित परन्तु accommodation reflex उपस्थित) classically किसमें देखा जाता है?\nArgyll Robertson pupil (absent light reflex but preserved accommodation reflex) is classically seen in?",
+      "options": [
+        "Neurosyphilis (Tabes dorsalis)",
+        "Optic neuritis",
+        "Oculomotor (3rd) nerve palsy",
+        "Pontine haemorrhage"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Argyll Robertson pupil में pupils छोटे, अनियमित, प्रायः द्विपक्षीय होते हैं; प्रकाश पर संकुचन नहीं होता परन्तु निकट दृष्टि (accommodation) पर संकुचन होता है — light-near dissociation। यह classically neurosyphilis (tabes dorsalis) में मिलता है।\nArgyll Robertson pupils are small, irregular and usually bilateral; they do not react to light but constrict on accommodation — light-near dissociation. Classically seen in neurosyphilis (tabes dorsalis).\n\nसम्बन्धित विषय —\n• स्मरण सूत्र: 'Prostitute's pupil — accommodates but does not react'।\n• घाव (lesion) — midbrain का pretectal क्षेत्र (Edinger-Westphal nucleus के समीप); diabetes mellitus में भी हो सकता है।\n• Holmes-Adie (tonic) pupil: एकपक्षीय फैला हुआ pupil, प्रकाश पर धीमा/अनुपस्थित संकुचन, साथ में ankle/knee reflexes अनुपस्थित; युवा स्त्रियों में।\n• Marcus Gunn pupil = Relative afferent pupillary defect (RAPD) — optic neuritis में; swinging flashlight test।\n• Pinpoint pupils: pontine haemorrhage, opioid व organophosphate विषाक्तता।\n• Hutchinson pupil: raised ICT/uncal herniation में ipsilateral फैला, non-reactive pupil (3rd nerve संपीडन)।\n• 3rd nerve palsy: ptosis, 'down and out' नेत्र, फैला pupil (surgical/compressive कारण में pupil पहले प्रभावित)।\nSummary: Argyll Robertson pupil — accommodation present, light reflex absent — neurosyphilis (tabes dorsalis).",
+      "ref": "Harrison's Principles of Internal Medicine"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "रसपर्पटी निर्माण में शुद्ध पारद और शुद्ध गन्धक का अनुपात क्या होता है?\nWhat is the ratio of purified Parada to purified Gandhaka in the preparation of Rasa Parpati?",
+      "options": [
+        "1 : 2",
+        "1 : 1",
+        "2 : 1",
+        "1 : 4"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "रसपर्पटी में शुद्ध पारद व शुद्ध गन्धक समभाग (1:1) लेकर कज्जली बनाई जाती है। कज्जली को घृतलिप्त लौह दर्वी में बदर काष्ठ के अङ्गारों की मन्द अग्नि पर पिघलाकर, गोमय पर बिछे कदली पत्र पर डालकर ऊपर से दूसरे कदली पत्र व गोमय से दबाया जाता है — पतली पपड़ी (पर्पटी) बनती है।\nIn Rasa Parpati, equal parts (1:1) of purified mercury and sulphur are triturated into kajjali, melted in a ghee-smeared iron ladle over mild fire of badara charcoal, poured on a banana leaf placed over cow dung and pressed with another leaf — forming a thin flake (parpati).\n\nसम्बन्धित विषय —\n• पर्पटी कल्पना — पारद की 'पर्पटी बन्ध' (रसबन्ध) तथा सगन्ध मूर्च्छना का एक रूप; चार प्रमुख पारद कल्पनाएँ: खरल, पर्पटी, कूपीपक्व, पोट्टली।\n• मुख्य प्रयोग: ग्रहणी — पर्पटी आन्त्र स्तर पर कार्य करती है; अतिसार, अर्श, पाण्डु, शोथ में भी।\n• पर्पटी कल्प में वर्धमान मात्रा तथा दुग्ध/तक्र आहार; लवण व जल का निषेध।\n• अन्य पर्पटी: स्वर्ण पर्पटी, ताम्र पर्पटी, लौह पर्पटी, पञ्चामृत पर्पटी (लौह, अभ्रक, ताम्र सहित), श्वेत पर्पटी (मूत्रकृच्छ्र — इसमें पारद नहीं, सोरा व स्फटिका)।\n• अग्नि अधिक होने पर पर्पटी कठोर व रक्ताभ (अतिपक्व); कम होने पर मृदु व चूर्णवत् न टूटने वाली (आमपक्व) — मध्यम पाक में टूटने पर चमकदार, रजत-श्याम।\n\nविभिन्न आचार्यों का मत —\n• चक्रदत्त (ग्रहणी चिकित्सा): पर्पटी कल्पना का प्रारम्भिक वर्णन — रसपर्पटी को प्रथम पर्पटी माना जाता है।\n• भैषज्य रत्नावली (ग्रहणी चिकित्सा): रसपर्पटी, स्वर्ण पर्पटी, पञ्चामृत पर्पटी आदि।\n• रसतरङ्गिणी (सदानन्द शर्मा): पर्पटी निर्माण में पाक-परीक्षा व मात्रा का विस्तृत विवेचन।\nSummary: Rasa Parpati = parada : gandhaka 1:1 kajjali, melted and pressed between banana leaves over cow dung; mainly for grahani.",
+      "ref": "भैषज्य रत्नावली — ग्रहणी चिकित्सा; रसतरङ्गिणी"
+    }
+  ]
+}
