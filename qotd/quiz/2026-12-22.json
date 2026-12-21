@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-22",
+  "day": 17,
+  "questions": [
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "रसरत्नसमुच्चय के अनुसार सोमनाथी ताम्र भस्म निर्माण में शुद्ध हरताल की मात्रा ताम्र की तुलना में कितनी होती है?\nAs per Rasaratna Samuccaya, what is the proportion of purified Haratala relative to Tamra in preparing Somanathi Tamra Bhasma?",
+      "options": [
+        "ताम्र के समान (1 भाग)\nEqual to Tamra (1 part)",
+        "ताम्र से आधी (1/2 भाग)\nHalf of Tamra (1/2 part)",
+        "ताम्र से चतुर्थांश (1/4 भाग)\nOne-fourth of Tamra (1/4 part)",
+        "ताम्र से द्विगुण (2 भाग)\nDouble of Tamra (2 parts)"
+      ],
+      "ans": 1,
+      "shloka": "शुल्बतुल्येन सूतेन बलिना तत्समेन च। तदर्धांशेन तालेन शिलया च तदर्धया॥",
+      "exp": "सोमनाथी ताम्र में ताम्र, पारद और गन्धक समान भाग (1-1-1), हरताल इनसे आधी (1/2) और मनःशिला हरताल से आधी (1/4) ली जाती है।\nIn Somanathi Tamra, Tamra, Parada and Gandhaka are taken in equal parts (1-1-1), Haratala is half (1/2) and Manashila is half of Haratala (1/4).\n\nसम्बन्धित विषय —\n• अनुपात सारांश: ताम्र 1 : पारद 1 : गन्धक 1 : हरताल 1/2 : मनःशिला 1/4।\n• विधि: पारद-गन्धक की कज्जली में हरताल व मनःशिला मिलाकर मर्दन; ताम्र पत्रों को कज्जली के स्तरों के बीच रखकर गर्भ यन्त्र में 1 याम (3 घंटे) पाक, फिर स्वांगशीत।\n• मात्रा: 2 वल्ल। मुख्य प्रयोग: परिणामशूल, उदरशूल, श्वास, गुल्म, प्लीहा व यकृत् रोग, अग्निमांद्य, अर्श, ग्रहणी।\n• भस्म परीक्षा: ताम्र भस्म में विशेष 'दधि/अम्ल परीक्षा' — अम्ल में डालने पर हरा-नीला वर्ण न आए, अन्यथा भस्म अपक्व है।\n• अपक्व/अशुद्ध ताम्र से वमन, भ्रम, विरेक, दाह आदि दोष होते हैं।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (र.र.स. 5) व रसेन्द्रचूडामणि: गन्धक ताम्र के समभाग; गर्भ यन्त्र में पाक।\n• योगरत्नाकर: वालुका यन्त्र में 4 याम पाक।\n• रसतरङ्गिणी: गन्धक 1/2 भाग; गजपुट में पाक।\nSummary: Somanathi Tamra (RRS) — Tamra 1 : Parada 1 : Gandhaka 1 : Haratala 1/2 : Manashila 1/4.",
+      "ref": "र.र.स. 5"
+    },
+    {
+      "subject": "शालाक्य तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "48 वर्षीय रोगी के नेत्र संकुचित (कूणित) रहते हैं, वर्त्म कठोर व रूक्ष हैं, देखने पर धुंधला (आविल) दिखाई देता है और सोकर उठने पर नेत्र खोलने में अत्यन्त कष्ट होता है। सुश्रुत के अनुसार निदान व दोष क्या है?\nA 48-year-old patient has constantly narrowed eyes with hard, dry lids, hazy vision on looking, and great difficulty in opening the eyes on waking. As per Sushruta, what is the diagnosis and the dosha involved?",
+      "options": [
+        "अम्लाध्युषित — पित्त\nAmladhyushita — Pitta",
+        "अन्यतोवात — वात\nAnyatovata — Vata",
+        "शुष्काक्षिपाक — वात\nShushkakshipaka — Vata",
+        "सिरोत्पात — रक्त\nSirotpata — Rakta"
+      ],
+      "ans": 2,
+      "shloka": "यत् कूणितं दारुणरूक्षवर्त्म विलोकने चाविलदर्शनं यत्। सुदारुणं यत् प्रतिबोधने च शुष्काक्षिपाकोपहतं तदक्षि॥",
+      "exp": "कूणित नेत्र, दारुण-रूक्ष वर्त्म, आविल दर्शन और प्रतिबोधन (उन्मीलन) में कष्ट — ये शुष्काक्षिपाक के लक्षण हैं; सुश्रुत ने इसे वातज सर्वगत नेत्ररोग माना है।\nNarrowed eyes, hard-dry lids, hazy vision and difficulty in opening the eyes are features of Shushkakshipaka, a Vataja Sarvagata netraroga as per Sushruta.\n\nसम्बन्धित विषय —\n• चिकित्सा (सु.उ. 9): सैन्धव, देवदारु, शुण्ठी, मातुलुङ्ग रस, घृत, स्त्रीस्तन्य व जल से बनी रसक्रिया का अञ्जन।\n• जीवनीय द्रव्यों से सिद्ध घृत का पान तथा उसी से तर्पण; अणु तैल से नस्य।\n• सैन्धवयुक्त शीत क्षीर से, अथवा रजनी-देवदारु सिद्ध सैन्धवयुक्त क्षीर से परिषेक।\n• आनूप/जलज वसा में शुण्ठी व सैन्धव मिलाकर अञ्जन।\n• विभेद — अन्यतोवात: कर्ण, शिर, हनु, मन्या आदि में स्थित वायु भ्रू या नेत्र में पीड़ा करता है (6/27)।\n• विभेद — अम्लाध्युषित: अम्ल-विदाही आहार से नील-लोहित वर्ण युक्त सशोफ नेत्र (6/28)।\n• आधुनिक समता: Dry eye (keratoconjunctivitis sicca)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.उ. 6/26): वातज; सर्वगत 17 रोगों में गणना; शस्त्रकर्म का निषेध (अशस्त्रकृत व्याधि)।\n• वाग्भट (अ.हृ.उ. 15): वात-पित्तज; घर्ष, तोद, भेद, उपदेह, शीतेच्छा, शूल व पाक का भी वर्णन।\nSummary: Kunita eye + daruna-ruksha vartma + difficulty in opening = Shushkakshipaka (Vataja per Sushruta; Vata-Pittaja per Vagbhata).",
+      "ref": "सु.उ. 6/26"
+    },
+    {
+      "subject": "Modern · FMT",
+      "type": "Match the following",
+      "q": "IPC की धाराओं का उनके विषय से सही मिलान कीजिए —\nMatch the IPC sections with their subject —\n\n| सूची-I (IPC Section) | सूची-II (विषय / Subject) |\n|---|---|\n| 1. Section 84 | a. दहेज मृत्यु / Dowry death |\n| 2. Section 304A | b. गर्भपात कराना / Causing miscarriage |\n| 3. Section 304B | c. विकृतचित्त व्यक्ति का कार्य / Act of a person of unsound mind |\n| 4. Section 312 | d. उपेक्षा (negligence) से मृत्यु / Death by negligence |",
+      "options": [
+        "1-c, 2-d, 3-a, 4-b",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-b, 2-d, 3-a, 4-c",
+        "1-d, 2-c, 3-b, 4-a"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "IPC 84 — विकृतचित्त व्यक्ति का कार्य अपराध नहीं; 304A — उतावलेपन/उपेक्षा से मृत्यु; 304B — दहेज मृत्यु; 312 — गर्भपात कराना।\nIPC 84 — act of a person of unsound mind; 304A — death by rash or negligent act; 304B — dowry death; 312 — causing miscarriage.\n\nसम्बन्धित विषय —\n• 1 जुलाई 2024 से IPC के स्थान पर भारतीय न्याय संहिता (BNS) लागू है।\n• IPC → BNS: 84 → 22; 304A → 106; 304B → 80; 312 → 88।\n• अन्य: 302 (हत्या का दण्ड) → 103; 306 (आत्महत्या का दुष्प्रेरण) → 108; 320 (grievous hurt) → 116; 326A (acid attack) → 124(1)।\n• IPC 82 (7 वर्ष से कम आयु का बालक) → BNS 20; IPC 83 (7–12 वर्ष, अपरिपक्व समझ) → BNS 21।\n• गर्भपात सम्बन्धी: 313 — स्त्री की सम्मति के बिना (BNS 89); 314 — गर्भपात के कार्य से मृत्यु (BNS 90); 315 — जीवित जन्म रोकने का कार्य (BNS 91)।\n• Dowry death: विवाह के 7 वर्ष के भीतर जलने, शारीरिक क्षति या असामान्य परिस्थिति में मृत्यु तथा दहेज हेतु क्रूरता।\n• McNaughten rule — criminal responsibility व insanity का सिद्धान्त; यही IPC 84 का आधार है।\n• चिकित्सक की criminal negligence से मृत्यु पर IPC 304A (अब BNS 106) लागू होती है।\nSummary: 84 — insanity; 304A — negligence; 304B — dowry death; 312 — miscarriage → 1-c, 2-d, 3-a, 4-b.",
+      "ref": "Reddy's Essentials of Forensic Medicine & Toxicology; Indian Penal Code"
+    },
+    {
+      "subject": "अष्टांग हृदय",
+      "type": "श्लोक आधारित",
+      "q": "अष्टांग हृदय में वर्णित औषध सेवन कालों में 'सामुद्ग' काल (भोजन के पूर्व व पश्चात् दोनों समय औषध) किन रोगों में निर्दिष्ट है?\nAmong the times of drug administration in Ashtanga Hridaya, 'Samudga' kala (drug both before and after food) is indicated in which diseases?",
+      "options": [
+        "विष, छर्दि, तृष्णा\nPoisoning, vomiting, thirst",
+        "अरोचक\nAnorexia",
+        "ऊर्ध्वजत्रु विकार\nDiseases above the clavicle",
+        "कम्प, आक्षेपक, हिध्मा\nTremor, convulsions, hiccup"
+      ],
+      "ans": 3,
+      "shloka": "कम्पाक्षेपकहिध्मासु सामुद्गं लघुभोजिनाम्। ऊर्ध्वजत्रुविकारेषु स्वप्नकाले प्रशस्यते॥",
+      "exp": "वाग्भट के अनुसार लघु भोजन करने वाले कम्प, आक्षेपक और हिध्मा के रोगियों में औषध सामुद्ग (भोजन के आदि व अन्त में) देनी चाहिए।\nAs per Vagbhata, in tremor, convulsions and hiccup, Samudga (before and after a light meal) administration is advised.\n\nसम्बन्धित विषय —\nवाग्भट के 10 औषध काल (अ.हृ.सू. 13/37-41) —\n• अनन्न (खाली पेट): कफ की अधिकता, बलवान रोग व बलवान रोगी।\n• अन्नादौ (भोजन से पूर्व): अपान वायु की विगुणता।\n• मध्ये (भोजन के मध्य): समान वायु।\n• अन्ते (भोजन के अन्त में): व्यान वायु — प्रातः भोजन के बाद; उदान वायु — सायं भोजन के बाद।\n• ग्रासे ग्रासे (प्रत्येक ग्रास के साथ) व कवलान्तरे (दो ग्रासों के मध्य): प्राण वायु।\n• मुहुर्मुहुः (बार-बार): विष, छर्दि, हिध्मा, तृष्णा, श्वास, कास।\n• सान्न (भोजन में मिलाकर): अरोचक।\n• सामुद्ग: कम्प, आक्षेपक, हिध्मा।\n• निशि (स्वप्नकाल): ऊर्ध्वजत्रु विकार।\n• ध्यान दें: हिध्मा 'मुहुर्मुहुः' और 'सामुद्ग' दोनों में है।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 30/298): 10 औषध काल।\n• सुश्रुत (सु.उ. 64/65): 10 काल; सामुद्ग का प्रयोग जब दोष ऊर्ध्व व अधः दोनों ओर प्रसृत हों।\n• अष्टांग संग्रह (अ.सं.सू. 23): 11 काल।\n• शार्ङ्गधर (शा.पू. 2): 5 काल — सूर्योदय, दिन का भोजन, सायं भोजन, मुहुर्मुहुः, रात्रि।\nSummary: Samudga — kampa, akshepaka, hidhma; kala count: Charaka, Sushruta, A.H. 10; A.S. 11; Sharangadhara 5.",
+      "ref": "अ.हृ.सू. 13/40-41"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Statement based",
+      "q": "चरक के पिप्पली वर्धमान रसायन के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Charaka's Pippali Vardhamana Rasayana —\n\nकथन 1: प्रतिदिन 10 पिप्पली की वृद्धि 10 दिन तक दुग्ध के साथ की जाती है।\nStatement 1: The dose is increased by 10 Pippali daily for 10 days, taken with milk.\nकथन 2: सम्पूर्ण प्रयोग में कुल 500 पिप्पली का सेवन होता है।\nStatement 2: A total of 500 Pippali is consumed in the whole course.\nकथन 3: 6 पिप्पली का प्रयोग मध्यम और 3 पिप्पली का प्रयोग कनीयान् (हीन) है।\nStatement 3: The course with 6 Pippali is medium and with 3 Pippali is the lowest.\nकथन 4: बलवान पुरुष को पिप्पली पिष्ट (कल्क) रूप में सेवन करनी चाहिए।\nStatement 4: Strong persons should take Pippali in paste (Kalka) form.",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 1, 3 और 4\nOnly 1, 3 and 4",
+        "केवल 2 और 3\nOnly 2 and 3",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 1,
+      "shloka": "क्रमवृद्ध्या दशाहानि दशपैप्पलिकं दिनम्। वर्धयेत् पयसा सार्धं तथैवापनयेत् पुनः॥\nपिप्पलीनां सहस्रस्य प्रयोगोऽयं रसायनम्। पिष्टास्ता बलिभिः सेव्याः शृता मध्यबलैर्नरैः॥\nदशपैप्पलिकः श्रेष्ठो मध्यमः षट् प्रकीर्तितः। प्रयोगो यस्त्रिपर्यन्तः स कनीयान् स चाबलैः॥",
+      "exp": "कथन 1, 3 व 4 सही हैं। कथन 2 गलत है — चरक ने कुल 1000 (सहस्र) पिप्पली का प्रयोग बताया है।\nStatements 1, 3 and 4 are correct. Statement 2 is wrong — Charaka mentions a total of 1000 (sahasra) Pippali.\n\nसम्बन्धित विषय —\n• गणना: 10, 20, 30 ... 100 (10 दिन = 550) + 90, 80 ... 10 (9 दिन = 450) = 1000 पिप्पली, 19 दिन में।\n• श्रेष्ठ — 10, मध्यम — 6, कनीयान् — 3 पिप्पली की वृद्धि।\n• स्वरूप: बलवान — पिष्ट (कल्क); मध्यम बल — शृत (क्वाथ)।\n• पथ्य: औषध जीर्ण होने पर षष्टिक चावल, दुग्ध व घृत के साथ।\n• फल: बृंहण, स्वर्य, आयुष्य, प्लीहोदर-नाशक, वयःस्थापन, मेध्य।\n• पृथक् 'पिप्पली रसायन' (च.चि. 1/3/32-35): 5, 7, 8 या 10 पिप्पली मधु-घृत के साथ 1 वर्ष तक।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 1/3/36-40): 10-10 की वृद्धि, कुल 1000 पिप्पली; रसायन।\n• चरक (च.वि. 1/15): रसायन विधि के बिना पिप्पली का अति उपयोग वर्जित।\n• सुश्रुत (सु.चि. 5/12): वातरक्त के प्रसंग में दुग्ध के साथ 5, 7 या 10 की वृद्धि से 10 दिन तक पिप्पली वर्धमान, फिर उसी क्रम से ह्रास।\nSummary: Pippali Vardhamana — +10 daily for 10 days with milk, then taper; total 1000; best 10, medium 6, lowest 3.",
+      "ref": "च.चि. 1/3/36-40"
+    },
+    {
+      "subject": "रचना शारीर",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार कोष्ठ (मध्य शरीर) में अवेध्य सिराओं की संख्या कितनी है?\nAccording to Acharya Sushruta, how many Avedhya Sira (veins not to be punctured) are present in the Koshtha (trunk)?",
+      "options": [
+        "8",
+        "16",
+        "32",
+        "50"
+      ],
+      "ans": 2,
+      "shloka": "शाखासु षोडश सिराः कोष्ठे द्वात्रिंशदेव तु। पञ्चाशज्जत्रुणश्चोर्ध्वमव्यध्याः परिकीर्तिताः॥",
+      "exp": "सुश्रुत के अनुसार अवेध्य सिराएँ — शाखाओं में 16, कोष्ठ में 32 और जत्रु के ऊपर 50; कुल 98।\nAs per Sushruta, Avedhya Sira are 16 in the extremities, 32 in the trunk and 50 above the clavicle; total 98.\n\nसम्बन्धित विषय —\n• कुल सिरा — 700: शाखा 400, कोष्ठ 136, ऊर्ध्वजत्रु 164।\n• दोषानुसार: वातवह 175, पित्तवह 175, कफवह 175, रक्तवह 175; मूल सिरा 40 (प्रत्येक की 10-10)।\n• कोष्ठ की 32 अवेध्य सिरा: श्रोणि 8, पार्श्व 2, पृष्ठ 4, उदर 4, वक्ष 14।\n• प्रत्येक शाखा में 4 अवेध्य: जालधरा 1, उर्वी संज्ञक 2, लोहिताक्ष 1 → 4 × 4 = 16।\n• सिराओं का मूल नाभि है — चक्र की नाभि से अरों की भाँति चारों ओर फैली हुई।\n• अवेध्य सिरा के वेधन से वैकल्य या मृत्यु हो सकती है।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.शा. 7): 700 सिरा, 98 अवेध्य।\n• वाग्भट (अ.हृ.शा. 3): 700 सिरा, 98 अवेध्य; मूल सिरा 10, जो हृदय से सम्बद्ध हैं।\n• चरक (च.शा. 7): 700 सिरा; अवेध्य सिराओं की पृथक् गणना नहीं।\nSummary: Avedhya sira — Shakha 16 + Koshtha 32 + Urdhvajatru 50 = 98 of 700.",
+      "ref": "सु.शा. 7/21"
+    },
+    {
+      "subject": "Modern · Surgery",
+      "type": "Clinical",
+      "q": "सड़क दुर्घटना में सिर की चोट के बाद लाए गए 30 वर्षीय पुरुष में नेत्र केवल पीड़ा देने पर खुलते हैं, वह अस्पष्ट ध्वनियाँ (incomprehensible sounds) निकालता है और पीड़ा देने पर अंग को खींच लेता है (withdrawal)। उसका Glasgow Coma Scale (GCS) score व head injury की श्रेणी क्या है?\nA 30-year-old man with head injury after a road accident opens his eyes only to pain, makes incomprehensible sounds and withdraws the limb from pain. What is his Glasgow Coma Scale (GCS) score and grade of head injury?",
+      "options": [
+        "8 — Severe",
+        "7 — Severe",
+        "9 — Moderate",
+        "10 — Moderate"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Eye opening to pain = E2, incomprehensible sounds = V2, withdrawal from pain = M4; अतः कुल GCS = 2 + 2 + 4 = 8, जो severe head injury है।\nEye opening to pain = E2, incomprehensible sounds = V2, withdrawal from pain = M4; total GCS = 2 + 2 + 4 = 8, i.e. severe head injury.\n\nसम्बन्धित विषय —\n• Eye (E4): स्वतः 4, आवाज पर 3, पीड़ा पर 2, नहीं 1।\n• Verbal (V5): oriented 5, confused 4, inappropriate words 3, incomprehensible sounds 2, नहीं 1।\n• Motor (M6): आदेश पालन 6, localises pain 5, withdrawal 4, abnormal flexion (decorticate) 3, extension (decerebrate) 2, नहीं 1।\n• न्यूनतम score 3 (0 नहीं), अधिकतम 15।\n• श्रेणी: Mild 14–15, Moderate 9–13, Severe 3–8 (कुछ ग्रन्थों में Mild 13–15 व Moderate 9–12)।\n• GCS ≤ 8: airway सुरक्षा हेतु endotracheal intubation का विचार।\n• तीनों में motor score सर्वाधिक prognostic महत्त्व का है।\n• Intubated रोगी में verbal score 'VT' लिखा जाता है।\n• GCS का वर्णन Teasdale व Jennett ने 1974 में किया।\nSummary: E2 + V2 + M4 = 8 → severe head injury.",
+      "ref": "Bailey & Love's Short Practice of Surgery"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): अष्टांग हृदय के अनुसार सभी अम्ल रस द्रव्य बिना किसी अपवाद के पित्त को बढ़ाते हैं।\nAssertion (A): As per Ashtanga Hridaya, all Amla rasa drugs, without any exception, increase Pitta.\nकारण (R): दाडिम और आमलक अम्ल होते हुए भी पित्त को नहीं बढ़ाते।\nReason (R): Dadima and Amalaka, though Amla, do not increase Pitta.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 3,
+      "shloka": "प्रायोऽम्लं पित्तजननं दाडिमामलकादृते।",
+      "exp": "वाग्भट ने 'प्रायः' शब्द से कहा कि अम्ल द्रव्य पित्तजनक हैं, परन्तु दाडिम और आमलक इसके अपवाद हैं; अतः A असत्य और R सत्य है।\nVagbhata says Amla drugs are 'generally' (prayah) Pitta-increasing, with Dadima and Amalaka as exceptions; so A is false and R is true.\n\nसम्बन्धित विषय —\nरसों के सामान्य कर्म व अपवाद (अ.हृ.सू. 10/33-36) —\n• मधुर — प्रायः कफवर्धक; अपवाद: पुराण शालि, यव, मुद्ग, गोधूम, मधु, सिता, जाङ्गल मांस।\n• अम्ल — प्रायः पित्तजनक; अपवाद: दाडिम, आमलक।\n• लवण — प्रायः नेत्रों के लिए अपथ्य; अपवाद: सैन्धव।\n• तिक्त — प्रायः अवृष्य व वातकोपक; अपवाद: अमृता (गुडूची), पटोल।\n• कटु — प्रायः अवृष्य व वातकोपक; अपवाद: शुण्ठी, कृष्णा (पिप्पली), रसोन।\n• कषाय — प्रायः शीत व स्तम्भन; अपवाद: अभया (हरीतकी)।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 10): दाडिम व आमलक — अम्ल होते हुए भी पित्तजनक नहीं।\n• चरक (च.सू. 27/149-150): दाडिम अम्ल-कषाय-मधुर, वातघ्न, ग्राही, दीपन, हृद्य और कफ-पित्त का अविरोधी है।\n• भावप्रकाश: आमलकी अम्ल से वात, मधुर-शैत्य से पित्त और रूक्ष-कषाय से कफ का शमन करती है — त्रिदोषघ्न।\nSummary: Amla increases Pitta except Dadima and Amalaka → A false, R true.",
+      "ref": "अ.हृ.सू. 10/33-36"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "34 वर्षीय पुरुष रूक्ष, शीत, गुरु व मधुर आहार, अतिव्यायाम और वेगधारण करता है। अब उसके नेत्र, मूत्र व त्वचा हरिद्रा वर्ण के हैं, परन्तु मल तिलपिष्ट (तिल की पीठी) के समान श्वेत है; साथ में आटोप, विष्टम्भ व हृदय प्रदेश में गुरुता है। चरक के अनुसार प्रारम्भिक चिकित्सा क्या है?\nA 34-year-old man takes dry, cold, heavy and sweet food, over-exercises and suppresses natural urges. His eyes, urine and skin are turmeric-yellow, but his stool is whitish like sesame paste, with abdominal gurgling, constipation and heaviness in the cardiac region. As per Charaka, what is the initial treatment?",
+      "options": [
+        "मृदु विरेचन व पित्तहर शीत-मधुर द्रव्य\nMild purgation with Pitta-pacifying cold-sweet drugs",
+        "तत्काल रक्तमोक्षण\nImmediate bloodletting",
+        "कफहर कटु-तीक्ष्ण-उष्ण-लवण-अम्ल द्रव्य — जैसे मातुलुङ्ग रस + मधु + पिप्पली-मरिच-शुण्ठी\nKapha-pacifying pungent, sharp, hot, salty and sour drugs — e.g. Matulunga juice + honey + Pippali-Maricha-Shunthi",
+        "क्षीर सिद्ध मधुर द्रव्यों की बृंहण बस्ति\nNourishing Basti with milk-processed sweet drugs"
+      ],
+      "ans": 2,
+      "shloka": "तिलपिष्टनिभं यस्तु वर्चः सृजति कामली। श्लेष्मणा रुद्धमार्गं तत् पित्तं कफहरैर्जयेत्॥\nमातुलुङ्गरसं क्षौद्रपिप्पलीमरिचान्वितम्। सनागरं पिबेत् पित्तं तथाऽस्यैति स्वमाशयम्॥",
+      "exp": "तिलपिष्टनिभ मल वाली यह शाखाश्रित (रुद्धपथ) कामला है। कफ से मार्ग रुकने के कारण पित्त कोष्ठ में नहीं आता, अतः पहले कफहर चिकित्सा से मार्ग खोलकर पित्त को अपने आशय में लाया जाता है।\nSesame-paste-like stool indicates Shakhashrita (Ruddhapatha) Kamala. As Kapha blocks the passage, Pitta does not reach the Koshtha, so Kapha-pacifying therapy is given first to bring Pitta back to its own seat.\n\nसम्बन्धित विषय —\n• सम्प्राप्ति: कफ से संमूर्च्छित बलवान वायु पित्त को स्वस्थान से बाहर (शाखाओं में) फेंक देता है।\n• अन्य लक्षण: क्रमशः दौर्बल्य, अल्पाग्नि, पार्श्वार्ति, हिक्का, श्वास, अरुचि व ज्वर।\n• आहार: मयूर, तित्तिर व कुक्कुट के रूक्ष-अम्ल-कटु मांसरस; शुष्क मूलक व कुलत्थ का यूष।\n• अवधि: जब तक मल में पित्त का वर्ण न आए और वायु का शमन न हो।\n• इसके बाद: पित्त के स्वस्थान में आने व उपद्रव शान्त होने पर कोष्ठाश्रित कामला की पूर्व चिकित्सा (तिक्त द्रव्यों से मृदु विरेचन)।\n• भेद: कोष्ठ-शाखाश्रित (बहुपित्त) कामला में मल रक्त-पीत व प्रधान चिकित्सा विरेचन; शाखाश्रित (अल्पपित्त) में मल श्वेत व पहले कफहर चिकित्सा।\n• आधुनिक समता: Obstructive jaundice (clay-coloured stool)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 16): दो स्वरूप — कोष्ठ-शाखाश्रित व शाखाश्रित; कालान्तर में खरीभूत होने पर कुम्भकामला।\n• सुश्रुत (सु.उ. 44): कामला, कुम्भसाह्व, लाघरक और अलस को पाण्डु के प्रसंग में बताया।\n• वाग्भट (अ.हृ.नि. 13): कामला पाण्डु के बिना भी, पित्त की अधिकता से हो सकती है।\nSummary: White (tilapishta) stool = Shakhashrita Kamala → first Kaphahara (Matulunga + honey + Trikatu), then virechana once stool regains colour.",
+      "ref": "च.चि. 16/124-131"
+    },
+    {
+      "subject": "अगद तन्त्र",
+      "type": "Match the following",
+      "q": "सुश्रुत के अनुसार स्थावर विष के अधिष्ठान और उनकी संख्या का सही मिलान कीजिए —\nMatch the sources of Sthavara Visha with their number as per Sushruta —\n\n| सूची-I (अधिष्ठान / Source) | सूची-II (संख्या / Number) |\n|---|---|\n| 1. मूल विष / Root poisons | a. 13 |\n| 2. फल विष / Fruit poisons | b. 3 |\n| 3. क्षीर विष / Latex poisons | c. 8 |\n| 4. कन्द विष / Tuber poisons | d. 12 |",
+      "options": [
+        "1-d, 2-c, 3-b, 4-a",
+        "1-c, 2-d, 3-b, 4-a",
+        "1-c, 2-a, 3-b, 4-d",
+        "1-b, 2-d, 3-c, 4-a"
+      ],
+      "ans": 1,
+      "shloka": "मूलं पत्रं फलं पुष्पं त्वक् क्षीरं सार एव च। निर्यासो धातवश्चैव कन्दश्च दशमः स्मृतः॥",
+      "exp": "सुश्रुत के अनुसार मूल विष 8, फल विष 12, क्षीर विष 3 और कन्द विष 13 हैं।\nAs per Sushruta, root poisons are 8, fruit poisons 12, latex poisons 3 and tuber poisons 13.\n\nसम्बन्धित विषय —\n• कुल 55 स्थावर विष: मूल 8 + पत्र 5 + फल 12 + पुष्प 5 + त्वक्-सार-निर्यास 7 + क्षीर 3 + धातु 2 + कन्द 13।\n• अधिष्ठान 10: मूल, पत्र, फल, पुष्प, त्वक्, क्षीर, सार, निर्यास, धातु, कन्द।\n• मूल विष: क्लीतक, अश्वमार, गुञ्जा, सुगन्ध, गर्गरक, करघाट, विद्युच्छिखा, विजया।\n• क्षीर विष: कुमुदघ्नी, स्नुही, जालक्षीरी। धातु विष: फेनाश्म, हरताल।\n• कन्द विष: कालकूट, वत्सनाभ, सर्षप, पालक, कर्दमक, वैराटक, मुस्तक, शृङ्गीविष, प्रपौण्डरीक, मूलक, हालाहल, महाविष, कर्कटक।\n• लक्षण: मूल विष — उद्वेष्टन, प्रलाप, मोह; फल विष — मुष्कशोफ, दाह, अन्नद्वेष; क्षीर विष — फेनागम, विड्भेद, गुरुजिह्वता; धातु विष — हृत्पीडा, मूर्च्छा, तालुदाह।\n• कन्दज विष सर्वाधिक तीक्ष्ण होते हैं; शेष प्रायः कालान्तर में घातक।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.क. 2/3-5): स्थावर विष के 10 तथा जङ्गम विष के 16 अधिष्ठान।\n• सुश्रुत (सु.क. 2): स्थावर विष के 7 वेग; चरक (च.चि. 23): विष के 8 वेग।\n• चरक (च.चि. 23): विष के 3 भेद — स्थावर, जङ्गम और संयोगज (गर)।\nSummary: Mula 8, Phala 12, Kshira 3, Kanda 13 → 1-c, 2-d, 3-b, 4-a; total 55 sthavara visha.",
+      "ref": "सु.क. 2/4-5"
+    }
+  ]
+}
