@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-23",
+  "day": 18,
+  "questions": [
+    {
+      "subject": "रसशास्त्र",
+      "type": "Match the following",
+      "q": "रसशास्त्र अनुसार रत्न और उनसे सम्बन्धित ग्रह का सही मिलान कीजिए —\nMatch the Ratna (gem) with its related Graha (planet) as per Rasashastra —\n\n| सूची-I (रत्न / Gem) | सूची-II (ग्रह / Planet) |\n|---|---|\n| 1. माणिक्य / Manikya (Ruby) | a. केतु / Ketu |\n| 2. पुष्पराग / Pushparaga (Yellow sapphire) | b. सूर्य / Surya (Sun) |\n| 3. गोमेद / Gomeda (Hessonite) | c. राहु / Rahu |\n| 4. वैदूर्य / Vaidurya (Cat's eye) | d. गुरु (बृहस्पति) / Guru (Jupiter) |",
+      "options": [
+        "1-b, 2-c, 3-d, 4-a",
+        "1-d, 2-b, 3-a, 4-c",
+        "1-b, 2-d, 3-a, 4-c",
+        "1-b, 2-d, 3-c, 4-a"
+      ],
+      "ans": 3,
+      "shloka": "माणिक्यं तरणेः सुजात्यममलं मुक्ताफलं शीतगोः माहेयस्य च विद्रुमं निगदितं सौम्यस्य गारुत्मतम्।\nदेवेज्यस्य च पुष्परागमसुराचार्यस्य वज्रं शनेः नीलं निर्मलमन्ययोश्च गदिते गोमेदवैदूर्यके॥",
+      "exp": "माणिक्य — सूर्य (तरणि); पुष्पराग — गुरु (देवेज्य); गोमेद — राहु; वैदूर्य — केतु। अतः 1-b, 2-d, 3-c, 4-a।\nManikya — Sun; Pushparaga — Jupiter; Gomeda — Rahu; Vaidurya — Ketu. Hence 1-b, 2-d, 3-c, 4-a.\n\nसम्बन्धित विषय —\n• नवरत्न-ग्रह: माणिक्य-सूर्य, मुक्ता-चन्द्र (शीतगु), प्रवाल (विद्रुम)-मंगल (माहेय), मरकत (गारुत्मत/पन्ना)-बुध (सौम्य), पुष्पराग-गुरु, वज्र (हीरक)-शुक्र (असुराचार्य), नील (नीलम)-शनि, गोमेद-राहु, वैदूर्य-केतु।\n• श्लोक में 'अन्ययोः' = शेष दो ग्रह (राहु व केतु) — गोमेद व वैदूर्य।\n• रसशास्त्र में रत्नों में वज्र (हीरक) को सर्वश्रेष्ठ माना गया है; वज्र के पुरुष, स्त्री, नपुंसक भेद।\n• मुक्ता व प्रवाल सुधा (calcium carbonate) प्रधान रत्न हैं।\n• उपरत्न: वैक्रान्त, सूर्यकान्त, चन्द्रकान्त, स्फटिक आदि।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (र.र.स. 4): नवरत्नों का ग्रहों से सम्बन्ध उपर्युक्त श्लोक में।\n• रसतरंगिणी: रत्नों के भेद, गुण-दोष, शोधन-मारण का विस्तृत वर्णन; वज्र भस्म को श्रेष्ठ रसायन माना।\nSummary: Ruby–Sun, Yellow sapphire–Jupiter, Hessonite–Rahu, Cat's eye–Ketu → 1-b, 2-d, 3-c, 4-a.",
+      "ref": "र.र.स. 4"
+    },
+    {
+      "subject": "Modern · Paediatrics",
+      "type": "Statement based",
+      "q": "शिशु की शारीरिक वृद्धि (physical growth) के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding physical growth of an infant —\n\nकथन 1: जन्म भार लगभग 5 माह में दोगुना हो जाता है।\nStatement 1: Birth weight doubles by about 5 months.\nकथन 2: जन्म भार लगभग 1 वर्ष में तिगुना हो जाता है।\nStatement 2: Birth weight triples by about 1 year.\nकथन 3: जन्म के समय की लम्बाई 1 वर्ष की आयु तक दोगुनी हो जाती है।\nStatement 3: Birth length doubles by 1 year of age.\nकथन 4: पूर्णकालिक नवजात की शिरःपरिधि (head circumference) जन्म के समय लगभग 35 cm होती है।\nStatement 4: Head circumference of a term newborn at birth is about 35 cm.",
+      "options": [
+        "केवल 1, 2 और 4\nOnly 1, 2 and 4",
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "कथन 1, 2 व 4 सही हैं। कथन 3 गलत है — प्रथम वर्ष में लम्बाई लगभग 25 cm (≈50%) बढ़ती है (50 → 75 cm); जन्म लम्बाई लगभग 4 वर्ष में दोगुनी (≈100 cm) होती है।\nStatements 1, 2 and 4 are correct. Statement 3 is wrong — length increases by about 25 cm (≈50%) in the first year (50 → 75 cm); birth length doubles at about 4 years (≈100 cm).\n\nसम्बन्धित विषय —\n• भार: 5 माह — 2 गुना; 1 वर्ष — 3 गुना; 2 वर्ष — लगभग 4 गुना।\n• जन्म के बाद प्रथम सप्ताह में 10% तक physiological weight loss; 10–14 दिन में जन्म भार पुनः प्राप्त।\n• लम्बाई: जन्म ~50 cm; 1 वर्ष ~75 cm; 4 वर्ष ~100 cm (दोगुनी); लगभग 12–13 वर्ष पर तिगुनी।\n• शिरःपरिधि: जन्म ~33–35 cm; 1 वर्ष ~45–46 cm (प्रथम वर्ष में औसत ~1 cm/माह, प्रथम 3 माह में अधिक तीव्र)।\n• जन्म पर शिरःपरिधि वक्षपरिधि से अधिक; लगभग 1 वर्ष पर दोनों समान।\n• Anterior fontanelle सामान्यतः 12–18 माह में बन्द; posterior fontanelle 2–3 माह में।\n• Weight-for-age: underweight; height-for-age: stunting; weight-for-height: wasting।\nSummary: Weight ×2 at 5 months, ×3 at 1 year; length doubles at ~4 years (not 1 year); HC at birth ~35 cm.",
+      "ref": "Ghai Essential Pediatrics; Nelson Textbook of Pediatrics"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"व्यायाम उष्णसदनं गुरुप्रावरणं क्षुधा। बहुपानं भयक्रोधावुपनाहाहवातपाः॥\" — चरक के इस श्लोक में वर्णित दस निरग्नि स्वेदों में निम्न में से कौन-सा सम्मिलित नहीं है?\n\"Vyayama ushnasadanam gurupravaranam kshudha...\" — Which of the following is NOT among the ten Niragni (fireless) Swedas described in this verse of Charaka?",
+      "options": [
+        "क्षुधा\nKshudha (hunger)",
+        "आतप\nAtapa (sun exposure)",
+        "निद्रा\nNidra (sleep)",
+        "उपनाह\nUpanaha (poultice)"
+      ],
+      "ans": 2,
+      "shloka": "व्यायाम उष्णसदनं गुरुप्रावरणं क्षुधा। बहुपानं भयक्रोधावुपनाहाहवातपाः॥\nस्वेदयन्ति दशैतानि नरमग्निगुणादृते।",
+      "exp": "चरक के दस निरग्नि स्वेद — व्यायाम, उष्णसदन, गुरुप्रावरण, क्षुधा, बहुपान, भय, क्रोध, उपनाह, आहव (युद्ध/मल्लयुद्ध) और आतप। निद्रा इनमें सम्मिलित नहीं है।\nCharaka's ten fireless swedas — exercise, warm chamber, heavy covering, hunger, excess drinking, fear, anger, poultice, fighting (ahava) and sun exposure. Sleep is not included.\n\nसम्बन्धित विषय —\n• चरक: साग्नि स्वेद 13 प्रकार (\"इति त्रयोदशविधः स्वेदोऽग्निगुणसंश्रयः\") + निरग्नि 10 प्रकार।\n• 13 साग्नि स्वेद: सङ्कर, प्रस्तर, नाडी, परिषेक, अवगाह, जेन्ताक, अश्मघन, कर्षू, कुटी, भू, कुम्भी, कूप, होलाक।\n• चरक अनुसार स्वेद के अन्य त्रिक: एकाङ्ग/सर्वाङ्ग, स्निग्ध/रूक्ष, साग्नि/निरग्नि।\n• सम्यक् स्विन्न लक्षण: शीतशूलव्युपरम, स्तम्भगौरवनिग्रह, मार्दव, स्वेदप्रादुर्भाव।\n• स्वेदन के समय नेत्र, वृषण व हृदय की रक्षा — नेत्रों पर शीतल कमल/वस्त्र, हृदय पर शीतल पात्र।\n• निरग्नि स्वेद प्रायः मेदस्वी, कफ-मेदावृत वात में उपयोगी।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 14/39-64): 13 साग्नि + 10 निरग्नि।\n• सुश्रुत (सु.चि. 32/3): चतुर्विध स्वेद — ताप, ऊष्म, उपनाह, द्रव स्वेद।\n• वाग्भट (अ.हृ.सू. 17/1): सुश्रुत के समान चतुर्विध स्वेद — ताप, उपनाह, ऊष्म, द्रव।\nSummary: Charaka's 10 Niragni Swedas — vyayama, ushnasadana, gurupravarana, kshudha, bahupana, bhaya, krodha, upanaha, ahava, atapa; Nidra is not one of them.",
+      "ref": "च.सू. 14/64"
+    },
+    {
+      "subject": "रोग निदान · Clinical",
+      "type": "Clinical",
+      "q": "45 वर्षीय स्थूल, आरामपसन्द व्यक्ति, जो दधि, नवान्न, गुड़ विकृति व आनूप मांस अधिक लेता है, बार-बार अधिक मात्रा में मूत्रत्याग की शिकायत करता है। मूत्र स्वच्छ (अच्छ), अधिक, श्वेत, शीतल, गन्धरहित तथा जल के समान है। चरक के अनुसार निदान, दोष और साध्यता क्या है?\nA 45-year-old obese, sedentary man who consumes much curd, new grains, jaggery products and marshy-animal meat complains of frequent, profuse urination. The urine is clear, abundant, white, cold, odourless and water-like. As per Charaka, what is the diagnosis, dosha and prognosis?",
+      "options": [
+        "इक्षुवालिकामेह — कफज — साध्य\nIkshuvalikameha — Kaphaja — Curable",
+        "उदकमेह — कफज — साध्य\nUdakameha — Kaphaja — Curable",
+        "नीलमेह — पित्तज — याप्य\nNilameha — Pittaja — Palliable",
+        "वसामेह — वातज — असाध्य\nVasameha — Vataja — Incurable"
+      ],
+      "ans": 1,
+      "shloka": "अच्छं बहु सितं शीतं निर्गन्धमुदकोपमम्। श्लेष्मकोपान्नरो मूत्रमुदमेही प्रमेहति॥",
+      "exp": "स्वच्छ, अधिक, श्वेत, शीत, निर्गन्ध व जल-समान मूत्र उदकमेह का लक्षण है। यह श्लेष्मकोप से होता है और सभी 10 कफज प्रमेह साध्य हैं।\nClear, profuse, white, cold, odourless, water-like urine is Udakameha. It arises from aggravated Kapha, and all 10 Kaphaja Pramehas are curable.\n\nसम्बन्धित विषय —\n• कुल 20 प्रमेह: कफज 10 (साध्य), पित्तज 6 (याप्य), वातज 4 (असाध्य)।\n• 10 कफज: उदक, इक्षुवालिकारस, सान्द्र, सान्द्रप्रसाद, शुक्ल, शुक्र, शीत, सिकता, शनैः, आलाल मेह।\n• 6 पित्तज: क्षार, काल, नील, लोहित (रक्त), माञ्जिष्ठ, हारिद्र मेह।\n• 4 वातज: वसा, मज्जा, हस्ति, मधु मेह।\n• कफज साध्य क्यों — दोष-दूष्य (कफ-मेद) के समान गुण व स्थान, कफ प्रधान्य, समान चिकित्सा (च.नि. 4/11)।\n• पित्तज याप्य — विरुद्ध उपक्रम (पित्त के लिए शीत/मेद के लिए रूक्ष) (च.नि. 4/27)।\n• इक्षुवालिकामेह — अति मधुर, शीत, ईषत् पिच्छिल, इक्षुरस समान मूत्र।\n• कफज प्रमेह में बलवान रोगी का वमन द्वारा संशोधन।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.नि. 4): उदकमेह — कफज, प्रथम कफज प्रमेह।\n• सुश्रुत (सु.नि. 6): कफज 10 में उदक, इक्षु, सान्द्र, सुरा, पिष्ट, शुक्र, सिकता, शीत, शनैः, लाला मेह; वातज में सर्पि, वसा, क्षौद्र, हस्ति मेह।\n• वाग्भट (अ.हृ.नि. 10): चरक के समान 20 प्रमेह — कफज साध्य, पित्तज याप्य, वातज असाध्य।\nSummary: Water-like clear, cold, odourless urine = Udakameha → Kaphaja → Sadhya.",
+      "ref": "च.नि. 4/13"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "One-liner",
+      "q": "चरक के लेखनीय महाकषाय में निम्न में से कौन-सा द्रव्य सम्मिलित नहीं है?\nWhich of the following drugs is NOT included in Charaka's Lekhaniya Mahakashaya?",
+      "options": [
+        "गुडूची\nGuduchi",
+        "मुस्ता\nMusta",
+        "वचा\nVacha",
+        "चित्रक\nChitraka"
+      ],
+      "ans": 0,
+      "shloka": "मुस्तकुष्ठहरिद्रादारुहरिद्रावचातिविषाकटुरोहिणीचित्रकचिरबिल्वहैमवत्य इति दशेमानि लेखनीयानि भवन्ति।",
+      "exp": "लेखनीय महाकषाय के 10 द्रव्य — मुस्ता, कुष्ठ, हरिद्रा, दारुहरिद्रा, वचा, अतिविषा, कटुरोहिणी, चित्रक, चिरबिल्व व हैमवती। गुडूची इसमें नहीं है।\nThe 10 drugs of Lekhaniya Mahakashaya — Musta, Kushtha, Haridra, Daruharidra, Vacha, Ativisha, Katurohini, Chitraka, Chirabilva and Haimavati. Guduchi is not among them.\n\nसम्बन्धित विषय —\n• चरक के 50 महाकषाय, प्रत्येक में 10 द्रव्य = 500 द्रव्य (\"पञ्चाशन्महाकषायाः\")।\n• प्रथम वर्ग (6): जीवनीय, बृंहणीय, लेखनीय, भेदनीय, सन्धानीय, दीपनीय।\n• लेखनीय कर्म — शरीर की धातुओं (विशेषतः मेद) का कर्षण/क्षपण; स्थौल्य में उपयोगी।\n• चिरबिल्व = Holoptelea integrifolia; कटुरोहिणी = कटुकी (Picrorhiza kurroa); हैमवती = श्वेत वचा (एक मत)।\n• गुडूची चरक के तृप्तिघ्न, स्तन्यशोधन व तृष्णानिग्रहण आदि महाकषायों में आती है, लेखनीय में नहीं।\n• भेदनीय महाकषाय (मल भेदन) में त्रिवृत, अर्क, एरण्ड, चित्रक, चिरबिल्व आदि — चित्रक व चिरबिल्व लेखनीय व भेदनीय दोनों में।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 4/9): लेखनीय दशेमानि — उपर्युक्त 10 द्रव्य।\n• सुश्रुत (सु.सू. 38): गण पद्धति — मुस्तादि गण (लेखन व कफ-मेदोहर) तथा वचादि, हरिद्रादि गण।\n• वाग्भट (अ.हृ.सू. 15): सुश्रुत के समान गणों का वर्णन — मुस्तादि गण।\nSummary: Lekhaniya Mahakashaya — Musta, Kushtha, Haridra, Daruharidra, Vacha, Ativisha, Katurohini, Chitraka, Chirabilva, Haimavati; Guduchi is not included.",
+      "ref": "च.सू. 4/9"
+    },
+    {
+      "subject": "प्रसूति तन्त्र एवं स्त्री रोग",
+      "type": "Statement based",
+      "q": "चरक के मासानुमासिक गर्भिणी परिचर्या के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Charaka's month-wise regimen for the pregnant woman (Garbhini Paricharya) —\n\nकथन 1: प्रथम मास में अनुपस्कृत (असंस्कारित) क्षीर मात्रापूर्वक शीतल रूप में पीना चाहिए।\nStatement 1: In the 1st month, unmedicated (Anupaskrita) milk should be taken cool, in proper quantity.\nकथन 2: चतुर्थ मास में क्षीर से निकाला नवनीत अक्ष मात्रा में लेना चाहिए।\nStatement 2: In the 4th month, butter (Navanita) extracted from milk should be taken in a dose of one Aksha.\nकथन 3: पञ्चम मास में मधुर औषध सिद्ध घृत देना चाहिए।\nStatement 3: In the 5th month, ghee medicated with sweet drugs should be given.\nकथन 4: अष्टम मास में घृतयुक्त क्षीरयवागू समय-समय पर देनी चाहिए।\nStatement 4: In the 8th month, milk-gruel (Kshira Yavagu) with ghee should be given from time to time.",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "केवल 1, 2 और 4\nOnly 1, 2 and 4",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 2,
+      "shloka": "प्रथमे मासे शङ्कितगर्भा चेदनुपस्कृतं क्षीरं मात्रावच्छीतं काले काले पिबेत्... चतुर्थे मासे क्षीरनवनीतमक्षमात्रमश्नीयात्, पञ्चमे मासे क्षीरसर्पिः, षष्ठे मासे क्षीरसर्पिर्मधुरौषधसिद्धम्, तदेव सप्तमे मासे, अष्टमे तु मासे क्षीरयवागूं सर्पिष्मतीं काले काले पिबेत्।",
+      "exp": "कथन 1, 2 व 4 सही हैं। कथन 3 गलत है — चरक के अनुसार पञ्चम मास में क्षीरसर्पि (दुग्ध से निकाला घृत) दिया जाता है; मधुर औषध सिद्ध क्षीरसर्पि षष्ठ व सप्तम मास में।\nStatements 1, 2 and 4 are correct. Statement 3 is wrong — in the 5th month Charaka advises Kshira-sarpi (ghee from milk); ghee medicated with sweet drugs is for the 6th and 7th months.\n\nसम्बन्धित विषय —\n• चरक मासानुमासिक क्रम: 1 — अनुपस्कृत क्षीर; 2 — मधुर औषध सिद्ध क्षीर; 3 — मधु-सर्पि युक्त क्षीर; 4 — क्षीर-नवनीत (अक्ष मात्रा); 5 — क्षीरसर्पि; 6 व 7 — मधुर औषध सिद्ध क्षीरसर्पि; 8 — सर्पिष्मती क्षीरयवागू; 9 — अनुवासन बस्ति (मधुर सिद्ध तैल) व योनि पिचु।\n• अक्ष = 1 कर्ष (लगभग 12 g)।\n• नवम मास के अनुवासन व पिचु से गर्भाशय, कटि, पार्श्व, पृष्ठ का स्नेहन व सुख प्रसव।\n• सामान्य गर्भिणी हेतु मधुर, शीत, द्रव प्राय आहार प्रशस्त।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.शा. 8/32): उपर्युक्त क्षीर आधारित मासानुमासिक क्रम।\n• सुश्रुत (सु.शा. 10/4): 1-3 मास मधुर-शीत-द्रवप्राय आहार; 3रे मास षष्टिक ओदन पय के साथ, 4थे दधि के साथ, 5वें पय के साथ, 6ठे सर्पि के साथ; 8वें मास आस्थापन व अनुवासन।\n• वाग्भट (अ.सं.शा. 3): मूलतः चरक के अनुरूप मासानुमासिक क्षीर-घृत आधारित क्रम।\nSummary: Charaka — 1st month plain milk, 4th month butter (aksha), 5th month kshira-sarpi (not medicated ghee), 8th month ghee-rich milk gruel → statements 1, 2, 4 correct.",
+      "ref": "च.शा. 8/32"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 40 वर्षीय बलवान पुरुष, जो विरुद्ध आहार (मत्स्य-क्षीर), दिवास्वप्न व अतिगुरु भोजन करता है, अनेक वर्षों से त्वचा विकार (कुष्ठ) से पीड़ित है। वैद्य दोषानुसार चरक की प्रथम चिकित्सा तय करना चाहता है। सही मिलान कीजिए —\nPassage: A 40-year-old strong man, who takes incompatible food (fish with milk), sleeps by day and eats very heavy food, has suffered from skin disease (Kushtha) for many years. The physician wants to decide Charaka's first-line therapy according to dosha. Match correctly —\n\n| सूची-I (अवस्था / Condition) | सूची-II (चिकित्सा / Therapy) |\n|---|---|\n| 1. वातोत्तर कुष्ठ / Vata-dominant Kushtha | a. सिराव्यध / Venesection |\n| 2. श्लेष्मोत्तर कुष्ठ / Kapha-dominant Kushtha | b. वमन / Emesis |\n| 3. पित्तोत्तर कुष्ठ / Pitta-dominant Kushtha | c. सर्पिपान / Ghee intake |\n| 4. महान् (विस्तृत, अधिक रक्तदुष्टि) कुष्ठ / Extensive Kushtha | d. रक्तमोक्षण व विरेचन / Bloodletting and purgation |",
+      "options": [
+        "1-b, 2-c, 3-d, 4-a",
+        "1-c, 2-b, 3-d, 4-a",
+        "1-c, 2-b, 3-a, 4-d",
+        "1-d, 2-b, 3-c, 4-a"
+      ],
+      "ans": 1,
+      "shloka": "वातोत्तरेषु सर्पिर्वमनं श्लेष्मोत्तरेषु कुष्ठेषु। पित्तोत्तरेषु मोक्षो रक्तस्य विरेचनं चाग्र्यम्॥\nप्रच्छनमल्पे कुष्ठे महति च शस्तं सिराव्यधनम्। बहुदोषः संशोध्यः कुष्ठी बहुशोऽनुरक्षता प्राणान्॥",
+      "exp": "चरक: वातोत्तर कुष्ठ में सर्पि, श्लेष्मोत्तर में वमन, पित्तोत्तर में रक्तमोक्षण व विरेचन श्रेष्ठ; अल्प कुष्ठ में प्रच्छान और महान् कुष्ठ में सिराव्यध। अतः 1-c, 2-b, 3-d, 4-a।\nCharaka: ghee in Vata-dominant, emesis in Kapha-dominant, bloodletting and purgation in Pitta-dominant Kushtha; prachchhana for limited and venesection for extensive Kushtha. Hence 1-c, 2-b, 3-d, 4-a.\n\nसम्बन्धित विषय —\n• बहुदोष कुष्ठी का प्राण (बल) की रक्षा करते हुए बार-बार (बहुशः) संशोधन (च.चि. 7/41)।\n• संशोधन व रक्तमोक्षण के बाद स्नेहपान, क्योंकि शोधन से वात प्रकुपित होकर दुर्बल रोगी को शीघ्र पीड़ित करता है।\n• कुष्ठ के निदान: विरुद्ध आहार (मत्स्य+क्षीर), वेगधारण (विशेषतः छर्दि), दिवास्वप्न, पापकर्म, गुरु-अपमान।\n• कुष्ठ में दूष्य — त्रिदोष + त्वक्, रक्त, मांस, लसीका (सप्तक द्रव्य संग्रह)।\n• चरक: 7 महाकुष्ठ + 11 क्षुद्रकुष्ठ = 18 कुष्ठ।\n• प्रमुख योग: खदिर (कुष्ठघ्न श्रेष्ठ), आरग्वधादि लेप, महातिक्तक घृत, महाखदिर घृत।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 7/39-41): दोषोत्तरता अनुसार प्रथम चिकित्सा।\n• सुश्रुत (सु.चि. 9): कुष्ठ में स्नेहपान, वमन-विरेचन, रक्तमोक्षण व खदिर प्रयोग पर विशेष बल।\n• वाग्भट (अ.हृ.चि. 19): कुष्ठ में बार-बार संशोधन व रक्तमोक्षण — चरक के अनुरूप सिद्धान्त।\nSummary: Kushtha (Charaka) — Vata: ghee; Kapha: vamana; Pitta: raktamokshana + virechana; extensive: siravyadha → 1-c, 2-b, 3-d, 4-a.",
+      "ref": "च.चि. 7/39-41"
+    },
+    {
+      "subject": "Modern · PSM",
+      "type": "One-liner",
+      "q": "संशोधित Kuppuswamy socioeconomic status scale में निम्न में से कौन-सा घटक (parameter) सम्मिलित नहीं है?\nWhich of the following is NOT a component of the modified Kuppuswamy socioeconomic status scale?",
+      "options": [
+        "परिवार प्रमुख की शिक्षा\nEducation of the head of family",
+        "परिवार प्रमुख का व्यवसाय\nOccupation of the head of family",
+        "परिवार की कुल मासिक आय\nTotal monthly family income",
+        "परिवार के सदस्यों की संख्या\nFamily size (number of members)"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "Kuppuswamy scale के तीन घटक हैं — परिवार प्रमुख की शिक्षा, परिवार प्रमुख का व्यवसाय और परिवार की मासिक आय। परिवार का आकार इसमें सम्मिलित नहीं है।\nThe Kuppuswamy scale has three components — education and occupation of the head of family and monthly family income. Family size is not a component.\n\nसम्बन्धित विषय —\n• स्कोर: शिक्षा 1–7, व्यवसाय 1–10, मासिक आय 1–12; अधिकतम कुल 29।\n• 5 वर्ग: Upper (26–29), Upper middle (16–25), Lower middle (11–15), Upper lower (5–10), Lower (<5)।\n• आय की ranges को Consumer Price Index (CPI-IW) के अनुसार समय-समय पर update किया जाता है।\n• Kuppuswamy — शहरी (urban) जनसंख्या हेतु; ग्रामीण हेतु Udai Pareekh scale व B.G. Prasad scale (केवल per capita monthly income आधारित, CPI द्वारा update)।\n• Per capita income = कुल मासिक आय ÷ परिवार के सदस्य — यह B.G. Prasad scale का आधार है, Kuppuswamy का नहीं।\nSummary: Kuppuswamy = education + occupation of head + monthly family income; family size is not a component (per-capita income belongs to B.G. Prasad scale).",
+      "ref": "Park's Textbook of Preventive and Social Medicine"
+    },
+    {
+      "subject": "क्रिया शारीर",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): अष्टांग हृदय के अनुसार व्यान वायु का स्थान नाभि है।\nAssertion (A): As per Ashtanga Hridaya, the seat of Vyana Vayu is the Nabhi (umbilicus).\nकारण (R): व्यान वायु सम्पूर्ण शरीर में विचरण करने वाला और अत्यन्त वेगवान (महाजव) है।\nReason (R): Vyana Vayu moves throughout the whole body and is extremely swift (Mahajava).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false"
+      ],
+      "ans": 2,
+      "shloka": "व्यानो हृदि स्थितः कृत्स्नदेहचारी महाजवः। गत्यपक्षेपणोत्क्षेपनिमेषोन्मेषणादिकाः। प्रायः सर्वाः क्रियास्तस्मिन् प्रतिबद्धाः शरीरिणाम्॥",
+      "exp": "A असत्य है — वाग्भट के अनुसार व्यान वायु का स्थान हृदय है ('व्यानो हृदि स्थितः')। R सत्य है — व्यान कृत्स्नदेहचारी व महाजव है।\nA is false — as per Vagbhata, the seat of Vyana is the heart ('vyano hridi sthitah'). R is true — Vyana pervades the whole body and is very swift.\n\nसम्बन्धित विषय —\n• प्राण — मूर्धा (स्थान); उर व कण्ठ में विचरण; बुद्धि, हृदय, इन्द्रिय, चित्त का धारण; ष्ठीवन, क्षवथु, उद्गार, निःश्वास, अन्नप्रवेश।\n• उदान — उर (स्थान); नासा, नाभि, गल में विचरण; वाक्प्रवृत्ति, प्रयत्न, ऊर्जा, बल, वर्ण, स्मृति।\n• व्यान — हृदय; गति, अपक्षेपण, उत्क्षेपण, निमेष-उन्मेष आदि प्रायः सभी क्रियाएँ।\n• समान — अग्नि के समीप; कोष्ठ में विचरण; अन्न ग्रहण, पाचन, विवेचन, मुञ्चन।\n• अपान — अपान (पक्वाशय/गुद प्रदेश); श्रोणि, बस्ति, मेढ्र, ऊरु में विचरण; शुक्र, आर्तव, शकृत्, मूत्र, गर्भ निष्क्रमण।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 12/4-9): उपर्युक्त स्थान।\n• चरक (च.चि. 28/5-11): प्राण — मूर्धा, उर, कण्ठ, जिह्वा, आस्य, नासिका; उदान — नाभि, उर, कण्ठ; व्यान — सम्पूर्ण देह (सर्वदेहचर); समान — स्वेद, दोष, अम्बुवाही स्रोत व अग्नि-पार्श्व; अपान — वृषण, बस्ति, मेढ्र, नाभि, ऊरु, वंक्षण, गुद।\n• सुश्रुत (सु.नि. 1): प्राण — मुख में विचरण; उदान — ऊर्ध्वगामी, भाषण-गीत; व्यान — कृत्स्नदेहचर, रस संवहन; समान — आमपक्वाशय; अपान — पक्वाधान।\nSummary: Vagbhata places Vyana in the heart (not the navel); it pervades the body and is swift → A false, R true.",
+      "ref": "अ.हृ.सू. 12/6"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत द्वारा वर्णित छः प्रकार के सद्योव्रण (आगन्तुज व्रण) में निम्न में से कौन-सा सम्मिलित नहीं है?\nWhich of the following is NOT among the six types of Sadyo Vrana (traumatic wounds) described by Sushruta?",
+      "options": [
+        "छिन्न\nChhinna (incised)",
+        "विद्ध\nViddha (punctured)",
+        "घृष्ट\nGhrishta (abraded)",
+        "दग्ध\nDagdha (burn)"
+      ],
+      "ans": 3,
+      "shloka": "छिन्नं भिन्नं तथा विद्धं क्षतं पिच्चितमेव च। घृष्टमाहुस्तथा षष्ठं तेषां वक्ष्यामि लक्षणम्॥",
+      "exp": "सुश्रुत के छः सद्योव्रण — छिन्न, भिन्न, विद्ध, क्षत, पिच्चित और घृष्ट। दग्ध (अग्निदग्ध) सद्योव्रण के इन छः भेदों में नहीं है; इसका पृथक् वर्णन (प्लुष्ट, दुर्दग्ध, सम्यग्दग्ध, अतिदग्ध) किया गया है।\nSushruta's six Sadyo Vranas — Chhinna, Bhinna, Viddha, Kshata, Picchita and Ghrishta. Dagdha (burn) is not among these six; burns are described separately (plushta, durdagdha, samyagdagdha, atidagdha).\n\nसम्बन्धित विषय —\n• छिन्न — तिर्यक्/ऋजु, दीर्घ कटा हुआ व्रण (incised); भिन्न — कोष्ठ (आशय) का भेदन, स्राव युक्त (perforating/penetrating)।\n• विद्ध — सूक्ष्म मुख वाले शल्य से बिद्ध, कोष्ठ के अतिरिक्त (punctured); क्षत — न अति छिन्न, न अति भिन्न, विषम (lacerated/contused)।\n• पिच्चित — प्रहार/दबाव से कुचला हुआ, मज्जा-रक्त युक्त (crushed); घृष्ट — घर्षण से त्वचा का छिल जाना, उष्मा व स्राव (abrasion)।\n• भिन्न व्रण के प्रसंग में कोष्ठ — आमाशय, अग्न्याशय, पक्वाशय, मूत्राशय, रुधिराशय, हृदय, उण्डुक व फुप्फुस।\n• आगन्तुज व्रण में प्रथम सप्ताह ऊष्मा शमन हेतु शीतल चिकित्सा, तत्पश्चात् निज व्रणवत् चिकित्सा।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.चि. 2): 6 सद्योव्रण।\n• चरक (च.चि. 25): व्रण के दो भेद — निज (दोषज) व आगन्तुज (अभिघात, शस्त्र, दंष्ट्र, नख आदि से)।\n• सुश्रुत (सु.सू. 12): अग्निदग्ध के चार भेद — प्लुष्ट, दुर्दग्ध, सम्यग्दग्ध, अतिदग्ध।\nSummary: Sushruta's six Sadyo Vranas — Chhinna, Bhinna, Viddha, Kshata, Picchita, Ghrishta; Dagdha is not one of them.",
+      "ref": "सु.चि. 2/6"
+    }
+  ]
+}
