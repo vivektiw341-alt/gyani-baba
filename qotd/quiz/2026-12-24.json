@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-24",
+  "day": 19,
+  "questions": [
+    {
+      "subject": "चरक संहिता",
+      "type": "One-liner",
+      "q": "चरक के अनुसार गर्भ के षड् भावों में निम्न में से कौन-सा अवयव 'पितृज' भाव है?\nAs per Charaka, among the six bhavas of the fetus, which of the following is a 'Pitrija' (paternal) entity?",
+      "options": [
+        "अस्थि\nAsthi (bone)",
+        "हृदय\nHridaya (heart)",
+        "यकृत्\nYakrit (liver)",
+        "मांस\nMamsa (muscle)"
+      ],
+      "ans": 0,
+      "shloka": "केशश्मश्रुनखलोमदन्तास्थिसिरास्नायुधमन्यः शुक्रं चेति पितृजानि।",
+      "exp": "चरक के अनुसार केश, श्मश्रु, नख, लोम, दन्त, अस्थि, सिरा, स्नायु, धमनी व शुक्र — ये पितृज भाव हैं। हृदय, यकृत् व मांस मातृज भाव हैं।\nAs per Charaka, hair, beard, nails, body hair, teeth, bones, siras, snayus, dhamanis and shukra are Pitrija. Heart, liver and muscle are Matrija.\n\nसम्बन्धित विषय —\n• षड् गर्भकर भाव: मातृज, पितृज, आत्मज, सात्म्यज, रसज, सत्त्वज।\n• मातृज (चरक): त्वक्, लोहित (रक्त), मांस, मेद, नाभि, हृदय, क्लोम, यकृत्, प्लीहा, वृक्क, बस्ति, पुरीषाधान, आमाशय, पक्वाशय, उत्तरगुद, अधरगुद, क्षुद्रान्त्र, स्थूलान्त्र, वपा, वपावहन।\n• स्मरणीय: पितृज भाव प्रायः स्थिर (कठोर) तथा मातृज भाव प्रायः मृदु हैं।\n• आत्मज: आयु, आत्मज्ञान, मन, इन्द्रियाँ, प्राण-अपान, सुख-दुःख, इच्छा-द्वेष, चेतना, धृति, बुद्धि, स्मृति आदि।\n• रसज: शरीर की उत्पत्ति, वृद्धि, प्राणानुबन्ध, तृप्ति, पुष्टि, उत्साह।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.शा. 3/6-7): उपर्युक्त 20 मातृज व 10 पितृज भाव।\n• सुश्रुत (सु.शा. 3/33): केश, श्मश्रु, लोम, अस्थि, नख, दन्त, सिरा, स्नायु, धमनी, रेतस् आदि 'स्थिर' भाव पितृज; मांस, शोणित, मेद, मज्जा, हृदय, नाभि, यकृत्, प्लीहा, आन्त्र, गुद आदि 'मृदु' भाव मातृज — सुश्रुत मज्जा को मातृज मानते हैं।\nSummary: Asthi is Pitrija; Hridaya, Yakrit and Mamsa are Matrija (Charaka).",
+      "ref": "च.शा. 3/7"
+    },
+    {
+      "subject": "Modern · Pharmacology",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): धत्तूर (Datura)/atropine विषाक्तता के केन्द्रीय (CNS) लक्षणों को दूर करने हेतु neostigmine की अपेक्षा physostigmine को प्राथमिकता दी जाती है।\nAssertion (A): Physostigmine is preferred over neostigmine to reverse the central (CNS) features of Datura/atropine poisoning.\nकारण (R): Physostigmine एक tertiary amine है जो blood–brain barrier पार करता है, जबकि neostigmine quaternary ammonium यौगिक है।\nReason (R): Physostigmine is a tertiary amine that crosses the blood–brain barrier, whereas neostigmine is a quaternary ammonium compound.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "A व R दोनों सत्य हैं और R सही व्याख्या है — physostigmine (tertiary amine, lipid soluble) मस्तिष्क में प्रवेश कर केन्द्रीय anticholinergic लक्षणों (delirium, hallucination) को उलटता है; neostigmine (quaternary, अधिक ionised) BBB पार नहीं करता, अतः केवल परिधीय प्रभाव देता है।\nBoth A and R are true and R explains A — physostigmine, a lipid-soluble tertiary amine, enters the brain and reverses central anticholinergic features (delirium, hallucinations); neostigmine, a quaternary compound, does not cross the BBB and acts only peripherally.\n\nसम्बन्धित विषय —\n• Atropine/Datura विषाक्तता के लक्षण: 'Dry as a bone, red as a beet, hot as a hare, blind as a bat, mad as a hatter' — शुष्क मुख-त्वचा, flushing, hyperthermia, mydriasis, delirium; tachycardia, मूत्रावरोध।\n• Neostigmine के उपयोग: myasthenia gravis, non-depolarising neuromuscular block का reversal, post-operative urinary retention/paralytic ileus।\n• Edrophonium — अल्पकालिक; myasthenia gravis के निदान (Tensilon test) में।\n• Pyridostigmine — myasthenia gravis में दीर्घकालिक उपयोग।\n• Organophosphate विषाक्तता — atropine (muscarinic प्रभाव हेतु) + pralidoxime (AChE reactivator)।\n• Physostigmine — glaucoma में miotic के रूप में भी (ऐतिहासिक उपयोग)।\nSummary: Physostigmine (tertiary amine) crosses the BBB and reverses central anticholinergic toxicity; neostigmine (quaternary) cannot — A and R true, R explains A.",
+      "ref": "KD Tripathi — Essentials of Medical Pharmacology"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "पाण्डु रोग से पीड़ित 30 वर्षीय पुरुष की त्वचा का वर्ण अब हरित-श्याव-पीत हो गया है। उसे बल व उत्साह का क्षय, तन्द्रा, मन्दाग्नि, मृदु ज्वर, स्त्रियों में अहर्ष, अङ्गमर्द, श्वास, तृष्णा, अरुचि व भ्रम है। चरक के अनुसार निदान और कारक दोष क्या है?\nA 30-year-old man suffering from Pandu now has greenish-dusky-yellow skin. He has loss of strength and enthusiasm, drowsiness, weak digestion, mild fever, lack of sexual desire, body ache, dyspnoea, thirst, anorexia and giddiness. As per Charaka, what is the diagnosis and the causative dosha?",
+      "options": [
+        "कुम्भकामला — पित्त-कफ\nKumbha-kamala — Pitta-Kapha",
+        "कोष्ठशाखाश्रित कामला — पित्त\nKoshtha-shakhashrita Kamala — Pitta",
+        "मृद्भक्षणजन्य पाण्डु — त्रिदोष\nMrid-bhakshana Pandu — Tridosha",
+        "हलीमक — वात-पित्त\nHalimaka — Vata-Pitta"
+      ],
+      "ans": 3,
+      "shloka": "यदा तु पाण्डोर्वर्णः स्याद्धरितश्यावपीतकः। बलोत्साहक्षयस्तन्द्रा मन्दाग्नित्वं मृदुज्वरः॥\nस्त्रीष्वहर्षोऽङ्गमर्दश्च श्वासस्तृष्णाऽरुचिर्भ्रमः। हलीमकं तदा तस्य विद्यादनिलपित्ततः॥",
+      "exp": "पाण्डु रोगी का वर्ण हरित-श्याव-पीत हो जाए और बलोत्साहक्षय, तन्द्रा, मन्दाग्नि, मृदु ज्वर, स्त्री-अहर्ष, अङ्गमर्द, श्वास, तृष्णा, अरुचि, भ्रम हों तो चरक इसे 'हलीमक' कहते हैं, जो अनिल-पित्त (वात-पित्त) से होता है।\nWhen a Pandu patient turns greenish-dusky-yellow with weakness, drowsiness, poor digestion, mild fever, loss of libido, body ache, dyspnoea, thirst, anorexia and giddiness, Charaka calls it 'Halimaka', caused by Vata-Pitta.\n\nसम्बन्धित विषय —\n• चरक अनुसार पाण्डु के 5 भेद: वातज, पित्तज, कफज, त्रिदोषज, मृद्भक्षणजन्य।\n• पाण्डु रोग की उपेक्षा या पित्तल आहार से कामला; कामला की उपेक्षा से कुम्भकामला (असाध्यप्राय)।\n• हलीमक चिकित्सा (चरक): गुडूची स्वरस से सिद्ध माहिष घृत से स्नेहन, फिर आमलक रस के साथ त्रिवृत् से विरेचन; तत्पश्चात् मधुर व पित्तानिलहर चिकित्सा (द्राक्षावलेह, मधुर घृत)।\n• पाण्डु की सामान्य चिकित्सा: स्निग्ध रोगी को तीक्ष्ण वमन-विरेचन; लौह कल्प (नवायस लौह, मण्डूर वटक)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 16): हलीमक — वात-पित्त; पाण्डु से उत्पन्न उपद्रव-रूप अवस्था।\n• माधवनिदान: चरक का ही अनुसरण — हलीमक वात-पित्तज।\nSummary: Greenish-dusky-yellow Pandu with weakness, drowsiness, mild fever and anorexia = Halimaka, caused by Vata-Pitta (Charaka).",
+      "ref": "च.चि. 16/132-133"
+    },
+    {
+      "subject": "Modern · OBG",
+      "type": "One-liner",
+      "q": "Rh-negative, non-sensitised (ICT negative) माता ने Rh-positive शिशु को जन्म दिया। प्रसव के बाद Anti-D immunoglobulin की मानक मात्रा व समय क्या है?\nAn Rh-negative, non-sensitised (ICT negative) mother delivers an Rh-positive baby. What is the standard dose and timing of Anti-D immunoglobulin after delivery?",
+      "options": [
+        "50 µg IM, 7 दिन के भीतर\n50 µg IM within 7 days",
+        "300 µg IM, 72 घंटे के भीतर\n300 µg IM within 72 hours",
+        "300 µg IV, 24 घंटे के बाद ही\n300 µg IV only after 24 hours",
+        "1000 µg IM, 6 सप्ताह के भीतर\n1000 µg IM within 6 weeks"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "Rh-negative अप्रतिरक्षित (unsensitised) माता को Rh-positive शिशु के जन्म के बाद 300 µg (1500 IU) Anti-D IM, 72 घंटे के भीतर दिया जाता है; यह लगभग 30 ml fetal whole blood (15 ml fetal RBC) के fetomaternal haemorrhage को निष्प्रभावी करता है।\nAn unsensitised Rh-negative mother delivering an Rh-positive baby receives 300 µg (1500 IU) Anti-D IM within 72 hours; it neutralises about 30 ml of fetal whole blood (15 ml fetal RBCs).\n\nसम्बन्धित विषय —\n• प्रथम त्रैमासिक (12 सप्ताह से पूर्व) गर्भपात/ectopic के बाद — 50 µg Anti-D।\n• Antenatal prophylaxis — 28 सप्ताह पर 300 µg (कुछ protocols में 28 व 34 सप्ताह पर)।\n• अन्य संकेत: amniocentesis, CVS, external cephalic version, APH, abdominal trauma, MTP।\n• Kleihauer–Betke test — fetomaternal haemorrhage की मात्रा जानकर अतिरिक्त Anti-D की गणना।\n• माता में antibody — Indirect Coombs test (ICT); शिशु में — Direct Coombs test (DCT)।\n• Sensitised (ICT positive) माता को Anti-D नहीं दिया जाता — उसे fetal anaemia हेतु MCA-PSV Doppler से monitor किया जाता है।\n• Rh isoimmunisation का गम्भीरतम रूप — hydrops fetalis; उपचार — intrauterine transfusion।\nSummary: Postpartum Anti-D = 300 µg IM within 72 h (covers 30 ml fetal blood); 50 µg before 12 weeks.",
+      "ref": "DC Dutta's Textbook of Obstetrics"
+    },
+    {
+      "subject": "शालाक्य तन्त्र",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार मुखरोगों की कुल संख्या और उनके अधिष्ठानों (आयतन) की संख्या क्या है?\nAs per Acharya Sushruta, what is the total number of Mukharogas (diseases of the oral cavity) and the number of their sites?",
+      "options": [
+        "65 रोग — 7 अधिष्ठान\n65 diseases — 7 sites",
+        "67 रोग — 7 अधिष्ठान\n67 diseases — 7 sites",
+        "75 रोग — 8 अधिष्ठान\n75 diseases — 8 sites",
+        "72 रोग — 6 अधिष्ठान\n72 diseases — 6 sites"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "सुश्रुत ने निदानस्थान 16 में 7 अधिष्ठानों — ओष्ठ, दन्तमूल, दन्त, जिह्वा, तालु, कण्ठ और सर्वसर (सम्पूर्ण मुख) — में कुल 65 मुखरोग बताए हैं।\nSushruta (Nidana 16) describes 65 Mukharogas in 7 sites — lips, gums (dantamula), teeth, tongue, palate, throat and the entire oral cavity (sarvasara).\n\nसम्बन्धित विषय —\n• ओष्ठरोग — 8; दन्तमूलगत — 15; दन्तगत — 8; जिह्वागत — 5; तालुगत — 9; कण्ठगत — 17; सर्वसर — 3 (8+15+8+5+9+17+3 = 65)।\n• कण्ठगत रोगों में रोहिणी (5 प्रकार) — शीघ्र प्राणहर; रोहिणी के वातज, पित्तज, कफज, त्रिदोषज व रक्तज भेद।\n• सर्वसर मुखरोग — 3 (वातज, पित्तज, कफज मुखपाक)।\n• दन्तमूलगत रोगों में शीताद, दन्तपुप्पुटक, दन्तवेष्ट, उपकुश, अधिमांस आदि।\n• दन्तगत रोगों में कृमिदन्त, दन्तहर्ष, दालन, भञ्जनक आदि।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.नि. 16): 65 मुखरोग, 7 अधिष्ठान।\n• कुछ टीकाकार 67 मुखरोग गिनते हैं, परन्तु डल्हण इस मत का समर्थन नहीं करते।\n• सुश्रुत चिकित्सा स्थान 22 में मुखरोगों की चिकित्सा का वर्णन।\nSummary: Sushruta — 65 Mukharogas in 7 sites (lips 8, gums 15, teeth 8, tongue 5, palate 9, throat 17, whole mouth 3).",
+      "ref": "सु.नि. 16"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "श्लोक आधारित",
+      "q": "\"न विषं विषमित्याहुस्ताम्रं तु विषमुच्यते।\" — इस श्लोक के अनुसार विष में एक दोष होता है, जबकि अशुद्ध/अपक्व ताम्र में कितने दोष (महादोष) बताए गए हैं?\n\"Na visham vishamityahus tamram tu vishamuchyate\" — as per this verse, poison has one dosha, whereas impure/improperly incinerated copper has how many doshas (mahadoshas)?",
+      "options": [
+        "1",
+        "4",
+        "8",
+        "12"
+      ],
+      "ans": 2,
+      "shloka": "न विषं विषमित्याहुस्ताम्रं तु विषमुच्यते।\nएको दोषो विषे सम्यक् ताम्रे त्वष्टौ प्रकीर्तिताः॥",
+      "exp": "रसग्रन्थों के अनुसार विष में केवल एक दोष है, परन्तु अशुद्ध या अपक्व ताम्र भस्म में आठ महादोष (अष्ट महादोष) होते हैं; इसलिए ताम्र को 'विष से भी अधिक विष' कहा गया और उसका शोधन-मारण-अमृतीकरण अनिवार्य है।\nAs per Rasa texts, poison has only one dosha, but impure or improperly incinerated copper has eight mahadoshas; hence copper is called 'worse than poison', and its shodhana, marana and amritikarana are mandatory.\n\nसम्बन्धित विषय —\n• अशुद्ध ताम्र आयु, वर्ण, शुक्र व बल का नाश करता है तथा वमन, मूर्च्छा, उत्क्लेश, शूल आदि उत्पन्न करता है।\n• ताम्र अमृतीकरण का उद्देश्य भस्म में शेष रहे दोषों (अष्ट दोष) का निवारण है (रसतरंगिणी 17)।\n• ताम्र भस्म के प्रयोग: उदर, पाण्डु, श्वास, अम्लपित्त, यकृत्-प्लीहा विकार (र.र.स. 5/48)।\n• ताम्र भस्म परीक्षा: दधि/अम्ल द्रव्य में डालने पर नील वर्ण न होना (अम्ल परीक्षा) — नीलता अपक्वता का सूचक।\n• ताम्र भेद: नेपाल (श्रेष्ठ) व म्लेच्छ ताम्र।\n• ताम्र के विशेष कल्प: सोमनाथी ताम्र भस्म (कज्जली/हरताल योग से), ताम्रपर्पटी।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (5/47): अशुद्ध ताम्र प्राणघातक — अतः शोधन-मारण आवश्यक।\n• आयुर्वेद प्रकाश (3/116): अशुद्ध/अपक्व ताम्र के 'अष्ट महादोष' का वर्णन।\n• रसतरंगिणी (17): ताम्र शोधन, मारण व अमृतीकरण की विस्तृत विधि।\nSummary: Visha has 1 dosha; impure tamra has 8 (ashta mahadosha) — hence mandatory shodhana, marana and amritikarana.",
+      "ref": "आयुर्वेद प्रकाश 3/116; र.र.स. 5/47"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "Statement based",
+      "q": "सुश्रुत के अनुसार ओज के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Ojas as per Sushruta —\n\nकथन 1: ओज सोमात्मक, स्निग्ध, शुक्ल, शीत, स्थिर, सर, विविक्त, मृदु व मृत्स्न है तथा उत्तम प्राणायतन है।\nStatement 1: Ojas is Somatmaka, unctuous, white, cold, stable, mobile, clear, soft and slimy, and is the best seat of life.\nकथन 2: ओज की तीन विकृतियाँ हैं — विस्रंस, व्यापत् और क्षय।\nStatement 2: The three disorders of Ojas are Visramsa, Vyapat and Kshaya.\nकथन 3: सन्धिविश्लेष, गात्रसदन, दोषच्यवन और क्रियासन्निरोध ओजक्षय के लक्षण हैं।\nStatement 3: Looseness of joints, weariness of limbs, displacement of doshas and obstruction of functions are features of Ojakshaya.\nकथन 4: मूर्च्छा, मांसक्षय, मोह, प्रलाप और मरण ओजक्षय के लक्षण हैं।\nStatement 4: Fainting, muscle wasting, delusion, delirium and death are features of Ojakshaya.",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 1, 2 और 4\nOnly 1, 2 and 4",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 1,
+      "shloka": "ओजः सोमात्मकं स्निग्धं शुक्लं शीतं स्थिरं सरम्।\nविविक्तं मृदु मृत्स्नं च प्राणायतनमुत्तमम्॥",
+      "exp": "कथन 1, 2 व 4 सही हैं। कथन 3 गलत है — सन्धिविश्लेष, गात्रसदन, दोषच्यवन व क्रियासन्निरोध 'ओजविस्रंस' के लक्षण हैं, ओजक्षय के नहीं।\nStatements 1, 2 and 4 are correct. Statement 3 is wrong — looseness of joints, weariness of limbs, displacement of doshas and obstruction of functions are features of Oja-visramsa, not Ojakshaya.\n\nसम्बन्धित विषय —\n• सुश्रुत: ओज = सभी धातुओं (रस से शुक्र तक) का परम तेज, जिसे 'बल' भी कहा गया (सु.सू. 15/19-21)।\n• ओजक्षय के कारण (सुश्रुत): अभिघात, क्षय, कोप, शोक, ध्यान (चिन्ता), श्रम, क्षुधा।\n• विस्रंस — सन्धिविश्लेष, गात्रसदन, दोषच्यवन, क्रियासन्निरोध।\n• व्यापत् — स्तब्ध-गुरु गात्रता, वातशोफ, वर्णभेद, ग्लानि, तन्द्रा, निद्रा।\n• क्षय — मूर्च्छा, मांसक्षय, मोह, प्रलाप, मरण।\n• चिकित्सा: विस्रंस व व्यापत् में अविरुद्ध क्रियाओं से बलवृद्धि; क्षय में भी जीवनीय-बृंहण उपक्रम, परन्तु मूढसंज्ञ (क्षय की अन्तिम अवस्था) रोगी प्रत्याख्येय।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 15/21-24): ओज के गुण व त्रिविध विकृति।\n• चरक: हृदय में स्थित 8 बिन्दु 'पर ओज' तथा अर्धाञ्जलि 'अपर ओज' (च.शा. 7/15); ओजक्षय (च.सू. 17/73) में रोगी 'बिभेति, दुर्बलोऽभीक्ष्णं ध्यायति, व्यथितेन्द्रियः, दुश्छायो, दुर्मना, रूक्षः, क्षामः'।\n• चरक (च.चि. 24/31): ओज के 10 गुण — गुरु, शीत, मृदु, श्लक्ष्ण, बहल, मधुर, स्थिर, प्रसन्न, पिच्छिल, स्निग्ध (मद्य के 10 गुणों के विपरीत)।\n• चक्रपाणि: पर ओज के नाश से मृत्यु तथा अपर ओज के क्षय से व्याधि।\nSummary: Sushruta — Ojas qualities (1) true, 3 disorders (2) true; sandhi-vishlesha etc. = visramsa, not kshaya (3 false); murchha, mamsakshaya, moha, pralapa, marana = kshaya (4 true).",
+      "ref": "सु.सू. 15/21-24"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "Statement based",
+      "q": "शार्ङ्गधर के अनुसार स्वरस कल्पना के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Swarasa kalpana as per Sharangdhara —\n\nकथन 1: आर्द्र द्रव्य के अभाव में एक कुडव शुष्क द्रव्य का चूर्ण द्विगुण जल में अहोरात्र (24 घंटे) रखकर स्वरस प्राप्त किया जाता है।\nStatement 1: In the absence of fresh drug, one kudava of coarse powder of dry drug is soaked in double the quantity of water for a day and night (24 hours) to obtain swarasa.\nकथन 2: (निरग्नि) स्वरस की मात्रा अर्ध पल है।\nStatement 2: The dose of (non-heated) swarasa is half pala.\nकथन 3: स्वरस में मधु, शर्करा, गुड़, जीरक, लवण, घृत, तैल, चूर्ण आदि प्रक्षेप द्रव्य एक कोल मात्रा में मिलाए जाते हैं।\nStatement 3: Prakshepa drugs such as honey, sugar, jaggery, cumin, salt, ghee, oil and powders are added to swarasa in a dose of one kola.\nकथन 4: पञ्चविध कषाय कल्पनाओं में स्वरस सबसे लघु कल्पना है।\nStatement 4: Among the five basic kashaya kalpanas, swarasa is the lightest.",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 1,
+      "shloka": "कुडवं चूर्णितं द्रव्यं क्षिप्तं च द्विगुणे जले।\nअहोरात्रस्थितं तस्माद्भवेद्वा रस उत्तमः॥",
+      "exp": "कथन 1, 2 व 3 सही हैं। कथन 4 गलत है — पञ्चविध कषाय कल्पनाओं में स्वरस सबसे गुरु (बलवान) है; फाण्ट सबसे लघु।\nStatements 1, 2 and 3 are correct. Statement 4 is wrong — among the five kashaya kalpanas swarasa is the heaviest (most potent); phanta is the lightest.\n\nसम्बन्धित विषय —\n• स्वरस निर्माण की विधियाँ: (i) आर्द्र (ताज़े) द्रव्य को कूटकर वस्त्र से निचोड़ना; (ii) शुष्क द्रव्य — कुडव चूर्ण + द्विगुण जल, अहोरात्र (शा.म. 1/3); (iii) पुटपाक विधि (जैसे वासा पुटपाक स्वरस); (iv) अग्निसिद्ध स्वरस।\n• मात्रा: निरग्नि स्वरस — ½ पल; अग्निसिद्ध (पुटपाक) स्वरस — 1 पल।\n• उदाहरण: आर्द्रक स्वरस ½ पल + 1 कोल मधु (शा.म. 1/13); वासा पुटपाक स्वरस 1 पल मधु सहित।\n• स्वरस सवीर्यता — तत्काल (सद्यः) प्रयोज्य।\n• बल क्रम: स्वरस > कल्क > शृत (क्वाथ) > शीत > फाण्ट (उत्तरोत्तर लघु)।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (शा.म. 1): स्वरस की मात्रा ½ पल (निरग्नि), अग्निसिद्ध 1 पल।\n• सुश्रुत: स्वरस मात्रा ½ पल।\n• अष्टांग संग्रह / अष्टांग हृदय: स्वरस मात्रा 4 पल तक उल्लेखित।\n• चरक (च.सू. 4/7): पञ्चविध कषाय कल्पनाएँ उत्तरोत्तर लघु — 'यथापूर्वं बलाधिक्यम्'; चरक के नागबला रसायन में द्रव्य के समभाग जल से स्वरस निकालने का निर्देश।\nSummary: Dry-drug swarasa (1 kudava + 2 parts water, 24 h), dose ½ pala, prakshepa 1 kola — true; swarasa is the heaviest, not lightest kalpana.",
+      "ref": "शा.म. 1/3"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Match the following",
+      "q": "औषध-समूह (गण) और उनके घटक द्रव्यों का सही मिलान कीजिए —\nMatch the drug groups with their constituent drugs —\n\n| सूची-I (गण / Group) | सूची-II (द्रव्य / Drugs) |\n|---|---|\n| 1. त्रिजातक / Trijataka | a. विडङ्ग, मुस्ता, चित्रक / Vidanga, Musta, Chitraka |\n| 2. चातुर्जात / Chaturjata | b. पिप्पली, पिप्पलीमूल, चव्य, चित्रक, शुण्ठी / Pippali, Pippalimula, Chavya, Chitraka, Shunthi |\n| 3. त्रिमद / Trimada | c. त्वक्, एला, तेजपत्र / Tvak, Ela, Tejapatra |\n| 4. पञ्चकोल / Panchakola | d. त्वक्, एला, तेजपत्र, नागकेशर / Tvak, Ela, Tejapatra, Nagakeshara |",
+      "options": [
+        "1-d, 2-c, 3-a, 4-b",
+        "1-c, 2-d, 3-b, 4-a",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-a, 2-d, 3-c, 4-b"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "त्रिजातक = त्वक् + एला + तेजपत्र; इसमें नागकेशर मिलाने पर चातुर्जात; त्रिमद = विडङ्ग + मुस्ता + चित्रक; पञ्चकोल = पिप्पली + पिप्पलीमूल + चव्य + चित्रक + शुण्ठी (नागर)। अतः 1-c, 2-d, 3-a, 4-b।\nTrijataka = cinnamon + cardamom + tejapatra; adding Nagakeshara makes Chaturjata; Trimada = Vidanga + Musta + Chitraka; Panchakola = Pippali + Pippalimula + Chavya + Chitraka + Shunthi. Hence 1-c, 2-d, 3-a, 4-b.\n\nसम्बन्धित विषय —\n• त्रिकटु: शुण्ठी, मरिच, पिप्पली।\n• चतुरूषण: त्रिकटु + पिप्पलीमूल।\n• षडूषण: पञ्चकोल + मरिच।\n• त्रिफला: हरीतकी, बिभीतकी, आमलकी।\n• पञ्चकोल गुण: दीपन-पाचन, गुल्म-प्लीहा-उदर-शूल व आनाह में उपयोगी; रस कटु, उष्ण।\n• त्रिमद: कृमिघ्न व मेदोघ्न (विडङ्ग — कृमिघ्न श्रेष्ठ; मुस्ता — दीपन-पाचन, संग्राही; चित्रक — दीपन, अर्शोघ्न)।\n• चातुर्जात — रुचिकर, सुगन्धि; अनेक अवलेह व मोदक कल्पों में प्रक्षेप द्रव्य।\n\nविभिन्न आचार्यों का मत —\n• भावप्रकाश निघण्टु (मिश्रक वर्ग): उपर्युक्त सभी गणों की परिभाषा।\n• चरक (च.सू. 2): पञ्चकोल का यवागू-निर्माण (पञ्चकोलयवागू) में प्रयोग — दीपनीय।\nSummary: Trijataka-c, Chaturjata-d (Trijataka + Nagakeshara), Trimada-a, Panchakola-b.",
+      "ref": "भा.प्र.नि. मिश्रक वर्ग"
+    },
+    {
+      "subject": "पञ्चकर्म · Clinical",
+      "type": "Clinical",
+      "q": "62 वर्षीय दुर्बल पुरुष, जो लम्बी पैदल यात्रा (अध्व), भार-वहन और अत्यधिक परिश्रम से कृश हो गया है, वात विकार (कटिशूल, सन्धिशूल) से पीड़ित है। वह चाहता है कि चिकित्सा के दौरान उसे आहार-विहार में कोई विशेष परहेज़ न करना पड़े। चरक के अनुसार उपयुक्त बस्ति व उसकी मात्रा क्या है?\nA weak 62-year-old man, emaciated by long walking, carrying loads and excessive exertion, suffers from Vata disorders (low back and joint pain). He wants no special restrictions on diet or activities during therapy. As per Charaka, which basti is suitable and what is its dose?",
+      "options": [
+        "निरूह बस्ति — 12 प्रसृत\nNiruha basti — 12 prasrita",
+        "अनुवासन बस्ति — उत्तम स्नेहमात्रा\nAnuvasana basti — maximum sneha dose",
+        "उत्तर बस्ति — 1 प्रकुञ्च\nUttara basti — 1 prakuncha",
+        "मात्रा बस्ति — ह्रस्व स्नेहमात्रा के समान\nMatra basti — equal to the minimum (hrasva) sneha dose"
+      ],
+      "ans": 3,
+      "shloka": "कर्मव्यायामभाराध्वयानस्त्रीकर्शितेषु च। दुर्बले वातभग्ने च मात्राबस्तिः सदा मतः॥\nयथेष्टाहारचेष्टस्य सर्वकालं निरत्ययः। ह्रस्वायाः स्नेहमात्राया मात्राबस्तिः समो भवेत्॥",
+      "exp": "चरक के अनुसार कर्म, व्यायाम, भार, अध्व, यान व स्त्री-सेवन से कृश, दुर्बल और वातपीड़ित रोगी में मात्राबस्ति सदा हितकर है; इसकी मात्रा ह्रस्व स्नेहमात्रा के समान है और इसे यथेष्ट आहार-चेष्टा वाले रोगी को सर्वकाल बिना किसी हानि (निरत्यय) के दिया जा सकता है।\nAs per Charaka, Matra basti is always suitable for those emaciated by work, exercise, loads, walking, riding or sex, and for the weak and Vata-afflicted; its dose equals the minimum (hrasva) sneha dose, and it can be given at all times without harm, with no dietary or activity restrictions.\n\nसम्बन्धित विषय —\n• मात्राबस्ति — बल्य, सुखोपचर्य (सरलता से देने योग्य), सृष्ट-पुरीषकृत् तथा वात रोग नाशक (च.सि. 4/54)।\n• मात्राबस्ति अनुवासन बस्ति का ही एक प्रकार है; इसमें परिहार्य विषय नहीं होते।\n• निरूह व अनुवासन बस्ति एकान्तर क्रम में दी जाती हैं (च.सि. 4/51)।\n• स्नेहपान की मात्राएँ (चरक): उत्तम — अहोरात्र में जीर्ण; मध्यम — एक दिन में; ह्रस्व — अर्ध दिन में जीर्ण।\n• बस्ति कर्म क्रम: कर्म बस्ति — 30, काल बस्ति — 16, योग बस्ति — 8।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सि. 4/52-54): मात्राबस्ति = ह्रस्व स्नेहमात्रा; सदा व सर्वकाल प्रयोज्य।\n• वाग्भट (अ.हृ.सू. 19): मात्राबस्ति की मात्रा ह्रस्व स्नेहपान मात्रा के समान, बाल-वृद्ध व दुर्बलों में विशेष हितकर।\nSummary: Emaciated, weak Vata patient wanting no restrictions → Matra basti, dose = hrasva sneha matra, can be given at all times (Ch.Si. 4/52-53).",
+      "ref": "च.सि. 4/52-53"
+    }
+  ]
+}
