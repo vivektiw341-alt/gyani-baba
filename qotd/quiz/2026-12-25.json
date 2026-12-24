@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-25",
+  "day": 20,
+  "questions": [
+    {
+      "subject": "Modern · PSM",
+      "type": "One-liner",
+      "q": "'Rule of halves' (अर्धांश नियम) मूलतः किस रोग के सम्बन्ध में वर्णित है?\nThe 'Rule of halves' was originally described for which disease?",
+      "options": [
+        "Hypertension (उच्च रक्तचाप)\nHypertension",
+        "Diabetes mellitus (मधुमेह)\nDiabetes mellitus",
+        "Tuberculosis (क्षय रोग)\nTuberculosis",
+        "Leprosy (कुष्ठ रोग)\nLeprosy"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Rule of halves Hypertension के लिए वर्णित है — समुदाय के आधे hypertensive रोगी निदानित नहीं होते, निदानित में से आधे का उपचार नहीं होता, और उपचारित में से आधे का BP पर्याप्त नियन्त्रित नहीं होता।\nThe Rule of halves describes hypertension — half of hypertensives in the community are undiagnosed, half of the diagnosed are untreated, and half of the treated are not adequately controlled.\n\nसम्बन्धित विषय —\n• इसका अर्थ है कि केवल लगभग 1/8 hypertensive रोगी ही पर्याप्त रूप से नियन्त्रित होते हैं।\n• यह 'Iceberg phenomenon' का उदाहरण भी माना जाता है — रोग का बड़ा भाग छिपा रहता है।\n• Hypertension के परिवर्तनीय (modifiable) जोखिम कारक: अधिक लवण सेवन, स्थौल्य, मद्यपान, शारीरिक निष्क्रियता, तनाव।\n• WHO/ISH: BP ≥ 140/90 mmHg = hypertension; ACC/AHA 2017: ≥ 130/80।\n• NPCDCS (अब NP-NCD) के अन्तर्गत 30 वर्ष से अधिक आयु में hypertension, diabetes व सामान्य कैंसरों की population-based screening।\nSummary: Rule of halves → hypertension; only about 1/8 of hypertensives are adequately controlled.",
+      "ref": "Park's Textbook of PSM"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Statement based",
+      "q": "चरक के अनुसार रसों के संयोग से बनने वाले 63 रस-भेदों के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding the 63 combinations of rasas as per Charaka —\n\nकथन 1: दो-दो रसों के संयोग से 15 भेद होते हैं।\nStatement 1: Combinations of two rasas give 15 varieties.\nकथन 2: तीन-तीन रसों के संयोग से 20 भेद होते हैं।\nStatement 2: Combinations of three rasas give 20 varieties.\nकथन 3: चार-चार रसों के संयोग से 15 भेद होते हैं।\nStatement 3: Combinations of four rasas give 15 varieties.\nकथन 4: पाँच-पाँच रसों के संयोग से केवल 1 भेद होता है।\nStatement 4: Combination of five rasas gives only 1 variety.",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "1, 2, 3 और 4 सभी\nAll 1, 2, 3 and 4"
+      ],
+      "ans": 2,
+      "shloka": "षट् तु पञ्चरसान्याहुरेकैकस्यापवर्जनात्॥\nषट् चैवैकरसानि स्युरेकं षड्रसमेव तु। इति त्रिषष्टिर्द्रव्याणां निर्दिष्टा रससङ्ख्यया॥",
+      "exp": "कथन 1, 2 व 3 सही हैं। कथन 4 गलत है — पाँच रसों के संयोग 6 होते हैं, क्योंकि छह में से एक-एक रस को छोड़ने (एकैकस्य अपवर्जनात्) पर 6 भेद बनते हैं; केवल छहों रसों का संयोग 1 होता है।\nStatements 1, 2 and 3 are correct. Statement 4 is wrong — five-rasa combinations are 6 (omitting one rasa at a time); only the six-rasa combination is 1.\n\nसम्बन्धित विषय —\n• गणना: द्विरस 15 + त्रिरस 20 + चतूरस 15 + पञ्चरस 6 + षड्रस 1 = 57 संयोग।\n• 57 संयोग + 6 एकरस (शुद्ध) = 63 रस-भेद — 'संयोगाः सप्तपञ्चाशत् कल्पना तु त्रिषष्टिधा'।\n• अनुरस व रसों के अंशांश-बल भेद से रस-भेद असंख्य हो जाते हैं।\n• इसी 63 के आधार पर दोषों के संसर्ग-सन्निपात भेद व स्नेह की 63 विचारणाएँ भी गिनी जाती हैं।\n• रस 6: मधुर, अम्ल, लवण, कटु, तिक्त, कषाय — क्रमशः बलवान से अल्पबल।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 26/14-24): 63 रस-संयोग, आत्रेयभद्रकाप्यीय प्रकरण।\n• सुश्रुत (सु.सू. 42): भी रसों के 63 संयोग स्वीकार किए।\n• चक्रपाणि: संयोग-गणना 'एकैक-अपवर्जन' विधि से स्पष्ट की।\nSummary: 2-rasa 15, 3-rasa 20, 4-rasa 15, 5-rasa 6, 6-rasa 1 = 57 + 6 single = 63; statement 4 is false.",
+      "ref": "च.सू. 26/14-24"
+    },
+    {
+      "subject": "प्रसूति तन्त्र एवं स्त्री रोग · Clinical",
+      "type": "Clinical",
+      "q": "28 वर्षीय कृश, रूक्ष प्रकृति की स्त्री का गर्भ बार-बार ठहरता है परन्तु हर बार गर्भ नष्ट हो जाता है। परीक्षण में आर्तव/शोणित दुष्टि पाई गई। चरक के अनुसार यह कौन-सी योनिव्यापद् है?\nA 28-year-old lean woman of dry (ruksha) constitution conceives repeatedly, but the foetus is destroyed every time. Vitiation of shonita (artava) is found. As per Charaka, which yonivyapad is this?",
+      "options": [
+        "वामिनी\nVamini",
+        "अरजस्का\nArajaska",
+        "लोहितक्षया\nLohitakshaya",
+        "पुत्रघ्नी\nPutraghni"
+      ],
+      "ans": 3,
+      "shloka": "रौक्ष्याद्वायुर्यदा गर्भं जातं जातं विनाशयेत्।\nदुष्टशोणितजं नार्याः पुत्रघ्नी नाम सा मता॥",
+      "exp": "चरक के अनुसार जब वायु अपनी रूक्षता से दुष्ट शोणित से उत्पन्न गर्भ को बार-बार (जातं जातं) नष्ट करता है, तो उसे पुत्रघ्नी योनिव्यापद् कहते हैं — यह वातज है।\nAs per Charaka, when Vata by its dryness repeatedly destroys the foetus formed from vitiated shonita, it is called Putraghni yonivyapad — a Vataja disorder.\n\nसम्बन्धित विषय —\n• वामिनी: योनि में प्रविष्ट शुक्र 6-7 दिन बाद वेदना सहित या रहित बाहर निकल जाता है।\n• अरजस्का: पित्त योनि-गर्भाशय में स्थित होकर रक्त को दूषित करता है — अत्यन्त कार्श्य व वैवर्ण्य, आर्तव का अभाव।\n• लोहितक्षया: दाह सहित रक्त (आर्तव) का क्षय।\n• चरक व सुश्रुत दोनों ने 20 योनिव्यापद् वर्णित किए हैं।\n• पुत्रघ्नी में चिकित्सा — वातशामक, स्नेहन, उत्तरबस्ति व गर्भस्थापक/प्रजास्थापन औषध।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 30/28): पुत्रघ्नी — रौक्ष्य से कुपित वात, दुष्ट शोणित; वातज।\n• सुश्रुत (सु.उ. 38): पुत्रघ्नी को पित्तज योनिव्यापदों (रुधिरक्षरा, वामिनी, स्रंसिनी, पुत्रघ्नी, पित्तला) में रखा — रक्तक्षय से गर्भ नष्ट होना।\n• सुश्रुत वामिनी को भी पित्तज मानते हैं, जबकि चरक इसे वात से सम्बन्धित बताते हैं।\nSummary: Repeated foetal loss due to ruksha Vata and dushta shonita = Putraghni (Charaka – Vataja; Sushruta – Pittaja).",
+      "ref": "च.चि. 30/28"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "रसशास्त्र के अनुसार वङ्ग के दो भेदों में से औषधि (भस्म) निर्माण हेतु कौन-सा श्रेष्ठ माना गया है?\nOf the two types of Vanga in Rasashastra, which is considered best for medicinal (bhasma) use?",
+      "options": [
+        "मिश्रक वङ्ग\nMishraka Vanga",
+        "खुरक (खुर) वङ्ग\nKhuraka (Khura) Vanga",
+        "कृष्ण वङ्ग\nKrishna Vanga",
+        "पीत वङ्ग\nPita Vanga"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "वङ्ग के दो भेद हैं — खुरक और मिश्रक। खुरक वङ्ग रजत-सम श्वेत, मृदु, स्निग्ध, गुरु, शीघ्र द्रवित होने वाला और निःशब्द होता है; अतः औषधि हेतु यही ग्राह्य है। मिश्रक वङ्ग मलिन श्वेत, कठिन, दुर्गन्धयुक्त और कठिनता से द्रवित होता है — अग्राह्य।\nVanga has two types — Khuraka and Mishraka. Khuraka is silvery white, soft, unctuous, heavy, melts easily and is soundless, hence accepted for therapeutic use; Mishraka is dirty white, hard, foul-smelling and melts with difficulty — rejected.\n\nसम्बन्धित विषय —\n• वङ्ग = Tin (Sn); पूतिलौह वर्ग (नाग व वङ्ग) का धातु।\n• वङ्ग का सामान्य शोधन: तैल, तक्र, काञ्जी, गोमूत्र, कुलत्थ क्वाथ में 7-7 बार निषेचन।\n• वङ्ग मारण में अश्वत्थ/चिञ्चा त्वक् चूर्ण से जारण किया जाता है।\n• वङ्ग भस्म — प्रमेह, शुक्रदोष, श्वास में प्रयुक्त; मात्रा 1-2 रत्ती (125-250 mg)।\n• अशुद्ध वङ्ग सेवन से प्रमेह, गुल्म, कुष्ठ, शूल आदि रोग होते हैं।\n\nविभिन्न आचार्यों का मत —\n• रसेन्द्रचूडामणि (14/131-134): खुरक व मिश्रक दो भेद; खुरक श्रेष्ठ।\n• रसरत्नसमुच्चय: भी वङ्ग के खुर व मिश्रक भेद स्वीकार करता है।\n• रसार्णव: वर्ण अनुसार श्वेत व कृष्ण दो भेद बताए।\nSummary: Two types of Vanga — Khuraka (best, medicinal) and Mishraka (inferior).",
+      "ref": "रसेन्द्रचूडामणि 14/131-134"
+    },
+    {
+      "subject": "कौमारभृत्य",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): सुश्रुत के अनुसार 18 मास का शिशु 'क्षीरान्नाद' वर्ग में आता है।\nAssertion (A): As per Sushruta, an 18-month-old child belongs to the 'Kshirannada' group.\nकारण (R): सुश्रुत के अनुसार 16 वर्ष से कम आयु 'बाल' अवस्था है।\nReason (R): As per Sushruta, age below 16 years is 'Bala' (childhood).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 1,
+      "shloka": "ऊनषोडशवर्षीया बालाः। ते त्रिविधाः — क्षीरपाः क्षीरान्नादा अन्नादाश्चेति। तेषु संवत्सरपराः क्षीरपाः, द्विसंवत्सरपराः क्षीरान्नादाः, परतोऽन्नादा इति॥",
+      "exp": "दोनों कथन सत्य हैं। सुश्रुत: 1 वर्ष तक क्षीरप, 2 वर्ष तक क्षीरान्नाद और उसके बाद अन्नाद — अतः 18 मास का शिशु क्षीरान्नाद है। परन्तु 'बाल अवस्था 16 वर्ष तक' होना इस उपवर्गीकरण की व्याख्या नहीं करता।\nBoth are true. Sushruta: up to 1 year Kshirapa, up to 2 years Kshirannada, thereafter Annada — so an 18-month-old is Kshirannada. But 'childhood lasts till 16 years' does not explain this sub-division.\n\nसम्बन्धित विषय —\n• सुश्रुत: वय त्रिविध — बाल (16 वर्ष से कम), मध्य (16-70 वर्ष), वृद्ध (70 वर्ष से ऊपर)।\n• मध्य वय के 4 भेद (सुश्रुत): वृद्धि (16-20), यौवन (20-30), सम्पूर्णता (30-40), परिहाणि (40-70)।\n• औषध मात्रा (सुश्रुत/शार्ङ्गधर): क्षीरप को औषध धात्री के स्तन पर लेप कर या स्तन्य के साथ दी जाती है।\n• शार्ङ्गधर: प्रथम मास के शिशु को 1 रत्ती, फिर प्रति मास 1 रत्ती वृद्धि; 1 वर्ष पर 1 माशा, तत्पश्चात् प्रति वर्ष 1 माशा वृद्धि।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 35/29): बाल < 16, मध्य 16-70, वृद्ध > 70; बाल के तीन भेद।\n• चरक (च.वि. 8/122): बाल 30 वर्ष तक (16 वर्ष तक अपरिपक्व धातु), मध्य 30-60, जीर्ण 60 के बाद।\n• वाग्भट (अ.हृ.शा. 3): बाल 16 तक, मध्य 70 तक, उसके बाद वृद्ध — सुश्रुत के समान।\n• काश्यप: भी क्षीराद, क्षीरान्नाद व अन्नाद — त्रिविध बालक वर्णित।\nSummary: Sushruta — Kshirapa ≤1 yr, Kshirannada ≤2 yr, Annada >2 yr; Bala <16 yr. Both true, R not the explanation.",
+      "ref": "सु.सू. 35/29"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "One-liner",
+      "q": "चरक के दीपनीय महाकषाय में निम्न में से कौन-सा द्रव्य सम्मिलित नहीं है?\nWhich of the following is NOT included in Charaka's Deepaniya Mahakashaya?",
+      "options": [
+        "चव्य\nChavya",
+        "अम्लवेतस\nAmlavetasa",
+        "भल्लातकास्थि\nBhallatakasthi",
+        "हरीतकी\nHaritaki"
+      ],
+      "ans": 3,
+      "shloka": "पिप्पलीपिप्पलीमूलचव्यचित्रकशृङ्गवेराम्लवेतसमरिचाजमोदाभल्लातकास्थिहिङ्गुनिर्यासा इति दशेमानि दीपनीयानि भवन्ति॥",
+      "exp": "दीपनीय महाकषाय के 10 द्रव्य — पिप्पली, पिप्पलीमूल, चव्य, चित्रक, शृङ्गवेर, अम्लवेतस, मरिच, अजमोदा, भल्लातकास्थि, हिङ्गुनिर्यास। हरीतकी इसमें सम्मिलित नहीं है।\nThe 10 Deepaniya drugs are Pippali, Pippalimula, Chavya, Chitraka, Shringavera, Amlavetasa, Maricha, Ajamoda, Bhallatakasthi and Hingu niryasa; Haritaki is not included.\n\nसम्बन्धित विषय —\n• शृङ्गवेर = आर्द्रक/शुण्ठी (Zingiber officinale); चव्य = Piper retrofractum (P. chaba)।\n• भल्लातक का प्रयोज्याङ्ग अस्थि (फल/बीज) तथा हिङ्गु का निर्यास (oleo-gum-resin)।\n• पिप्पली, पिप्पलीमूल, चव्य, चित्रक, शुण्ठी = पञ्चकोल (दीपन-पाचन)।\n• चरक के 50 महाकषायों में प्रथम वर्ग (जीवनीय, बृंहणीय, लेखनीय, भेदनीय, सन्धानीय, दीपनीय) — दीपनीय षष्ठ महाकषाय है।\n• हरीतकी चरक के ज्वरहर, कुष्ठघ्न, अर्शोघ्न आदि गणों में; वाग्भट: 'हरीतकी पथ्यानाम्' अग्र्य।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 4/9): दीपनीय महाकषाय के 10 द्रव्य।\n• सुश्रुत (सु.सू. 38): पिप्पल्यादि गण — दीपन, कफ-वातहर, गुल्म-शूलघ्न; इसमें पिप्पली, मरिच, शृङ्गवेर, चित्रक, हिङ्गु आदि।\n• भावप्रकाश: पञ्चकोल को दीपन-पाचन, गुल्म-प्लीह-उदरहर कहा।\nSummary: Deepaniya Mahakashaya (Ch.Su. 4/9) — 10 drugs including Chavya, Amlavetasa, Bhallatakasthi; Haritaki is not one of them.",
+      "ref": "च.सू. 4/9"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "40 वर्षीय पुरुष की त्वचा पर विस्तृत (बड़े क्षेत्र में फैली) विकृति है जिसमें स्वेद नहीं आता और जो मछली के शल्क (scales) के समान दिखती है। चरक के अनुसार रोग और उसका प्रधान दोष क्या है?\nA 40-year-old man has an extensive skin lesion that does not sweat and resembles the scales of a fish. As per Charaka, what is the disease and its predominant dosha?",
+      "options": [
+        "मण्डल कुष्ठ — कफ\nMandala kushtha — Kapha",
+        "एककुष्ठ — वात-कफ\nEkakushtha — Vata-Kapha",
+        "चर्माख्य कुष्ठ — पित्त\nCharmakhya kushtha — Pitta",
+        "पुण्डरीक कुष्ठ — पित्त-कफ\nPundarika kushtha — Pitta-Kapha"
+      ],
+      "ans": 1,
+      "shloka": "अस्वेदनं महावास्तु यन्मत्स्यशकलोपमम्। तदेककुष्ठं...\nचर्माख्यमेककुष्ठं च किटिमं सविपादिकम्। कुष्ठं चालसकं ज्ञेयं प्रायो वातकफाधिकम्॥",
+      "exp": "अस्वेदन, महावास्तु (विस्तृत अधिष्ठान) और मत्स्यशकल-उपम (मछली के शल्क जैसा) — ये एककुष्ठ के लक्षण हैं, जो क्षुद्र कुष्ठ है और प्रायः वात-कफ प्रधान है।\nAbsence of sweating, extensive area and fish-scale-like appearance are features of Ekakushtha, a kshudra kushtha, predominantly Vata-Kapha.\n\nसम्बन्धित विषय —\n• चरक: 7 महाकुष्ठ — कपाल, औदुम्बर, मण्डल, ऋष्यजिह्व, पुण्डरीक, सिध्म, काकणक।\n• 11 क्षुद्र कुष्ठ — एककुष्ठ, चर्माख्य, किटिभ, विपादिका, अलसक, दद्रु, चर्मदल, पामा, विस्फोटक, शतारु, विचर्चिका।\n• चर्माख्य: 'बहलं हस्तिचर्मवत्' (हाथी की चमड़ी के समान मोटा)।\n• दोषानुसार शोधन (च.चि. 7/39): वातोत्तर कुष्ठ — सर्पिपान; श्लेष्मोत्तर — वमन; पित्तोत्तर — रक्तमोक्षण व विरेचन।\n• कुष्ठ में वमन पक्ष-पक्ष (15 दिन), विरेचन मास-मास, नस्य त्रिरात्र-त्रिरात्र व रक्तमोक्षण 6-6 मास में (च.चि. 7/41-42)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 7/21, 29): एककुष्ठ लक्षण व वात-कफ प्राधान्य।\n• सुश्रुत (सु.नि. 5): भी कुष्ठ 18 — 7 महाकुष्ठ व 11 क्षुद्रकुष्ठ।\n• वाग्भट (अ.हृ.नि. 14): चरक के समान अस्वेदन, महावास्तु व मत्स्यशकलोपम लक्षण।\nSummary: Non-sweating, extensive, fish-scale-like lesion = Ekakushtha (Vata-Kapha) — Ch.Chi. 7/21, 29.",
+      "ref": "च.चि. 7/21, 29"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"बलिनो बहुदोषस्य वयःस्थस्य शरीरिणः। परं प्रमाणमिच्छन्ति ____ शोणितमोक्षणे॥\" — सुश्रुत के अनुसार बलवान, बहुदोषयुक्त, युवा रोगी में सिराव्यध द्वारा निकाले जाने वाले रक्त की अधिकतम मात्रा क्या है?\nAs per this verse of Sushruta, what is the maximum quantity of blood to be let by venesection in a strong, adult patient with excess doshas?",
+      "options": [
+        "1 प्रस्थ (13½ पल)\n1 Prastha (13½ pala)",
+        "1 आढक\n1 Adhaka",
+        "1 कुडव\n1 Kudava",
+        "1 द्रोण\n1 Drona"
+      ],
+      "ans": 0,
+      "shloka": "बलिनो बहुदोषस्य वयःस्थस्य शरीरिणः।\nपरं प्रमाणमिच्छन्ति प्रस्थं शोणितमोक्षणे॥",
+      "exp": "सुश्रुत के अनुसार बलवान, बहुदोष, वयःस्थ (युवा) रोगी में शोणितमोक्षण की परम (अधिकतम) मात्रा एक प्रस्थ है। डल्हण के अनुसार यहाँ प्रस्थ 13½ पल का माना जाता है (सामान्य 16 पल नहीं)।\nAs per Sushruta, the maximum blood to be let in a strong, adult patient with excess doshas is one Prastha; per Dalhana, this prastha equals 13½ pala (not the usual 16 pala).\n\nसम्बन्धित विषय —\n• सिराव्यध को शल्यतन्त्र में 'चिकित्सार्ध' (आधी चिकित्सा) कहा गया है।\n• रक्तमोक्षण के भेद — शस्त्रकृत (प्रच्छान, सिराव्यध) व अशस्त्रकृत (जलौका, शृङ्ग, अलाबु, घटी)।\n• जलौका — पित्तज दुष्टि; शृङ्ग — वातज; अलाबु — कफज रक्तदुष्टि में।\n• अतिस्राव से शिरोऽभिताप, आन्ध्य, अधिमन्थ, तिमिर, धातुक्षय, आक्षेपक, पक्षाघात, हिक्का, श्वास, कास आदि उपद्रव होते हैं।\n• सिराव्यध के बाद रोगी को न अति-शीत न अति-उष्ण, लघु व अग्निदीपक आहार।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.शा. 8): शोणितमोक्षण की परम मात्रा 1 प्रस्थ; सिराव्यध चिकित्सार्ध।\n• डल्हण: रक्तमोक्षण प्रसंग में प्रस्थ = 13½ पल।\n• वाग्भट (अ.हृ.सू. 27): सिराव्यध विधि व सम्यक्-अति-हीन स्राव लक्षण सुश्रुत के अनुरूप।\nSummary: Maximum blood-letting in a strong adult = 1 Prastha (13½ pala per Dalhana) — Su.Sha. 8.",
+      "ref": "सु.शा. 8"
+    },
+    {
+      "subject": "Modern · Medicine",
+      "type": "One-liner",
+      "q": "पलकों पर बैंगनी (violaceous) 'Heliotrope rash' तथा उँगलियों के जोड़ों (knuckles) पर Gottron's papules और proximal muscle weakness किस रोग के लक्षण हैं?\nA violaceous heliotrope rash on the eyelids with Gottron's papules over the knuckles and proximal muscle weakness are features of which disease?",
+      "options": [
+        "Systemic lupus erythematosus\nSystemic lupus erythematosus",
+        "Systemic sclerosis\nSystemic sclerosis",
+        "Dermatomyositis\nDermatomyositis",
+        "Psoriatic arthritis\nPsoriatic arthritis"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "Heliotrope rash (ऊर्ध्व पलकों पर बैंगनी आभा, प्रायः periorbital oedema सहित) और Gottron's papules Dermatomyositis के pathognomonic त्वचा लक्षण हैं; साथ में symmetrical proximal muscle weakness होती है।\nHeliotrope rash (violaceous discoloration of upper eyelids, often with periorbital oedema) and Gottron's papules are pathognomonic skin signs of Dermatomyositis, with symmetrical proximal muscle weakness.\n\nसम्बन्धित विषय —\n• अन्य त्वचा लक्षण: Shawl sign (कन्धों/पीठ पर), V-sign (गर्दन के सामने), Mechanic's hands, periungual telangiectasia।\n• जाँच: Serum CK बढ़ा, anti-Jo-1 (antisynthetase syndrome — interstitial lung disease), anti-Mi-2; EMG व muscle biopsy (perifascicular atrophy)।\n• वयस्कों में dermatomyositis का सम्बन्ध malignancy (ovary, lung, GI) से — screening आवश्यक।\n• उपचार: प्रथम पंक्ति — corticosteroids; steroid-sparing — methotrexate/azathioprine; refractory में IVIG।\n• SLE — malar (butterfly) rash जो nasolabial folds को छोड़ता है; Systemic sclerosis — sclerodactyly, Raynaud's, anti-Scl-70।\nSummary: Heliotrope rash + Gottron's papules + proximal myopathy = Dermatomyositis.",
+      "ref": "Harrison's Principles of Internal Medicine"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "Match the following",
+      "q": "शार्ङ्गधर के अनुसार स्नेह कल्पना (स्नेहपाक) के सम्बन्ध में सही मिलान कीजिए —\nMatch the following regarding Sneha kalpana as per Sharangadhara —\n\n| सूची-I | सूची-II |\n|---|---|\n| 1. सामान्य अनुपात — कल्क : स्नेह : द्रव / General ratio — kalka : sneha : drava | a. स्नेह का 1/8 भाग / 1/8 of sneha |\n| 2. द्रव क्वाथ होने पर कल्क की मात्रा / Kalka when drava is kwatha | b. 1 पल / 1 pala |\n| 3. द्रव स्वरस, दुग्ध, दधि या तक्र होने पर कल्क की मात्रा / Kalka when drava is swarasa, milk, curd or buttermilk | c. 1 : 4 : 16 |\n| 4. सिद्ध स्नेह की सामान्य मात्रा (dose) / Usual dose of medicated sneha | d. स्नेह का 1/6 भाग / 1/6 of sneha |",
+      "options": [
+        "1-c, 2-a, 3-d, 4-b",
+        "1-b, 2-d, 3-a, 4-c",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-d, 2-c, 3-b, 4-a"
+      ],
+      "ans": 2,
+      "shloka": "कल्काच्चतुर्गुणीकृत्य घृतं वा तैलमेव वा। चतुर्गुणे द्रवे साध्यं तस्य मात्रा पलोन्मिता॥",
+      "exp": "शार्ङ्गधर: सामान्यतः कल्क से चार गुना स्नेह और स्नेह से चार गुना द्रव (1 : 4 : 16); मात्रा 1 पल। द्रव क्वाथ हो तो कल्क स्नेह का 1/6, तथा स्वरस, क्षीर, दधि, तक्र, मांसरस हो तो कल्क स्नेह का 1/8 लिया जाता है।\nSharangadhara: generally sneha is 4 times kalka and drava 4 times sneha (1 : 4 : 16), dose 1 pala. When drava is kwatha, kalka is 1/6 of sneha; when it is swarasa, milk, curd, buttermilk or meat juice, kalka is 1/8 of sneha.\n\nसम्बन्धित विषय —\n• जब केवल कल्क दिया हो और द्रव न बताया हो — स्नेह से चार गुना जल लें।\n• जहाँ पाँच (या अधिक) द्रव हों, वहाँ प्रत्येक द्रव स्नेह के समान मात्रा में लिया जाता है।\n• पुष्प कल्क — स्नेह का 1/8 भाग।\n• स्नेहपाक भेद: मृदु (नस्य), मध्यम (पान व बस्ति), खर (अभ्यङ्ग)।\n• सिद्धि लक्षण: कल्क वर्तिवत्, अग्नि पर शब्द न होना; घृत में फेनशान्ति, तैल में फेनोद्गम।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (शा.म.ख. 9/1-7): कल्क-स्नेह-द्रव अनुपात व द्रवानुसार कल्क भेद।\n• भैषज्य रत्नावली: स्नेह मात्रा — उत्तम 1 पल, मध्यम 3 तोला, हीन 2 तोला।\nSummary: Kalka : sneha : drava = 1 : 4 : 16; kwatha → kalka 1/6; swarasa/milk → kalka 1/8; dose 1 pala.",
+      "ref": "शा.म.ख. 9/1-7"
+    }
+  ]
+}
