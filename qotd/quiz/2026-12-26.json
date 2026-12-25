@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-26",
+  "day": 21,
+  "questions": [
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "Match the following",
+      "q": "सुश्रुत के अनुसार व्याधियों के प्रकार और उनके उदाहरण का मिलान कीजिए —\nMatch the types of diseases with their examples as per Sushruta —\n\n| सूची-I (List-I) | सूची-II (List-II) |\n|---|---|\n| 1. आदिबलप्रवृत्त (Adibala-pravritta) | a. क्षुधा, पिपासा, जरा, निद्रा (Hunger, thirst, old age, sleep) |\n| 2. जन्मबलप्रवृत्त (Janmabala-pravritta) | b. कुष्ठ, अर्श (Kushtha, Arsha) |\n| 3. संघातबलप्रवृत्त (Sanghatabala-pravritta) | c. शस्त्रकृत, व्यालकृत (Injury by weapons, wild animals) |\n| 4. स्वभावबलप्रवृत्त (Svabhavabala-pravritta) | d. पंगु, जात्यन्ध, मूक (Lame, congenitally blind, dumb) |",
+      "options": [
+        "1-d, 2-b, 3-c, 4-a",
+        "1-b, 2-c, 3-d, 4-a",
+        "1-a, 2-d, 3-c, 4-b",
+        "1-b, 2-d, 3-c, 4-a"
+      ],
+      "ans": 3,
+      "shloka": "तत्र आदिबलप्रवृत्ता ये शुक्रशोणितदोषान्वयाः कुष्ठार्शःप्रभृतयः ... जन्मबलप्रवृत्ता ये मातुरपचारात् पङ्गुजात्यन्धबधिरमूकमिन्मिनवामनप्रभृतयः ... स्वभावबलप्रवृत्ता ये क्षुत्पिपासाजरामृत्युनिद्राप्रभृतयः।",
+      "exp": "सुश्रुत ने दुःख (व्याधि) के सात प्रकार बताए। आदिबल — शुक्र-शोणित दोष से (कुष्ठ, अर्श); जन्मबल — माता के अपचार से (पंगु, जात्यन्ध, बधिर, मूक, वामन); संघातबल — दुर्बल का बलवान से संघर्ष (शस्त्रकृत, व्यालकृत); स्वभावबल — क्षुधा, पिपासा, जरा, मृत्यु, निद्रा।\nSushruta's 7 types: Adibala (hereditary — Kushtha, Arsha), Janmabala (congenital — lame, blind, dumb), Sanghatabala (traumatic — weapons, wild animals), Svabhavabala (natural — hunger, thirst, old age, death, sleep).\n\nसम्बन्धित विषय —\n• 7 प्रकार: आदिबल, जन्मबल, दोषबल, संघातबल, कालबल, दैवबल, स्वभावबल।\n• आध्यात्मिक = आदिबल, जन्मबल, दोषबल; आधिभौतिक = संघातबल; आधिदैविक = कालबल, दैवबल, स्वभावबल।\n• जन्मबल के 2 भेद — रसकृत और दौहृदापचारकृत; दोषबल के 2 भेद — आमाशयसमुत्थ और पक्वाशयसमुत्थ।\n• कालबल — शीत, उष्ण, वात, वर्षा आदि ऋतुजन्य (व्यापन्न और अव्यापन्न ऋतुकृत)।\n• दैवबल — देवद्रोह, अभिशाप, विद्युत्-अशनि, पिशाचादि, संसर्गज।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 1): व्याधि के 4 प्रकार — आगन्तुज, शारीर, मानस, स्वाभाविक।\n• चरक (च.सू. 11/45): रोग के 3 प्रकार — निज, आगन्तुज, मानस; और 3 रोगमार्ग — शाखा, मर्मास्थिसन्धि, कोष्ठ।\n• वाग्भट (अ.हृ.सू. 1): रोग 2 प्रकार — निज और आगन्तुज; अधिष्ठान 2 — काय और मन।\nSummary: Adibala = Kushtha/Arsha, Janmabala = congenital defects, Sanghatabala = trauma, Svabhavabala = hunger, thirst, ageing, sleep.",
+      "ref": "सु.सू. 24/4-7"
+    },
+    {
+      "subject": "Modern · FMT",
+      "type": "One-liner",
+      "q": "Puppe's rule का प्रयोग किसके निर्धारण में होता है?\nPuppe's rule is used to determine?",
+      "options": [
+        "सिर पर अनेक fractures का क्रम (कौन-सा पहले हुआ)\nSequence of multiple skull fractures",
+        "Ossification centres से आयु\nAge from ossification centres",
+        "Rigor mortis से मृत्यु का समय\nTime since death from rigor mortis",
+        "Long bones से कद (stature)\nStature from long bones"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Puppe's rule: खोपड़ी पर कई प्रहारों से बने fractures में बाद वाले fracture की रेखा पहले से उपस्थित fracture रेखा पर आकर रुक जाती है। इससे प्रहारों का क्रम ज्ञात होता है।\nPuppe's rule: a later fracture line stops (terminates) at a pre-existing fracture line, so the sequence of blows can be determined.\n\nसम्बन्धित विषय —\n• Rule of Haase — गर्भस्थ शिशु की लम्बाई से आयु।\n• Nysten's rule — Rigor mortis का क्रम (ऊपर से नीचे, पहले eyelids/jaw)।\n• Casper's dictum — विघटन: हवा में 1 सप्ताह = पानी में 2 सप्ताह = मिट्टी में 8 सप्ताह।\n• Gustafson's method — दाँतों से आयु।\n• Pearson / Trotter-Gleser formula — long bones से कद।\n• Ring (Signet ring) fracture — foramen magnum के चारों ओर, ऊँचाई से पैरों/नितम्ब के बल गिरने पर।\n• Pond fracture — शिशुओं की खोपड़ी में।\nRelated: Haase (fetal age), Nysten (rigor order), Casper's dictum (decomposition), Gustafson (age from teeth), ring fracture around foramen magnum, pond fracture in infants.",
+      "ref": "Reddy's Essentials of Forensic Medicine & Toxicology"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 12 वर्षीय बालक प्रायः गुड, दधि, पिष्टान्न (मैदा आदि) व मधुर आहार लेता है और दिन में सोता है। उसके मल में कृमि दिखते हैं; गुद प्रदेश में तोद और कण्डू, अतिसार, कार्श्य, रूक्षता और लोमहर्ष है।\nPassage: A 12-year-old boy habitually eats jaggery, curd, flour preparations and sweets and sleeps by day. Worms are seen in his stools; he has pricking pain and itching at the anus, diarrhoea, emaciation, roughness and horripilation.\n\n1. कृमि का प्रकार?\nType of Krimi?\n2. चरक अनुसार चिकित्सा का प्रथम सूत्र?\nFirst principle of treatment as per Charaka?\n3. चरक अनुसार इस वर्ग के कृमियों की संख्या?\nNumber of Krimi in this group as per Charaka?\n4. चरक अनुसार कुल वैकारिक कृमि?\nTotal pathogenic Krimi as per Charaka?\n\n| सूची (List) |\n|---|\n| a. पुरीषज (Purishaja) |\n| b. 20 |\n| c. 5 |\n| d. अपकर्षण (Apakarshana) |",
+      "options": [
+        "1-a, 2-d, 3-c, 4-b",
+        "1-a, 2-b, 3-c, 4-d",
+        "1-d, 2-a, 3-c, 4-b",
+        "1-a, 2-c, 3-d, 4-b"
+      ],
+      "ans": 0,
+      "shloka": "तेषां सर्वेषामेवापकर्षणमेवादितः कार्यं, ततः प्रकृतिविघातः, अनन्तरं निदानोक्तानां भावानामनुपसेवनमिति।",
+      "exp": "मल में दिखना, गुद में तोद-कण्डू, अतिसार, कार्श्य, रूक्षता, लोमहर्ष — ये पुरीषज कृमि के लक्षण हैं। पुरीषज कृमि 5 — ककेरुक, मकेरुक, लेलिह, सशूलक, सौसुराद। चिकित्सा का क्रम: (1) अपकर्षण, (2) प्रकृतिविघात, (3) निदानपरिवर्जन। चरक ने कुल 20 वैकारिक कृमि बताए।\nPassage of worms in stool, anal itching/pricking, diarrhoea, emaciation = Purishaja Krimi (5 types). Charaka's line: Apakarshana first, then Prakriti-vighata, then Nidana-parivarjana. Total 20 pathogenic Krimi.\n\nसम्बन्धित विषय —\n• चरक के 20 कृमि: बाह्य (मलज) 2 — यूका, पिपीलिका; शोणितज 6 — केशाद, लोमाद, लोमद्वीप, सौरस, औदुम्बर, जन्तुमातर; श्लेष्मज 7 — अन्त्राद, उदराद, हृदयचर, चुरु, दर्भपुष्प, सौगन्धिक, महागुद; पुरीषज 5।\n• पुरीषज और श्लेष्मज कृमियों का निदान समान है; पुरीषज का स्थान पक्वाशय। ऊपर (आमाशय) की ओर जाने पर उद्गार और निःश्वास में पुरीष-गन्ध आती है।\n• अपकर्षण — हाथ/यन्त्र से निकालना तथा शिरोविरेचन, वमन, विरेचन, आस्थापन द्वारा निकालना।\n• प्रकृतिविघात — कटु, तिक्त, कषाय, क्षार, उष्ण द्रव्यों से कृमि के उत्पत्ति-स्थान के गुणों का विरोध (जैसे विडङ्ग)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.वि. 7): 20 वैकारिक कृमि, चिकित्सा त्रिसूत्र — अपकर्षण, प्रकृतिविघात, निदानपरिवर्जन।\n• सुश्रुत (सु.उ. 54): भी 20 कृमि बताए, परन्तु वर्गों की संख्या भिन्न है।\n• वाग्भट (अ.हृ.नि. 14): चरक के अनुसार 20 कृमि; बाह्य कृमि को मलज कहा।\nSummary: Purishaja (5) — treat by Apakarshana first; Charaka counts 20 pathogenic Krimi.",
+      "ref": "च.वि. 7/9-15"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "One-liner",
+      "q": "'वत्सादनी' किस द्रव्य का पर्याय है?\n'Vatsadani' is a synonym of which drug?",
+      "options": [
+        "वचा\nVacha",
+        "शतावरी\nShatavari",
+        "गुडूची\nGuduchi",
+        "यष्टीमधु\nYashtimadhu"
+      ],
+      "ans": 2,
+      "shloka": "गुडूची मधुपर्णी स्यादमृताऽमृतवल्लरी।\nछिन्ना छिन्नरुहा छिन्नोद्भवा वत्सादनीति च॥",
+      "exp": "भावप्रकाश ने गुडूची के पर्यायों में वत्सादनी (बछड़े जिसे प्रेम से खाते हैं), अमृता, मधुपर्णी, छिन्नरुहा, कुण्डली, चक्रलक्षणिका आदि गिनाए हैं।\nBhavaprakasha lists Vatsadani (relished by calves), Amrita, Madhuparni, Chhinnaruha, Kundali among the synonyms of Guduchi (Tinospora cordifolia).\n\nसम्बन्धित विषय (प्रमुख पर्याय) —\n• गुडूची: अमृता, छिन्नरुहा, कुण्डली, सोमवल्ली, वयस्था, मधुपर्णी।\n• वचा: उग्रगन्धा, षड्ग्रन्था, गोलोमी, जटिला।\n• शुण्ठी: विश्वभेषज, महौषध, नागर, विश्वा।\n• आमलकी: धात्री, वयस्था, अमृतफला।\n• हरीतकी: अभया, पथ्या, विजया, शिवा।\n• गुडूची — Menispermaceae कुल; त्रिदोषशामक, रसायन; ज्वर, वातरक्त, प्रमेह में प्रयोग।\n\nविभिन्न आचार्यों का मत —\n• चरक: गुडूची को 'सांग्राहिक-वातहर-दीपनीय-श्लेष्मशोणितविबन्धप्रशमन' द्रव्यों में अग्र्य कहा (च.सू. 25) तथा वयःस्थापन, तृष्णानिग्रहण, दाहप्रशमन आदि महाकषायों में गिना।\n• भावप्रकाश: गुडूची — कषाय-तिक्त, उष्णवीर्य, मधुर विपाक, रसायनी, संग्राहिणी।\nSummary: Vatsadani = Guduchi; Ugragandha = Vacha; Vishvabheshaja = Shunthi; Dhatri = Amalaki.",
+      "ref": "भा.प्र.नि. गुडूच्यादि वर्ग"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Statement based",
+      "q": "चरक के लंघनबृंहणीय अध्याय के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Charaka's Langhana-brimhaniya chapter —\nकथन 1 - षड् उपक्रम हैं: लंघन, बृंहण, रूक्षण, स्नेहन, स्वेदन, स्तम्भन।\nStatement 1 - The six Upakramas are Langhana, Brimhana, Rukshana, Snehana, Swedana and Stambhana.\nकथन 2 - लंघन के 10 प्रकार हैं, जिनमें पाचन, उपवास और व्यायाम सम्मिलित हैं।\nStatement 2 - Langhana is of 10 types, which include Pachana, Upavasa and Vyayama.\nकथन 3 - 'चतुष्प्रकारा संशुद्धि' में अनुवासन बस्ति सम्मिलित है।\nStatement 3 - Anuvasana basti is included in the 'four-fold purification'.",
+      "options": [
+        "केवल 1 सही\nOnly 1 is correct",
+        "केवल 1 और 2 सही\nOnly 1 and 2 are correct",
+        "केवल 2 और 3 सही\nOnly 2 and 3 are correct",
+        "1, 2 और 3 सभी सही\nAll 1, 2 and 3 are correct"
+      ],
+      "ans": 1,
+      "shloka": "चतुष्प्रकारा संशुद्धिः पिपासा मारुतातपौ।\nपाचनान्युपवासश्च व्यायामश्चेति लङ्घनम्॥",
+      "exp": "कथन 1 और 2 सही हैं। कथन 3 गलत है — चतुष्प्रकार संशुद्धि (चक्रपाणि) = वमन, विरेचन, निरूह (आस्थापन) और शिरोविरेचन; अनुवासन स्नेहन है, संशोधन नहीं।\nStatements 1 and 2 are correct. Statement 3 is wrong: the four-fold purification (Chakrapani) = Vamana, Virechana, Niruha and Shirovirechana; Anuvasana is a snehana measure.\n\nसम्बन्धित विषय —\n• लंघन के 10 प्रकार: 4 संशुद्धि + पिपासा + मारुत + आतप + पाचन + उपवास + व्यायाम।\n• लंघन की परिभाषा: 'यत्किञ्चिल्लाघवकरं देहे तल्लङ्घनं स्मृतम्' — जो शरीर में लाघव करे।\n• बृंहण: 'बृहत्त्वं यच्छरीरस्य जनयेत्तच्च बृंहणम्'।\n• स्तम्भन: 'स्तम्भयति गतिमन्तं चलं वा'।\n• सम्यक् लंघन लक्षण: वात-मूत्र-पुरीष का सम्यक् विसर्ग, लाघव, हृदय-उद्गार-कण्ठ-आस्य शुद्धि, तन्द्रा-क्लम नाश, स्वेद, रुचि, क्षुत्-पिपासा का साथ उदय।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 22): षड् उपक्रम; लंघन 10 प्रकार।\n• वाग्भट (अ.हृ.सू. 14): उपक्रम केवल 2 — सन्तर्पण (बृंहण) और अपतर्पण (लंघन); लंघन के 2 भेद — शोधन (5: निरूह, वमन, कायविरेक, शिरोविरेक, अस्रविस्रुति) और शमन (7: पाचन, दीपन, क्षुत्, तृट्, व्यायाम, आतप, मारुत)।\n• चक्रपाणि: चतुष्प्रकार संशुद्धि की व्याख्या — वमन, विरेचन, निरूह, शिरोविरेचन।\nSummary: Charaka — 6 upakramas, 10 types of Langhana; Vagbhata reduces all to 2 (Santarpana and Apatarpana).",
+      "ref": "च.सू. 22/4, 18"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "Match the following",
+      "q": "रस द्रव्यों का उनके रासायनिक संगठन से मिलान कीजिए —\nMatch the Rasa dravyas with their chemical composition —\n\n| सूची-I (List-I) | सूची-II (List-II) |\n|---|---|\n| 1. गौरीपाषाण (Gauripashana) | a. As₂S₂ (Realgar) |\n| 2. हरताल (Haratala) | b. Hg₂Cl₂ (Mercurous chloride) |\n| 3. मनःशिला (Manahshila) | c. As₂O₃ (Arsenic trioxide) |\n| 4. रसकर्पूर (Rasakarpura) | d. As₂S₃ (Orpiment) |",
+      "options": [
+        "1-d, 2-c, 3-a, 4-b",
+        "1-c, 2-d, 3-a, 4-b",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-a, 2-d, 3-c, 4-b"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "गौरीपाषाण (संखिया, सफेद) = As₂O₃; हरताल (पीत) = As₂S₃ (Orpiment); मनःशिला (लाल) = As₂S₂ (Realgar); रसकर्पूर = Hg₂Cl₂ (Calomel)।\nGauripashana (white arsenic) = As₂O₃; Haratala = As₂S₃; Manahshila = As₂S₂; Rasakarpura = Hg₂Cl₂.\n\nसम्बन्धित विषय —\n• हिंगुल = HgS (लाल, cinnabar); कज्जली = काला HgS; रससिन्दूर = लाल HgS (कूपीपक्व)।\n• गन्धक = S; गैरिक = Fe₂O₃; कासीस = FeSO₄·7H₂O; तुत्थ = CuSO₄·5H₂O; स्फटिका = फिटकरी (Potash alum); टंकण = Borax; नवसादर = NH₄Cl।\n• वर्गीकरण (र.र.स.): हरताल और मनःशिला — उपरस; गौरीपाषाण और नवसादर — साधारण रस; हिंगुल — साधारण रस।\n• आर्सेनिक के तीनों द्रव्य विष वर्ग के हैं — शोधन अनिवार्य।\n\nविभिन्न मत —\n• रसरत्नसमुच्चय (र.र.स. 3): उपरस — गन्धक, गैरिक, कासीस, तुवरी, तालक, मनःशिला, अञ्जन, कंकुष्ठ।\n• रसतरंगिणी: रसकर्पूर को साधारण रस/कृत्रिम पारद योग के रूप में वर्णित किया।\nSummary: Arsenic — Gauripashana (oxide), Haratala (trisulphide), Manahshila (disulphide); Rasakarpura is mercurous chloride.",
+      "ref": "र.र.स. 3; रसतरंगिणी"
+    },
+    {
+      "subject": "रोग निदान · Clinical",
+      "type": "Clinical",
+      "q": "30 वर्षीय पुरुष के सिर पर अचानक गोल-गोल स्थानों पर बाल पूरी तरह झड़ गए हैं। वहाँ की त्वचा चिकनी है और नए बाल नहीं उग रहे। सुश्रुत के अनुसार निदान और सम्प्राप्ति क्या है?\nA 30-year-old man has sudden, round patches of complete hair loss on the scalp; the skin there is smooth and no new hair grows. As per Sushruta, what is the diagnosis and pathogenesis?",
+      "options": [
+        "दारुणक — कफ-वात से केशभूमि में रूक्षता व स्फुटन\nDarunaka — Kapha-Vata cause dry, cracked scalp",
+        "पलित — क्रोध, शोक, श्रम से पित्त द्वारा केशों का पकना\nPalita — Pitta greys the hair due to anger, grief, fatigue",
+        "इन्द्रलुप्त — वात सहित पित्त से रोमपतन, फिर रक्त सहित कफ से रोमकूप अवरोध\nIndralupta — Pitta with Vata makes hair fall; then Kapha with Rakta blocks the follicles",
+        "इन्द्रलुप्त — कफ सहित वात से रोमपतन, फिर पित्त से रोमकूप अवरोध\nIndralupta — Vata with Kapha makes hair fall; then Pitta blocks the follicles"
+      ],
+      "ans": 2,
+      "shloka": "रोमकूपानुगं पित्तं वातेन सह मूर्च्छितम्। प्रच्यावयति रोमाणि ततः श्लेष्मा सशोणितः॥\nरुणद्धि रोमकूपांस्तु ततोऽन्येषामसम्भवः। तदिन्द्रलुप्तं खालित्यं रुज्येति च विभाव्यते॥",
+      "exp": "रोमकूप में स्थित पित्त, वात के साथ मिलकर रोमों को गिरा देता है; फिर शोणित सहित श्लेष्मा रोमकूपों को अवरुद्ध कर देता है जिससे नए रोम नहीं उगते — यह इन्द्रलुप्त (खालित्य, रुज्या) है। (Alopecia areata से तुलनीय)\nPitta lodged in the follicles, combined with Vata, makes the hair fall; then Kapha with Rakta blocks the follicles so new hair cannot grow — Indralupta (comparable to alopecia areata).\n\nसम्बन्धित विषय —\n• सुश्रुत ने इन्द्रलुप्त को 44 क्षुद्र रोगों में गिना (सु.नि. 13)।\n• पर्याय: इन्द्रलुप्त, खालित्य, रुज्या।\n• दारुणक — कफ-वात से; केशभूमि दारुण, कण्डुयुक्त, रूक्ष, फटी हुई (Dandruff से तुलनीय)।\n• पलित — क्रोध, शोक, श्रम से कुपित पित्त शिर में जाकर केशों को पकाता है।\n• चिकित्सा (सामान्य): प्रच्छान करके लेप (जैसे गुंजाफल लेप), शिरोविरेचन, नस्य व केश्य तैल।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.नि. 13/33-34): उपर्युक्त सम्प्राप्ति।\n• माधवकर (मा.नि. क्षुद्ररोग): सुश्रुत की ही सम्प्राप्ति ग्रहण की।\n• वाग्भट: इन्द्रलुप्त/खालित्य को शिरोरोग (कपालगत रोग) के अन्तर्गत वर्णित किया।\n• चरक: खलति में तेज (पित्त) वात आदि के साथ केशभूमि को दग्ध करता है (च.चि. 26)।\nSummary: Indralupta = Pitta + Vata cause hair fall, Kapha + Rakta block the follicles.",
+      "ref": "सु.नि. 13/33-34"
+    },
+    {
+      "subject": "अष्टांग हृदय",
+      "type": "श्लोक आधारित",
+      "q": "\"तैश्च तिस्रः प्रकृतयो हीनमध्योत्तमाः पृथक्। समधातुः समस्तासु श्रेष्ठा ...\" — इस श्लोक के अनुसार कौन-सी प्रकृति 'निन्द्या' कही गई है?\n\"Taishcha tisrah prakritayo hina-madhyottamah prithak; samadhatuh samastasu shreshtha ...\" — as per this verse, which Prakriti is called 'Nindya' (censured)?",
+      "options": [
+        "वातज प्रकृति\nVataja Prakriti",
+        "समधातु प्रकृति\nSamadhatu Prakriti",
+        "कफज प्रकृति\nKaphaja Prakriti",
+        "द्विदोषज (द्वन्द्वज) प्रकृति\nDvidoshaja (Dvandvaja) Prakriti"
+      ],
+      "ans": 3,
+      "shloka": "शुक्रार्तवस्थैर्जन्मादौ विषेणेव विषकृमेः।\nतैश्च तिस्रः प्रकृतयो हीनमध्योत्तमाः पृथक्।\nसमधातुः समस्तासु श्रेष्ठा निन्द्या द्विदोषजाः॥",
+      "exp": "वाग्भट: शुक्र-आर्तव में स्थित दोषों से जन्म के समय प्रकृति बनती है (जैसे विष से उत्पन्न कीड़े को विष हानि नहीं करता)। एकदोषज प्रकृतियाँ — हीन (वात), मध्य (पित्त), उत्तम (कफ); समधातु सबमें श्रेष्ठ और द्विदोषज निन्द्य।\nVagbhata: Prakriti is formed at conception by doshas in shukra-artava (like a worm born in poison is unharmed by it). Single-dosha prakritis are hina (Vata), madhya (Pitta), uttama (Kapha); Samadhatu is best and Dvidoshaja is censured.\n\nसम्बन्धित विषय (अ.हृ.सू. 1) —\n• कोष्ठ: क्रूर (वात), मृदु (पित्त), मध्य (कफ); सम दोष में भी मध्य।\n• अग्नि: विषम (वात), तीक्ष्ण (पित्त), मन्द (कफ), सम (समदोष)।\n• दोषों का काल-क्रम: वय, अहोरात्र और भुक्त के अन्त, मध्य, आदि में क्रमशः वात, पित्त, कफ।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 7/39-41): कुछ मनुष्य गर्भ से ही समपित्तानिलकफ, कुछ वातल, पित्तल, श्लेष्मल होते हैं; सम प्रकृति अनातुर और वातलादि सदा आतुर रहते हैं।\n• सुश्रुत (सु.शा. 4): दोषज प्रकृति 7 — पृथक् (3), द्वन्द्वज (3), समस्त (1); साथ ही मानस प्रकृतियाँ भी।\n• चरक (च.शा. 4): मानस प्रकृति 16 — सात्त्विक 7, राजस 6, तामस 3।\nSummary: Samadhatu = best; Dvidoshaja = nindya; single-dosha: Vata hina, Pitta madhya, Kapha uttama.",
+      "ref": "अ.हृ.सू. 1/9-10"
+    },
+    {
+      "subject": "Modern · Surgery",
+      "type": "Assertion - Reason",
+      "q": "कथन (A): Battle's sign (mastoid प्रक्रिया पर ecchymosis) base of skull fracture का संकेत है।\nAssertion (A): Battle's sign (ecchymosis over the mastoid process) indicates a fracture of the base of the skull.\nकारण (R): Raccoon eyes (periorbital ecchymosis) anterior cranial fossa fracture में दिखते हैं।\nReason (R): Raccoon eyes (periorbital ecchymosis) are seen in anterior cranial fossa fracture.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सही है परन्तु R गलत है\nA is true but R is false",
+        "A गलत है परन्तु R सही है\nA is false but R is true"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "दोनों कथन सत्य हैं। Battle's sign (mastoid पर नीलापन) base of skull fracture (petrous temporal / middle–posterior fossa) में और Raccoon eyes anterior cranial fossa fracture में दिखते हैं; परन्तु R, A की व्याख्या नहीं करता — दोनों अलग-अलग signs हैं।\nBoth are true: Battle's sign indicates basal skull fracture (petrous temporal region), Raccoon eyes indicate anterior cranial fossa fracture; R does not explain A.\n\nसम्बन्धित विषय —\n• Battle's sign सामान्यतः चोट के 1–2 दिन बाद प्रकट होता है।\n• CSF rhinorrhoea — anterior cranial fossa (cribriform plate) fracture; CSF otorrhoea — middle cranial fossa (petrous temporal) fracture।\n• Halo / ring sign — रक्त मिश्रित CSF को कपड़े पर डालने पर बीच में रक्त, चारों ओर साफ घेरा।\n• Base of skull fracture में nasogastric tube नाक से नहीं डालनी चाहिए (cribriform plate से intracranial जाने का खतरा)।\n• Cushing's triad (raised ICP): Hypertension, Bradycardia, Irregular respiration।\n• Extradural haematoma — 'lucid interval', middle meningeal artery; CT पर biconvex (lentiform)।\nRelated: CSF rhinorrhoea (anterior fossa), otorrhoea (middle fossa), halo sign, avoid nasal NG tube, Cushing's triad, EDH with lucid interval.",
+      "ref": "Bailey & Love's Short Practice of Surgery"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "One-liner",
+      "q": "शार्ङ्गधर के अनुसार कल्क में मिलाए जाने वाले (1) मधु-घृत-तैल, (2) सिता-गुड और (3) द्रव का प्रमाण क्रमशः क्या है?\nAs per Sharangadhara, what is the quantity of (1) honey-ghee-oil, (2) sugar-jaggery and (3) liquid to be added to Kalka, respectively?",
+      "options": [
+        "सम, द्विगुण, चतुर्गुण\nEqual, double, four times",
+        "चतुर्गुण, सम, द्विगुण\nFour times, equal, double",
+        "द्विगुण, सम, चतुर्गुण\nDouble, equal, four times",
+        "द्विगुण, चतुर्गुण, सम\nDouble, four times, equal"
+      ],
+      "ans": 2,
+      "shloka": "कल्के मधु घृतं तैलं देयं द्विगुणमात्रया।\nसितां गुडं समं दद्याद् द्रवा देयाश्चतुर्गुणाः॥",
+      "exp": "शार्ङ्गधर: कल्क में मधु, घृत, तैल कल्क से द्विगुण; सिता और गुड सम मात्रा में; तथा द्रव चतुर्गुण देना चाहिए। कल्क की सामान्य मात्रा 1 कर्ष।\nSharangadhara: to Kalka add honey, ghee, oil in double quantity, sugar/jaggery in equal quantity and liquids four times. General dose of Kalka is 1 Karsha.\n\nसम्बन्धित विषय (शार्ङ्गधर) —\n• कल्क — आर्द्र या शुष्क द्रव्य को जल के साथ पीसकर बनी लुगदी (शा.म.ख. 5/1)।\n• चूर्ण में गुड सम, शर्करा द्विगुण तथा पान हेतु द्रव चतुर्गुण।\n• क्वाथ में प्रक्षेप — सिता: वात में 1/4, पित्त में 1/8, कफ में 1/16; मधु इसके विपरीत: वात 1/16, पित्त 1/8, कफ 1/4।\n• सवीर्यता अवधि: चूर्ण 2 मास; गुटिका/अवलेह 1 वर्ष; घृत-तैल 16 मास ('घृततैलाद्याश्चतुर्मासाधिकात्' — 1 वर्ष + 4 मास, शा.पू. 1/51-53)।\n• कल्क स्वरस से लघु और क्वाथ से गुरु है (पञ्चविध कषाय में द्वितीय)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 4/7): कल्क — 'यत् पिण्डं रसपिष्टानां' — पीसकर बना पिण्ड; पञ्चविध कषाय कल्पनाओं में स्वरस के बाद।\n• सुश्रुत: कल्क को 'आवाप' भी कहा जाता है; स्नेहपाक में कल्क का प्रयोग।\n• शार्ङ्गधर (शा.म.ख. 5/1-2): कल्क की मात्रा 1 कर्ष तथा प्रक्षेप-प्रमाण उपर्युक्त।\nSummary: Kalka — madhu/ghrita/taila double, sita/guda equal, drava four times; dose 1 karsha.",
+      "ref": "शा.सं.म.ख. 5/1-2"
+    }
+  ]
+}
