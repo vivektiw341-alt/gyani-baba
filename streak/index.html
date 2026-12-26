@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Streak Challenge</title>
+<meta name="description" content="Ayurguru Streak Challenge: one question after another, one wrong answer ends your streak.">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1210);--soft:light-dark(#fff0e4,#33201a);--ink:light-dark(#2a1410,#fbeee6);--mut:light-dark(#76594f,#c9aa9c);--line:light-dark(#efd8c9,#543a30);--hot:#f2661b;--deep:light-dark(#8c1d18,#ffb08a);--ok:light-dark(#176b3c,#7fdba6);--okb:light-dark(#e0f4e7,#173526);--bad:light-dark(#b3261e,#ffa79e);--badb:light-dark(#fde6e3,#4a1c18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:820px;margin:auto;padding:0 16px}h1,h2,p{margin:0}h2{font-size:23px;line-height:1.2;font-weight:800}
+button,input{font:inherit}button{cursor:pointer;touch-action:manipulation}:focus-visible{outline:3px solid #2456c7;outline-offset:2px}
+.btn{min-height:50px;padding:0 24px;border:0;border-radius:10px;background:#8c1d18;color:#fff;font-weight:800;font-size:18px}
+.btn.two{background:var(--soft);color:var(--deep)}.mut{color:var(--mut);font-size:15px}.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--hot);color:#2a0d06}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding-block:22px 0}
+header p{font-size:17px;font-weight:600}header h1{font-size:clamp(36px,10vw,60px);line-height:.98;font-weight:800;margin:6px 0 10px}
+.flame{position:relative;width:clamp(130px,36vw,220px);display:block}.flame svg{display:block;width:100%}
+.flame b{position:absolute;left:0;right:0;bottom:9%;text-align:center;font-size:clamp(44px,12vw,74px);line-height:1;color:#8c1d18;font-weight:800}
+.fl{transform-origin:50% 100%;animation:f 1.6s ease-in-out infinite alternate}@keyframes f{to{transform:scale(1.03,1.05) skewX(-2deg)}}
+body.run #ttl{display:none}body.run header .w{padding-block:6px 0;grid-template-columns:auto minmax(0,1fr)}
+body.run .flame{width:64px}body.run .flame b{font-size:25px;bottom:10%}.hud{display:none}body.run .hud{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:18px;gap:10px}
+.time{height:7px;background:#ffd9bd}.time i{display:block;height:100%;width:100%;background:#8c1d18}
+/* 3D stage */
+#gl{display:none}body.d3 header{position:relative;height:min(56vh,470px);background:#4d0f14;color:#fff3e2;overflow:hidden}
+body.d3 #gl{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+body.d3 .flame{display:none}body.d3 header .w{position:relative;pointer-events:none;display:block}
+body.d3 header h1{text-shadow:0 1px 0 #d9652b,0 2px 0 #c4531f,0 3px 0 #a94118,0 4px 0 #8c3013,0 6px 10px #2006088c}
+body.d3 #ttl p+h1+p{max-width:15em}
+body.d3 main{position:relative;margin-top:-22px;background:var(--bg);border-radius:22px 22px 0 0;padding-top:4px}
+body.d3.run header{position:sticky;top:0;z-index:5;height:112px}body.d3.run main{margin-top:0;border-radius:0}body.d3.run .time{position:sticky;top:112px;z-index:5}
+body.d3.run .hud{height:112px;padding:0 0 0 124px}.hud small{display:block;font-size:14px;font-weight:600}#hudT{font-size:30px;white-space:nowrap}
+body.d3.brd #ttl{display:none}
+@media(min-width:700px){body.d3 main{max-width:none;padding-inline:max(16px,calc(50vw - 394px))}body.d3 header{height:440px}body.d3 header .w{padding-top:90px}body.d3.run header .w{padding-top:0}body.d3 #ttl{max-width:360px}body.d3.run .hud{padding-left:180px}}
+.btn{box-shadow:0 5px 0 #571009;transition:transform .08s,box-shadow .08s}.btn.two{box-shadow:0 5px 0 var(--line)}.btn:active{transform:translateY(5px);box-shadow:0 0 0 #571009}
+</style>
+<header><canvas id="gl" role="img" aria-label="A copper fire-kund whose flame grows with the streak, and a coin showing the streak number"></canvas><div class="w">
+ <div class="flame"><svg viewBox="0 0 200 230" aria-hidden="true"><g class="fl"><path fill="#a3211a" d="M100 4c10 36 52 52 68 98 6-10 7-20 5-32 26 34 30 82 8 118-17 27-48 40-81 40s-64-13-81-40C-4 150 10 104 38 76c-1 14 2 24 9 33C50 66 92 48 100 4z"/><path fill="#ffc53d" d="M103 62c5 30 45 46 52 86 9 48-22 76-55 76s-64-25-56-70c4-20 16-32 26-46 1 12 5 20 12 26 2-28 18-42 21-72z"/><path fill="#fff3cf" d="M101 122c4 18 32 28 33 58 1 28-15 42-34 42s-36-14-34-40c1-24 30-34 35-60z"/></g></svg><b id="fnum" class="num">0</b></div>
+ <div style="order:-1" id="ttl"><p>Ayurveda Library · Dr. Vivek Tiwari</p><h1>Streak Challenge</h1><p style="padding-bottom:20px">One wrong answer and your streak is over.</p></div>
+ <div class="hud"><span><span id="hudS"></span><small id="hudL"></small></span><span id="hudT" class="num"></span></div>
+</div></header>
+<div class="time" id="time" hidden><i id="bar"></i></div>
+<main class="w">
+<style>
+.tabs{display:flex;gap:8px;margin:18px 0}.tabs button{flex:1;min-height:46px;border:0;border-radius:10px;background:var(--soft);color:var(--ink);font-weight:600}.tabs [aria-selected=true]{background:#8c1d18;color:#fff}
+label{display:block;font-weight:600;margin:14px 0 4px}input{width:100%;min-height:50px;padding:0 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+#err{color:var(--bad);font-weight:600;min-height:28px;padding-top:4px}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0;border-top:2px solid var(--line);padding-top:18px}.rules b{display:block;font-size:26px;line-height:1.1;color:var(--deep);font-weight:800}.rules span{font-size:15px;line-height:1.35;display:block;margin-top:4px}
+</style>
+<nav class="tabs" role="tablist"><button role="tab" id="tabP" aria-selected="true">Play</button><button role="tab" id="tabL" aria-selected="false">Leaderboard</button></nav>
+<section id="start">
+ <h2>How long can you last?</h2>
+ <label for="nm">Your name</label><input id="nm" autocomplete="name" placeholder="e.g. Riya Sharma">
+ <label for="ph">Classplus registered mobile number</label><input id="ph" inputmode="numeric" maxlength="10" placeholder="10-digit number">
+ <p class="mut">Your number is never shown on the leaderboard.</p>
+ <div id="err" role="alert"></div><button class="btn" id="go">Start streak</button>
+ <div class="rules"><div><b>+1</b><span>for every correct answer, with explanation and reference</span></div><div><b>45 s</b><span>per question, more for long and clinical ones</span></div><div><b id="att">3</b><span>chances left today</span></div></div>
+</section>
+<style>
+.tags{color:var(--mut);font-size:15px;font-weight:600;margin:16px 0 4px}.q{font-size:20px;line-height:1.45;font-weight:800;margin-bottom:14px}.en{display:block;font-weight:400;color:var(--mut);font-size:.88em}
+.opt{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:center;width:100%;min-height:54px;text-align:left;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:9px 12px;margin:9px 0;line-height:1.35}
+.opt i{font-style:normal;font-weight:800;width:32px;height:32px;border-radius:50%;background:var(--soft);display:grid;place-items:center}.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okb)}.opt.no{border-color:var(--bad);background:var(--badb)}.opt{box-shadow:0 5px 0 var(--line);margin:11px 0 13px;transition:transform .08s,box-shadow .08s}.opt:enabled:active{transform:translateY(5px);box-shadow:none}.opt.ok{box-shadow:0 5px 0 var(--ok);animation:pop .45s}.opt.no{box-shadow:0 5px 0 var(--bad);animation:shk .4s}
+@keyframes pop{40%{transform:perspective(700px) translateZ(50px) rotateX(-8deg)}}@keyframes shk{25%{transform:translateX(-7px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+#play.in{animation:flip .5s cubic-bezier(.2,.8,.3,1);transform-origin:50% 0}@keyframes flip{from{transform:perspective(900px) rotateX(-38deg) translateY(50px);opacity:0}}
+@media(hover:hover){.opt:enabled:hover{border-color:var(--hot)}}
+table{border-collapse:collapse;width:100%;font-size:16px;font-weight:400;margin:10px 0}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.v{font-size:22px;font-weight:800;margin:18px 0 8px}.shl{font:18px/1.6 'Tiro Devanagari Sanskrit',serif;color:var(--deep);white-space:pre-line;margin-bottom:10px}.exp{background:var(--soft);border-radius:10px;padding:16px;font-size:16.5px}.gap{display:block;height:10px}
+.next{position:sticky;bottom:0;background:var(--bg);padding:12px 0 16px;margin-top:8px}.next .btn{width:100%}
+</style>
+<section id="play" hidden><div class="tags" id="tags"></div><div class="q" id="q"></div><div id="opts"></div><div id="after" hidden><div class="v" id="verdict" role="status"></div><div class="exp" id="exp"></div><div class="next"><button class="btn" id="next"></button></div></div></section>
+<section id="over" hidden style="padding-top:8px"><h2 id="oT" style="font-size:32px"></h2><p id="oP" style="margin:8px 0 18px"></p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="again">Play again</button><button class="btn two" id="seeL">View leaderboard</button></div></section>
+<style>.seg{display:flex;gap:20px;margin:6px 0}.seg button{background:none;border:0;border-bottom:4px solid transparent;color:var(--mut);font-weight:600;min-height:44px;padding:0}.seg [aria-pressed=true]{color:var(--ink);border-color:var(--hot)}
+#lbt td{font-size:18px;padding:11px 6px}#lbt td:first-child{width:44px;font-weight:800}#lbt td:last-child{text-align:right;font-weight:800;font-size:22px}#lbt .top td{color:var(--deep)}#lbt .me td{background:var(--soft)}footer{margin:34px 0 26px;border-top:2px solid var(--line);padding-top:14px}footer button{background:none;border:0;padding:0;min-height:44px;color:var(--deep);text-decoration:underline}</style>
+<section id="board" hidden><h2>Longest streaks</h2><div class="seg"><button id="bD" aria-pressed="true">Today</button><button id="bA" aria-pressed="false">All-time best</button></div><p class="mut">New scores can take up to 5 minutes to appear for everyone.</p><table id="lbt"><tbody></tbody></table></section>
+<footer class="mut">Ayurveda Library Online Classes · Helpline 8428420057</footer>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),KEY='streak-1',PARTS=10,L='ABCD',MAX=3;
+const day=()=>new Date(Date.now()+330*6e4).toISOString().slice(0,10); // IST date
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// scores go to a Google Form; only the sheet's Board tab (names and streaks, no numbers) is published
+const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfpOfygrIhhY0oFOmnL2mEplXMCiVyW8yxTv2DZHLIGay4A-Q/formResponse',
+  CSV='https://docs.google.com/spreadsheets/d/e/2PACX-1vQAVYoX28yUacgnCCaQE38jX56JWx-n-_FfQuFP6fvE_5Uda3cY1MBIsst8EvmZCYRrNQ55xmFQFwOb/pub?gid=518596790&single=true&output=csv';
+let S={date:day(),left:MAX,name:'',phone:'',id:'',today:0,all:0,others:{},used:[],run:null},Q=[],tick=0,mode='D';
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o)S={...S,...o}}catch(e){}
+if(S.run&&S.run.k===undefined){S.run=null}
+let G=null; // 3D stage, once ready
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const roll=()=>{if(S.date===day())return;if(S.run){report(S.run.streak,S.date);S.run=null} // a run left open yesterday still counts
+  S.date=day();S.left=MAX;S.today=0;for(const k in S.others)Object.assign(S.others[k],{left:MAX,today:0});save()};
+function user(id){if(id===S.id)return;if(S.id)S.others[S.id]={left:S.left,today:S.today,all:S.all}; // each number has its own chances
+  const o=S.others[id]||{left:MAX,today:0,all:0};S.id=id;S.left=o.left;S.today=o.today;S.all=o.all}
+async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('ayurlib|'+t));return[...new Uint8Array(b)].slice(0,8).map(x=>x.toString(16).padStart(2,'0')).join('')}
+function report(n,date){if(!n||!S.id)return;const f=new FormData();f.append('entry.1507692329','d'+date);f.append('entry.2134122701',S.name);f.append('entry.930586537','******'+S.phone.slice(-4));f.append('entry.432776828',S.id);f.append('entry.1140391687',n);fetch(FORM,{method:'POST',mode:'no-cors',body:f,keepalive:true}).catch(()=>{})}
+function parse(t){const R=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'&&t[i+1]==='"'){f+='"';i++}else if(c==='"')q=false;else f+=c}else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);R.push(r);r=[];f=''}else if(c!=='\r')f+=c}r.push(f);R.push(r);return R}
+let LB=null; // {D:[],A:[]} from the sheet
+async function load(){const R=parse(await(await fetch(CSV+'&t='+Date.now())).text()).slice(1);
+  LB={date:day(),D:R.filter(r=>r[0]==='d'+day()).map(r=>({id:r[1],n:r[2],s:+r[3]})),A:R.filter(r=>r[5]).map(r=>({id:r[5],n:r[6],s:+r[7]}))}}
+
+function bi(txt){ // Hindi line, then English line; markdown tables
+  let out='',tb=[];const lines=String(txt).split('\n');
+  const flush=()=>{if(!tb.length)return;out+='<table>'+tb.filter(r=>!/^\|\s*-/.test(r)).map((r,i)=>'<tr>'+r.replace(/^\||\|$/g,'').split('|').map(c=>i?`<td>${esc(c.trim())}</td>`:`<th>${esc(c.trim())}</th>`).join('')+'</tr>').join('')+'</table>';tb=[]};
+  lines.forEach((l,i)=>{l=l.trim();if(l[0]==='|'){tb.push(l);return}flush();if(!l){out+='<span class="gap"></span>';return}
+    if(i&&l===lines[i-1].trim())return;
+    const en=i>0&&!/[\u0900-\u097F]/.test(l)&&/[A-Za-z]/.test(l);
+    out+=en?`<span class="en">${esc(l)}</span>`:`<span style="display:block">${/—$/.test(l)&&lines.length>4?'<b>'+esc(l)+'</b>':esc(l)}</span>`});
+  flush();return out}
+
+function pick(){
+  const n=S.run.streak,want=n<5?[1]:n<12?[1,2,2]:n<20?[2,2,3]:[2,3,3];
+  const done=new Set(S.used);let free=Q.filter(q=>!done.has(q.id));
+  if(free.length<70)more(); // keep a stock ahead of the player
+  if(!free.length){S.used=[];free=Q}
+  const lv=want[Math.random()*want.length|0];let p=free.filter(q=>q.lv===lv);if(!p.length)p=free.filter(q=>q.lv===2);if(!p.length)p=free;
+  const q=p[Math.random()*p.length|0],o=[0,1,2,3];
+  if(q.sh)for(let i=3;i;i--){const j=Math.random()*(i+1)|0;[o[i],o[j]]=[o[j],o[i]]}
+  S.used.push(q.id);Object.assign(S.run,{q:q.id,k:q.k,o,phase:'ask',ch:null,end:Date.now()+q.t*1000});save();draw();const box=$('play');box.classList.remove('in');void box.offsetWidth;box.classList.add('in');if(G)G.relight()}
+
+function show(v){for(const i of['start','play','over','board'])$(i).hidden=i!==v;
+  const r=v==='play';document.body.classList.toggle('run',r);$('time').hidden=!r;document.querySelector('.tabs').hidden=r;
+  $('tabP').setAttribute('aria-selected',v!=='board');$('tabL').setAttribute('aria-selected',v==='board');
+  $('att').textContent=S.left;$('go').disabled=false;const num=+(r?S.run.streak:v==='over'?$('over').dataset.n:S.all);$('fnum').textContent=num;document.body.classList.toggle('brd',v==='board');stage(v,num);
+  if(v==='board')board();if(r||v==='over')scrollTo(0,0)}
+
+function stage(v,num){if(!G)return;const wide=innerWidth>=700;
+  if(v!=='board')G.streak(num);
+  G.view(v==='board'?'board':v==='play'?'run':'start',v==='play'?(wide?-.36:-.34):v==='board'?0:wide?.2:0);
+  if(v==='start')G.relight();if(v==='over')G.lose()}
+const goal=n=>n<5?`Copper coin · ${5-n} more for silver`:n<12?`Silver coin · ${12-n} more for gold`:'Gold coin';
+function draw(){
+  const r=S.run,q=Q.find(x=>x.id===r.q);if(!q){pick();return}
+  show('play');const done=r.phase!=='ask';
+  $('hudS').textContent=r.streak+' in a row';
+  $('hudL').textContent=goal(r.streak);$('tags').textContent=q.subject+' · '+q.type;$('q').innerHTML=bi(q.q);
+  $('opts').innerHTML=r.o.map((k,i)=>`<button class="opt ${done?(k===q.ans?'ok':k===r.ch?'no':''):''}" ${done?'disabled':''} data-k="${k}"><i>${L[i]}</i><span>${bi(q.options[k])}</span></button>`).join('');
+  for(const b of $('opts').children)b.onclick=()=>answer(+b.dataset.k);
+  $('after').hidden=!done;clearInterval(tick);
+  if(done){const right=r.phase==='right',a=L[r.o.indexOf(q.ans)];
+    $('hudT').textContent='';$('bar').style.width=right?'100%':'0';
+    $('verdict').textContent=right?`Correct! Streak ${r.streak}`:(r.phase==='late'?'Time is up.':'Wrong answer.')+` The correct answer is ${a}.`;
+    $('verdict').style.color=right?'var(--ok)':'var(--bad)';
+    $('exp').innerHTML=(q.shloka?`<div class="shl">${esc(q.shloka)}</div>`:'')+bi(q.exp)+(q.ref?`<p style="margin-top:10px"><b>Reference: ${esc(q.ref)}</b></p>`:'');
+    $('next').textContent=right?'Next question':'See my result';
+  }else{const f=()=>{const ms=r.end-Date.now();if(ms<=0){clearInterval(tick);answer(null);return}
+    $('hudT').textContent=Math.ceil(ms/1000)+' s';$('bar').style.width=ms/q.t/10+'%'};f();if(r.phase==='ask')tick=setInterval(f,200)}}
+
+function answer(k){const r=S.run;if(!r||r.phase!=='ask')return;const q=Q.find(x=>x.id===r.q);
+  if(k!==null&&Date.now()>r.end)k=null;r.ch=k;r.phase=k===null?'late':k===q.ans?'right':'wrong';
+  if(r.phase==='right'){r.streak++;S.today=Math.max(S.today,r.streak);S.all=Math.max(S.all,r.streak)}
+  save();draw();if(G){if(r.phase==='right')G.win();else G.lose()}$('verdict').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+
+$('next').onclick=()=>{if(S.run.phase==='right'){pick();scrollTo(0,0);return}
+  const n=S.run.streak;report(n,S.date);S.run=null;save();roll();$('over').dataset.n=n;
+  $('oT').textContent=n?`Your streak: ${n}`:'Your streak ended on the first question';
+  $('oP').textContent=`Best today ${S.today} · All-time best ${S.all} · `+(S.left?`${S.left} ${S.left===1?'chance':'chances'} left today`:'No chances left today. Come back tomorrow.');
+  $('again').hidden=!S.left;show('over')};
+const begin=()=>{roll();if(!S.left){$('err').textContent='All 3 chances for today are used. Come back tomorrow.';show('start');return}S.left--;S.run={streak:0};pick()};
+$('go').onclick=()=>{const n=$('nm').value.trim().replace(/\s+/g,' ');
+  if(n.length<2){$('err').textContent='Please enter your name.';return}
+  if(!/^[6-9]\d{9}$/.test($('ph').value.trim())){$('err').textContent='Please enter a valid 10-digit mobile number.';return}
+  if(!Q.length){$('err').textContent='Questions are still loading. Please try again.';return}
+  $('err').textContent='';$('go').disabled=true;const ph=$('ph').value.trim();sha(ph).then(id=>{user(id);S.name=n.slice(0,40);S.phone=ph;save();begin()}).finally(()=>{$('go').disabled=false})};
+$('again').onclick=begin;
+function board(){
+  $('bD').setAttribute('aria-pressed',mode==='D');$('bA').setAttribute('aria-pressed',mode==='A');
+  const me=mode==='D'?(S.date===day()?S.today:0):S.all,rows=(LB&&LB.date===day()?LB[mode]:[]).map(r=>({...r}));let mine=rows.find(r=>r.id===S.id);
+  if(me&&S.id){if(!mine){mine={id:S.id,n:S.name,s:me};rows.push(mine)}else mine.s=Math.max(mine.s,me)}
+  rows.sort((a,b)=>b.s-a.s);const cut=rows.slice(0,50);if(mine&&rows.indexOf(mine)>49)cut.push(mine);
+  if(G)G.podium(rows.slice(0,3));
+  $('lbt').tBodies[0].innerHTML=cut.map(r=>{const i=rows.indexOf(r);return`<tr class="${i<3?'top ':''}${r===mine?'me':''}"><td>${i+1}</td><td>${esc(r.n)}${r===mine?' (you)':''}</td><td class="num">${r.s}</td></tr>`}).join('')||`<tr><td colspan="3" style="text-align:left;font-size:17px;font-weight:400">${LB?'No streaks yet. Be the first!':'Loading the leaderboard…'}</td></tr>`}
+function openBoard(){show('board');load().then(()=>{if(!$('board').hidden)board()}).catch(()=>{if(!LB&&!$('lbt').querySelector('.me'))$('lbt').tBodies[0].innerHTML='<tr><td>The leaderboard could not load. Please try again.</td></tr>'})}
+$('bD').onclick=()=>{mode='D';board()};$('bA').onclick=()=>{mode='A';board()};
+$('tabP').onclick=()=>show('start');$('tabL').onclick=$('seeL').onclick=openBoard;
+addEventListener('stage3d',()=>{G=window.stage3d||null;if(!G)return;show(['play','over','board'].find(i=>!$(i).hidden)||'start');document.fonts&&document.fonts.load('800 40px Mukta').then(()=>{G.repaint();if(!$('board').hidden)board()})});
+roll();$('nm').value=S.name;$('ph').value=S.phone;show('start');
+// the bank is split into parts; a phone loads one at random, then more as the run goes on
+let left=[...Array(PARTS).keys()].sort(()=>Math.random()-.5),busy=false;
+const part=k=>{left=left.filter(x=>x!==k);return fetch('bank/'+String(k).padStart(2,'0')+'.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{for(const q of d)q.k=k;Q=Q.concat(d)}).catch(e=>{left.push(k);throw e})};
+function more(){if(busy||!left.length)return;busy=true;part(left[0]).catch(()=>{}).then(()=>{busy=false})}
+part(S.run?S.run.k:left[0]).then(()=>{if(S.run)draw();more()}).catch(()=>{$('err').textContent='Questions could not load. Check your internet and reopen the page.'});
+}
+</script>
+<script src="three.min.js"></script><script src="scene.js"></script>
+<script>
+try{ // without WebGL the drawn flame simply stays
+  document.body.classList.add('d3');window.stage3d=makeStage(document.getElementById('gl'),{lost(){document.body.classList.remove('d3');window.stage3d=null}});
+}catch(e){document.body.classList.remove('d3');console.warn('3D off:',e.message)}
+dispatchEvent(new Event('stage3d'));
+</script></body></html>
