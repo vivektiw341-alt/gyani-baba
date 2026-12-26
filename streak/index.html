@@ -57,7 +57,7 @@ label{display:block;font-weight:600;margin:14px 0 4px}input{width:100%;min-heigh
  <label for="ph">Classplus registered mobile number</label><input id="ph" inputmode="numeric" maxlength="10" placeholder="10-digit number">
  <p class="mut">Your number is never shown on the leaderboard.</p>
  <div id="err" role="alert"></div><button class="btn" id="go">Start streak</button>
- <div class="rules"><div><b>+1</b><span>for every correct answer, with explanation and reference</span></div><div><b>45 s</b><span>per question, more for long and clinical ones</span></div><div><b id="att">3</b><span>chances left today</span></div></div>
+ <div class="rules"><div><b>+1</b><span>for every correct answer, with explanation and reference</span></div><div><b>45 s</b><span>per question, more for long and clinical ones</span></div><div><b id="att">1</b><span id="attT">chance a day. A new one opens after midnight</span></div></div>
 </section>
 <style>
 .tags{color:var(--mut);font-size:15px;font-weight:600;margin:16px 0 4px}.q{font-size:20px;line-height:1.45;font-weight:800;margin-bottom:14px}.en{display:block;font-weight:400;color:var(--mut);font-size:.88em}
@@ -80,24 +80,27 @@ table{border-collapse:collapse;width:100%;font-size:16px;font-weight:400;margin:
 </main>
 <script>
 {
-const $=i=>document.getElementById(i),KEY='streak-1',PARTS=10,L='ABCD',MAX=3;
+const $=i=>document.getElementById(i),KEY='streak-1',PARTS=10,L='ABCD',MAX=1;
 const day=()=>new Date(Date.now()+330*6e4).toISOString().slice(0,10); // IST date
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 // scores go to a Google Form; only the sheet's Board tab (names and streaks, no numbers) is published
 const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfpOfygrIhhY0oFOmnL2mEplXMCiVyW8yxTv2DZHLIGay4A-Q/formResponse',
   CSV='https://docs.google.com/spreadsheets/d/e/2PACX-1vQAVYoX28yUacgnCCaQE38jX56JWx-n-_FfQuFP6fvE_5Uda3cY1MBIsst8EvmZCYRrNQ55xmFQFwOb/pub?gid=518596790&single=true&output=csv';
-let S={date:day(),left:MAX,name:'',phone:'',id:'',today:0,all:0,others:{},used:[],run:null},Q=[],tick=0,mode='D';
-try{const o=JSON.parse(localStorage.getItem(KEY));if(o)S={...S,...o}}catch(e){}
+let S={v2:1,date:day(),left:MAX,name:'',phone:'',id:'',today:0,all:0,others:{},used:[],run:null},Q=[],tick=0,mode='D';
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o){S={...S,...o};if(!o.v2){ // saved when there were three chances a day
+  const played=o.left<3||Object.values(o.others||{}).some(x=>x.left<3);S.v2=1;S.left=played&&S.date===day()?0:MAX}}}catch(e){}
 if(S.run&&S.run.k===undefined){S.run=null}
 let G=null; // 3D stage, once ready
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const roll=()=>{if(S.date===day())return;if(S.run){report(S.run.streak,S.date);S.run=null} // a run left open yesterday still counts
-  S.date=day();S.left=MAX;S.today=0;for(const k in S.others)Object.assign(S.others[k],{left:MAX,today:0});save()};
-function user(id){if(id===S.id)return;if(S.id)S.others[S.id]={left:S.left,today:S.today,all:S.all}; // each number has its own chances
-  const o=S.others[id]||{left:MAX,today:0,all:0};S.id=id;S.left=o.left;S.today=o.today;S.all=o.all}
+  S.date=day();S.left=MAX;S.today=0;for(const k in S.others)S.others[k].today=0;save()};
+function user(id){if(id===S.id)return;if(S.id)S.others[S.id]={today:S.today,all:S.all}; // the daily chance belongs to the phone, whatever number is typed
+  const o=S.others[id]||{today:0,all:0};S.id=id;S.today=o.today;S.all=o.all}
 async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('ayurlib|'+t));return[...new Uint8Array(b)].slice(0,8).map(x=>x.toString(16).padStart(2,'0')).join('')}
 function report(n,date){if(!n||!S.id)return;const f=new FormData();f.append('entry.1507692329','d'+date);f.append('entry.2134122701',S.name);f.append('entry.930586537','******'+S.phone.slice(-4));f.append('entry.432776828',S.id);f.append('entry.1140391687',n);fetch(FORM,{method:'POST',mode:'no-cors',body:f,keepalive:true}).catch(()=>{})}
 function parse(t){const R=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'&&t[i+1]==='"'){f+='"';i++}else if(c==='"')q=false;else f+=c}else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);R.push(r);r=[];f=''}else if(c!=='\r')f+=c}r.push(f);R.push(r);return R}
+// extra entries one student made with changed numbers on 26-27 Dec 2026: only the best one is listed; a higher streak later shows again
+const EXTRA={cfc54049d3e03eee:2,'79145bf850f5b646':1,'3d8614555713d6db':3,f1b743a2f5c767ed:2,'1a3664ef804e1c6e':2,'3dac7af14fdabbde':2,'4bb6684b7ae4e5cf':2,a97c5ae7872ff040:1,'9bc30abecdec8cab':4,'7972fbaa6e261c0b':1,d1fff3a54034ac86:2,'17dc09180773a08b':1,'52f4abb2e08aec68':2,'2aa10ce5e46a54e6':6};
 let LB=null; // {D:[],A:[]} from the sheet
 async function load(){const R=parse(await(await fetch(CSV+'&t='+Date.now())).text()).slice(1);
   LB={date:day(),D:R.filter(r=>r[0]==='d'+day()).map(r=>({id:r[1],n:r[2],s:+r[3]})),A:R.filter(r=>r[5]).map(r=>({id:r[5],n:r[6],s:+r[7]}))}}
@@ -124,7 +127,7 @@ function pick(){
 function show(v){for(const i of['start','play','over','board'])$(i).hidden=i!==v;
   const r=v==='play';document.body.classList.toggle('run',r);$('time').hidden=!r;document.querySelector('.tabs').hidden=r;
   $('tabP').setAttribute('aria-selected',v!=='board');$('tabL').setAttribute('aria-selected',v==='board');
-  $('att').textContent=S.left;$('go').disabled=false;const num=+(r?S.run.streak:v==='over'?$('over').dataset.n:S.all);$('fnum').textContent=num;document.body.classList.toggle('brd',v==='board');stage(v,num);
+  $('att').textContent=S.left;$('attT').textContent=S.left?'chance today. The next one opens after midnight':'chances left. The next one opens after midnight';$('go').disabled=false;const num=+(r?S.run.streak:v==='over'?$('over').dataset.n:S.all);$('fnum').textContent=num;document.body.classList.toggle('brd',v==='board');stage(v,num);
   if(v==='board')board();if(r||v==='over')scrollTo(0,0)}
 
 function stage(v,num){if(!G)return;const wide=innerWidth>=700;
@@ -157,18 +160,21 @@ function answer(k){const r=S.run;if(!r||r.phase!=='ask')return;const q=Q.find(x=
 $('next').onclick=()=>{if(S.run.phase==='right'){pick();scrollTo(0,0);return}
   const n=S.run.streak;report(n,S.date);S.run=null;save();roll();$('over').dataset.n=n;
   $('oT').textContent=n?`Your streak: ${n}`:'Your streak ended on the first question';
-  $('oP').textContent=`Best today ${S.today} · All-time best ${S.all} · `+(S.left?`${S.left} ${S.left===1?'chance':'chances'} left today`:'No chances left today. Come back tomorrow.');
+  $('oP').textContent=`Best today ${S.today} · All-time best ${S.all} · `+'Your next chance opens after midnight.';
   $('again').hidden=!S.left;show('over')};
-const begin=()=>{roll();if(!S.left){$('err').textContent='All 3 chances for today are used. Come back tomorrow.';show('start');return}S.left--;S.run={streak:0};pick()};
+const begin=()=>{roll();if(!S.left){$('err').textContent='This phone has already played today. Your next chance opens after midnight.';show('start');return}S.left--;S.run={streak:0};pick()};
 $('go').onclick=()=>{const n=$('nm').value.trim().replace(/\s+/g,' ');
   if(n.length<2){$('err').textContent='Please enter your name.';return}
   if(!/^[6-9]\d{9}$/.test($('ph').value.trim())){$('err').textContent='Please enter a valid 10-digit mobile number.';return}
   if(!Q.length){$('err').textContent='Questions are still loading. Please try again.';return}
-  $('err').textContent='';$('go').disabled=true;const ph=$('ph').value.trim();sha(ph).then(id=>{user(id);S.name=n.slice(0,40);S.phone=ph;save();begin()}).finally(()=>{$('go').disabled=false})};
+  $('err').textContent='';$('go').disabled=true;const ph=$('ph').value.trim();roll();if(!S.left){begin();$('go').disabled=false;return}
+  const soon=new Promise(k=>setTimeout(k,3000));sha(ph).then(async id=>{await Promise.race([load().catch(()=>{}),soon]);
+    if(LB&&LB.date===day()&&LB.D.some(x=>x.id===id)){$('err').textContent='This number has already played today. Come back after midnight.';return} // same number on another phone
+    user(id);S.name=n.slice(0,40);S.phone=ph;save();begin()}).finally(()=>{$('go').disabled=false})};
 $('again').onclick=begin;
 function board(){
   $('bD').setAttribute('aria-pressed',mode==='D');$('bA').setAttribute('aria-pressed',mode==='A');
-  const me=mode==='D'?(S.date===day()?S.today:0):S.all,rows=(LB&&LB.date===day()?LB[mode]:[]).map(r=>({...r}));let mine=rows.find(r=>r.id===S.id);
+  const me=mode==='D'?(S.date===day()?S.today:0):S.all,rows=(LB&&LB.date===day()?LB[mode]:[]).filter(r=>r.id===S.id||!(r.s<=EXTRA[r.id])).map(r=>({...r}));let mine=rows.find(r=>r.id===S.id);
   if(me&&S.id){if(!mine){mine={id:S.id,n:S.name,s:me};rows.push(mine)}else mine.s=Math.max(mine.s,me)}
   rows.sort((a,b)=>b.s-a.s);const cut=rows.slice(0,50);if(mine&&rows.indexOf(mine)>49)cut.push(mine);
   if(G)G.podium(rows.slice(0,3));
