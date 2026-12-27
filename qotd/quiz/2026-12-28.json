@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-28",
+  "day": 23,
+  "questions": [
+    {
+      "subject": "रसशास्त्र",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): धान्याभ्रक निर्माण में शोधित अभ्रक चूर्ण के साथ उसका 1/4 भाग शालि धान्य मिलाकर, कम्बल/स्थूल वस्त्र की पोटली में बाँधकर काञ्जी में भिगोया और हाथ से मर्दन किया जाता है।\nAssertion (A): For Dhanyabhraka, purified Abhraka powder is mixed with 1/4 part Shali dhanya, tied in a blanket/coarse cloth bundle, soaked in Kanji and rubbed by hand.\nकारण (R): धान्याभ्रक का उद्देश्य अभ्रक के सूक्ष्म कणों को पृथक् कर उसे मारण हेतु सुगम बनाना है, जिससे भस्म शीघ्र बनती है।\nReason (R): Dhanyabhraka separates the fine particles of Abhraka and makes it easier to incinerate, so bhasma forms quickly.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "धान्याभ्रक में अभ्रक का 1/4 भाग शालि (धान्य) मिलाकर पोटली को काञ्जी में भिगोकर मर्दन करते हैं; पोटली से छनकर निकले सूक्ष्म, बालुकासम कण 'धान्याभ्रक' हैं। अभ्रक के पत्र स्वभावतः दृढ़ व परतदार होते हैं, अतः धान्याभ्रक करने से वे सूक्ष्म होकर शीघ्र मारित होते हैं — इसलिए R, A की सही व्याख्या है।\nIn Dhanyabhraka, 1/4 part paddy is added, the bundle is soaked in kanji and rubbed; the fine grains that ooze out are Dhanyabhraka. Since mica sheets are tough and layered, this step makes them fine and easy to incinerate — so R correctly explains A.\n\nसम्बन्धित विषय —\n• अभ्रक के वर्ण-भेद से 4 प्रकार: श्वेत, रक्त, पीत, कृष्ण; कृष्ण अभ्रक औषधार्थ श्रेष्ठ।\n• अग्नि-सम्पर्क से व्यवहार-भेद से 4 प्रकार: पिनाक, दर्दुर (मण्डूक), नाग, वज्र — वज्र अभ्रक श्रेष्ठ।\n• अशुद्ध अभ्रक: पिनाक से महाकुष्ठ, दर्दुर से मृत्यु/अश्मरी, नाग से भगन्दर आदि।\n• सामान्य शोधन: अभ्रक को तप्त कर काञ्जी, गोमूत्र, त्रिफला क्वाथ या दुग्ध में निषेचन।\n• क्रम: शोधन → धान्याभ्रक → मारण → अमृतीकरण (त्रिफला क्वाथ + गोघृत) → लोहितीकरण।\n• सम्यक् अभ्रक भस्म की परीक्षा: निश्चन्द्र (चन्द्रिका रहित — चमक न हो)।\n• रासायनिक रूप: अभ्रक = Mica (Biotite — काला अभ्रक, Muscovite — श्वेत)।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (र.र.स. 2): अभ्रक को 'महारस' वर्ग में रखा; वज्र अभ्रक को रसायन हेतु श्रेष्ठ कहा।\n• रसतरङ्गिणी (र.त. 10): धान्याभ्रक विधि — 1/4 शालि धान्य, कम्बल में पोटली, काञ्जी में भिगोकर मर्दन।\n• आयुर्वेद प्रकाश व रसेन्द्रसारसंग्रह: निश्चन्द्र भस्म को ही प्रयोग योग्य माना; सचन्द्र भस्म को रोगकारक।\nSummary: Dhanyabhraka = Abhraka + 1/4 Shali in a cloth bundle, soaked in kanji and rubbed — makes marana easy; A and R true, R explains A.",
+      "ref": "रसतरङ्गिणी 10; र.र.स. 2"
+    },
+    {
+      "subject": "Modern · PSM",
+      "type": "One-liner",
+      "q": "गर्भनिरोधक विधि की प्रभावशीलता (failure rate) मापने हेतु प्रयुक्त 'Pearl index' किस रूप में व्यक्त किया जाता है?\nThe 'Pearl index', used to measure the failure rate of a contraceptive method, is expressed as?",
+      "options": [
+        "प्रति 1000 जीवित जन्म पर गर्भधारण\nPregnancies per 1000 live births",
+        "प्रति 100 विवाहित दम्पतियों में गर्भनिरोधक उपयोगकर्ता\nContraceptive users per 100 eligible couples",
+        "प्रति 100 woman-years of exposure पर गर्भधारण (failures)\nPregnancies (failures) per 100 woman-years of exposure",
+        "प्रति 1000 स्त्रियों (15-49 वर्ष) पर जीवित जन्म\nLive births per 1000 women aged 15-49"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "Pearl index = प्रति 100 woman-years (HWY) of exposure पर होने वाले अनचाहे गर्भ (failures)। सूत्र: (कुल accidental pregnancies × 1200) ÷ (exposure के कुल महीने)। Index जितना कम, विधि उतनी प्रभावी।\nPearl index = failures per 100 woman-years of exposure = (total accidental pregnancies × 1200) ÷ total months of exposure. Lower the index, more effective the method.\n\nसम्बन्धित विषय —\n• Formula में 1200 = 100 women × 12 months; यदि menstrual cycles में गिनें तो 1300 (13 cycles/वर्ष)।\n• Pearl index की कमी: समय के साथ failure rate घटता है, अतः लम्बी अवधि में index कम आता है — इसलिए Life-table analysis अधिक श्रेष्ठ माना जाता है।\n• Couple Protection Rate (CPR) = eligible couples में से प्रभावी रूप से सुरक्षित दम्पतियों का प्रतिशत।\n• General Fertility Rate = प्रति 1000 स्त्रियाँ (15-49 वर्ष) पर जीवित जन्म।\n• सबसे कम failure — implants व vasectomy/tubectomy; सबसे अधिक — natural methods।\n\nअन्य high-yield तथ्य —\n• Cu-T 380A प्रभावी अवधि ~10 वर्ष; Cu-T 375 ~5 वर्ष।\n• Emergency contraception: Levonorgestrel 1.5 mg, 72 घंटे के भीतर।\n• Centchroman (Chhaya/Saheli) — non-steroidal, साप्ताहिक गोली (पहले 3 माह सप्ताह में दो बार)।\nSummary: Pearl index = failures per 100 woman-years (HWY).",
+      "ref": "Park's Textbook of PSM"
+    },
+    {
+      "subject": "पञ्चकर्म · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 55 वर्षीय वात प्रकृति के पुरुष को कई माह से तीव्र अनिद्रा (जागरण), नासा व मुख का शोष, शिर में दारुण वेदना तथा शिर की त्वचा में सुप्ति है। वैद्य ने अष्टांग हृदय अनुसार मूर्धतैल के सबसे बलवान प्रकार का निर्णय लिया।\nPassage: A 55-year-old Vata-prakriti man has severe insomnia for months, dryness of nose and mouth, severe headache and numbness of the scalp. The physician chooses the most potent form of Murdhataila as per Ashtanga Hridaya.\n\n1. उपयुक्त मूर्धतैल प्रकार?\nSuitable type of Murdhataila?\n2. वात रोग में तैल धारण काल?\nDuration of retaining oil in Vata disease?\n3. कफ रोग में तैल धारण काल?\nDuration of retaining oil in Kapha disease?\n4. शिर पर बाँधे जाने वाले चर्मपट्ट की चौड़ाई?\nWidth of the leather strap tied around the head?\n\n| सूची (List) |\n|---|\n| a. 10,000 मात्रा (10,000 matra) |\n| b. 12 अंगुल (12 angula) |\n| c. शिरोबस्ति (Shirobasti) |\n| d. 6,000 मात्रा (6,000 matra) |",
+      "options": [
+        "1-c, 2-d, 3-a, 4-b",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-b, 2-a, 3-d, 4-c",
+        "1-c, 2-a, 3-b, 4-d"
+      ],
+      "ans": 1,
+      "shloka": "नेत्रस्तम्भे च बस्तिस्तु प्रसुप्त्यर्दितजागरे।\nनासास्यशोषे तिमिरे शिरोरोगे च दारुणे॥\nऊर्ध्वं केशभुवो यावदङ्गुलं धारयेच्च तम्।\nआवक्त्रनासिकोत्क्लेदाद्दशाष्टौ षट् चलादिषु॥",
+      "exp": "प्रसुप्ति, अर्दित, जागर (अनिद्रा), नासा-आस्य शोष, तिमिर व दारुण शिरोरोग — ये शिरोबस्ति के संकेत हैं। तैल को केशभूमि से एक अंगुल ऊपर तक भरकर मुख-नासा से उत्क्लेद (स्राव) आने तक, अथवा वात में 10,000, पित्त में 8,000, कफ में 6,000 मात्राकाल तक धारण करें। चर्मपट्ट 12 अंगुल चौड़ा, शिर की परिधि के समान होता है।\nProsupti, Ardita, insomnia, dryness of nose-mouth, Timira and severe headache are indications of Shirobasti. Oil (1 angula above the scalp) is held till secretion appears from mouth/nose, or for 10,000 / 8,000 / 6,000 matra in Vata / Pitta / Kapha. The leather strap is 12 angula wide.\n\nसम्बन्धित विषय —\n• मूर्धतैल के 4 प्रकार (उत्तरोत्तर बलवान): शिरोऽभ्यङ्ग, शिरःसेक (परिषेक/धारा), शिरःपिचु, शिरोबस्ति।\n• स्वस्थ व्यक्ति में शिरोबस्ति धारण काल: 1,000 मात्रा।\n• विधि: शुद्ध (शोधित), अभ्यक्त व स्विन्न रोगी को सायंकाल जानु-सम ऊँचे मृदु पीठ पर बिठाएँ; गो/महिष चर्मपट्ट कर्ण के ऊपर बाँधें, ललाट पर वस्त्र-वेष्टन; सन्धियों को माष कल्क से लेप कर बन्द करें; फिर कोष्ण सिद्ध तैल डालें।\n• पश्चात् कर्म: तैल निकालकर स्कन्ध, ग्रीवा आदि का मर्दन व सुखोष्ण जल से स्नान।\n• शिरोऽभ्यङ्ग — रौक्ष्य, कण्डू, मल में; शिरःसेक — अरुंषिका, शिरस्तोद, दाह, पाक, व्रण में; शिरःपिचु — केशशात, स्फुटन, धूमायन में।\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 22/23-30): मूर्धतैल के 4 प्रकार, शिरोबस्ति की विधि व धारण काल (दश-अष्ट-षट् सहस्र मात्रा)।\n• चरक (च.सू. 5): नित्य मूर्धतैल से शिरःशूल, खालित्य, पालित्य, केशपतन नहीं होते; इन्द्रियाँ प्रसन्न होती हैं व सुखनिद्रा आती है।\n• सुश्रुत (सु.चि. 24): शिरोऽभ्यङ्ग को दिनचर्या का अंग बताया — शिरोरोग, केश व इन्द्रियों हेतु हितकर।\nSummary: Insomnia + nasal/oral dryness + severe headache → Shirobasti; Vata 10,000 / Pitta 8,000 / Kapha 6,000 / healthy 1,000 matra; strap 12 angula.",
+      "ref": "अ.हृ.सू. 22/26-30"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "One-liner",
+      "q": "आचार्य चरक द्वारा वर्णित सात प्रमेह पिडिकाओं में निम्न में से कौन-सी सम्मिलित नहीं है?\nWhich of the following is NOT among the seven Prameha Pidakas described by Charaka?",
+      "options": [
+        "सर्षपी\nSarshapi",
+        "विनता\nVinata",
+        "विद्रधि\nVidradhi",
+        "पुत्रिणी\nPutrini"
+      ],
+      "ans": 3,
+      "shloka": "दशाष्टौ च क्षयाः सप्त पिडका माधुमेहिकाः।",
+      "exp": "चरक ने सूत्रस्थान 17 में 7 प्रमेह (माधुमेहिक) पिडिकाएँ बताईं — शराविका, कच्छपिका, जालिनी, सर्षपी, अलजी, विनता और विद्रधि। पुत्रिणी, मसूरिका व विदारिका सुश्रुत/वाग्भट की सूची में हैं, चरक में नहीं।\nCharaka (Su. 17) lists 7 pidakas — Sharavika, Kacchapika, Jalini, Sarshapi, Alaji, Vinata and Vidradhi. Putrini, Masurika and Vidarika are in Sushruta/Vagbhata's list, not Charaka's.\n\nसम्बन्धित विषय —\n• कियन्तःशिरसीय अध्याय की संख्याएँ: शिरोरोग 5, हृद्रोग 5, दोषविकल्प 62, क्षय 18, प्रमेह पिडिका 7।\n• शराविका, कच्छपिका, जालिनी — कफ-मेद की अधिकता से, अत्यन्त कष्टकारी (दुःसह)।\n• सर्षपी, अलजी, विनता, विद्रधि — पित्त प्रधान, अल्प मेद वालों में; अपेक्षाकृत साध्य।\n• मर्म, अंस, गुद, हस्त, स्तन, सन्धि व पाद में हुई पिडिका वाला प्रमेही कष्टसाध्य/असाध्य।\n• पिडिका प्रमेह के बिना भी मेदोदुष्टि से हो सकती है, पर प्रमेह के पूर्ण विकसित होने तक प्रायः प्रकट नहीं होती।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 17/82-89): 7 पिडिकाएँ।\n• सुश्रुत (सु.नि. 6): 10 पिडिकाएँ — शराविका, सर्षपिका, कच्छपिका, जालिनी, विनता, पुत्रिणी, मसूरिका, अलजी, विदारिका, विद्रधिका।\n• वाग्भट (अ.हृ.नि. 10): सुश्रुत के समान 10 पिडिकाएँ।\nSummary: Charaka — 7 pidakas (with Vidradhi); Putrini, Masurika, Vidarika are added by Sushruta & Vagbhata (total 10).",
+      "ref": "च.सू. 17/82-89"
+    },
+    {
+      "subject": "शालाक्य तन्त्र",
+      "type": "Match the following",
+      "q": "सुश्रुत के अनुसार अक्षि-तर्पण में घृत धारण काल (मात्राकाल) का सही मिलान कीजिए —\nMatch the retention time of ghee in Akshi-tarpana as per Sushruta —\n\n| सूची-I (List-I) | सूची-II (List-II) |\n|---|---|\n| 1. स्वस्थ नेत्र (Healthy eye) | a. 1000 मात्रा (1000 matra) |\n| 2. कफज नेत्ररोग (Kaphaja eye disease) | b. 800 मात्रा (800 matra) |\n| 3. पित्तज नेत्ररोग (Pittaja eye disease) | c. 500 मात्रा (500 matra) |\n| 4. वातज नेत्ररोग (Vataja eye disease) | d. 600 मात्रा (600 matra) |",
+      "options": [
+        "1-c, 2-b, 3-d, 4-a",
+        "1-d, 2-c, 3-b, 4-a",
+        "1-c, 2-d, 3-b, 4-a",
+        "1-c, 2-d, 3-a, 4-b"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "सुश्रुत (उत्तरतन्त्र 18) अनुसार तर्पण में घृत को स्वस्थ नेत्र में 500, कफज में 600, पित्तज में 800 और वातज रोग में 1000 मात्रा उच्चारण-काल तक धारण करना चाहिए — वात में सबसे अधिक, क्योंकि रूक्षता दूर करने हेतु अधिक स्नेह-सम्पर्क चाहिए।\nAs per Sushruta (Ut. 18), ghee is retained for 500 matra in a healthy eye, 600 in Kaphaja, 800 in Pittaja and 1000 in Vataja disease — longest in Vata, which needs maximum unctuous contact.\n\nसम्बन्धित विषय —\n• विधि: वातरहित स्थान में रोगी को उत्तान लिटाकर नेत्र के चारों ओर माष (उड़द) पिष्टि की 2 अंगुल ऊँची पाली; उसमें सुखोष्ण घृत (घृतमण्ड) पलकों के रोम तक भरें; रोगी नेत्र खोलता-बन्द करता रहे।\n• अवधि: 1, 3 या 5 दिन लगातार।\n• सम्यक् तर्पण: सुखपूर्वक निद्रा व जागरण, स्राव का रुकना, स्पष्ट दृष्टि, नेत्र में लघुता व व्याधि-शान्ति।\n• अतितर्पण: गुरुता, आविलता, अति-स्निग्धता, अश्रुस्राव, कण्डू, उपदेह; हीन तर्पण: रूक्षता, आविलता, अश्रुस्राव, प्रकाश-असहिष्णुता।\n• तर्पण के बाद अपाङ्ग से घृत निकालकर यव-पिष्ट से स्वेद/शोधन और कफनाशक धूमपान।\n• क्रियाकल्प (सुश्रुत): तर्पण, पुटपाक, सेक, आश्च्योतन, अञ्जन — 5।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.उ. 18): दोषानुसार 500/600/800/1000 मात्रा; कुछ आचार्यों ने अधिष्ठान-भेद (सन्धि, वर्त्म, शुक्ल, कृष्ण, दृष्टि) से भिन्न धारण-काल बताए।\n• गयदास: वात, पित्त, कफ प्राधान्य में क्रमशः 1, 3, 5 दिन; जेज्जट: अल्प, मध्य, तीव्र व्याधि में क्रमशः 1, 3, 5 दिन।\n• वाग्भट (अ.हृ.सू. 24): तर्पण व पुटपाक की विधि, अधिष्ठान-भेद से धारण-काल।\n• शार्ङ्गधर (उ.ख. 13): क्रियाकल्प 7 — सेक, आश्च्योतन, पिण्डी, बिडालक, तर्पण, पुटपाक, अञ्जन।\nSummary: Sushruta tarpana — healthy 500, Kapha 600, Pitta 800, Vata 1000 matra; done for 1/3/5 days.",
+      "ref": "सु.उ. 18"
+    },
+    {
+      "subject": "अगद तन्त्र",
+      "type": "Statement based",
+      "q": "विष के वेगों के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding the stages (Vega) of poison —\nकथन 1: चरक ने मनुष्य में विष के 8 वेग बताए हैं।\nStatement 1: Charaka describes 8 vegas of poison in humans.\nकथन 2: चरक के अनुसार विष 10 गुणों वाला है तथा उसकी चिकित्सा 24 उपक्रमों से होती है।\nStatement 2: As per Charaka, poison has 10 gunas and is treated by 24 upakramas.\nकथन 3: सुश्रुत ने स्थावर विष के 7 वेग बताए हैं।\nStatement 3: Sushruta describes 7 vegas of Sthavara visha.\nकथन 4: चरक के अनुसार पशुओं में विष के 3 तथा पक्षियों में 4 वेग होते हैं।\nStatement 4: As per Charaka, animals show 3 and birds show 4 vegas of poison.",
+      "options": [
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 1 और 3\nOnly 1 and 3",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "सभी कथन सही\nAll statements are correct"
+      ],
+      "ans": 0,
+      "shloka": "अष्टवेगं दशगुणं चतुर्विंशत्युपक्रमम्।",
+      "exp": "चरक ने विष को 'अष्टवेग, दशगुण, चतुर्विंशति उपक्रम' कहा (च.चि. 23)। सुश्रुत ने स्थावर विष के 7 वेग बताए (सु.क. 2)। कथन 4 उल्टा है — चरक अनुसार पशुओं में 4 और पक्षियों में 3 वेग होते हैं।\nCharaka calls poison 'eight-staged, ten-propertied, treated by 24 measures' (Ch.Chi. 23). Sushruta gives 7 vegas of Sthavara visha (Su.Ka. 2). Statement 4 is reversed — animals 4, birds 3 vegas.\n\nसम्बन्धित विषय —\n• चरक के 8 वेग: 1 — रस दुष्टि (तृष्णा, मोह, दन्तहर्ष, प्रसेक, वमन, क्लम); 2 — रक्त दुष्टि (वैवर्ण्य, भ्रम, वेपथु, मूर्च्छा, श्वास); 3 — मांस दुष्टि (मण्डल, कण्डू, श्वयथु, कोठ); 4 — वातादि दोष प्रकोप (दाह, छर्दि, अङ्गशूल, मूर्च्छा); 5 — नील/तमः दर्शन; 6 — हिक्का; 7 — स्कन्धभङ्ग; 8 — मरण।\n• विष के 10 गुण: लघु, रूक्ष, आशु, विशद, व्यवायी, तीक्ष्ण, विकाशी, सूक्ष्म, उष्ण, अनिर्देश्य रस — ये ओज के 10 गुणों के विपरीत हैं।\n• 24 उपक्रम: मन्त्र, अरिष्टा बन्धन, उत्कर्तन, निष्पीडन, चूषण, अग्नि, परिषेक, अवगाह, रक्तमोक्षण, वमन, विरेचन ... अन्तिम — मृतसञ्जीवन।\n• सुश्रुत: स्थावर विष के 10 अधिष्ठान; सर्प विष (दर्वीकर आदि) के भी 7 वेग।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 23/15-23): मनुष्य 8, पशु 4, पक्षी 3 वेग।\n• सुश्रुत (सु.क. 2 व 4): स्थावर विष व सर्प विष दोनों के 7 वेग (7 धातुओं के क्रम से)।\n• वाग्भट (अ.हृ.उ. 35-36): स्थावर व जङ्गम विष के वेग-लक्षण व प्रत्येक वेग की चिकित्सा।\nSummary: Charaka — 8 vegas (animals 4, birds 3), 10 gunas, 24 upakramas; Sushruta — 7 vegas.",
+      "ref": "च.चि. 23/6-7, 15-23; सु.क. 2"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "35 वर्षीय पुरुष की त्वचा पर दो वर्षों से अनेक श्वेत चकत्ते (श्वित्र) हैं। चकत्ते आपस में मिलकर बड़े हो गए हैं और उन पर उगे रोम लाल वर्ण के हो गए हैं। आचार्य चरक के अनुसार इसका साध्यासाध्यत्व क्या है?\nA 35-year-old man has many white patches (Shvitra) for two years. The patches have fused together and the hairs over them have turned red. What is the prognosis as per Charaka?",
+      "options": [
+        "सुखसाध्य — क्योंकि केवल त्वचा (रस) गत है\nEasily curable — confined to skin (Rasa)",
+        "कृच्छ्रसाध्य — शोधन व लेप से साध्य\nCurable with difficulty — by Shodhana and Lepa",
+        "याप्य — केवल रसायन से नियन्त्रित\nPalliable — controlled only by Rasayana",
+        "असाध्य — परस्पर अभिन्न, बहु, रक्तलोम और वर्षगण से उत्पन्न\nIncurable — fused, many, red-haired and of more than a year's duration"
+      ],
+      "ans": 3,
+      "shloka": "यत् परस्परतोऽभिन्नं बहु यद्रक्तलोमवत्।\nयच्च वर्षगणोत्पन्नं तच्छ्वित्रं नैव सिध्यति॥",
+      "exp": "चरक के अनुसार जो श्वित्र परस्पर मिला हुआ (अभिन्न), बहुत, रक्तलोम युक्त और वर्षों पुराना हो, वह सिद्ध नहीं होता। इस रोगी में ये सभी लक्षण हैं, अतः असाध्य।\nCharaka: Shvitra that is fused, extensive, with red hairs and of more than a year's duration does not get cured. All these features are present here — incurable.\n\nसम्बन्धित विषय —\n• साध्य श्वित्र (च.चि. 7/176): अरक्तलोम, तनु (पतला), पाण्डु, नातिचिरोत्थित (नया), मध्य में उभरा हुआ।\n• पर्याय: दारुण, चारुण, किलास — प्रायः त्रिदोषज।\n• धातु-भेद से वर्ण: रक्ताश्रित — रक्त; मांसाश्रित — ताम्र; मेदाश्रित — श्वेत; उत्तरोत्तर गुरु (कठिन)।\n• हेतु (च.चि. 7/177): वचांसि अतथ्यानि (असत्य), कृतघ्नता, देव-निन्दा, गुरु-धर्षण, पापकर्म, पूर्वकृत कर्म, विरुद्ध अन्न।\n• चिकित्सा: स्नेहन के बाद मलपू (काकोदुम्बरिका) रस + गुड़ से विरेचन; स्फोट होने पर भेदन; बाकुची (अवल्गुज) बीज आदि के लेप; शोधन, रक्तमोक्षण व सक्तु आदि रूक्ष आहार।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 7/173-177): 3 पर्याय, धातुगत वर्ण, साध्यासाध्य व हेतु।\n• वाग्भट (अ.हृ.नि. 14): गुह्य, पाणितल व ओष्ठ में हुआ श्वित्र नया होने पर भी वर्जनीय।\n• सुश्रुत (सु.नि. 5): किलास को त्वग्गत और अपरिस्रावी बताया — यही कुष्ठ से भेद है।\nSummary: Fused + many + red hairs + chronic (>1 year) Shvitra = incurable as per Charaka.",
+      "ref": "च.चि. 7/175-176"
+    },
+    {
+      "subject": "Modern · Pharmacology",
+      "type": "Clinical",
+      "q": "25 वर्षीय युवक को 10 मिनट से लगातार generalised tonic-clonic दौरे पड़ रहे हैं और बीच में होश नहीं आया (status epilepticus)। Airway सुरक्षित है और IV line लगी है। प्रथम-पंक्ति (first-line) औषधि क्या है?\nA 25-year-old has continuous generalised tonic-clonic seizures for 10 minutes without regaining consciousness (status epilepticus). Airway is secured and IV access is available. What is the first-line drug?",
+      "options": [
+        "IV Phenytoin 20 mg/kg\nIV Phenytoin 20 mg/kg",
+        "IV Lorazepam 0.1 mg/kg\nIV Lorazepam 0.1 mg/kg",
+        "Oral Carbamazepine\nOral Carbamazepine",
+        "IV Thiopentone general anaesthesia\nIV Thiopentone general anaesthesia"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "Status epilepticus में प्रथम-पंक्ति औषधि Benzodiazepine है — IV Lorazepam 0.1 mg/kg (अधिकतम 4 mg/dose) सर्वोत्तम (दीर्घ anticonvulsant प्रभाव)। IV line न हो तो IM Midazolam या rectal/IV Diazepam।\nFirst-line in status epilepticus is a benzodiazepine — IV Lorazepam 0.1 mg/kg (max 4 mg/dose) is preferred. Without IV access, IM Midazolam or rectal Diazepam.\n\nसम्बन्धित विषय —\n• क्रम: 0-5 min — ABC, glucose जाँच (hypoglycaemia में IV dextrose; alcoholic में पहले thiamine); 5-20 min — benzodiazepine; 20-40 min — Fosphenytoin/Phenytoin 20 mg/kg, Valproate 40 mg/kg या Levetiracetam 60 mg/kg; refractory — Midazolam/Propofol/Thiopentone infusion व ICU।\n• Phenytoin: glucose वाले fluid में नहीं (precipitate); तेज़ infusion से hypotension व arrhythmia; ECG monitoring।\n• Operational definition: ≥5 मिनट लगातार दौरा, या दो दौरों के बीच होश न आना।\n• Eclampsia के दौरों में — Magnesium sulphate।\n• Absence seizure — Ethosuximide/Valproate; Infantile spasm — ACTH/Vigabatrin (tuberous sclerosis में)।\n• Carbamazepine absence व myoclonic दौरों को बढ़ा सकता है।\nSummary: Status epilepticus → IV Lorazepam first, then Fosphenytoin/Valproate/Levetiracetam.",
+      "ref": "KD Tripathi — Essentials of Medical Pharmacology; Harrison's Principles of Internal Medicine"
+    },
+    {
+      "subject": "कौमारभृत्य",
+      "type": "श्लोक आधारित",
+      "q": "\"सुवर्णप्राशनं ह्येतन्मेधाग्निबलवर्धनम्। ... षड्भिर्मासैः ____ सुवर्णप्राशनाद्भवेत्॥\" — काश्यप के अनुसार 6 मास तक सुवर्णप्राशन कराने से बालक क्या बनता है?\n\"Suvarnaprashana ... shadbhir masaih ____\" — As per Kashyapa, what does a child become after 6 months of Suvarnaprashana?",
+      "options": [
+        "परममेधावी\nParama-medhavi (extremely intelligent)",
+        "व्याधिभिर्न धृष्यते\nUnaffected by diseases",
+        "श्रुतधर\nShrutadhara (retains whatever is heard)",
+        "दीर्घायु\nDirghayu (long-lived)"
+      ],
+      "ans": 2,
+      "shloka": "सुवर्णप्राशनं ह्येतन्मेधाग्निबलवर्धनम्।\nआयुष्यं मङ्गलं पुण्यं वृष्यं वर्ण्यं ग्रहापहम्॥\nमासात् परममेधावी व्याधिभिर्न च धृष्यते।\nषड्भिर्मासैः श्रुतधरः सुवर्णप्राशनाद्भवेत्॥",
+      "exp": "काश्यप के लेहाध्याय अनुसार एक मास सुवर्णप्राशन से बालक परममेधावी होता है और व्याधियों से पीड़ित नहीं होता; छह मास में वह श्रुतधर (जो सुने उसे धारण करने वाला) बन जाता है।\nAs per Kashyapa (Lehadhyaya), after 1 month the child becomes extremely intelligent and resistant to diseases; after 6 months he becomes Shrutadhara — able to retain whatever he hears.\n\nसम्बन्धित विषय —\n• विधि: पूर्वाभिमुख होकर स्वच्छ शिला पर थोड़े जल के साथ सुवर्ण घिसकर, मधु व घृत में मिलाकर बालक को चटाना।\n• सुवर्णप्राशन के गुण: मेधा, अग्नि, बल वर्धन; आयुष्य, मङ्गल, पुण्य, वृष्य, वर्ण्य, ग्रहापह।\n• वर्तमान प्रचलन: पुष्य नक्षत्र के दिन सुवर्णप्राशन संस्कार।\n• काश्यप ने लेहन हेतु अनेक घृत-योग बताए (जैसे ब्राह्मी घृत, कल्याणक घृत आदि)।\n• चरक जातकर्म (च.शा. 8): जन्म के बाद मन्त्रपूत मधु-सर्पि का प्राशन, फिर स्तनपान।\n\nविभिन्न आचार्यों का मत —\n• काश्यप (का.सं.सू. लेहाध्याय): सुवर्णप्राशन — 1 मास में परममेधावी, 6 मास में श्रुतधर।\n• सुश्रुत (सु.शा. 10): जातमात्र शिशु हेतु सुवर्णचूर्ण युक्त लेह (जैसे सुवर्णचूर्ण + कुष्ठ + वचा + मधु + घृत) — मेधा व आयु हेतु।\n• वाग्भट (अ.हृ.उ. 1): जातमात्र बालक को मधु-घृत के साथ सुवर्ण आदि मेध्य द्रव्यों का प्राशन।\nSummary: Suvarnaprashana — 1 month: Parama-medhavi & disease-free; 6 months: Shrutadhara.",
+      "ref": "का.सं.सू. लेहाध्याय"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Statement based",
+      "q": "शतावरी के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Shatavari —\nकथन 1: शतावरी मधुर-तिक्त रस, गुरु-स्निग्ध गुण, शीत वीर्य और मधुर विपाक वाली है।\nStatement 1: Shatavari is Madhura-Tikta in rasa, Guru-Snigdha in guna, Sheeta in virya and Madhura in vipaka.\nकथन 2: यह शुक्र व स्तन्य वर्धक तथा रसायन है।\nStatement 2: It increases semen and breast milk and is a Rasayana.\nकथन 3: इसका मुख्य प्रयोज्याङ्ग पत्र (पत्ती) है।\nStatement 3: Its main useful part is the leaf.\nकथन 4: चरक के वयःस्थापन महाकषाय में 'अतिरसा' (शतावरी) सम्मिलित है।\nStatement 4: Charaka's Vayahsthapana Mahakashaya includes 'Atirasa' (Shatavari).",
+      "options": [
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 1, 2 और 4\nOnly 1, 2 and 4",
+        "केवल 2 और 4\nOnly 2 and 4",
+        "सभी कथन सही\nAll statements are correct"
+      ],
+      "ans": 1,
+      "shloka": "शतावरी गुरुः शीता तिक्ता स्वाद्वी रसायनी।\nमेधाग्निपुष्टिदा स्निग्धा नेत्र्या गुल्मातिसारजित्॥\nशुक्रस्तन्यकरी बल्या वातपित्तास्रशोथजित्॥",
+      "exp": "शतावरी मधुर-तिक्त, गुरु-स्निग्ध, शीतवीर्य, मधुर विपाक, वातपित्तशामक, रसायन, शुक्रल व स्तन्यजनन है। इसका प्रयोज्याङ्ग कन्दवत् मूल (tuberous root) है, पत्र नहीं — अतः कथन 3 गलत। चरक के वयःस्थापन महाकषाय में 'अतिरसा' (चक्रपाणि — शतावरी) है।\nShatavari is sweet-bitter, heavy-unctuous, cold, sweet vipaka, Vata-Pitta pacifying, Rasayana, Shukrala and galactagogue. The part used is the tuberous root, not leaf — statement 3 is false. 'Atirasa' (Shatavari per Chakrapani) is in Vayahsthapana.\n\nसम्बन्धित विषय —\n• Botanical: Asparagus racemosus Willd.; Family: Asparagaceae (पूर्व में Liliaceae)।\n• पर्याय: शतावरी, वरी, नारायणी, शतवीर्या, बहुसुता, अभीरु, शतपदी।\n• महाशतावरी — Asparagus sarmentosus (भावप्रकाश: मेध्या, हृद्या, रसायनी, अर्श-ग्रहणी-नेत्ररोग नाशक)।\n• मुख्य योग: शतावरी घृत, शतावरी गुड, नारायण तैल (शतावरी स्वरस), फल घृत।\n• मात्रा: चूर्ण 3-6 g; स्वरस 10-20 ml।\n• चरक बल्य महाकषाय में भी 'अतिरसा' है; मधुर स्कन्ध में भी।\n\nविभिन्न आचार्यों का मत —\n• भावप्रकाश (भा.प्र.नि. गुडूच्यादि वर्ग): शतावरी के गुण — गुरु, शीत, तिक्त, स्वादु, रसायनी, शुक्रस्तन्यकरी, वातपित्तास्रशोथजित्।\n• चरक (च.सू. 4): अतिरसा — बल्य व वयःस्थापन महाकषाय; चक्रपाणि ने अतिरसा = शतावरी कहा।\n• राजनिघण्टु/धन्वन्तरि निघण्टु: शतावरी को वृष्य व रसायन श्रेष्ठ।\nSummary: Shatavari — madhura-tikta, sheeta, madhura vipaka, rasayana, shukra-stanya vardhaka; root is used; 'Atirasa' in Vayahsthapana. Statements 1, 2, 4 correct.",
+      "ref": "भा.प्र.नि. गुडूच्यादि वर्ग; च.सू. 4"
+    }
+  ]
+}
