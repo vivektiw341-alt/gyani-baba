@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-29",
+  "day": 24,
+  "questions": [
+    {
+      "subject": "रसशास्त्र",
+      "type": "Statement based",
+      "q": "हरताल (Haritala) के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Haritala (Orpiment) —\nकथन 1: स्तर रहित, ढेले के रूप में मिलने वाला पिण्ड हरताल औषधि प्रयोग हेतु श्रेष्ठ माना गया है।\nStatement 1: Pinda Haritala, found in lumps without layers, is considered best for medicinal use.\nकथन 2: हरताल का शोधन दोला यन्त्र में कूष्माण्ड स्वरस अथवा चूर्णोदक (चूने का जल) में स्वेदन द्वारा किया जाता है।\nStatement 2: Shodhana of Haritala is done by swedana in Dola yantra with Kushmanda swarasa or Churnodaka (lime water).",
+      "options": [
+        "केवल कथन 1 सही\nOnly statement 1 is correct",
+        "केवल कथन 2 सही\nOnly statement 2 is correct",
+        "दोनों सही\nBoth are correct",
+        "दोनों गलत\nBoth are incorrect"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "हरताल के भेदों में पत्र (वंशपत्र) हरताल — स्वर्ण वर्ण, गुरु, स्निग्ध, मृदु, अनेक पतले स्तरों (पत्रों) वाला व चमकीला — श्रेष्ठ एवं रसायन है; पिण्ड हरताल स्तर रहित, ढेले जैसा तथा अल्प गुण वाला (हीन) है। अतः कथन 1 गलत है। शोधन हेतु दोला यन्त्र में कूष्माण्ड स्वरस, चूर्णोदक या तिलक्षार जल में स्वेदन किया जाता है — कथन 2 सही है।\nPatra (Vamsha-patra) Haritala — golden, heavy, unctuous, soft, layered and glossy — is the best; Pinda Haritala (lumpy, without layers) is inferior. Shodhana is by Dola-yantra swedana in Kushmanda juice / lime water — so only statement 2 is correct.\n\nसम्बन्धित विषय —\n• हरताल = Arsenic trisulphide (As₂S₃, Orpiment); मनःशिला = Arsenic disulphide (As₂S₂, Realgar)।\n• रसरत्नसमुच्चय अनुसार 8 उपरस: गन्धक, गैरिक, कासीस, स्फटिक (तुवरी), हरताल, मनःशिला, अञ्जन, कंकुष्ठ।\n• रसजलनिधि अनुसार हरताल के 4 भेद: पत्र, पिण्ड, गोदन्त, बकदल — गोदन्त व बकदल दुर्लभ।\n• अन्य शोधन विधि: टंकण, निम्बू स्वरस व काञ्जी के साथ; तथा आरनाल, निम्बू, कूष्माण्ड/शाल्मली त्वक् रस में क्रमशः दोला स्वेदन।\n• अशुद्ध हरताल सेवन से कुष्ठ, सन्ताप, अङ्गसंकोच, शूल आदि विकार होते हैं; शुद्ध व भस्मीकृत हरताल कुष्ठ, वातरक्त, विषम ज्वर व श्वास में प्रयुक्त।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (र.र.स. 3): हरताल को उपरस वर्ग में रखा; पत्र व पिण्ड दो भेद, पत्र हरताल गुणाढ्य।\n• रसतरंगिणी (र.त. 11): हरताल शोधन हेतु दोला यन्त्र में कूष्माण्ड स्वरस, चूर्णोदक आदि में स्वेदन; हरताल भस्म हेतु पलाश क्षार आदि का प्रयोग।\n• रसजलनिधि: 4 भेद — पत्र, पिण्ड, गोदन्त, बकदल; पिण्ड को अन्य भेदों से हीन बताया।\nSummary: Patra Haritala is best (not Pinda); shodhana by Dola-yantra in Kushmanda swarasa / Churnodaka.",
+      "ref": "र.र.स. 3; र.त. 11"
+    },
+    {
+      "subject": "Modern · FMT",
+      "type": "One-liner",
+      "q": "Paltauf's haemorrhages (फुफ्फुस के subpleural भाग में बड़े, हल्के-लाल रक्तस्रावी धब्बे) किस मृत्यु में देखे जाते हैं?\nPaltauf's haemorrhages (large, pale-red subpleural haemorrhagic patches in the lungs) are seen in death due to?",
+      "options": [
+        "Hanging\nफाँसी (Hanging)",
+        "Strangulation\nगला घोंटना (Strangulation)",
+        "Smothering\nमुख-नासा बन्द करना (Smothering)",
+        "Drowning\nजल में डूबना (Drowning)"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "Paltauf's haemorrhages डूबने (drowning) में फुफ्फुस के subpleural भाग (विशेषकर निचले lobes) में बड़े, धुँधले, हल्के-लाल धब्बे हैं, जो alveolar wall के फटने तथा जल द्वारा haemolysis के कारण बनते हैं।\nPaltauf's haemorrhages are large, ill-defined, pale-red subpleural patches (mainly lower lobes) seen in drowning, due to rupture of alveolar walls and haemolysis by inhaled water.\n\nसम्बन्धित विषय —\n• Froth at mouth & nostrils: सूक्ष्म, सफेद, स्थायी (persistent, leathery) फेन — ante-mortem drowning का महत्त्वपूर्ण चिह्न।\n• Emphysema aquosum: फुफ्फुस फूले हुए, भारी, दबाने पर गड्ढा (pitting), मध्य रेखा पर मिलते हैं।\n• Cadaveric spasm: हाथ में घास, खरपतवार, बालू जकड़ी होना — जीवित अवस्था में डूबने का प्रमाण।\n• Cutis anserina (goose skin) तथा Washerwoman's hands/feet (जल में लम्बे समय तक रहने से त्वचा का सिकुड़ना) — ये immersion के चिह्न हैं, ante-mortem drowning के निश्चित प्रमाण नहीं।\n• Diatom test (bone marrow — femur) सड़े-गले शव में भी सहायक; Gettler's test — दोनों हृदय कक्षों के रक्त में chloride अन्तर।\n• Tardieu spots — सामान्य asphyxial deaths में petechial haemorrhages (Paltauf से भिन्न)।\nSummary: Paltauf's haemorrhages = subpleural haemorrhages in drowning.",
+      "ref": "Reddy's Essentials of Forensic Medicine & Toxicology"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 35 वर्षीय दुर्बल, मन्दाग्नि व बहुश्लेष्मा पुरुष, जो वात-मूत्र-पुरीष के वेगों का धारण करता है, ने अत्यधिक गुरु, रूक्ष, शीत व शुष्क अन्न खाया। अब आहार न ऊपर (वमन) निकलता है न नीचे (अतिसार); उदर में तीव्र शूल, आनाह व बेचैनी है।\nPassage: A 35-year-old weak man with poor digestive fire and excess Kapha, who suppresses the urges of flatus, urine and faeces, ate excessive heavy, dry, cold and dried food. Now the food neither comes out upward (vomiting) nor downward (diarrhoea); he has severe colic, distension and restlessness.\n\n1. रोग का निदान?\nDiagnosis of the disease?\n2. चरक अनुसार प्रथम चिकित्सा?\nFirst line of treatment as per Charaka?\n3. यदि दोष तिर्यक् गति से सम्पूर्ण शरीर को दण्डवत् स्तब्ध कर दे, तो वह अवस्था?\nIf the doshas move obliquely and make the whole body rigid like a stick, the condition is?\n4. विरुद्ध, अध्यशन व अजीर्णाशन से उत्पन्न 'आमविष' के परम असाध्य होने का कारण?\nReason why 'Amavisha' (from incompatible food, eating before digestion) is extremely incurable?\n\n| सूची (List) |\n|---|\n| a. आशुकारित्व व विरुद्धोपक्रमत्व (Rapid action and contradictory treatment) |\n| b. अलसक (Alasaka) |\n| c. दण्डालसक (Dandalasaka) |\n| d. सलवण उष्ण जल पिलाकर वमन (उल्लेखन) (Emesis after drinking warm salt water) |",
+      "options": [
+        "1-b, 2-c, 3-d, 4-a",
+        "1-c, 2-d, 3-b, 4-a",
+        "1-b, 2-d, 3-c, 4-a",
+        "1-d, 2-b, 3-c, 4-a"
+      ],
+      "ans": 2,
+      "shloka": "दुर्बलस्याल्पाग्नेर्बहुश्लेष्मणो वातमूत्रपुरीषवेगविधारिणः स्थिरगुरुबहुरूक्षशीतशुष्कान्नसेविनस्तदन्नपानमनिलप्रपीडितं श्लेष्मणा च विबद्धमार्गमतिमात्रप्रलीनमलसत्वान्न बहिर्मुखीभवति, ततश्छर्द्यतीसारवर्ज्यान्यामप्रदोषलिङ्गान्यभिदर्शयत्यतिमात्राणि ... दण्डालसकमसाध्यं ब्रुवते।\nविरुद्धाध्यशनाजीर्णाशनशीलिनः पुनरामदोषमामविषमित्याचक्षते भिषजः, विषसदृशलिङ्गत्वात्; तत् परमसाध्यम्, आशुकारित्वाद्विरुद्धोपक्रमत्वाच्चेति॥\nसाध्यमामं प्रदुष्टमलसीभूतमुल्लेखयेदादौ पाययित्वा सलवणमुष्णं वारि, ततः स्वेदनवर्तिप्रणिधानाभ्यामुपाचरेत्...",
+      "exp": "दुर्बल, अल्पाग्नि, बहुश्लेष्मा व वेगधारी व्यक्ति में गुरु-रूक्ष-शीत-शुष्क अन्न वायु से पीड़ित व कफ से विबद्धमार्ग होकर आलस्य (अलसत्व) के कारण बाहर नहीं निकलता — छर्दि व अतिसार रहित आमप्रदोष लक्षण = अलसक। साध्य अलसक में पहले सलवण उष्ण जल पिलाकर उल्लेखन (वमन), फिर स्वेदन व वर्ति प्रयोग तथा लंघन। दोष तिर्यक् होकर शरीर को दण्डवत् स्तम्भित करे तो दण्डालसक (असाध्य)। आमविष आशुकारी तथा विरुद्धोपक्रम (आम हेतु उष्ण, विष हेतु शीत चिकित्सा) के कारण परम असाध्य।\nIn a weak, low-agni, Kapha-dominant person who suppresses urges, heavy-dry-cold food gets obstructed and neither vomited nor purged = Alasaka. Treat first with warm salt-water emesis, then swedana, varti and langhana. Stick-like rigidity = Dandalasaka (incurable). Amavisha is extremely incurable due to rapid action and contradictory line of treatment. Hence 1-b, 2-d, 3-c, 4-a.\n\nसम्बन्धित विषय —\n• चरक अनुसार आमप्रदोषज दो विकार: विसूचिका और अलसक (च.वि. 2/10)।\n• विसूचिका: आम दोष ऊर्ध्व (वमन) व अधः (अतिसार) दोनों मार्गों से प्रवृत्त, सुई चुभने जैसी वेदना।\n• अलसक: न वमन, न अतिसार — आहार आमाशय में ही रुका रहता है।\n• आम चिकित्सा में 'लङ्घनमेवाग्रे' — पहले लंघन, फिर विरेचन के बाद जैसा संसर्जन क्रम; आम अवस्था में पाचन (दीपन-पाचन) औषध।\n• त्रिविध कुक्षि विभाग (च.वि. 2/3): कुक्षि का एक भाग मूर्त आहार, एक भाग द्रव आहार, एक भाग वात-पित्त-कफ हेतु रिक्त।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.वि. 2/10-13): विसूचिका, अलसक, दण्डालसक व आमविष का वर्णन; दण्डालसक व आमविष असाध्य।\n• सुश्रुत (सु.उ. 56): अजीर्ण जन्य तीन विकार — विसूचिका, अलसक, विलम्बिका; विलम्बिका (कफ-वात से अवरुद्ध, न ऊर्ध्व न अधः) को असाध्य कहा।\n• माधव निदान (मा.नि. अजीर्ण निदान): सुश्रुत का अनुसरण — विसूचिका, अलसक, विलम्बिका।\n• वाग्भट (अ.हृ.सू. 8): अलसक व विसूचिका; अलसक में लवण युक्त उष्ण जल से वमन, स्वेद, फलवर्ति व लंघन।\nSummary: No vomiting/no diarrhoea after heavy food = Alasaka → salt-warm-water emesis first; rigid body = Dandalasaka; Amavisha incurable (ashukaritva + viruddhopakramatva).",
+      "ref": "च.वि. 2/10-13"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "One-liner",
+      "q": "चरक के अनुसार पित्त के नानात्मज विकारों की संख्या कितनी है?\nAs per Charaka, how many Nanatmaja disorders of Pitta are there?",
+      "options": [
+        "40",
+        "80",
+        "20",
+        "48"
+      ],
+      "ans": 0,
+      "shloka": "अशीतिर्वातविकाराः, चत्वारिंशत् पित्तविकाराः, विंशतिः श्लेष्मविकाराः॥",
+      "exp": "चरक ने नानात्मज (केवल एक ही दोष से उत्पन्न होने वाले) विकार — वात के 80, पित्त के 40 और कफ के 20 बताए हैं।\nCharaka enumerates Nanatmaja disorders (caused by a single dosha only): Vata 80, Pitta 40 and Kapha 20.\n\nसम्बन्धित विषय —\n• कुल नानात्मज विकार = 80 + 40 + 20 = 140।\n• वात नानात्मज सूची का प्रथम विकार — नखभेद; पित्त का प्रथम — ओष; कफ का प्रथम — तृप्ति।\n• सामान्यज विकार — अनेक दोषों से उत्पन्न (जैसे ज्वर); नानात्मज — केवल एक दोष से।\n• चरक अनुसार चार महारोग (रोगों के प्रकार): आगन्तुज, वातज, पित्तज, कफज (च.सू. 20/3)।\n• दोष अनुसार श्रेष्ठ शोधन: वात — बस्ति, पित्त — विरेचन, कफ — वमन (च.सू. 20/13, 16, 19)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 20/10-11): वात के 80 नानात्मज विकार 'प्रधान' रूप से गिनाए; वस्तुतः विकार असंख्य हैं।\n• चरक (च.सू. 20/14, 17): पित्त के 40 तथा कफ के 20 नानात्मज विकारों की सूची।\n• चक्रपाणि: संख्या उदाहरण-मात्र (प्रधान विकारों की) है — इन लक्षणों से अन्य अनुक्त विकारों का भी ज्ञान होता है।\nSummary: Nanatmaja vikara (Charaka) — Vata 80, Pitta 40, Kapha 20 (total 140).",
+      "ref": "च.सू. 20/10-17"
+    },
+    {
+      "subject": "रचना शारीर",
+      "type": "Match the following",
+      "q": "सुश्रुत के अनुसार त्वचा के स्तर और उनमें अधिष्ठित रोगों का सही मिलान कीजिए —\nMatch the layers of skin with the diseases located in them as per Sushruta —\n\n| सूची-I (List-I) | सूची-II (List-II) |\n|---|---|\n| 1. लोहिता (Lohita) | a. किलास (Kilasa) |\n| 2. ताम्रा (Tamra) | b. भगन्दर, विद्रधि, अर्श (Bhagandara, Vidradhi, Arsha) |\n| 3. रोहिणी (Rohini) | c. तिलकालक, न्यच्छ, व्यङ्ग (Tilakalaka, Nyachchha, Vyanga) |\n| 4. मांसधरा (Mamsadhara) | d. ग्रन्थि, अपची, अर्बुद, श्लीपद, गलगण्ड (Granthi, Apachi, Arbuda, Shlipada, Galaganda) |",
+      "options": [
+        "1-c, 2-d, 3-a, 4-b",
+        "1-a, 2-c, 3-d, 4-b",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-c, 2-a, 3-b, 4-d"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "सुश्रुत ने त्वचा के 7 स्तर बताए — द्वितीय लोहिता में तिलकालक, न्यच्छ, व्यङ्ग; चतुर्थ ताम्रा में किलास (विविध किलास-कुष्ठ); षष्ठ रोहिणी में ग्रन्थि, अपची, अर्बुद, श्लीपद, गलगण्ड; सप्तम मांसधरा में भगन्दर, विद्रधि, अर्श।\nSushruta describes 7 layers: 2nd Lohita — Tilakalaka, Nyachchha, Vyanga; 4th Tamra — Kilasa; 6th Rohini — Granthi, Apachi, Arbuda, Shlipada, Galaganda; 7th Mamsadhara — Bhagandara, Vidradhi, Arsha. Hence 1-c, 2-a, 3-d, 4-b.\n\nसम्बन्धित विषय — (स्तर — मोटाई — रोग)\n• 1. अवभासिनी — व्रीहि का 1/18 भाग — सिध्म, पद्मकण्टक (यह सभी वर्णों व पञ्चविध छाया को प्रकाशित करती है)।\n• 2. लोहिता — 1/16 व्रीहि — तिलकालक, न्यच्छ, व्यङ्ग।\n• 3. श्वेता — 1/12 व्रीहि — चर्मदल, अजगल्लिका, मशक।\n• 4. ताम्रा — 1/8 व्रीहि — किलास, कुष्ठ।\n• 5. वेदिनी — 1/5 व्रीहि — कुष्ठ, विसर्प।\n• 6. रोहिणी — 1 व्रीहि — ग्रन्थि, अपची, अर्बुद, श्लीपद, गलगण्ड।\n• 7. मांसधरा — 2 व्रीहि — भगन्दर, विद्रधि, अर्श।\n• यह मोटाई मांसल प्रदेशों हेतु है, ललाट व सूक्ष्म अङ्गुली आदि में नहीं।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.शा. 4/4): त्वचा के 7 स्तर, नाम, प्रमाण व अधिष्ठित रोग।\n• चरक (च.शा. 7/4): त्वचा के 6 स्तर — उदकधरा, असृग्धरा, तृतीया (सिध्म-किलास अधिष्ठान), चतुर्थी (दद्रु-कुष्ठ), पञ्चमी (अलजी-विद्रधि), षष्ठी (जिसके कटने पर तमः प्रवेश — अरुंषिका का स्थान)।\n• शार्ङ्गधर (शा.पू. 5): सुश्रुत के समान 7 त्वचाएँ स्वीकार कीं।\nSummary: Sushruta — 7 skin layers; Lohita–Tilakalaka/Vyanga, Tamra–Kilasa, Rohini–Granthi/Arbuda/Galaganda, Mamsadhara–Bhagandara/Vidradhi/Arsha.",
+      "ref": "सु.शा. 4/4"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): चरक ने अश्वगन्धा को बल्य तथा बृंहणीय — दोनों महाकषायों में सम्मिलित किया है।\nAssertion (A): Charaka has included Ashwagandha in both Balya and Brimhaniya Mahakashaya.\nकारण (R): अश्वगन्धा (Withania somnifera) का कुल (Family) Solanaceae है।\nReason (R): Ashwagandha (Withania somnifera) belongs to the family Solanaceae.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "चरक के बृंहणीय महाकषाय (क्षीरिणी, राजक्षवक, अश्वगन्धा, काकोली, क्षीरकाकोली, वाट्यायनी, भद्रौदनी, भारद्वाजी, पयस्या, ऋष्यगन्धा) तथा बल्य महाकषाय (ऐन्द्री, ऋषभी, अतिरसा, ऋष्यप्रोक्ता, पयस्या, अश्वगन्धा, स्थिरा, रोहिणी, बला, अतिबला) — दोनों में अश्वगन्धा है, अतः A सत्य। अश्वगन्धा Solanaceae कुल की है, अतः R भी सत्य — परन्तु किसी द्रव्य का कुल उसके महाकषाय में स्थान का कारण नहीं है, अतः R, A की सही व्याख्या नहीं।\nAshwagandha appears in both Brimhaniya and Balya Mahakashaya (A true). It belongs to Solanaceae (R true), but botanical family does not explain its inclusion in these groups — so R is not the correct explanation.\n\nसम्बन्धित विषय —\n• Latin: Withania somnifera; प्रयोज्याङ्ग — मूल।\n• पर्याय: वाजिगन्धा, वराहकर्णी, हयगन्धा, अश्वकन्दिका।\n• गुणकर्म (भावप्रकाश): रस तिक्त-कषाय, वीर्य उष्ण; बल्य, रसायन, अतिशुक्रल; वात-श्लेष्म, श्वित्र, शोथ व क्षय नाशक।\n• पयस्या व अश्वगन्धा दोनों ही बल्य व बृंहणीय में; काकोली-क्षीरकाकोली जीवनीय व बृंहणीय दोनों में।\n• Solanaceae के अन्य द्रव्य: कण्टकारी, बृहती, धत्तूर, काकमाची।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 4/9-10): अश्वगन्धा बृंहणीय व बल्य महाकषाय में।\n• भावप्रकाश (भा.प्र.नि. गुडूच्यादि वर्ग): \"अश्वगन्धानिलश्लेष्मश्वित्रशोथक्षयापहा। बल्या रसायनी तिक्ता कषायोष्णातिशुक्रला॥\"\nSummary: Ashwagandha — in Charaka's Balya + Brimhaniya groups; family Solanaceae; both true, R not the explanation.",
+      "ref": "च.सू. 4/9-10; भा.प्र.नि. गुडूच्यादि वर्ग"
+    },
+    {
+      "subject": "अगद तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "45 वर्षीय पुरुष को कुछ वर्ष पूर्व विष-प्रभाव हुआ था जिसकी आंशिक चिकित्सा हुई। विष पूर्णतः नहीं निकला, अल्पवीर्य होकर कफावृत रूप में शरीर में स्थित है। अब मेघाच्छन्न (दुर्दिन), शीत व वायु वाले दिनों में उसे भिन्न पुरीष (पतला मल), वैवर्ण्य, देह दौर्गन्ध्य, मुख वैरस्य, तृष्णा, मूर्च्छा, वमन व गद्गद वाणी होती है। निदान तथा प्रशस्त अगद क्या है?\nA 45-year-old man had poisoning a few years ago that was partially treated. The poison, not fully eliminated, persists in the body in a weakened, Kapha-covered form. Now on cloudy, cold and windy days he gets loose stools, discolouration, foul body odour, bad taste, thirst, fainting, vomiting and stammering speech. What is the diagnosis and the indicated agada?",
+      "options": [
+        "दूषीविष — दूषीविषारि अगद\nDushivisha — Dushivishari agada",
+        "गरविष — महागद\nGaravisha — Mahagada",
+        "जङ्गम विष — अजित अगद\nJangama visha — Ajita agada",
+        "आमविष — तार्क्ष्य अगद\nAmavisha — Tarkshya agada"
+      ],
+      "ans": 0,
+      "shloka": "जीर्णं विषघ्नौषधिभिर्हतं वा दावाग्निवातातपशोषितं वा।\nस्वभावतो वा गुणविप्रहीनं विषं हि दूषीविषतामुपैति॥\nवीर्याल्पभावान्न निपातयेत्तत् कफावृतं वर्षगणानुबन्धि॥\nपिप्पल्यो ध्यामकं मांसी शावरः परिपेलवम्।\nसुवर्चिका ससूक्ष्मैला तोयं कनकगैरिकम्॥\nक्षौद्रयुक्तोऽगदो ह्येष दूषीविषमपोहति॥",
+      "exp": "जो विष जीर्ण, विषघ्न औषधियों से हत, अग्नि-वात-आतप से शोषित या स्वभावतः गुणहीन हो, वह अल्पवीर्य होकर कफावृत रूप में वर्षों तक शरीर में रहता है — दूषीविष। देश, काल, अन्न व दिवास्वप्न से बार-बार धातुओं को दूषित करने से इसका नाम दूषीविष है; दुर्दिन, शीत व वायु में यह शीघ्र कुपित होता है। चिकित्सा — दूषीविषारि अगद (पिप्पली, ध्यामक, जटामांसी, शावर लोध्र, परिपेलव, सुवर्चिका, सूक्ष्म एला, तोय (बालक), कनक गैरिक) मधु के साथ।\nPoison that is old, weakened by antidotes, dried by fire/wind/sun or naturally deficient in qualities persists Kapha-covered for years = Dushivisha; it flares on cloudy, cold, windy days. Treatment: Dushivishari agada with honey.\n\nसम्बन्धित विषय —\n• दूषीविष के लक्षण: भिन्नवर्चस्, वैवर्ण्य, दौर्गन्ध्य, वैरस्य, तृष्णा, मूर्च्छा, छर्दि, गद्गद वाक्, दूष्योदर लक्षण।\n• आमाशयस्थ दूषीविष — कफ-वात रोग; पक्वाशयस्थ — वात-पित्त रोग, केशपतन।\n• पूर्वरूप: निद्राधिक्य, जृम्भा, गौरव, अङ्गमर्द, रोमहर्ष, अन्नमद।\n• साध्यासाध्यता: आत्मवान् (संयमी) में नवीन — साध्य; एक वर्ष से पुराना — याप्य; क्षीण व अहितसेवी में — असाध्य।\n• गरविष = संयोगज/कृत्रिम विष (विषरहित द्रव्यों के संयोग से)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.क. 2/25-53): दूषीविष की परिभाषा, निरुक्ति, लक्षण, दूषीविषारि अगद व साध्यासाध्यता।\n• वाग्भट (अ.हृ.उ. 35): सुश्रुत के अनुरूप दूषीविष वर्णन व दूषीविषारि अगद।\n• चरक (च.चि. 23): गरविष (संयोगज विष) का पृथक् वर्णन; विष के 10 गुण व 24 उपक्रम।\nSummary: Weak, Kapha-covered residual poison flaring in cloudy/cold weather = Dushivisha → Dushivishari agada with honey; new — sadhya, >1 year — yapya.",
+      "ref": "सु.क. 2/25-53"
+    },
+    {
+      "subject": "Modern · Medicine",
+      "type": "Statement based",
+      "q": "Electrolyte disorders के clinical signs के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding clinical signs of electrolyte disorders —\nकथन 1: Trousseau's sign — BP cuff को systolic दबाव से ऊपर 3 मिनट तक फुलाने पर carpal spasm होना — hypocalcaemia में देखा जाता है।\nStatement 1: Trousseau's sign — carpal spasm on inflating a BP cuff above systolic pressure for 3 minutes — is seen in hypocalcaemia.\nकथन 2: Chvostek's sign — कान के आगे facial nerve पर थपथपाने से चेहरे की मांसपेशियों का फड़कना — hypercalcaemia का चिह्न है।\nStatement 2: Chvostek's sign — twitching of facial muscles on tapping the facial nerve in front of the ear — is a sign of hypercalcaemia.",
+      "options": [
+        "केवल कथन 1 सही\nOnly statement 1 is correct",
+        "केवल कथन 2 सही\nOnly statement 2 is correct",
+        "दोनों सही\nBoth are correct",
+        "दोनों गलत\nBoth are incorrect"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Trousseau's sign व Chvostek's sign — दोनों latent tetany के चिह्न हैं और hypocalcaemia (तथा hypomagnesaemia, alkalosis) में मिलते हैं। Chvostek's sign hypercalcaemia में नहीं होता, अतः केवल कथन 1 सही है।\nBoth Trousseau's and Chvostek's signs indicate latent tetany of hypocalcaemia (also hypomagnesaemia/alkalosis), not hypercalcaemia — only statement 1 is correct.\n\nसम्बन्धित विषय —\n• Trousseau's sign, Chvostek's sign की अपेक्षा अधिक specific है; Chvostek कुछ सामान्य व्यक्तियों में भी positive।\n• Hypocalcaemia ECG: prolonged QT interval; लक्षण — perioral व अङ्गुलियों में paraesthesia, carpopedal spasm, laryngospasm, seizures।\n• Hypocalcaemia का प्रमुख कारण: thyroidectomy के बाद hypoparathyroidism, Vitamin D deficiency, CKD।\n• Hypercalcaemia: \"Stones, bones, abdominal groans, psychic moans\"; ECG — short QT interval।\n• Trousseau's sign of malignancy (migratory thrombophlebitis — pancreatic carcinoma) — एक भिन्न चिह्न है।\n• Hypocalcaemia की तीव्र चिकित्सा: 10% Calcium gluconate IV (धीरे-धीरे)।\nSummary: Trousseau & Chvostek signs → hypocalcaemia (latent tetany), not hypercalcaemia.",
+      "ref": "Harrison's Principles of Internal Medicine"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "श्लोक आधारित",
+      "q": "\"क्षीरमष्टगुणं द्रव्यात् क्षीरान्नीरं चतुर्गुणम्। क्षीरावशेषः कर्तव्यः ...\" — शार्ङ्गधर के अनुसार क्षीरपाक में द्रव्य : क्षीर : जल का अनुपात तथा पाक की अन्तिम अवस्था क्या है?\n\"Kshiram ashtagunam dravyat kshiran-niram chaturgunam...\" — as per Sharangdhara, what is the ratio of drug : milk : water in Kshirapaka and the end-point of boiling?",
+      "options": [
+        "1 : 4 : 16 — अर्धावशेष\n1 : 4 : 16 — reduced to half",
+        "1 : 8 : 32 — अष्टमांश अवशेष\n1 : 8 : 32 — reduced to one-eighth",
+        "1 : 16 : 64 — चतुर्थांश अवशेष\n1 : 16 : 64 — reduced to one-fourth",
+        "1 : 8 : 32 — क्षीरावशेष (केवल दुग्ध शेष रहने तक)\n1 : 8 : 32 — boiled till only the milk quantity remains"
+      ],
+      "ans": 3,
+      "shloka": "क्षीरमष्टगुणं द्रव्यात् क्षीरान्नीरं चतुर्गुणम्।\nक्षीरावशेषः कर्तव्यः क्षीरपाके त्वयं विधिः॥",
+      "exp": "क्षीरपाक में द्रव्य से 8 गुना क्षीर तथा क्षीर से 4 गुना जल (अर्थात् 1 : 8 : 32) लेकर तब तक पकाते हैं जब तक जल उड़कर केवल क्षीर की मात्रा शेष रहे (क्षीरावशेष)।\nIn Kshirapaka, milk is 8 times the drug and water 4 times the milk (1 : 8 : 32); it is boiled till the water evaporates and only the milk quantity remains.\n\nसम्बन्धित विषय —\n• उदाहरण: 1 पल द्रव्य + 8 पल क्षीर + 32 पल जल → 8 पल क्षीर शेष।\n• प्रसिद्ध क्षीरपाक: रसोन (लशुन) क्षीरपाक — वातव्याधि, गृध्रसी; अर्जुन क्षीरपाक — हृद्रोग; शुण्ठी क्षीरपाक।\n• श्लोक का शेष भाग: क्षीरपाक आमजन्य शूल को नष्ट करता है।\n• शार्ङ्गधर अनुसार अन्य अनुपात: क्वाथ — द्रव्य 1 : जल 16, अष्टमांश शेष; हिम — 1 : 6; फाण्ट — 1 : 4।\n• क्षीरपाक शार्ङ्गधर मध्यम खण्ड के क्वाथ कल्पना अध्याय (2) का उपकल्प है।\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (शा.सं.म.ख. 2/161): 1 : 8 : 32, क्षीरावशेष।\n• वृद्ध वाग्भट (अ.सं.क. 8): पहले जल में क्वाथ बनाकर फिर उसमें समान मात्रा में क्षीर मिलाकर पकाने का विधान।\n• यादवजी त्रिकमजी (द्रव्यगुण विज्ञान): द्रव्य : क्षीर : जल = 1 : 15 : 15 का मत।\nSummary: Kshirapaka (Sharangdhara) = drug 1 : milk 8 : water 32, boiled till only milk remains.",
+      "ref": "शा.सं.म.ख. 2/161"
+    },
+    {
+      "subject": "शल्य तन्त्र",
+      "type": "श्लोक आधारित",
+      "q": "\"____ चिकित्सार्धं शल्यतन्त्रे प्रकीर्तितः। यथा प्रणिहितः सम्यग्बस्तिः कायचिकित्सिते॥\" — सुश्रुत के इस श्लोक में रिक्त स्थान में क्या आएगा?\n\"____ is said to be half of the entire treatment in Shalya tantra, just as properly administered Basti is in Kaya chikitsa\" — fill in the blank as per Sushruta.",
+      "options": [
+        "क्षारकर्म\nKsharakarma",
+        "सिराव्यध\nSiravyadha (Venesection)",
+        "अग्निकर्म\nAgnikarma",
+        "जलौकावचारण\nJalaukavacharana (Leech therapy)"
+      ],
+      "ans": 1,
+      "shloka": "सिराव्यधश्चिकित्सार्धं शल्यतन्त्रे प्रकीर्तितः।\nयथा प्रणिहितः सम्यग्बस्तिः कायचिकित्सिते॥",
+      "exp": "सुश्रुत ने सिराव्यध को शल्यतन्त्र में 'चिकित्सार्ध' (आधी चिकित्सा) कहा है, जैसे कायचिकित्सा में सम्यक् प्रयुक्त बस्ति को।\nSushruta declares Siravyadha as half of the treatment in Shalya tantra, just as properly given Basti is in Kaya chikitsa.\n\nसम्बन्धित विषय —\n• सिराव्यध हेतु शस्त्र: व्रीहिमुख (मांसल भाग में); अस्थि के ऊपर कुठारिका।\n• एक बार में अधिकतम रक्तस्राव: बलवान, बहुदोष, युवा में 1 प्रस्थ।\n• सुश्रुत अनुसार सिराव्यध के 20 दोष (दुर्विद्ध, अतिविद्ध, कुञ्चित, पिच्चित, कुट्टित, अप्रस्रुत आदि)।\n• रक्तमोक्षण भेद: शस्त्रकृत (प्रच्छान, सिराव्यध) व अशस्त्रकृत (जलौका, शृङ्ग, अलाबु); वात — शृङ्ग, पित्त — जलौका, कफ — अलाबु (सु.सू. 13/4)।\n• रक्तमोक्षण हेतु श्रेष्ठ ऋतु — शरद्।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.शा. 8/23): सिराव्यध = शल्यतन्त्र में चिकित्सार्ध।\n• चरक (च.सि. 1/39): बस्ति को कायचिकित्सा में 'चिकित्सार्ध' कहा — \"तस्माच्चिकित्सार्धमिति ब्रुवन्ति सर्वां चिकित्सामपि बस्तिमेके\"; कुछ आचार्य इसे सम्पूर्ण चिकित्सा मानते हैं।\n• चरक (च.सू. 24/18): शोणितज रोगों में रक्तपित्तहर क्रिया, विरेचन, उपवास व रक्तस्रावण।\nSummary: Sushruta — Siravyadha is 'half of treatment' in Shalya, like Basti in Kayachikitsa (Charaka).",
+      "ref": "सु.शा. 8/23"
+    }
+  ]
+}
