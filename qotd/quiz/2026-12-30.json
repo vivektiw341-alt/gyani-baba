@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-30",
+  "day": 25,
+  "questions": [
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Match the following",
+      "q": "भावप्रकाश अनुसार अष्टवर्ग द्रव्यों के अभाव में प्रतिनिधि द्रव्य का मिलान कीजिए —\nMatch the Ashtavarga drugs with their substitutes (Pratinidhi) as per Bhavaprakasha —\n\n| सूची-I (अष्टवर्ग युग्म) / List-I | सूची-II (प्रतिनिधि) / List-II |\n|---|---|\n| 1. मेदा – महामेदा / Meda – Mahameda | a. विदारी / Vidari |\n| 2. जीवक – ऋषभक / Jivaka – Rishabhaka | b. वाराही कन्द / Varahi kanda |\n| 3. काकोली – क्षीरकाकोली / Kakoli – Kshirakakoli | c. शतावरी / Shatavari |\n| 4. ऋद्धि – वृद्धि / Riddhi – Vriddhi | d. अश्वगन्धा / Ashwagandha |",
+      "options": [
+        "1-a, 2-c, 3-d, 4-b",
+        "1-d, 2-a, 3-c, 4-b",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-c, 2-d, 3-a, 4-b"
+      ],
+      "ans": 2,
+      "shloka": "मेदाजीवककाकोल्यृद्धिद्वन्द्वेऽपि चासति।\nवरीविदार्यश्वगन्धावाराहीश्च क्रमात् क्षिपेत्॥",
+      "exp": "श्लोक में युग्मों का क्रम — मेदा-द्वन्द्व, जीवक-द्वन्द्व, काकोली-द्वन्द्व, ऋद्धि-द्वन्द्व — तथा प्रतिनिधि का क्रम — वरी (शतावरी), विदारी, अश्वगन्धा, वाराही — है; 'क्रमात् क्षिपेत्' से 1-c, 2-a, 3-d, 4-b।\nThe verse lists the pairs Meda, Jivaka, Kakoli, Riddhi and then, in the same order, Vari (Shatavari), Vidari, Ashwagandha, Varahi — hence 1-c, 2-a, 3-d, 4-b.\n\nसम्बन्धित विषय —\n• अष्टवर्ग = जीवक, ऋषभक, मेदा, महामेदा, काकोली, क्षीरकाकोली, ऋद्धि, वृद्धि — अधिकांश हिमालयी, दुर्लभ, मधुर-शीत, बल्य, बृंहण, शुक्रल, रसायन।\n• जीवक व ऋषभक — Orchidaceae (Malaxis/Microstylis spp.); मेदा-महामेदा — Polygonatum spp.; ऋद्धि-वृद्धि — Habenaria spp.; काकोली-क्षीरकाकोली — Roscoea / Fritillaria / Lilium spp. (विवादित पहचान)।\n• अष्टवर्ग, च्यवनप्राश का प्रमुख घटक है; आज प्रायः इन्हीं प्रतिनिधि द्रव्यों का प्रयोग होता है।\n• Ayurvedic Pharmacopoeia of India भी मेदा-महामेदा हेतु शतावरी को official substitute मानती है।\n• चरक के जीवनीय महाकषाय में जीवक, ऋषभक, मेदा, महामेदा, काकोली, क्षीरकाकोली के साथ मुद्गपर्णी, माषपर्णी, जीवन्ती, मधुक हैं — ऋद्धि-वृद्धि नहीं।\n\nविभिन्न आचार्यों का मत —\n• भावप्रकाश (पू.ख., हरीतक्यादि वर्ग): अष्टवर्ग का वर्णन तथा अभाव में उपर्युक्त प्रतिनिधि का स्पष्ट विधान।\n• चरक (च.सू. 4): अष्टवर्ग नाम से वर्ग नहीं; इनके द्रव्य जीवनीय, बृंहणीय आदि महाकषायों में।\n• सुश्रुत (सु.सू. 38): काकोल्यादि गण में जीवक, ऋषभक, मेदा, महामेदा, काकोली, क्षीरकाकोली, ऋद्धि, वृद्धि आदि — पित्त-रक्त-वात शामक, जीवनीय, बृंहणीय।\nSummary: Meda pair → Shatavari, Jivaka pair → Vidari, Kakoli pair → Ashwagandha, Riddhi pair → Varahi kanda.",
+      "ref": "भा.प्र. पू.ख. (हरीतक्यादि वर्ग)"
+    },
+    {
+      "subject": "Modern · OBG",
+      "type": "One-liner",
+      "q": "'बैण्डल रिंग' (Bandl's ring — पैथोलॉजिकल रिट्रैक्शन रिंग) किस स्थिति में दिखाई देता है?\n'Bandl's ring' (pathological retraction ring) is seen in?",
+      "options": [
+        "सामान्य प्रसव का द्वितीय चरण\nSecond stage of normal labour",
+        "प्लेसेण्टा प्रीविया\nPlacenta praevia",
+        "अवरुद्ध प्रसव (Obstructed labour)\nObstructed labour",
+        "गर्भाशय की निष्क्रियता (Uterine inertia)\nUterine inertia"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "अवरुद्ध प्रसव में ऊपरी खण्ड लगातार सिकुड़ कर मोटा तथा निचला खण्ड अत्यधिक खिंचकर पतला हो जाता है; दोनों के संगम पर उभरी हुई, ऊपर की ओर खिसकती खाँच (Bandl's ring) पेट पर दिखती/स्पर्श होती है — यह आसन्न गर्भाशय-विदार (impending rupture) का संकेत है।\nIn obstructed labour the upper segment progressively thickens and the lower segment thins out; the junction rises as a visible, palpable oblique groove — Bandl's ring — a sign of impending uterine rupture.\n\nसम्बन्धित विषय —\n• Physiological retraction ring: सामान्य प्रसव में ऊपरी-निचले खण्ड की सीमा, बाहर से दिखती नहीं।\n• Constriction ring (Contraction ring): गर्भाशय की स्थानीय वृत्ताकार ऐंठन, अपनी जगह स्थिर रहती है, किसी भी चरण में, प्रायः भ्रूण की गर्दन के चारों ओर; पेट पर स्पर्श नहीं होती; उपचार — गहरी anaesthesia/amyl nitrite/caesarean।\n• Bandl's ring ऊपर की ओर खिसकता है (umbilicus तक), पेट पर दिखता है; उपचार — तत्काल Caesarean section; oxytocin वर्जित।\n• अवरुद्ध प्रसव के अन्य लक्षण: माँ में निर्जलीकरण, ketoacidosis, tachycardia, गर्म-सूखी योनि, caput व moulding अधिक, गर्भस्थ शिशु में distress।\n• Obstructed labour का सर्वाधिक सामान्य कारण — Cephalopelvic disproportion (CPD); अन्य — malpresentation (shoulder/brow), pelvic tumour।\nSummary: Bandl's ring = pathological retraction ring of obstructed labour → impending rupture uterus → immediate caesarean.",
+      "ref": "Dutta's Textbook of Obstetrics"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "One-liner",
+      "q": "चरक अनुसार दशविध आतुर परीक्षा (आतुर के दस परीक्ष्य भाव) में निम्न में से कौन-सा सम्मिलित नहीं है?\nAs per Charaka, which of the following is NOT included in the Dashavidha (ten-fold) Atura Pariksha?",
+      "options": [
+        "सात्म्य\nSatmya",
+        "व्यायामशक्ति\nVyayama-shakti",
+        "संहनन\nSamhanana",
+        "देश\nDesha"
+      ],
+      "ans": 3,
+      "shloka": "तत्र प्रकृत्यादीन् भावाननुव्याख्यास्यामः। प्रकृतितो विकृतितः सारतः संहननतः प्रमाणतः सात्म्यतः सत्त्वत आहारशक्तितो व्यायामशक्तितो वयस्तश्चेति॥",
+      "exp": "चरक ने आतुर की परीक्षा दस भावों से बताई — प्रकृति, विकृति, सार, संहनन, प्रमाण, सात्म्य, सत्त्व, आहारशक्ति, व्यायामशक्ति, वय। 'देश' इन दस में नहीं, बल्कि दश परीक्ष्य भावों (कारण, करण, कार्ययोनि, कार्य, कार्यफल, अनुबन्ध, देश, काल, प्रवृत्ति, उपाय) में है।\nCharaka's ten-fold examination of the patient: Prakriti, Vikriti, Sara, Samhanana, Pramana, Satmya, Sattva, Aharashakti, Vyayamashakti and Vaya. Desha belongs to the ten Parikshya bhavas, not to Atura pariksha.\n\nसम्बन्धित विषय —\n• उद्देश्य: आतुर के बल-प्रमाण (रोगी बल) तथा दोष-प्रमाण (रोग बल) का ज्ञान, जिससे औषध मात्रा निश्चित हो।\n• विकृति परीक्षा = व्याधि बल; अन्य नौ मुख्यतः रोगी बल का ज्ञान कराते हैं।\n• सार 8 — त्वक्, रक्त, मांस, मेद, अस्थि, मज्जा, शुक्र, सत्त्व; सर्वसार श्रेष्ठ।\n• आहारशक्ति = अभ्यवहरण शक्ति + जरण शक्ति; व्यायामशक्ति कर्मशक्ति से जानी जाती है।\n• वय 3 — बाल (16 वर्ष तक), मध्य (16–60), जीर्ण (60 के बाद) — चरक।\n• दश परीक्ष्य भाव: कारण (वैद्य), करण (भेषज), कार्ययोनि (धातु वैषम्य), कार्य (धातु साम्य), कार्यफल (सुख प्राप्ति), अनुबन्ध (आयु), देश, काल, प्रवृत्ति, उपाय।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.वि. 8/94): दशविध आतुर परीक्षा।\n• सुश्रुत (सु.सू. 35): आयु, व्याधि, ऋतु, अग्नि, वय, देह, बल, सत्त्व, सात्म्य, प्रकृति, भेषज, देश आदि का परीक्षण — यहाँ देश भी सम्मिलित।\n• वाग्भट (अ.हृ.सू. 12/67-68): दूष्य, देश, बल, काल, अनल, प्रकृति, वय, सत्त्व, सात्म्य, आहार व अवस्था — दशविध परीक्षा का भिन्न रूप।\n• योगरत्नाकर: अष्टविध परीक्षा — नाडी, मूत्र, मल, जिह्वा, शब्द, स्पर्श, दृक्, आकृति।\nSummary: Desha is not among Charaka's ten-fold Atura pariksha.",
+      "ref": "च.वि. 8/94"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 40 वर्षीय पुरुष नियमित रूप से विरुद्ध, दूषित, अम्ल व विदाही आहार लेता है। उसे भोजन के विदग्ध होने पर अथवा खाली पेट हरे-पीले-नीले-काले-लाल रंग के, अति अम्ल व तिक्त पदार्थ की उल्टी होती है; तिक्ताम्ल उद्गार, कण्ठ-हृदय-कुक्षि में दाह तथा शिरःशूल है।\nPassage: A 40-year-old man habitually takes incompatible, stale, sour and vidahi food. When food undergoes vidaha, or on an empty stomach, he vomits green-yellow-blue-black-red, very sour and bitter material; he has bitter-sour eructations, burning in throat, chest and abdomen, and headache.\n\n| प्रश्न / Question | विकल्प / Options |\n|---|---|\n| 1. निदान / Diagnosis | a. ऊर्ध्वग अम्लपित्त / Urdhvaga Amlapitta · b. अधोग अम्लपित्त / Adhoga Amlapitta · c. पित्तज छर्दि / Pittaja Chhardi · d. पित्तज ग्रहणी / Pittaja Grahani |\n| 2. प्रथम शोधन / First shodhana | a. विरेचन / Virechana · b. वमन / Vamana · c. निरूह बस्ति / Niruha basti · d. रक्तमोक्षण / Raktamokshana |\n| 3. अम्लपित्त को स्वतन्त्र रोग के रूप में सर्वप्रथम वर्णित करने वाले / First to describe Amlapitta as a separate disease | a. चरक / Charaka · b. सुश्रुत / Sushruta · c. काश्यप / Kashyapa · d. वाग्भट / Vagbhata |\n| 4. प्रधान दोष / Predominant dosha | a. वात / Vata · b. कफ / Kapha · c. पित्त / Pitta · d. रक्त / Rakta |",
+      "options": [
+        "1-b, 2-a, 3-c, 4-c",
+        "1-a, 2-b, 3-a, 4-c",
+        "1-a, 2-b, 3-c, 4-c",
+        "1-c, 2-b, 3-c, 4-a"
+      ],
+      "ans": 2,
+      "shloka": "हरितपीतकनीलकृष्णमारक्तरक्ताभमतीव चाम्लम्।\nमांसोदकाभं त्वतिपिच्छिलाच्छं श्लेष्मानुविद्धं विविधं रसेन॥\nभुक्ते विदग्धेऽप्यथवाप्यभुक्ते करोति तिक्ताम्लवमिं कदाचित्।\nउद्गारमेवंविधमेव कण्ठहृत्कुक्षिदाहं शिरसो रुजं च॥",
+      "exp": "हरित-पीत-नील-कृष्ण-रक्त वर्ण की तिक्ताम्ल वमि, तिक्ताम्ल उद्गार, कण्ठ-हृत्-कुक्षि दाह व शिरःशूल — ये माधवनिदान में वर्णित ऊर्ध्वग अम्लपित्त के लक्षण हैं। ऊर्ध्वग अम्लपित्त का शोधन वमन से तथा अधोग का विरेचन से; अम्लपित्त का स्वतन्त्र वर्णन सर्वप्रथम काश्यप संहिता (खिलस्थान) में; प्रधान दोष पित्त (विदग्ध, अम्लगुण-युक्त पित्त) — अतः 1-a, 2-b, 3-c, 4-c।\nGreen/yellow/blue/black/red bitter-sour vomitus, sour eructations, burning of throat-chest-abdomen and headache = Urdhvaga Amlapitta (Madhava Nidana). Urdhvaga is treated by vamana, adhoga by virechana; Kashyapa (Khila sthana) first described Amlapitta as a separate disease; predominant dosha is vidagdha Pitta.\n\nसम्बन्धित विषय —\n• 'ऊर्ध्वगं वमनैर्धीमानधोगं रेचनैर्हरेत्' — चक्रदत्त।\n• अधोग अम्लपित्त: तृष्णा, दाह, मूर्च्छा, भ्रम, मोह, हरित-पीत वर्ण का मल-प्रवर्तन, हृल्लास, कोठ, अनलसाद, हर्ष, स्वेद, अङ्ग पीतता।\n• दोषानुसार (माधव): वातानुबन्धी, कफानुबन्धी, वात-कफानुबन्धी अम्लपित्त; नवीन साध्य, पुराना याप्य।\n• प्रमुख योग: अविपत्तिकर चूर्ण, सूतशेखर रस, लीलाविलास रस, खण्डकूष्माण्डक अवलेह, नारिकेल लवण, धात्री लौह।\n• पथ्य: पुराने यव-गोधूम-शालि, मुद्ग, पटोल, कूष्माण्ड, धात्री, शर्करा-मधु; अपथ्य: तिल, माष, कुलत्थ, दधि, अम्ल व कटु।\n\nविभिन्न आचार्यों का मत —\n• काश्यप (का.सं. खिलस्थान 16): अम्लपित्त का स्वतन्त्र अध्याय; त्रिदोषज माना, कारण — विरुद्ध, दुष्ट, अम्ल, विदाही, पित्तप्रकोपी अन्नपान।\n• चरक (च.चि. 15): ग्रहणी प्रसंग में 'अम्लपित्त' का उल्लेख, स्वतन्त्र रोग रूप में नहीं।\n• माधवनिदान (मा.नि. 51): ऊर्ध्वग व अधोग — गतिभेद से 2 प्रकार; विस्तृत लक्षण।\n• चक्रदत्त/भैषज्यरत्नावली: ऊर्ध्वग में वमन, अधोग में विरेचन; पश्चात् शमन।\nSummary: Urdhvaga Amlapitta — vamana first; first described by Kashyapa; Pitta predominant → 1-a, 2-b, 3-c, 4-c.",
+      "ref": "मा.नि. 51; का.सं. खि. 16"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "श्लोक आधारित",
+      "q": "शारङ्गधर के अनुसार कफज रोग में क्वाथ में मधु (प्रक्षेप) की मात्रा कितनी मिलानी चाहिए?\nAs per Sharangdhara, what quantity of honey (madhu) should be added to Kwatha in Kaphaja disorders?",
+      "options": [
+        "क्वाथ का 1/16 भाग\n1/16 part of the kwatha",
+        "क्वाथ का 1/8 भाग\n1/8 part of the kwatha",
+        "क्वाथ के समान\nEqual to the kwatha",
+        "क्वाथ का 1/4 भाग\n1/4 part of the kwatha"
+      ],
+      "ans": 3,
+      "shloka": "क्वाथे क्षिपेत्सितामंशैश्चतुर्थाष्टमषोडशैः।\nवातपित्तकफातङ्के विपरीतं मधु स्मृतम्॥",
+      "exp": "सिता (शर्करा) वात रोग में 1/4, पित्त में 1/8, कफ में 1/16 भाग; मधु इसके विपरीत — वात में 1/16, पित्त में 1/8, कफ में 1/4 भाग। अतः कफज रोग में मधु 1/4 भाग।\nSugar is added as 1/4, 1/8 and 1/16 in Vata, Pitta and Kapha disorders respectively; honey is the reverse — 1/16 (Vata), 1/8 (Pitta), 1/4 (Kapha). So in Kapha, honey = 1/4.\n\nसम्बन्धित विषय —\n• क्वाथ निर्माण (शा.): 1 पल द्रव्य + 16 गुना जल → 1/8 शेष; पान मात्रा 2 पल।\n• प्रक्षेप — जीरक, गुग्गुलु, क्षार, लवण, शिलाजतु, हिङ्गु, त्रिकटु: 1 शाण (प्रत्येक)।\n• प्रक्षेप — क्षीर, घृत, गुड, तैल, मूत्र, अन्य द्रव, कल्क, चूर्ण: 1 कर्ष (प्रत्येक)।\n• मधु कफहर (लेखन, रूक्ष) है, इसलिए कफ में अधिक; सिता वात-पित्तहर व कफवर्धक, इसलिए कफ में न्यूनतम।\n• क्वाथ को कभी ढककर नहीं पकाना चाहिए (ढकने से गुरु हो जाता है) — शारङ्गधर।\n\nविभिन्न आचार्यों का मत —\n• शारङ्गधर (शा.म. 2): उपर्युक्त सिता-मधु अनुपात तथा शाण/कर्ष प्रमाण।\n• चरक: क्वाथ में क्षीर, घृत, गुड, तैल, मूत्र, कल्क, चूर्ण, गुग्गुलु — 1 कर्ष प्रक्षेप (परम्परागत मत)।\n• काश्यप: गुड, क्षीर, सिता — 1 कर्ष; हिङ्गु, सैन्धव — 1 माष।\n• सुश्रुत: प्रक्षेप द्रव्य 1 टङ्क (परम्परागत उल्लेख)।\nSummary: In Kapha disorders honey is added as 1/4 part of kwatha (sugar only 1/16).",
+      "ref": "शा.म. 2"
+    },
+    {
+      "subject": "पदार्थ विज्ञान",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): चरक के अनुसार शरीर के अन्य धातुओं की अपेक्षा मांस धातु की वृद्धि मांस सेवन से सर्वाधिक होती है।\nAssertion (A): As per Charaka, Mamsa dhatu is increased by eating meat more than any other body tissue is (by its own similar).\nकारण (R): सामान्य सदा सभी भावों की वृद्धि का कारण है तथा विशेष ह्रास का कारण है।\nReason (R): Samanya is always the cause of increase of all entities, and Vishesha the cause of decrease.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "सर्वदा सर्वभावानां सामान्यं वृद्धिकारणम्।\nह्रासहेतुर्विशेषश्च प्रवृत्तिरुभयस्य तु॥",
+      "exp": "च.शा. 6/10 में चरक कहते हैं 'मांसमाप्यायते मांसेन भूयस्तरमन्येभ्यः शरीरधातुभ्यः' — मांस सेवन से मांस धातु की वृद्धि सर्वाधिक; इसका आधार सामान्य-विशेष सिद्धान्त (च.सू. 1/44) है — समान द्रव्य वृद्धि करता है। अतः दोनों सत्य और R, A की व्याख्या है।\nCharaka (Sha. 6/10) states that meat nourishes the flesh more than other tissues; this follows from the Samanya-Vishesha principle (Su. 1/44) — similarity causes increase. Both true; R explains A.\n\nसम्बन्धित विषय —\n• 'सामान्यमेकत्वकरं विशेषस्तु पृथक्त्वकृत्। तुल्यार्थता हि सामान्यं विशेषस्तु विपर्ययः॥' — च.सू. 1/45।\n• चक्रपाणि अनुसार सामान्य 3 — द्रव्य सामान्य (मांस-मांस), गुण सामान्य (घृत-शुक्र में स्नेह), कर्म सामान्य (आस्या/बैठे रहना-कफ वृद्धि); इसी प्रकार विशेष भी 3।\n• अन्य भेद: अत्यन्त, मध्य, एकदेश सामान्य।\n• षट् पदार्थ (चरक क्रम): सामान्य, विशेष, गुण, द्रव्य, कर्म, समवाय — चरक ने सामान्य-विशेष को प्रथम स्थान दिया (चिकित्सा उपयोगिता के कारण); वैशेषिक क्रम: द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय।\n• 'प्रवृत्तिरुभयस्य तु' — सामान्य व विशेष दोनों की क्रियाशीलता प्रवृत्ति (प्रयोग) पर निर्भर।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 1/44-45; च.शा. 6/10): सामान्य वृद्धिकारण; मांस से मांस की सर्वाधिक वृद्धि।\n• चक्रपाणि (च.सू. 1/44 टीका): द्रव्य-गुण-कर्म भेद से सामान्य व विशेष त्रिविध।\n• वैशेषिक (कणाद): सामान्य व विशेष 'बुद्ध्यपेक्ष' — सामान्य पर-अपर, विशेष नित्य द्रव्यों में रहने वाला अन्त्य विशेष।\nSummary: Meat increases flesh most — an application of Samanya being the cause of vriddhi; both true, R explains A.",
+      "ref": "च.सू. 1/44; च.शा. 6/10"
+    },
+    {
+      "subject": "Modern · Surgery",
+      "type": "One-liner",
+      "q": "फिस्चुला-इन-एनो में Goodsall's rule के अनुसार, यदि बाह्य छिद्र (external opening) गुद-द्वार से खींची गई अनुप्रस्थ रेखा के पीछे (posterior) हो, तो ट्रैक्ट —\nAs per Goodsall's rule in fistula-in-ano, if the external opening lies posterior to the transverse anal line, the tract —",
+      "options": [
+        "वक्र होकर पश्च मध्य रेखा (posterior midline) पर आन्तरिक छिद्र में खुलता है\nCurves to open internally in the posterior midline",
+        "सीधा, त्रिज्या रूप (radial) से निकटतम crypt में खुलता है\nRuns straight radially to the nearest crypt",
+        "सदैव अग्र मध्य रेखा में खुलता है\nAlways opens in the anterior midline",
+        "सदैव supralevator होता है\nIs always supralevator"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Goodsall's rule: अनुप्रस्थ गुद रेखा के पीछे का बाह्य छिद्र — ट्रैक्ट वक्र (curved) होकर posterior midline (6 o'clock) में खुलता है; आगे का बाह्य छिद्र — ट्रैक्ट सीधा, radial, निकटतम crypt में।\nExternal openings posterior to the transverse anal line have curved tracts opening in the posterior midline; anterior openings have straight radial tracts.\n\nसम्बन्धित विषय —\n• अपवाद: anterior opening यदि anal verge से 3 cm से अधिक दूर हो, तो वह भी प्रायः वक्र होकर posterior midline में खुलती है।\n• उत्पत्ति — Cryptoglandular theory (anal gland संक्रमण) — सर्वाधिक सामान्य।\n• Parks classification: Intersphincteric (सर्वाधिक सामान्य), Transsphincteric, Suprasphincteric, Extrasphincteric।\n• जाँच: MRI fistulogram (gold standard imaging), Endoanal USG; Fistulogram।\n• उपचार: Fistulotomy, Seton, LIFT, Fibrin glue, VAAFT; आयुर्वेद में क्षारसूत्र — ICMR द्वारा मान्य।\n• Horseshoe fistula — posterior deep postanal space से दोनों ओर फैलता है।\nSummary: Posterior external opening → curved tract → posterior midline internal opening.",
+      "ref": "Bailey & Love's Short Practice of Surgery"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "Statement based",
+      "q": "सुश्रुत अनुसार क्षार के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Kshara as per Sushruta —\nकथन 1: छेदन, भेदन, लेखन करने तथा त्रिदोषघ्न होने के कारण क्षार को शस्त्र-अनुशस्त्रों में प्रधानतम कहा गया है।\nStatement 1: Kshara is called the foremost among Shastra and Anushastra because it does excision, incision and scraping and is tridoshaghna.\nकथन 2: पानीय क्षार मृदु, मध्य और तीक्ष्ण — तीन प्रकार का होता है।\nStatement 2: Paniya Kshara is of three types — Mridu, Madhya and Tikshna.",
+      "options": [
+        "केवल कथन 1 सही\nOnly statement 1 is correct",
+        "केवल कथन 2 सही\nOnly statement 2 is correct",
+        "दोनों सही\nBoth are correct",
+        "दोनों गलत\nBoth are incorrect"
+      ],
+      "ans": 0,
+      "shloka": "शस्त्रानुशस्त्रेभ्यः क्षारः प्रधानतमः, छेद्यभेद्यलेख्यकरणात्त्रिदोषघ्नत्वाद्विशेषक्रियावचारणाच्च॥",
+      "exp": "कथन 1 सु.सू. 11/3 के अनुसार सत्य है। क्षार के दो प्रकार — प्रतिसारणीय (बाह्य प्रयोग) और पानीय (आभ्यन्तर); मृदु, मध्य, तीक्ष्ण — ये तीन भेद प्रतिसारणीय क्षार के हैं, पानीय के नहीं। अतः कथन 2 असत्य।\nStatement 1 is true (Su. Su. 11/3). Kshara is of two kinds — Pratisaraniya (external) and Paniya (internal); the three grades Mridu, Madhya, Tikshna belong to Pratisaraniya kshara. Statement 2 is false.\n\nसम्बन्धित विषय —\n• क्षार के 8 गुण: नातितीक्ष्ण, नातिमृदु, शुक्ल, श्लक्ष्ण, पिच्छिल, अविष्यन्दी, शिव, शीघ्र।\n• क्षार दोष: अतिमृदु, अतिश्वेत, अतितीक्ष्ण, अतिपिच्छिल, अतिसर्पी, अतिसान्द्र, अपक्व, हीनद्रव्य।\n• पानीय क्षार प्रयोग: गर, गुल्म, उदर, अग्निसङ्ग, अजीर्ण, अरोचक, आनाह, शर्करा, अश्मरी, आभ्यन्तर विद्रधि, कृमि, विष, अर्श।\n• प्रतिसारणीय: कुष्ठ, किटिभ, दद्रु, भगन्दर, अर्बुद, अर्श, दुष्टव्रण, नाडीव्रण, मुखरोग आदि।\n• क्षार लगाकर 'वाक्शतमात्र' काल प्रतीक्षा; सम्यक् दग्ध लक्षण — पक्व जाम्बव फल सदृश कृष्ण वर्ण; निर्वापण हेतु अम्लवर्ग (काञ्जी) + घृत-मधु युक्त।\n• क्षार निर्माण में मुष्कक (मोक्षक) प्रधान द्रव्य; क्षारसूत्र हेतु स्नुही क्षीर, अपामार्ग क्षार, हरिद्रा (चक्रदत्त)।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 11): क्षार 'क्षरणात् क्षणनाद्वा क्षारः'; प्रतिसारणीय त्रिविध; अग्नि से भी श्रेष्ठ उपयोगी।\n• वाग्भट (अ.हृ.सू. 30): क्षार को शस्त्र-अनुशस्त्रों में श्रेष्ठ; क्षार कर्म विधि व सम्यक्-हीन-अति दग्ध लक्षण।\n• चक्रपाणि (चक्रदत्त, अर्श/भगन्दर): क्षारसूत्र निर्माण का प्रथम स्पष्ट वर्णन।\nSummary: Kshara is foremost among Shastra-anushastra; the Mridu-Madhya-Tikshna grading is for Pratisaraniya, not Paniya.",
+      "ref": "सु.सू. 11/3"
+    },
+    {
+      "subject": "रोग निदान · Clinical",
+      "type": "Clinical",
+      "q": "35 वर्षीय रोगी मदमत्त हाथी की भाँति निरन्तर, वेगरहित, अत्यधिक मात्रा में मूत्र त्याग करता है (मूत्र में लसीका भी आती है); मूत्र-प्रवृत्ति पर उसका नियन्त्रण नहीं है। चरक अनुसार निदान एवं दोष?\nA 35-year-old patient continuously passes large quantities of urine without force, like an elephant in rut (urine mixed with lasika), with no control over it. As per Charaka, the diagnosis and dosha?",
+      "options": [
+        "उदकमेह — कफज\nUdakameha — Kaphaja",
+        "हस्तिमेह — वातज\nHastimeha — Vataja",
+        "शनैर्मेह — कफज\nShanairmeha — Kaphaja",
+        "लालामेह — कफज\nLalameha — Kaphaja"
+      ],
+      "ans": 1,
+      "shloka": "हस्ती मत्त इवाजस्रं मूत्रं क्षरति यो भृशम्।\nहस्तिमेहिनमाहुस्तमसाध्यं वातकोपतः॥",
+      "exp": "मत्त हाथी के समान निरन्तर, अधिक मात्रा में मूत्र-स्राव हस्तिमेह का लक्षण है; यह वातज (असाध्य) प्रमेह है। उदकमेह में स्वच्छ, अधिक, श्वेत, शीत, गन्धरहित जल-सदृश मूत्र; शनैर्मेह में मन्द-मन्द, धीरे-धीरे मूत्र; लालामेह में लाला (लार) सदृश तन्तुयुक्त पिच्छिल मूत्र — ये कफज हैं।\nContinuous profuse urination like an elephant in rut is Hastimeha — a Vataja, incurable prameha. Udakameha (clear, watery), Shanairmeha (slow, little by little) and Lalameha (saliva-like, stringy) are Kaphaja.\n\nसम्बन्धित विषय —\n• प्रमेह 20: कफज 10 (साध्य), पित्तज 6 (याप्य), वातज 4 (असाध्य)।\n• कफज 10 — उदक, इक्षुवालिकारस, सान्द्र, सान्द्रप्रसाद, शुक्ल, शुक्र, शीत, सिकता, शनैः, आलाल (लाला) मेह।\n• पित्तज 6 — क्षार, काल, नील, लोहित, माञ्जिष्ठ, हारिद्र मेह।\n• वातज 4 — वसा, मज्जा, हस्ति, मधु मेह।\n• इक्षुवालिकारसमेह: ईख के रस सदृश अति मधुर, शीत, ईषत् लवण, आविल मूत्र।\n• प्रमेह के दूष्य (चरक): मेद, मांस, क्लेद, शुक्र, शोणित, वसा, मज्जा, लसीका, रस, ओज — 10।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.नि. 4/43): हस्तिमेह वातज, असाध्य।\n• सुश्रुत (सु.नि. 6): वातज 4 में हस्तिमेह; परन्तु सुश्रुत के कफज में सुरामेह, पिष्टमेह, लवणमेह जैसे भिन्न नाम; पित्तज में अम्लमेह।\n• वाग्भट (अ.हृ.नि. 10): हस्तिमेह — 'हस्ती मत्त इवाजस्रं... सलसीकं विबद्धं च', वातज।\n• सुश्रुत: मधुमेह सहित सभी प्रमेह अन्ततः मधुमेह में परिणत होते हैं (सर्व एव प्रमेहास्तु कालेनाप्रतिकारिणः। मधुमेहत्वमायान्ति)।\nSummary: Elephant-like continuous urination = Hastimeha, a Vataja (incurable) prameha.",
+      "ref": "च.नि. 4/43"
+    },
+    {
+      "subject": "क्रिया शारीर",
+      "type": "One-liner",
+      "q": "धातु पोषण के 'खले-कपोत न्याय' के अनुसार धातुओं का पोषण किस प्रकार होता है?\nAs per 'Khale-kapota nyaya' of Dhatu poshana, how are the dhatus nourished?",
+      "options": [
+        "पूर्व धातु सम्पूर्ण रूप से उत्तर धातु में परिणत होती है\nThe whole of the preceding dhatu transforms into the succeeding one",
+        "प्रत्येक धातु आहार रस से अपने-अपने पोषक अंश को अलग-अलग स्रोतों द्वारा चुनकर ग्रहण करती है\nEach dhatu selectively picks up its own nutrient portion from ahara rasa through its own channel",
+        "आहार रस नहर के जल के समान क्रमशः एक के बाद एक धातु को सींचता है\nAhara rasa irrigates the dhatus one after another like water in a channel to successive fields",
+        "सभी धातुएँ केवल ओज से पोषित होती हैं\nAll dhatus are nourished only by Ojas"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "खले-कपोत न्याय (ग्रहण पक्ष) में जैसे खलिहान से विभिन्न दिशाओं से आए कबूतर अपना-अपना दाना चुनकर अपने-अपने घोंसलों में ले जाते हैं, वैसे ही प्रत्येक धातु आहार रस से अपना पोषक अंश अपने स्रोतस् द्वारा ग्रहण करती है।\nIn Khale-kapota nyaya (grahana paksha), just as pigeons from different directions pick grains from a threshing floor and carry them to their own nests, each dhatu takes its specific nutrients from ahara rasa through its own srotas.\n\nसम्बन्धित विषय —\n• क्षीर-दधि न्याय (परिणाम पक्ष): जैसे दूध सम्पूर्ण रूप से दही बनता है, वैसे पूर्व धातु पूरी उत्तर धातु में परिणत होती है।\n• केदारी-कुल्या न्याय (स्रवण पक्ष): नहर का जल क्रम से पहले, फिर दूसरे, फिर तीसरे खेत को सींचता है — रस पहले रस धातु, फिर रक्त… को पोषित करता है।\n• धात्वग्नि 7 + भूताग्नि 5 + जाठराग्नि 1 = 13 अग्नि (चरक)।\n• प्रत्येक धातु के पाक से — प्रसाद (उत्तर धातु पोषक + स्थायी धातु), किट्ट (मल), उपधातु।\n• सुश्रुत: रस प्रत्येक धातु में 3015 कला (लगभग 5 दिन) रहता है; रस से शुक्र बनने में 1 मास।\n\nविभिन्न आचार्यों का मत —\n• चक्रपाणि (च.चि. 15/16 टीका): तीनों न्यायों — क्षीर-दधि, केदारी-कुल्या, खले-कपोत — — धातु पोषण के तीन पक्षों का उल्लेख।\n• अरुणदत्त / अन्य व्याख्याकार: खले-कपोत न्याय का समर्थन।\n• चरक (च.चि. 15/16): 'रसाद्रक्तं ततो मांसं मांसान्मेदस्ततोऽस्थि च। अस्थ्नो मज्जा ततः शुक्रं शुक्राद्गर्भः प्रसादजः॥' — क्रमिक पोषण।\nSummary: Khale-kapota nyaya = selective uptake (grahana paksha) — each dhatu picks its own share like pigeons from a threshing floor.",
+      "ref": "च.चि. 15/16 (चक्रपाणि टीका)"
+    }
+  ]
+}
