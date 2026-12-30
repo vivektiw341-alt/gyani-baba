@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-31",
+  "day": 26,
+  "questions": [
+    {
+      "subject": "रसशास्त्र",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): रसरत्नसमुच्चय के अनुसार कम्पिल्लक 'साधारण रस' वर्ग में आता है।\nAssertion (A): According to Rasaratnasamuchchaya, Kampillaka belongs to the 'Sadharana Rasa' group.\nकारण (R): रसरत्नसमुच्चय के अनुसार गन्धक, गैरिक, कासीस, कांक्षी, ताल, शिला, अञ्जन और कंकुष्ठ — ये आठ उपरस हैं।\nReason (R): According to Rasaratnasamuchchaya, Gandhaka, Gairika, Kasisa, Kankshi, Tala, Shila, Anjana and Kankushtha are the eight Uparasa.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "रसरत्नसमुच्चय (अध्याय 3) में कम्पिल्लक साधारण रसों में गिना गया है, अतः A सत्य है। उसी अध्याय में वर्णित आठ उपरसों की सूची भी सही है, अतः R भी सत्य है। परन्तु उपरसों की सूची यह नहीं बताती कि कम्पिल्लक साधारण रस क्यों है — इसलिए R, A की व्याख्या नहीं है।\nRRS (ch. 3) counts Kampillaka among the Sadharana rasa, so A is true. The list of 8 Uparasa is also correct, so R is true; but a list of Uparasa does not explain why Kampillaka is a Sadharana rasa.\n\nसम्बन्धित विषय —\n• अष्ट साधारण रस (र.र.स. 3/126-127): कम्पिल्लक, गौरीपाषाण, नवसादर, कपर्द (वराटिका), वह्निजार (अग्निजार), गिरिसिन्दूर, हिंगुल, मृद्दारशृंग।\n• अष्ट उपरस (र.र.स. 3/1): गन्धक, गैरिक, कासीस, कांक्षी (स्फटिका), ताल (हरताल), शिला (मनःशिला), अञ्जन, कंकुष्ठ।\n• अष्ट महारस (र.र.स. 2): अभ्रक, वैक्रान्त, माक्षिक, विमल, शिलाजतु, सस्यक, चपल, खर्पर।\n• कम्पिल्लक (Mallotus philippensis के फल के ग्रन्थिल रोम/रज) — रसशास्त्र में साधारण रस, द्रव्यगुण में विरेचक व कृमिघ्न।\n8 Sadharana rasa: Kampillaka, Gauripashana, Navasadara, Kaparda, Vahnijara, Girisindura, Hingula, Mriddarashringa.\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय: महारस, उपरस और साधारण रस — प्रत्येक वर्ग में 8-8 द्रव्य।\n• रसतरंगिणी: वर्गीकरण भिन्न है — यहाँ हिंगुल, गन्धक आदि को अलग-अलग तरंगों में वर्णित किया गया है और वर्गों की सदस्यता आचार्यों में एक समान नहीं है।\nSummary: Kampillaka = Sadharana rasa (RRS); R is true but unrelated.",
+      "ref": "र.र.स. 3/1, 3/126-127"
+    },
+    {
+      "subject": "Modern · PSM",
+      "type": "Match the following",
+      "q": "स्वास्थ्य सूचकांकों (indices) का उनके मापदण्ड/घटक से सही मिलान कीजिए —\nMatch the health indices with what they measure / their components —\n\n| सूची-I (Index) | सूची-II (मापदण्ड / घटक) |\n|---|---|\n| 1. Breteau index | a. IMR, life expectancy at age one, literacy |\n| 2. Sullivan's index | b. Aedes larvae positive containers per 100 houses inspected |\n| 3. PQLI | c. Life expectancy at birth, education, GNI per capita |\n| 4. HDI | d. Expectation of life free of disability |",
+      "options": [
+        "1-a, 2-b, 3-c, 4-d",
+        "1-b, 2-c, 3-a, 4-d",
+        "1-b, 2-d, 3-a, 4-c",
+        "1-d, 2-b, 3-c, 4-a"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "Breteau index — प्रति 100 निरीक्षित घरों में Aedes लार्वा-युक्त (positive) पात्रों की संख्या। Sullivan's index — विकलांगता-मुक्त जीवन प्रत्याशा (life expectancy minus probable duration of bed disability and inability to perform major activities)। PQLI — IMR, एक वर्ष की आयु पर जीवन प्रत्याशा और साक्षरता। HDI — जन्म पर जीवन प्रत्याशा, शिक्षा (mean व expected years of schooling) और प्रति व्यक्ति GNI (PPP)।\nBreteau = positive containers/100 houses; Sullivan = disability-free life expectancy; PQLI = IMR + LE at age 1 + literacy; HDI = LE at birth + education + GNI per capita.\n\nसम्बन्धित विषय —\n• House index: लार्वा-युक्त घरों का प्रतिशत; Container index: लार्वा-युक्त पात्रों का प्रतिशत।\n• PQLI का मान 0–100 होता है; इसमें आय (income) सम्मिलित नहीं है।\n• HDI का मान 0–1 होता है; UNDP द्वारा प्रकाशित।\n• Sullivan's index को सबसे उन्नत (most advanced) स्वास्थ्य सूचकों में गिना जाता है।\n• DALY = YLL (years of life lost) + YLD (years lived with disability)।\nHouse index = % houses with larvae; PQLI excludes income; HDI ranges 0–1 (UNDP); DALY = YLL + YLD.",
+      "ref": "Park's Textbook of Preventive & Social Medicine"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "50 वर्षीय पुरुष को कई माह से दाहिने कन्धे में वेदना है। हाथ ऊपर उठाने, पीछे ले जाने और कंघी करने में असमर्थ है। परीक्षण में अंस प्रदेश के बन्धन शुष्क हैं तथा वहाँ की सिराएँ संकुचित (आकुञ्चित) होने से बाहु की गति रुक गई है। निदान और मधुकोश के अनुसार दोष क्या है?\nA 50-year-old man has had right shoulder pain for months. He cannot raise his arm, take it backwards or comb his hair. The shoulder ligaments are dried up and the siras are contracted, restricting arm movement. What is the diagnosis and the dosha as per Madhukosha?",
+      "options": [
+        "अवबाहुक — वात-कफ\nAvabahuka — Vata-Kapha",
+        "अंसशोष — वात-कफ\nAmsashosha — Vata-Kapha",
+        "विश्वाची — केवल वात\nVishvachi — Vata only",
+        "मन्यास्तम्भ — कफ-वात\nManyastambha — Kapha-Vata"
+      ],
+      "ans": 0,
+      "shloka": "अंसदेशस्थितो वायुः शोषयित्वांसबन्धनम्।\nसिराश्चाकुञ्च्य तत्रस्थो जनयत्यवबाहुकम्॥",
+      "exp": "अंस प्रदेश में स्थित वायु अंसबन्धन का शोषण कर और सिराओं का आकुञ्चन करके अवबाहुक उत्पन्न करता है (सु.नि. 1/82)। मधुकोश टीका के अनुसार केवल शोषण वाली प्रारम्भिक अवस्था 'अंसशोष' (धातुक्षयजन्य शुद्ध वात) है, जबकि सिरा-आकुञ्चन व गति-अवरोध वाली अवस्था 'अवबाहुक' (वात-कफज) है।\nVata lodged in the shoulder dries the amsabandhana and contracts the siras, producing Avabahuka. Madhukosha: Amsashosha = pure Vata (dhatukshaya, early stage); Avabahuka = Vata-Kapha.\n\nसम्बन्धित विषय —\n• अवबाहुक को आधुनिक Frozen shoulder (adhesive capsulitis) से तुलना की जाती है।\n• अंसशोष में श्लेषक कफ का क्षय (रूक्षता) होता है — यही अवबाहुक की पूर्वावस्था है।\n• विश्वाची: अंगुलियों से बाहु के पृष्ठ तक कण्डराओं को दूषित कर बाहु के कर्म का नाश — गृध्रसी के समान, ऊर्ध्व शाखा में।\n• चिकित्सा: वातव्याधि चिकित्सा; अवबाहुक में नावन नस्य और उत्तरभक्तिक (भोजन के पश्चात्) स्नेहपान विशेष उपयोगी।\nAvabahuka ≈ frozen shoulder; Vishvachi = upper-limb counterpart of Gridhrasi; treatment: Nasya + Uttarabhaktika snehapana.\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.नि. 1/82): अवबाहुक को वातव्याधि में वर्णित किया।\n• माधवकर (मा.नि. 22) व मधुकोश (विजयरक्षित): अंसशोष — शुद्ध वात; अवबाहुक — वात-कफ।\n• अष्टांग संग्रह: अवबाहुक में नावन नस्य व स्नेहपान।\nSummary: Dried shoulder ligaments + contracted siras + restricted arm = Avabahuka (Vata-Kapha per Madhukosha).",
+      "ref": "सु.नि. 1/82; मा.नि. 22 (मधुकोश)"
+    },
+    {
+      "subject": "अष्टांग हृदय",
+      "type": "श्लोक आधारित",
+      "q": "\"चतुःप्रकारो गण्डूषः स्निग्धः शमनशोधनौ। रोपणश्च त्रयस्तत्र त्रिषु योज्याश्चलादिषु॥ अन्त्यो व्रणघ्नः...\" — इस श्लोक के अनुसार पित्तज विकार में कौन-सा गण्डूष प्रयुक्त होता है?\n\"Chatuhprakaro gandushah snigdhah shamanashodhanau...\" — according to this verse, which gandusha is used in Pitta disorders?",
+      "options": [
+        "स्निग्ध गण्डूष\nSnigdha gandusha",
+        "शोधन गण्डूष\nShodhana gandusha",
+        "रोपण गण्डूष\nRopana gandusha",
+        "शमन गण्डूष\nShamana gandusha"
+      ],
+      "ans": 3,
+      "shloka": "चतुःप्रकारो गण्डूषः स्निग्धः शमनशोधनौ।\nरोपणश्च त्रयस्तत्र त्रिषु योज्याश्चलादिषु॥\nअन्त्यो व्रणघ्नः...",
+      "exp": "गण्डूष चार प्रकार का है — स्निग्ध, शमन, शोधन और रोपण। प्रथम तीन क्रमशः वात (चल) आदि तीन दोषों में — स्निग्ध वात में, शमन पित्त में, शोधन कफ में — और अन्तिम (रोपण) व्रण में प्रयोज्य है। शमन गण्डूष तिक्त, कषाय, मधुर औषधों से बनाया जाता है।\nGandusha is of four kinds; the first three are for Vata, Pitta and Kapha in order (Snigdha–Vata, Shamana–Pitta, Shodhana–Kapha) and the last (Ropana) heals ulcers. Shamana gandusha uses tikta, kashaya, madhura drugs.\n\nसम्बन्धित विषय —\n• स्निग्ध गण्डूष: स्वादु-अम्ल-लवण द्रव्यों से साधित स्नेह — वात में।\n• शोधन गण्डूष: तिक्त-कटु-अम्ल-लवण-उष्ण द्रव्य — कफ में।\n• रोपण गण्डूष: कषाय-तिक्त द्रव्य — मुख व्रण में।\n• गण्डूष बनाम कवल: \"असञ्चार्यो मुखे पूर्णे गण्डूषः कवलोऽन्यथा\" — मुख पूर्ण भरकर, बिना घुमाए धारण = गण्डूष; मुख में घुमाया जा सके = कवल।\n• धारण काल: जब तक मुख कफ से पूर्ण न हो जाए अथवा नासा व नेत्र से स्राव न होने लगे।\nGandusha = mouth full, fluid not moved; Kavala = fluid moved; hold till mouth fills with kapha or nose/eyes water.\n\nविभिन्न आचार्यों का मत —\n• वाग्भट (अ.हृ.सू. 22/1-2): स्निग्ध, शमन, शोधन, रोपण।\n• सुश्रुत (सु.चि. 40): स्नैहिक, प्रसादन, शोधन, रोपण — चार प्रकार (शमन के स्थान पर 'प्रसादन')।\nSummary: Pitta → Shamana gandusha (tikta-kashaya-madhura).",
+      "ref": "अ.हृ.सू. 22/1-2"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Statement based",
+      "q": "भल्लातक के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements about Bhallataka —\nकथन 1: भल्लातक का वानस्पतिक नाम Semecarpus anacardium है और यह Anacardiaceae कुल का है।\nStatement 1: Botanical name of Bhallataka is Semecarpus anacardium, family Anacardiaceae.\nकथन 2: भल्लातक का प्रयोज्याङ्ग फल है।\nStatement 2: The useful part of Bhallataka is the fruit.\nकथन 3: भल्लातक शीत वीर्य द्रव्य है।\nStatement 3: Bhallataka is Sheeta virya.\nकथन 4: भल्लातक के तैलीय रस (bhilawanol) के सम्पर्क से त्वचा पर शोथ व स्फोट (contact dermatitis) हो सकते हैं।\nStatement 4: Contact with its oily juice (bhilawanol) can cause swelling and blisters on skin (contact dermatitis).",
+      "options": [
+        "केवल 1 और 2\nOnly 1 and 2",
+        "केवल 1, 2 और 4\nOnly 1, 2 and 4",
+        "केवल 2, 3 और 4\nOnly 2, 3 and 4",
+        "सभी कथन (1, 2, 3 व 4)\nAll statements (1, 2, 3 and 4)"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "भल्लातक (Semecarpus anacardium, Anacardiaceae) का फल प्रयुक्त होता है। यह अत्यन्त उष्ण वीर्य, तीक्ष्ण द्रव्य है — इसलिए 'अग्निमुख' भी कहा जाता है; अतः कथन 3 गलत है। इसके फल के तैलीय रस में bhilawanol (urushiol-सदृश phenolic) होता है जिससे त्वचा पर शोथ, स्फोट व कण्डू होती है।\nBhallataka fruit is used; it is highly Ushna and Tikshna (hence 'Agnimukha'), so statement 3 is wrong. Its oily juice contains bhilawanol, causing contact dermatitis.\n\nसम्बन्धित विषय —\n• पर्याय: अरुष्कर, अग्निमुख, वीरवृक्ष।\n• शोधन: फलों को ईंट के चूर्ण (इष्टिका चूर्ण) के साथ घर्षण कर तैलीय अंश दूर किया जाता है, फिर जल से धोया जाता है।\n• भल्लातक जन्य शोथ (Bhallataka poisoning) में नारिकेल, तिल व नवनीत का प्रयोग प्रचलित है।\n• कर्म: अर्शोघ्न, कुष्ठघ्न, कृमिघ्न, मेध्य, रसायन; विशेषतः कफज-वातज अर्श में।\n• प्रसिद्ध योग: भल्लातक रसायन, अमृतभल्लातक, संजीवनी वटी (भल्लातक घटक)।\nSynonyms: Arushkara, Agnimukha; shodhana by rubbing with brick powder; antidotes: coconut, sesame, butter.\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 1/2 — प्राणकामीय पाद): भल्लातक के रसायन प्रयोग (भल्लातक क्षीर, भल्लातक क्षौद्र, भल्लातक तैल आदि) वर्णित; \"कफजो न स रोगोऽस्ति न विबन्धोऽस्ति कश्चन। यं न भल्लातकं हन्याच्छीघ्रं मेधाग्निवर्धनम्॥\"\n• भावप्रकाश: भल्लातक फल को पक्व अवस्था में तीक्ष्ण, उष्ण, मेध्य, अग्निकर तथा अर्श-कुष्ठ-कृमि नाशक कहा।\nSummary: Statements 1, 2 and 4 correct; Bhallataka is Ushna, not Sheeta.",
+      "ref": "च.चि. 1/2; भावप्रकाश निघण्टु — हरीतक्यादि वर्ग"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "Match the following",
+      "q": "चरक के अनुसार धातु प्रदोषज विकारों का सही मिलान कीजिए —\nMatch the disorders with the dhatu whose vitiation causes them, as per Charaka —\n\n| सूची-I (विकार) | सूची-II (प्रदुष्ट धातु) |\n|---|---|\n| 1. प्लीहा (Pliha) | a. मज्जा (Majja) |\n| 2. गलशुण्डिका (Galashundika) | b. रक्त (Rakta) |\n| 3. अधिदन्त (Adhidanta) | c. अस्थि (Asthi) |\n| 4. तमोदर्शन (Tamodarshana) | d. मांस (Mamsa) |",
+      "options": [
+        "1-d, 2-b, 3-a, 4-c",
+        "1-b, 2-c, 3-d, 4-a",
+        "1-c, 2-d, 3-b, 4-a",
+        "1-b, 2-d, 3-c, 4-a"
+      ],
+      "ans": 3,
+      "shloka": "गुदमेढ्रास्यपाकश्च प्लीहा गुल्मोऽथ विद्रधिः॥ (रक्तप्रदोषज)\nअध्यस्थिदन्तौ दन्तास्थिभेदशूलं विवर्णता। (अस्थिप्रदोषज)\nरुक् पर्वणां भ्रमो मूर्च्छा दर्शनं तमसस्तथा। (मज्जप्रदोषज)",
+      "exp": "चरक विविधाशितपीतीय अध्याय में प्लीहा को रक्तप्रदोषज, गलशुण्डिका को मांसप्रदोषज, अधिदन्त (अध्यस्थि-अधिदन्त) को अस्थिप्रदोषज और तमोदर्शन को मज्जाप्रदोषज विकार कहा गया है।\nCharaka lists Pliha under Rakta, Galashundika under Mamsa, Adhidanta under Asthi and Tamodarshana under Majja pradoshaja vikara.\n\nसम्बन्धित विषय —\n• रसप्रदोषज: अश्रद्धा, अरुचि, आस्यवैरस्य, हृल्लास, गौरव, तन्द्रा, ज्वर, पाण्डुत्व, स्रोतोरोध, क्लैब्य, अकाल वलि-पलित आदि।\n• रक्तप्रदोषज: कुष्ठ, विसर्प, पिडका, रक्तपित्त, असृग्दर, गुद-मेढ्र-आस्य पाक, प्लीहा, गुल्म, विद्रधि, नीलिका, कामला, व्यङ्ग, पिप्लु, तिलकालक, दद्रु, चर्मदल, श्वित्र, पामा, कोठ, अस्रमण्डल।\n• मांसप्रदोषज: अधिमांस, अर्बुद, कील, गलशालूक, गलशुण्डिका, पूतिमांस, अलजी, गण्ड, गण्डमाला, उपजिह्विका।\n• अस्थिप्रदोषज: अध्यस्थि, अधिदन्त, दन्त-अस्थि भेद व शूल, विवर्णता, केश-लोम-नख-श्मश्रु दोष।\n• मज्जप्रदोषज: पर्वों में रुक्, भ्रम, मूर्च्छा, तमोदर्शन, पर्वों में स्थूलमूल अरुंषिका।\nRasa: arochaka, jvara, pandu; Rakta: kushtha, visarpa, kamala, pliha; Mamsa: arbuda, galashundika, upajihvika; Asthi: adhyasthi, adhidanta; Majja: bhrama, murchha, tamodarshana.\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 28/11-18): प्रत्येक धातु के प्रदोषज विकार तथा उनकी चिकित्सा का सूत्र।\n• सुश्रुत (सु.सू. 24): दोष-दूष्य संयोग से रसज, रक्तज, मांसज आदि विकारों का वर्णन — सूची में कुछ भिन्नता।\nSummary: Pliha–Rakta, Galashundika–Mamsa, Adhidanta–Asthi, Tamodarshana–Majja.",
+      "ref": "च.सू. 28/11-18"
+    },
+    {
+      "subject": "अगद तन्त्र · Clinical",
+      "type": "Clinical",
+      "q": "30 वर्षीय पुरुष को एक माह पूर्व एक पागल (अलर्क) कुत्ते ने काटा था, जिसकी उपेक्षा की गई। अब वह जल को देखने या जल का नाम सुनने मात्र से अत्यन्त भयभीत हो जाता है तथा जल या दर्पण में उसे कुत्ते का प्रतिबिम्ब दिखाई देता है। सुश्रुत के अनुसार यह स्थिति और उसका साध्यासाध्यत्व क्या है?\nA 30-year-old man was bitten by a rabid dog a month ago and neglected it. Now he becomes terrified on seeing water or even hearing its name, and sees the dog's image in water or a mirror. As per Sushruta, what is this condition and its prognosis?",
+      "options": [
+        "जलत्रास — सद्यः वमन से सुखसाध्य\nJalatrasa — easily curable with emesis",
+        "दूषीविष — याप्य\nDushivisha — Yapya (palliable)",
+        "जलत्रास — रिष्ट लक्षण, असाध्य\nJalatrasa — Arishta sign, incurable",
+        "अलर्क विष का पूर्वरूप — कृच्छ्रसाध्य\nPurvarupa of Alarka visha — difficult to cure"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "सुश्रुत के अनुसार अलर्क दंश के बाद यदि रोगी जल को देखने या उसका नाम सुनने से ही भयभीत हो जाए तो उसे 'जलत्रास' कहते हैं — यह रिष्ट (मृत्युसूचक) लक्षण है; बिना दंश वाले व्यक्ति में भी जलत्रास रिष्ट माना गया है। जल या दर्पण में कुत्ते का प्रतिबिम्ब देखना भी अशुभ अवस्था का सूचक है। विष स्वयं प्रकुपित हो जाने पर रोगी प्रयत्न से भी नहीं बचता।\nPer Sushruta, terror at the sight or mere mention of water after a rabid-dog bite is Jalatrasa — a fatal (arishta) sign, even in an unbitten person. Seeing the dog's image in water/mirror marks an unfavourable stage; once the poison is spontaneously aggravated the patient cannot be saved.\n\nसम्बन्धित विषय —\n• कारण: पागल पशु (श्वान, शृगाल आदि) में प्रकुपित वात, कफ के साथ मिलकर संज्ञावह स्रोतों को दूषित करता है।\n• श्वान आदि का विष दन्त में रहता है (दंष्ट्राविष)।\n• सुश्रुत का निर्देश: विष के स्वतः प्रकुपित होने से पहले ही चिकित्सा द्वारा उसे उत्कुपित (बाहर निकालने हेतु प्रकुपित) कर लेना चाहिए।\n• औषध: तिल व गुड़ के साथ रूपिका (अर्क) क्षीर, धत्तूर युक्त योग; अलर्क यक्ष की प्रार्थना।\n• आधुनिक: Rabies (hydrophobia) — Lyssavirus; लक्षण प्रकट होने के बाद लगभग 100% घातक; Negri bodies (hippocampus)।\nRabid animal's Vata with Kapha affects sanjnavaha srotas; dog's venom lies in the teeth; modern: rabies is almost always fatal once symptoms appear.\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.क. 6 — मूषिककल्प): अलर्क विष, जलत्रास व उसकी असाध्यता का विस्तृत वर्णन।\n• आधुनिक दृष्टि से भी जलभीति (hydrophobia) प्रकट होने के बाद Rabies लगभग सदैव घातक है — अतः सुश्रुत का 'रिष्ट' कथन आधुनिक तथ्य से मेल खाता है।\nSummary: Hydrophobia after rabid-dog bite = Jalatrasa → Arishta, incurable.",
+      "ref": "सु.क. 6"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "One-liner",
+      "q": "आचार्य सुश्रुत के अनुसार मधु के कितने भेद (मधुजातियाँ) हैं?\nAccording to Acharya Sushruta, how many types of Madhu (honey) are there?",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "10"
+      ],
+      "ans": 0,
+      "shloka": "पौत्तिकं भ्रामरं क्षौद्रं माक्षिकं छात्रमेव च।\nआर्घ्यमौद्दालकं दालमित्यष्टौ मधुजातयः॥",
+      "exp": "सुश्रुत ने द्रवद्रव्य विधि अध्याय में मधु की आठ जातियाँ बताई हैं — पौत्तिक, भ्रामर, क्षौद्र, माक्षिक, छात्र, आर्घ्य, औद्दालक और दाल।\nSushruta lists eight types of honey: Pauttika, Bhramara, Kshaudra, Makshika, Chhatra, Arghya, Auddalaka and Dala.\n\nसम्बन्धित विषय —\n• क्षौद्र मधु विशेषतः शीतल, लघु और लेखन है (सु.सू. 45/135)।\n• पौत्तिक मधु रूक्ष, उष्ण और विष-अन्वय (सविष) होने से अहितकर; भ्रामर मधु गुरु।\n• मधु योगवाही है; उष्ण मधु अथवा मधु को गरम करना विरुद्ध (विषवत्) माना गया है।\n• मधु और घृत समान मात्रा में मिलाना 'मात्रा विरुद्ध' है।\n• नवीन मधु बृंहण, पुराण मधु लेखन (स्थौल्य में)।\nKshaudra is especially cold, light, lekhana; Pauttika is dry, hot, toxic; heated honey and equal honey+ghee are viruddha.\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 27): मधु के 4 भेद — माक्षिक, भ्रामर, क्षौद्र, पौत्तिक; \"माक्षिकं प्रवरं तेषां विशेषाद् भ्रामरं गुरु\"।\n• सुश्रुत (सु.सू. 45/133): 8 भेद।\n• भावप्रकाश: सुश्रुत के समान 8 भेद।\nSummary: Sushruta — 8 types of honey; Charaka — 4.",
+      "ref": "सु.सू. 45/133"
+    },
+    {
+      "subject": "Modern · Paediatrics",
+      "type": "One-liner",
+      "q": "निम्न में से कौन-सा APGAR score का घटक (parameter) नहीं है?\nWhich of the following is NOT a component of the APGAR score?",
+      "options": [
+        "हृदय गति\nHeart rate",
+        "श्वसन प्रयास\nRespiratory effort",
+        "मांसपेशी टोन\nMuscle tone",
+        "रक्तचाप\nBlood pressure"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "APGAR score के पाँच घटक हैं — Appearance (त्वचा का वर्ण), Pulse (हृदय गति), Grimace (reflex irritability), Activity (muscle tone) और Respiration (श्वसन प्रयास)। रक्तचाप इसमें सम्मिलित नहीं है।\nAPGAR = Appearance (colour), Pulse (heart rate), Grimace (reflex irritability), Activity (tone), Respiration. Blood pressure is not included.\n\nसम्बन्धित विषय —\n• Dr. Virginia Apgar ने 1952 में प्रस्तुत किया।\n• जन्म के 1 और 5 मिनट पर आँका जाता है; 5 मिनट पर स्कोर 7 से कम होने पर हर 5 मिनट पर 20 मिनट तक दोहराया जाता है।\n• प्रत्येक घटक 0–2 अंक; कुल 0–10। 7–10 सामान्य, 4–6 मध्यम अवसाद, 0–3 गम्भीर अवसाद।\n• पुनर्जीवन (resuscitation) का निर्णय APGAR की प्रतीक्षा किए बिना श्वसन व हृदय गति के आधार पर लिया जाता है।\n• नवजात श्वसन कष्ट हेतु: Silverman-Anderson score (preterm) और Downes score।\nIntroduced 1952; scored at 1 & 5 min; 0–10 (7–10 normal); resuscitation is not delayed for APGAR; Silverman-Anderson & Downes scores assess respiratory distress.",
+      "ref": "Ghai Essential Pediatrics"
+    },
+    {
+      "subject": "भैषज्य कल्पना",
+      "type": "One-liner",
+      "q": "आचार्य शार्ङ्गधर के अनुसार विषघ्न लेप की मोटाई (उत्सेध) कितनी होनी चाहिए?\nAccording to Acharya Sharangdhara, what should be the thickness of Vishaghna lepa?",
+      "options": [
+        "अंगुल का तृतीयांश (1/3 अंगुल)\nOne-third of an angula",
+        "अंगुल का चतुर्थांश (1/4 अंगुल)\nOne-fourth of an angula",
+        "अर्ध अंगुल (1/2 अंगुल)\nHalf an angula",
+        "एक अंगुल\nOne angula"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "शार्ङ्गधर ने लेप के तीन प्रकार बताए — दोषघ्न, विषघ्न और वर्ण्य। इनकी मोटाई क्रमशः 1/4 अंगुल, 1/3 अंगुल और 1/2 अंगुल है। अतः विषघ्न लेप 1/3 अंगुल मोटा लगाया जाता है।\nSharangdhara describes three lepas — Doshaghna, Vishaghna and Varnya — with thickness 1/4, 1/3 and 1/2 angula respectively. Vishaghna lepa = 1/3 angula.\n\nसम्बन्धित विषय —\n• सबसे पतला: दोषघ्न (1/4 अंगुल); सबसे मोटा: वर्ण्य (1/2 अंगुल)।\n• लेप प्रतिलोम दिशा (रोमों के विपरीत) में लगाया जाता है ताकि औषध रोमकूपों में प्रवेश करे।\n• सामान्यतः रात्रि में लेप नहीं लगाया जाता।\n• सूखने लगे लेप को हटा देना चाहिए; एक बार प्रयुक्त लेप पुनः प्रयोग नहीं किया जाता।\n• लेपादि विधि शार्ङ्गधर उत्तर खण्ड के 11वें अध्याय में वर्णित है।\nDoshaghna thinnest (1/4), Varnya thickest (1/2); apply against the hair direction; avoid at night; remove when drying.\n\nविभिन्न आचार्यों का मत —\n• शार्ङ्गधर (शा.उ. 11): दोषघ्न, विषघ्न, वर्ण्य — तीन प्रकार।\n• सुश्रुत (सु.सू. 18): प्रलेप, प्रदेह, आलेप — तीन प्रकार; लेप की मोटाई आर्द्र महिष चर्म के समान।\nSummary: Vishaghna lepa thickness = 1/3 angula (Sharangdhara).",
+      "ref": "शा.उ. 11"
+    }
+  ]
+}
