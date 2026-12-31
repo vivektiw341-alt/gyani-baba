@@ -1,0 +1,156 @@
+{
+  "date": "2027-01-01",
+  "day": 27,
+  "questions": [
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "रसरत्नसमुच्चय अनुसार पारद की पञ्च गतियों (जिनसे पारद की हानि होती है) में निम्न में से कौन-सी सम्मिलित नहीं है?\nAs per Rasaratna Samuccaya, which of the following is NOT among the five Gatis (modes of loss) of Parada?",
+      "options": [
+        "जलगा\nJalaga",
+        "हंसगा\nHamsaga",
+        "धूमगा\nDhumaga",
+        "वायुगा\nVayuga"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "पारद की पाँच गतियाँ हैं — जलगा, हंसगा, मलगा, धूमगा और जीवगा। 'वायुगा' नाम की कोई गति वर्णित नहीं है।\nThe five Gatis of Parada are Jalaga, Hamsaga, Malaga, Dhumaga and Jivaga; there is no 'Vayuga'.\n\nसम्बन्धित विषय —\n• जलगा — जल से धोते समय पारद का जल के साथ बह जाना / ऊपर तैरकर नष्ट होना।\n• हंसगा — चञ्चलता (अत्यधिक गतिशीलता) के कारण इधर-उधर उछलकर हानि।\n• मलगा — मल/दोषों के साथ पारद का निकल जाना।\n• धूमगा — अग्नि-ताप पर धूम (वाष्प) रूप में उड़ जाना; इसके नियन्त्रण हेतु नियमन संस्कार।\n• जीवगा (अदृश्य गति) — अपनी अस्थिर (volatile) प्रकृति से अदृश्य होकर नष्ट होना।\n• अष्ट संस्कारों में प्रथम स्वेदन; मूर्च्छन के बाद उत्थापन, पातन, बोधन, नियमन, दीपन।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय: पाँच गतियाँ — जलगा, हंसगा, मलगा, धूमगा, जीवगा।\n• अन्य रसग्रन्थ: जीवगा को 'अदृश्य गति' भी कहा गया है; पातन, नियमन आदि संस्कार इन गतियों से होने वाली हानि रोकने हेतु हैं।\nParada is lost through five Gatis; Niyamana samskara checks its volatility.",
+      "ref": "र.र.स. 1/83-85"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "30 वर्षीय पुरुष, जो चिन्ताग्रस्त रहता है, रूक्ष, अल्प व शीत अन्न लेता है और बार-बार उपवास करता है, अब अस्थान पर हँसता, मुस्कराता, नाचता, गाता, अंग-विक्षेप करता और रोता है। उसकी त्वचा परुष व अरुण वर्ण की है, वह कृश है और भोजन के जीर्ण होने पर लक्षण बढ़ जाते हैं। चरक के अनुसार निदान और प्रथम चिकित्सा क्या है?\nA worried 30-year-old man taking dry, scanty, cold food with frequent fasting now laughs, smiles, dances, sings, moves limbs and weeps inappropriately; he is lean with rough, reddish skin, and symptoms worsen after digestion of food. Per Charaka, diagnosis and first line of treatment?",
+      "options": [
+        "वातज उन्माद — वमन\nVataja Unmada — Vamana",
+        "वातज उन्माद — स्नेहपान\nVataja Unmada — Snehapana",
+        "पित्तज उन्माद — विरेचन\nPittaja Unmada — Virechana",
+        "वातज उन्माद — निरूह बस्ति\nVataja Unmada — Niruha Basti"
+      ],
+      "ans": 1,
+      "shloka": "उन्मादे वातजे पूर्वं स्नेहपानं विशेषवित्।\nकुर्यादावृतमार्गे तु सस्नेहं मृदु शोधनम्॥",
+      "exp": "रूक्ष-अल्प-शीत अन्न, उपवास व चिन्ता से बढ़ा वात अस्थान हास्य, स्मित, नृत्य, गीत, अंग-विक्षेप, रोदन, पारुष्य, कार्श्य, अरुण वर्ण तथा जीर्णान्न पर बल (वृद्धि) — ये वातज उन्माद के रूप हैं (च.चि. 9/9-10)। चरक के अनुसार वातज उन्माद में सर्वप्रथम स्नेहपान कराना चाहिए।\nThese are features of Vataja Unmada; Charaka advises Snehapana first.\n\nसम्बन्धित विषय —\n• यदि वात से मार्ग आवृत हो — स्नेहयुक्त मृदु शोधन (च.चि. 9/25)।\n• कफ-पित्तज उन्माद — स्नेहन-स्वेदन के बाद वमन व विरेचन, फिर संसर्जन क्रम (च.चि. 9/26)।\n• इसके बाद निरूह-अनुवासन बस्ति व शिरोविरेचन (च.चि. 9/27); शुद्धि से मन, स्मृति व संज्ञा लौटती है।\n• उन्माद के भेद (चरक): वातज, पित्तज, कफज, सन्निपातज और आगन्तुज — 5।\n• पित्तज उन्माद लक्षण च.चि. 9/12, कफज च.चि. 9/14 में।\n\nविभिन्न आचार्यों का मत —\n• चरक: उन्माद 5 प्रकार; वातज में पहले स्नेहपान।\n• सुश्रुत (उ.तं. 62): उन्माद 6 प्रकार — वातज, पित्तज, कफज, सन्निपातज, शोकज व विषज।\n• वाग्भट (अ.हृ.उ. 6): 6 प्रकार (दोषज 4 + आधिज + विषज) तथा भूतोन्माद पृथक्।\nCharaka: Snehapana first in Vataja Unmada; Vamana-Virechana in Kapha-Pittaja.",
+      "ref": "च.चि. 9/25"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "श्लोक आधारित",
+      "q": "\"रूक्षः शीतो लघुः सूक्ष्मश्चलोऽथ विशदः खरः\" — चरक द्वारा वर्णित वात के इन गुणों में से कौन-सा गुण वाग्भट (अ.हृ.सू. 1/11) के वात गुणों में नहीं गिना गया है?\n\"Rukshah shito laghuh sukshmash-chalo'tha vishadah kharah\" — which of these Vata Gunas of Charaka is NOT counted among Vagbhata's Vata Gunas?",
+      "options": [
+        "रूक्ष\nRuksha",
+        "सूक्ष्म\nSukshma",
+        "विशद\nVishada",
+        "खर\nKhara"
+      ],
+      "ans": 2,
+      "shloka": "रूक्षः शीतो लघुः सूक्ष्मश्चलोऽथ विशदः खरः।\nविपरीतगुणैर्द्रव्यैर्मारुतः सम्प्रशाम्यति॥",
+      "exp": "चरक ने वात के 7 गुण बताए — रूक्ष, शीत, लघु, सूक्ष्म, चल, विशद, खर। वाग्भट ने 6 गुण बताए — 'तत्र रूक्षो लघुः शीतः खरः सूक्ष्मश्चलोऽनिलः' — इसमें विशद नहीं है।\nCharaka lists 7 Vata Gunas; Vagbhata lists 6 and omits Vishada.\n\nसम्बन्धित विषय —\n• पित्त (चरक): सस्नेहमुष्णं तीक्ष्णं च द्रवमम्लं सरं कटु (च.सू. 1/60)।\n• पित्त (वाग्भट): पित्तं सस्नेहतीक्ष्णोष्णं लघु विस्रं सरं द्रवम् (अ.हृ.सू. 1/11)।\n• कफ (चरक): गुरुशीतमृदुस्निग्धमधुरस्थिरपिच्छिलाः (च.सू. 1/61)।\n• कफ (वाग्भट): स्निग्धः शीतो गुरुर्मन्दः श्लक्ष्णो मृत्स्नः स्थिरः कफः (अ.हृ.सू. 1/12)।\n• दोष शमन का सिद्धान्त — विपरीत गुण वाले द्रव्यों से।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 1/59): वात के 7 गुण, विशद सहित।\n• वाग्भट (अ.हृ.सू. 1/11): वात के 6 गुण, विशद नहीं।\n• चरक (च.सू. 12/4, वातकलाकलीय): रूक्ष, लघु, शीत, दारुण, खर, विशद — 6 गुण।\nVishada is in Charaka's list but absent from Vagbhata's.",
+      "ref": "च.सू. 1/59"
+    },
+    {
+      "subject": "Modern · FMT",
+      "type": "One-liner",
+      "q": "'Every contact leaves a trace' (प्रत्येक सम्पर्क अपना चिह्न छोड़ता है) — forensic science का यह आधारभूत सिद्धान्त किस नाम से जाना जाता है?\n'Every contact leaves a trace' — this basic principle of forensic science is known as?",
+      "options": [
+        "Locard's exchange principle",
+        "Casper's dictum",
+        "Puppe's rule",
+        "Nysten's rule"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "Edmond Locard के अनुसार अपराधी व घटनास्थल/पीड़ित के बीच सम्पर्क होने पर पदार्थों (बाल, रेशे, रक्त, मिट्टी आदि) का आदान-प्रदान होता है — यही trace evidence का आधार है।\nLocard's exchange principle: whenever two objects come in contact, there is a transfer of material — the basis of trace evidence.\n\nसम्बन्धित विषय —\n• Casper's dictum — विघटन की दर: वायु : जल : मिट्टी = 1 : 2 : 8।\n• Puppe's rule — सिर पर अनेक fractures में पहले वाले fracture की रेखा बाद वाले को रोक देती है (क्रम निर्धारण)।\n• Nysten's rule — Rigor mortis का क्रम (पहले myocardium, फिर eyelids, चेहरा, ऊपर से नीचे)।\n• Rule of Haase — भ्रूण की लम्बाई से गर्भ आयु।\n• Galton — fingerprints (dactylography) का वैज्ञानिक आधार।\nLocard = trace evidence; Casper = decomposition; Puppe = sequence of skull fractures.",
+      "ref": "Reddy's Essentials of Forensic Medicine & Toxicology"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Statement based",
+      "q": "भावप्रकाश अनुसार हरीतकी की सात जातियों के प्रयोग के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding the use of seven types of Haritaki as per Bhavaprakasha —\nकथन 1: विजया सभी रोगों में प्रयुक्त होती है।\nStatement 1: Vijaya is used in all diseases.\nकथन 2: रोहिणी का प्रयोग प्रलेप (लेप) हेतु श्रेष्ठ है।\nStatement 2: Rohini is best for external application (Pralepa).\nकथन 3: अमृता शोधन हेतु तथा अभया अक्षिरोग में प्रशस्त है।\nStatement 3: Amrita is used for Shodhana and Abhaya in eye diseases.\nकथन 4: चेतकी चूर्ण हेतु प्रशस्त है और यह त्रिरेखा वाली होती है।\nStatement 4: Chetaki is best for Churna and has three lines.",
+      "options": [
+        "केवल 1, 2 और 3\nOnly 1, 2 and 3",
+        "केवल 2 और 4\nOnly 2 and 4",
+        "केवल 1, 3 और 4\nOnly 1, 3 and 4",
+        "सभी कथन सही\nAll statements correct"
+      ],
+      "ans": 2,
+      "shloka": "विजया सर्वरोगेषु रोहिणी व्रणरोहिणी।\nप्रलेपे पूतना योज्या शोधनार्थेऽमृता हिता॥\nअक्षिरोगेऽभया शस्ता जीवन्ती सर्वरोगहृत्।\nचूर्णार्थे चेतकी शस्ता यथायुक्तं प्रयोजयेत्॥",
+      "exp": "कथन 2 गलत है — रोहिणी व्रणरोपण (व्रणरोहिणी) हेतु है; प्रलेप हेतु पूतना प्रयुक्त होती है। शेष कथन सही हैं।\nStatement 2 is wrong — Rohini heals wounds; Putana is used for Pralepa.\n\nसम्बन्धित विषय —\n• सात जातियाँ: विजया, रोहिणी, पूतना, अमृता, अभया, जीवन्ती, चेतकी (भा.प्र.नि. हरीतक्यादि वर्ग 8)।\n• आकृति (भा.प्र.नि. 9-10): विजया — अलाबु (लौकी) समान वृत्त; रोहिणी — वृत्त; पूतना — अस्थिमती (बड़ी गुठली), सूक्ष्म; अमृता — मांसल; अभया — पञ्चरेखा; जीवन्ती — स्वर्णवर्णी; चेतकी — त्रिरेखा।\n• जीवन्ती भी सर्वरोगहर बताई गई है।\n• चेतकी के दो भेद — श्वेत और कृष्ण।\n• हरीतकी: पञ्चरसा (लवण रहित), कषाय प्रधान, उष्णवीर्य, मधुर विपाक।\n\nविभिन्न आचार्यों का मत —\n• भावप्रकाश: 7 जातियाँ व उनके पृथक् प्रयोग।\n• चरक (च.सू. 25/40): 'हरीतकी पथ्यानाम्' — पथ्य द्रव्यों में श्रेष्ठ।\n• वाग्भट (अ.हृ.सू. 6): हरीतकी को पञ्चरसा, उष्ण, सर्वदोषप्रशमनी कहा।\nVijaya — all diseases; Rohini — wounds; Putana — lepa; Amrita — shodhana; Abhaya — eyes; Chetaki — churna.",
+      "ref": "भा.प्र.नि. हरीतक्यादि वर्ग 11-12"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 40 वर्षीय दुर्बल, अल्पाग्नि व बहुश्लेष्मा पुरुष, जो वात-मूत्र-पुरीष के वेगों का धारण करता है, ने अतिमात्रा में गुरु, रूक्ष, शीत भोजन किया। आहार न ऊपर (वमन) जाता है न नीचे (अतिसार); आमाशय में अलसीभूत (रुका हुआ) होकर तीव्र शूल व आनाह उत्पन्न करता है।\nPassage: A 40-year-old weak man with poor Agni and excess Kapha, who suppresses urges of flatus, urine and stool, eats an excessive heavy, dry, cold meal. The food neither comes out by vomiting nor by diarrhoea; it lies stagnant in the stomach causing severe colic and distension.\n\n1. रोग का नाम / Name of the disease\n2. साध्य अवस्था में प्रथम चिकित्सा / First treatment in curable stage\n3. यदि अतिदुष्ट दोष तिर्यक् जाकर शरीर को दण्डवत् स्तब्ध कर दें / If vitiated doshas move obliquely and make the body stiff like a stick\n4. यदि वही आम ऊपर-नीचे दोनों मार्गों से प्रवृत्त हो / If the same Ama is expelled through both upper and lower routes\n\na. विसूचिका / Visuchika\nb. दण्डालसक — असाध्य / Dandalasaka — incurable\nc. अलसक / Alasaka\nd. सलवण उष्ण जल पिलाकर वमन (उल्लेखन) / Emesis after drinking warm salted water",
+      "options": [
+        "1-c, 2-b, 3-d, 4-a",
+        "1-a, 2-d, 3-b, 4-c",
+        "1-c, 2-a, 3-b, 4-d",
+        "1-c, 2-d, 3-b, 4-a"
+      ],
+      "ans": 3,
+      "shloka": "तत्र साध्यमामं प्रदुष्टमलसीभूतमुल्लेखयेदादौ पाययित्वा सलवणमुष्णं वारि",
+      "exp": "दुर्बल, अल्पाग्नि, बहुश्लेष्मा और वेगधारी व्यक्ति में अतिमात्रा आहार आम बनकर न ऊपर जाता है न नीचे — यह अलसक है। साध्य अलसक में सर्वप्रथम सलवण उष्ण जल पिलाकर वमन (उल्लेखन) कराते हैं, फिर स्वेदन, फलवर्ति व उपवास। अतिदुष्ट दोष शरीर को दण्ड के समान स्तब्ध कर दें तो दण्डालसक — असाध्य। आम ऊपर-नीचे दोनों ओर प्रवृत्त हो तो विसूचिका।\nAlasaka: food stagnates without vomiting or purging; first treatment is emesis with warm saline water. Dandalasaka (body stiff like a stick) is incurable; Visuchika has both vomiting and purging.\n\nसम्बन्धित विषय —\n• आमदोष के दो भेद (च.वि. 2/10-11): विसूचिका और अलसक।\n• आमविष — विरुद्ध चिकित्सा व आशुकारी होने से 'परम असाध्य' (च.वि. 2/12)।\n• आम की चिकित्सा का मूल सिद्धान्त — अपतर्पण, फिर पाचन-दीपन औषध (च.वि. 2/13)।\n• त्रिविध कुक्षि विभाग: एक भाग मूर्त आहार, एक भाग द्रव, एक भाग वात-पित्त-कफ हेतु।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.वि. 2/11-13): विसूचिका, अलसक, दण्डालसक व आमविष का वर्णन।\n• सुश्रुत (उ.तं. 56): विषूचिका, अलसक और विलम्बिका — तीन अजीर्णजन्य रोग।\n• वाग्भट (अ.हृ.सू. 8): अलसक, विषूचिका, दण्डालसक और विलम्बिका का वर्णन।\nAlasaka → salted warm water emesis first; Dandalasaka and Ama-visha are incurable.",
+      "ref": "च.वि. 2/12-13"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "Assertion - Reason",
+      "q": "अभिकथन (A): सुश्रुत के अनुसार चतुर्विध आन्तरिक्ष जल (धार, कार, तौषार, हैम) में धार जल प्रधान (श्रेष्ठ) है।\nAssertion (A): As per Sushruta, among the four types of Antariksha Jala (Dhara, Kara, Taushara, Haima), Dhara is the best.\nकारण (R): धार जल लघु होता है।\nReason (R): Dhara water is light (Laghu).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है\nBoth A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है\nBoth A and R are true but R is not the correct explanation of A",
+        "A सत्य है परन्तु R असत्य है\nA is true but R is false",
+        "A असत्य है परन्तु R सत्य है\nA is false but R is true"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "सुश्रुत ने आन्तरिक्ष जल चार प्रकार का बताया — धार (वर्षा), कार (ओले/करका), तौषार (ओस/तुषार) और हैम (हिम)। इनमें धार जल लघुत्व के कारण प्रधान है — अतः R, A की सही व्याख्या है।\nSushruta: of the four celestial waters, Dhara (rain) is best because of its lightness.\n\nसम्बन्धित विषय —\n• धार जल के दो भेद — गाङ्ग और सामुद्र; गाङ्ग जल श्रेष्ठ, सामुद्र प्रायः अहितकर।\n• परीक्षा: रजत (चाँदी) पात्र में शालि-ओदन रखने पर यदि वर्ण न बदले और ओदन क्लिन्न न हो तो गाङ्ग जल।\n• जल के मूल दो भेद — आन्तरिक्ष और भौम।\n• सुश्रुत ने क्षीर व मूत्र दोनों के 8-8 भेद बताए।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 45): आन्तरिक्ष जल 4 प्रकार; धार श्रेष्ठ।\n• चरक (च.सू. 27): 'जलमेकविधं सर्वं पतत्यैन्द्रं नभस्तलात्' — मूल रूप से जल एक ही प्रकार का (ऐन्द्र), भूमि व काल के अनुसार गुण बदलते हैं।\nDhara > Kara, Taushara, Haima; Gangeya Dhara is the best.",
+      "ref": "सु.सू. 45"
+    },
+    {
+      "subject": "Modern · Pharmacology",
+      "type": "One-liner",
+      "q": "Torsades de pointes (QT prolongation के साथ polymorphic ventricular tachycardia) की प्रथम-पंक्ति (drug of choice) चिकित्सा क्या है?\nWhat is the drug of choice for Torsades de pointes (polymorphic VT with prolonged QT)?",
+      "options": [
+        "Amiodarone",
+        "IV Magnesium sulphate",
+        "Procainamide",
+        "Sotalol"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "Torsades de pointes में IV Magnesium sulphate (2 g IV) drug of choice है — यह serum Mg स्तर सामान्य होने पर भी प्रभावी है। Amiodarone, procainamide, sotalol स्वयं QT बढ़ाते हैं, अतः वर्जित हैं।\nIV MgSO4 is the drug of choice; class Ia and III drugs prolong QT and can worsen it.\n\nसम्बन्धित विषय —\n• QT बढ़ाने वाली औषधियाँ: Class Ia (quinidine, procainamide), Class III (sotalol, amiodarone), macrolides, fluoroquinolones, antipsychotics, ondansetron, TCAs।\n• Hypokalaemia व hypomagnesaemia — प्रमुख predisposing कारण।\n• Refractory में: isoprenaline या overdrive pacing (heart rate बढ़ाकर QT घटाना)।\n• Haemodynamically unstable → defibrillation।\n• Congenital long QT — beta blockers।\nTorsades → IV MgSO4; avoid QT-prolonging drugs; correct K and Mg.",
+      "ref": "KD Tripathi — Essentials of Medical Pharmacology"
+    },
+    {
+      "subject": "रोग निदान",
+      "type": "Match the following",
+      "q": "विभिन्न आचार्यों द्वारा वर्णित रोगी/रोग परीक्षा विधियों का सही मिलान कीजिए —\nMatch the methods of examination with the Acharyas —\n\n| सूची-I (आचार्य) | सूची-II (परीक्षा) |\n|---|---|\n| 1. चरक / Charaka | a. अष्टविध — नाडी, मूत्र, मल, जिह्वा, शब्द, स्पर्श, दृक्, आकृति / Ashtavidha |\n| 2. सुश्रुत / Sushruta | b. त्रिविध — आप्तोपदेश, प्रत्यक्ष, अनुमान / Aptopadesha, Pratyaksha, Anumana |\n| 3. वाग्भट / Vagbhata | c. षड्विध — पञ्च ज्ञानेन्द्रिय व प्रश्न / Five senses and questioning |\n| 4. योगरत्नाकर / Yogaratnakara | d. त्रिविध — दर्शन, स्पर्शन, प्रश्न / Darshana, Sparshana, Prashna |",
+      "options": [
+        "1-c, 2-b, 3-d, 4-a",
+        "1-b, 2-c, 3-d, 4-a",
+        "1-b, 2-d, 3-c, 4-a",
+        "1-d, 2-c, 3-b, 4-a"
+      ],
+      "ans": 1,
+      "shloka": "दर्शनस्पर्शनप्रश्नैः परीक्षेत च रोगिणम्।",
+      "exp": "चरक ने त्रिविध रोगविशेष विज्ञान — आप्तोपदेश, प्रत्यक्ष, अनुमान (च.वि. 4/3); सुश्रुत ने षड्विध — श्रोत्रादि पाँच इन्द्रियों व प्रश्न से (सु.सू. 10/4); वाग्भट ने दर्शन, स्पर्शन, प्रश्न (अ.हृ.सू. 1/22); योगरत्नाकर ने अष्टविध परीक्षा बताई।\nCharaka — Aptopadesha, Pratyaksha, Anumana; Sushruta — six-fold; Vagbhata — Darshana, Sparshana, Prashna; Yogaratnakara — eight-fold.\n\nसम्बन्धित विषय —\n• चरक — दशविध आतुर परीक्षा: प्रकृति, विकृति, सार, संहनन, प्रमाण, सात्म्य, सत्त्व, आहारशक्ति, व्यायामशक्ति, वय (च.वि. 8/94)।\n• चरक — रोग परीक्षा हेतु निदान पञ्चक: निदान, पूर्वरूप, रूप, उपशय, सम्प्राप्ति।\n• अष्टविध परीक्षा में नाडी परीक्षा का प्रथम उल्लेख शार्ङ्गधर संहिता में मिलता है।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.वि. 4/3): त्रिविध प्रमाण-परीक्षा; युक्ति को च.सू. 11 में चतुर्थ प्रमाण।\n• सुश्रुत (सु.सू. 10/4): षड्विध विज्ञानोपाय।\n• वाग्भट (अ.हृ.सू. 1/22): त्रिविध — दर्शन, स्पर्शन, प्रश्न।\n• योगरत्नाकर: अष्टविध परीक्षा।\nCharaka 3, Sushruta 6, Vagbhata 3 (darshana-sparshana-prashna), Yogaratnakara 8.",
+      "ref": "च.वि. 4/3; सु.सू. 10/4; अ.हृ.सू. 1/22"
+    },
+    {
+      "subject": "क्रिया शारीर",
+      "type": "श्लोक आधारित",
+      "q": "\"रसात् स्तन्यं ततो रक्तमसृजः कण्डराः सिराः। मांसाद्वसा त्वचः षट् च मेदसः ____॥\" — चरक के अनुसार मेद धातु का उपधातु क्या है?\n\"Rasat stanyam tato raktam asrijah kandarah sirah; mamsad vasa tvachah shat cha medasah ____\" — per Charaka, the Upadhatu of Meda is?",
+      "options": [
+        "स्वेद\nSweda",
+        "केश\nKesha",
+        "सन्धि\nSandhi",
+        "स्नायु\nSnayu"
+      ],
+      "ans": 3,
+      "shloka": "रसात् स्तन्यं ततो रक्तमसृजः कण्डराः सिराः।\nमांसाद्वसा त्वचः षट् च मेदसः स्नायुसम्भवः॥",
+      "exp": "चरक के अनुसार मेद से स्नायु की उत्पत्ति होती है (मेदसः स्नायुसम्भवः)।\nPer Charaka, Snayu is the Upadhatu of Meda.\n\nसम्बन्धित विषय —\n• चरक के उपधातु: रस — स्तन्य, रज; रक्त — कण्डरा, सिरा; मांस — वसा, षट् त्वचा; मेद — स्नायु।\n• चरक ने केवल 4 धातुओं (रस, रक्त, मांस, मेद) के उपधातु बताए; अस्थि, मज्जा, शुक्र के उपधातु नहीं।\n• धातु क्रम (च.चि. 15/16): रस → रक्त → मांस → मेद → अस्थि → मज्जा → शुक्र → गर्भ।\n• उपधातु — धातु का पोषण नहीं करते, केवल शरीर धारण करते हैं।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 15/17): मेद का उपधातु स्नायु।\n• शार्ङ्गधर (शा.पू. 5): सात उपधातु — स्तन्य, रज, वसा, स्वेद, दन्त, केश, ओज; इसमें मेद का उपधातु स्वेद।\n• चक्रपाणि: उपधातु धातुओं से उत्पन्न होते हैं पर आगे धातु नहीं बनाते।\nCharaka: Meda → Snayu; Sharangadhara: Meda → Sweda.",
+      "ref": "च.चि. 15/17"
+    }
+  ]
+}
