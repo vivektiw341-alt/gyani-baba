@@ -408,5 +408,10 @@
   "status": "hardcopy_only",
   "first": "2026-12-27",
   "disc": false
+ },
+ "a2d7130a609a32f412a02b3f6f4f7be6de3b6383ae0c8a7ba068fbc46c390530": {
+  "status": "hardcopy_only",
+  "first": "2026-12-31",
+  "disc": false
  }
 }
