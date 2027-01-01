@@ -1,5 +1,56 @@
 [
  {
+  "id": "5d7a803db21f",
+  "h": "25de0ab41528de130f2f4ff50d0589739f286c543c7e242837bf4af31ed23cf9",
+  "ts": 1798796379,
+  "date": "1 जन. 2027",
+  "sub": "Modern (PSM – Health Indices)",
+  "q": "health indices(PQLI) (HDI) etc",
+  "a": [
+   {
+    "t": "p",
+    "x": "Health indices (स्वास्थ्य सूचकांक) वे संयुक्त (composite) मापक हैं जो किसी देश/समुदाय के स्वास्थ्य और जीवन-गुणवत्ता को एक अंक में व्यक्त करते हैं। PSM में इन्हें 'Quality of life indicators' के अंतर्गत पढ़ा जाता है। मुख्य indices इस प्रकार हैं —"
+   },
+   {
+    "t": "l",
+    "x": "1. PQLI (Physical Quality of Life Index) — Morris D. Morris (1979)। तीन घटक: (i) Infant Mortality Rate, (ii) Life expectancy at age one (1 वर्ष की आयु पर जीवन-प्रत्याशा), (iii) Literacy (साक्षरता)। तीनों को 0–100 पर scale करके औसत लिया जाता है; मान 0–100। इसमें आय (income/GNP) शामिल नहीं है — यही इसकी खास पहचान है।"
+   },
+   {
+    "t": "l",
+    "x": "2. HDI (Human Development Index) — UNDP, 1990 (Human Development Report; विचार: महबूब-उल-हक)। तीन आयाम: (i) लंबा व स्वस्थ जीवन — Life expectancy at birth, (ii) ज्ञान — mean years of schooling (25+ वर्ष) व expected years of schooling (बच्चे), (iii) जीवन-स्तर — GNI per capita (PPP US$)। मान 0–1; 2010 से geometric mean से गणना।"
+   },
+   {
+    "t": "l",
+    "x": "HDI श्रेणियाँ: Very high ≥ 0.800, High 0.700–0.799, Medium 0.550–0.699, Low < 0.550।"
+   },
+   {
+    "t": "l",
+    "x": "3. Sullivan's Index (disability-free life expectancy) = Life expectancy − गंभीर disability/bed-disability की अनुमानित अवधि। इसे सबसे उन्नत (most advanced) health indicator माना जाता है।"
+   },
+   {
+    "t": "l",
+    "x": "4. DALY (Disability Adjusted Life Years) = YLL (समयपूर्व मृत्यु से खोए वर्ष) + YLD (disability के साथ जिए वर्ष)। 1 DALY = स्वस्थ जीवन का 1 खोया वर्ष; Burden of disease का माप (World Development Report 1993 / GBD study)।"
+   },
+   {
+    "t": "l",
+    "x": "5. QALY (Quality Adjusted Life Years) — उपचार से मिले वर्षों को जीवन-गुणवत्ता (0–1) से गुणा करके; cost-effectiveness analysis में प्रयोग। HALE (Health Adjusted Life Expectancy) — WHO द्वारा प्रयुक्त 'स्वस्थ जीवन-प्रत्याशा'।"
+   },
+   {
+    "t": "l",
+    "x": "6. UNDP के अन्य indices: GDI (Gender Development Index), GII (Gender Inequality Index — प्रजनन स्वास्थ्य, सशक्तिकरण, श्रम-बाज़ार), MPI (Multidimensional Poverty Index — स्वास्थ्य, शिक्षा, जीवन-स्तर)।"
+   },
+   {
+    "t": "p",
+    "x": "याद रखने की युक्ति: PQLI = 'IMR + LE at 1 + Literacy' (No income); HDI = 'Health + Education + Income' (LE at birth)। PQLI में LE 'एक वर्ष' पर, HDI में 'जन्म' पर — यह अंतर MCQ में बार-बार पूछा जाता है।"
+   },
+   {
+    "t": "p",
+    "x": "Exam tip: 'Income शामिल नहीं' → PQLI; 'Most advanced indicator' → Sullivan's index; 'Burden of disease' → DALY; 'Cost-effectiveness' → QALY; HDI किस संस्था द्वारा → UNDP। नवीनतम HDI value/rank हर वर्ष की Human Development Report से ही देखें, क्योंकि यह बदलती रहती है।"
+   }
+  ],
+  "pub": true
+ },
+ {
   "id": "e261e7199c3e",
   "h": "07971d4b6f32fcf258f95cb254bf6161088e8cca2bd8b04bbbdeac4d408886cd",
   "ts": 1798794193,
