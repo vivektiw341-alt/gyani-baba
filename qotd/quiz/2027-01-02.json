@@ -1,0 +1,156 @@
+{
+  "date": "2027-01-02",
+  "day": 28,
+  "questions": [
+    {
+      "subject": "प्रसूति तन्त्र",
+      "type": "Statement based",
+      "q": "सूतिका काल (प्रसवोत्तर काल की अवधि) के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Sutika Kala (duration of the puerperium) —\n\nकथन 1: सुश्रुत के अनुसार नियमित आहार-विहार के पालन के डेढ़ मास (1½ मास) बाद स्त्री 'सूतिका' संज्ञा से मुक्त होती है।\nStatement 1: As per Sushruta, after 1½ months of regulated diet and conduct, the woman is free from the term 'Sutika'.\nकथन 2: कुछ आचार्यों के मत में सूतिका काल पुनः रजोदर्शन (आर्तव के पुनः प्रकट होने) तक रहता है।\nStatement 2: According to some Acharyas, Sutika Kala lasts until the reappearance of menstruation.\nकथन 3: आचार्य काश्यप के अनुसार सूतिका काल 45 दिन का है।\nStatement 3: As per Acharya Kashyapa, Sutika Kala is 45 days.\nकथन 4: भावप्रकाश के अनुसार सूतिका काल डेढ़ मास या पुनः रजोदर्शन तक है।\nStatement 4: As per Bhavaprakasha, Sutika Kala is 1½ months or till the next menstruation.",
+      "options": [
+        "केवल 1 और 2 सही\nOnly 1 and 2 are correct",
+        "केवल 1, 2 और 4 सही\nOnly 1, 2 and 4 are correct",
+        "केवल 2, 3 और 4 सही\nOnly 2, 3 and 4 are correct",
+        "सभी कथन सही\nAll statements are correct"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "कथन 3 गलत है — आचार्य काश्यप ने सूतिका काल 6 मास माना है, 45 दिन नहीं। शेष कथन सही हैं।\nStatement 3 is wrong — Kashyapa gives Sutika Kala as 6 months, not 45 days; the rest are correct.\n\nसम्बन्धित विषय —\n• सुश्रुत: डेढ़ मास के बाद स्त्री 'सूतिका' नहीं रहती; कुछ आचार्य — पुनः रजोदर्शन तक।\n• आधुनिक puerperium — लगभग 6 सप्ताह (42 दिन), जो डेढ़ मास के लगभग समान है।\n• सूतिका परिचर्या का उद्देश्य — गर्भवृद्धि व प्रसव से क्षीण धातुओं की पूर्ति, अग्नि-बल की रक्षा, वात का शमन।\n• प्रसव के बाद प्रथम दिनों में स्नेहपान (घृत/तैल + पिप्पल्यादि चूर्ण) तथा यवागू — वातशमन व अग्निदीपन हेतु।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.शा. 10): 1½ मास; मतान्तर से पुनः रजोदर्शन तक।\n• अष्टांग संग्रह / अष्टांग हृदय: 1½ मास या पुनः रजोदर्शन तक।\n• भावप्रकाश व योगरत्नाकर: 1½ मास या पुनः रजोदर्शन तक।\n• काश्यप: 6 मास।\n• चरक: स्पष्ट अवधि नहीं दी।\nSutika Kala: 1½ months (Sushruta, Vagbhata, Bhavaprakasha); 6 months (Kashyapa).",
+      "ref": "सु.शा. 10"
+    },
+    {
+      "subject": "Modern · Surgery",
+      "type": "One-liner",
+      "q": "निम्न में से कौन-सा Saint's triad का घटक नहीं है?\nWhich of the following is NOT a component of Saint's triad?",
+      "options": [
+        "Hiatus hernia",
+        "Gallstones (Cholelithiasis)",
+        "Colonic diverticulosis",
+        "Peptic ulcer"
+      ],
+      "ans": 3,
+      "shloka": "",
+      "exp": "Saint's triad में तीन स्थितियाँ एक साथ पाई जाती हैं — Hiatus hernia, Gallstones और Colonic diverticulosis। Peptic ulcer इसका घटक नहीं है।\nSaint's triad is the co-existence of hiatus hernia, gallstones and colonic diverticulosis; peptic ulcer is not a part of it.\n\nसम्बन्धित विषय —\n• महत्त्व: एक रोग के लक्षणों को दूसरे का मान लेने से गलत शल्यकर्म हो सकता है — एक रोगी में कई रोग साथ हो सकते हैं।\n• Charcot's triad — ज्वर/rigors, कामला, RUQ शूल → Ascending cholangitis; + hypotension व mental confusion = Reynolds' pentad।\n• Whipple's triad — Insulinoma (hypoglycaemia के लक्षण, निम्न रक्त शर्करा, glucose से राहत)।\n• Virchow's triad — stasis, endothelial injury, hypercoagulability (thrombosis)।\n• Beck's triad — hypotension, raised JVP, muffled heart sounds → Cardiac tamponade।\n• Murphy's sign — acute cholecystitis; Courvoisier's law — palpable painless GB + jaundice → प्रायः पत्थर नहीं (periampullary/pancreatic carcinoma)।\nSaint's triad = hiatus hernia + gallstones + colonic diverticulosis.",
+      "ref": "Bailey & Love's Short Practice of Surgery"
+    },
+    {
+      "subject": "चरक संहिता",
+      "type": "One-liner",
+      "q": "चरक के त्रिविध रोगमार्ग के अनुसार निम्न में से कौन-सा रोग शाखा (बाह्य) और कोष्ठ (आभ्यन्तर) — दोनों रोगमार्गों में वर्णित है?\nAs per Charaka's three Rogamargas, which disease is described under both Shakha (external) and Koshtha (internal) routes?",
+      "options": [
+        "गुल्म\nGulma",
+        "पक्षवध\nPakshavadha",
+        "अपची\nApachi",
+        "विसूचिका\nVisuchika"
+      ],
+      "ans": 0,
+      "shloka": "गण्डपिडकालज्यपचीचर्मकीलाधिमांसमषककुष्ठव्यङ्गादयो विकारा बहिर्मार्गजाश्च विसर्पश्वयथुगुल्मार्शोविद्रध्यादयः शाखानुसारिणो भवन्ति रोगाः ... ज्वरातीसारच्छर्द्यलसकविसूचिकाकासश्वासहिक्कानाहोदरप्लीहादयोऽन्तर्मार्गजाश्च विसर्पश्वयथुगुल्मार्शोविद्रध्यादयः कोष्ठानुसारिणो भवन्ति रोगाः॥",
+      "exp": "विसर्प, श्वयथु, गुल्म, अर्श और विद्रधि — ये पाँच रोग 'बहिर्मार्गज' रूप में शाखानुसारी तथा 'अन्तर्मार्गज' रूप में कोष्ठानुसारी — दोनों सूचियों में हैं। पक्षवध मध्यम मार्ग, अपची शाखा तथा विसूचिका कोष्ठ मार्ग का रोग है।\nVisarpa, Shvayathu, Gulma, Arsha and Vidradhi appear in both lists (external and internal varieties); Pakshavadha is madhyama, Apachi shakha and Visuchika koshtha.\n\nसम्बन्धित विषय —\n• शाखा (बाह्य) मार्ग — रक्तादि धातु एवं त्वक्; रोग: गण्ड, पिडका, अलजी, अपची, चर्मकील, अधिमांस, मषक, कुष्ठ, व्यङ्ग।\n• मध्यम मार्ग — मर्म (शिर, हृदय, बस्ति आदि), अस्थिसन्धि, कण्डरा-स्नायु; रोग: पक्षवध, ग्रह, अपतानक, अर्दित, शोष, राजयक्ष्मा, अस्थिसन्धिशूल, गुदभ्रंश, शिरो-हृद्-बस्तिरोग।\n• कोष्ठ (आभ्यन्तर) मार्ग — महास्रोतस्; रोग: ज्वर, अतिसार, छर्दि, अलसक, विसूचिका, कास, श्वास, हिक्का, आनाह, उदर, प्लीहा।\n• दोषों की शाखा से कोष्ठ में गति — व्यायाम, ऊष्मा, हितसेवन के अभाव, वायु की द्रुतगति से (च.सू. 28)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 11/48-49): त्रिविध रोगमार्ग — शाखा, मध्यम (मर्मास्थिसन्धि), कोष्ठ।\n• वाग्भट (अ.हृ.सू. 12): रोगमार्ग — बाह्य, मध्य, आभ्यन्तर; इसी प्रकार के रोग-उदाहरण।\n• चक्रपाणि: विसर्पादि के दोनों प्रकार होने से इन्हें दोनों मार्गों में गिना गया।\nGulma (with Visarpa, Shvayathu, Arsha, Vidradhi) belongs to both Shakha and Koshtha marga.",
+      "ref": "च.सू. 11/48-49"
+    },
+    {
+      "subject": "काय चिकित्सा · Clinical",
+      "type": "Clinical",
+      "q": "Passage: 45 वर्षीय स्थूल पुरुष अधिक स्निग्ध, गुरु, शीत आहार लेता है और दिन में सोता है। अब उसकी दोनों जाँघें भारी, स्तब्ध व शीत हैं; वह पैर उठा नहीं पाता, उसे लगता है मानो जाँघें टूटी हुई/पराई हों, पैर रखने पर वेदना होती है और शीत स्पर्श का ज्ञान नहीं होता।\nPassage: A 45-year-old obese man takes excess unctuous, heavy, cold food and sleeps by day. Now both thighs are heavy, stiff and cold; he cannot lift his legs, feels the thighs are as if broken/not his own, has pain on placing the foot and cannot perceive cold touch.\n\n1. निदान / Diagnosis\n2. प्रधान दोष-दूष्य / Main dosha-dushya\n3. निषिद्ध कर्म / Contraindicated procedures\n4. चिकित्सा सिद्धान्त व विहार / Line of treatment & regimen\n\na. कफ + मेद (आम सहित), वात-पित्त को दबाकर / Kapha with Meda (with Ama)\nb. रूक्षण, कफक्षपण; शर्करा-सिकता पर चलना, नदी में प्रतिस्रोत तैरना / Rukshana, reducing Kapha; walking on gravel/sand, swimming against the current\nc. ऊरुस्तम्भ (आढ्यवात) / Urustambha\nd. स्नेहन, बस्ति, विरेचन, वमन — सभी / Snehana, Basti, Virechana, Vamana — all",
+      "options": [
+        "1-c, 2-b, 3-d, 4-a",
+        "1-a, 2-c, 3-b, 4-d",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-d, 2-a, 3-c, 4-b"
+      ],
+      "ans": 2,
+      "shloka": "तस्य न स्नेहनं कार्यं न बस्तिर्न विरेचनम्। न चैव वमनं ...॥",
+      "exp": "लक्षण ऊरुस्तम्भ के हैं — गुरु-स्निग्ध-शीत आहार से आम युक्त कफ-मेद ऊरुओं में स्थित होकर स्तम्भ करता है। चरक ने इसमें स्नेहन, बस्ति, विरेचन, वमन सभी निषिद्ध कहे हैं तथा संशमन, क्षपण, शोषण (रूक्षण) चिकित्सा बताई है।\nThe features are of Urustambha — Kapha with Meda and Ama lodged in the thighs. Charaka forbids snehana, basti, virechana and vamana, and advises samshamana, kshapana and shoshana (rukshana).\n\nसम्बन्धित विषय —\n• कारण कि शोधन क्यों नहीं — स्नेहन व बस्ति सदा कफ बढ़ाते हैं; वमन-विरेचन आमाशय-गत कफ-पित्त निकालते हैं और बस्ति पक्वाशय को, परन्तु ऊरु में आम-मेद से स्तब्ध कफ इनसे नहीं निकलता (च.चि. 27/21-24)।\n• आहार — यव, श्यामाक, कोद्रव, अलवण शाक; क्षार, अरिष्ट, हरीतकी, मधूदक, पिप्पली (च.चि. 27/26-28)।\n• विहार — प्रातः शर्करा व सिकता पर चलना (27/58); शीतल नदी में प्रतिस्रोत तैरना, स्वच्छ शीतल सरोवर में बार-बार तैरना (27/59)।\n• भ्रम से वातव्याधि मानकर स्नेहन करने पर पैरों में गुरुता व सुप्ति बढ़ती है (27/16)।\n• असाध्य लक्षण — दाह, तोद, कम्प युक्त; नवीन व इनसे रहित — साध्य (27/19)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 27): ऊरुस्तम्भ को पृथक् अध्याय; पञ्चकर्म निषेध; रूक्षण प्रधान चिकित्सा।\n• सुश्रुत (सु.नि. 1): ऊरुस्तम्भ को वातव्याधि प्रकरण में 'आढ्यवात' नाम से वर्णित।\n• वाग्भट (अ.हृ.नि. 15): ऊरुस्तम्भ को 'आढ्यवात' भी कहा; कफ-मेद-आम युक्त; चिकित्सा में रूक्षण (अ.हृ.चि. 21)।\nUrustambha: Kapha-Meda-Ama in thighs; all Panchakarma contraindicated; treat by Rukshana.",
+      "ref": "च.चि. 27/20"
+    },
+    {
+      "subject": "द्रव्यगुण",
+      "type": "Statement based",
+      "q": "कुटज के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Kutaja —\n\nकथन 1: कुटज का वानस्पतिक नाम Holarrhena pubescens (syn. H. antidysenterica) तथा कुल Apocynaceae है।\nStatement 1: Botanical name of Kutaja is Holarrhena pubescens (syn. H. antidysenterica), family Apocynaceae.\nकथन 2: कुटज के बीज 'इन्द्रयव' कहलाते हैं।\nStatement 2: Seeds of Kutaja are called 'Indrayava'.\nकथन 3: चरक ने कुटजत्वक् को श्लेष्म-पित्त-रक्त संग्राहिक व उपशोषण कर्म में अग्र्य कहा है।\nStatement 3: Charaka declared Kutaja bark as the best for astringing Kapha-Pitta-Rakta and for drying (upashoshana).\nकथन 4: कुटज का प्रमुख सक्रिय घटक Embelin है।\nStatement 4: The main active principle of Kutaja is Embelin.",
+      "options": [
+        "केवल 1, 3 और 4 सही\nOnly 1, 3 and 4 are correct",
+        "केवल 1, 2 और 3 सही\nOnly 1, 2 and 3 are correct",
+        "केवल 2 और 4 सही\nOnly 2 and 4 are correct",
+        "सभी कथन सही\nAll statements are correct"
+      ],
+      "ans": 1,
+      "shloka": "",
+      "exp": "कथन 4 गलत है — कुटज का प्रमुख alkaloid Conessine है; Embelin विडङ्ग (Embelia ribes) का सक्रिय घटक है।\nStatement 4 is wrong — Kutaja's main alkaloid is Conessine; Embelin belongs to Vidanga.\n\nसम्बन्धित विषय —\n• कुटज — रस: तिक्त, कषाय; वीर्य: शीत; विपाक: कटु; कर्म: संग्राही, दीपन, अतिसारघ्न, अर्शोघ्न; प्रयोज्याङ्ग: त्वक्, बीज।\n• प्रमुख योग — कुटजारिष्ट, कुटजघन वटी, कुटजावलेह, कुटजपुटपाक (अतिसार/ग्रहणी/रक्तार्श)।\n• अन्य अग्र्य (च.सू. 25): विडङ्ग — कृमिघ्न; मुस्ता — सांग्राहिक-दीपनीय-पाचनीय; आमलकी — वयःस्थापन; हरीतकी — पथ्य।\n• इन्द्रयव (कुटज बीज) व कटु इन्द्रयव (Wrightia tinctoria) में भेद जानें।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 25/40): कुटजत्वक् श्लेष्म-पित्त-रक्त संग्राहिक-उपशोषणानां श्रेष्ठ; च.सू. 4 में अर्शोघ्न, आस्थापनोपग आदि महाकषायों में।\n• सुश्रुत: आरग्वधादि गण में कुटज।\n• भावप्रकाश: कुटज (श्वेत — पुरुष कुटज) व इन्द्रयव; रक्तातिसार व अर्श में श्रेष्ठ।\nKutaja: Holarrhena, Apocynaceae; seeds Indrayava; agrya for sangrahi-upashoshana; active principle Conessine.",
+      "ref": "च.सू. 25/40"
+    },
+    {
+      "subject": "रसशास्त्र",
+      "type": "One-liner",
+      "q": "रसरत्नसमुच्चय के लोह (धातु) वर्गीकरण के अनुसार निम्न में से कौन-सा 'पूतिलोह' है?\nAs per the metal classification of Rasaratna Samuccaya, which of the following is a 'Putiloha'?",
+      "options": [
+        "ताम्र\nTamra (Copper)",
+        "पित्तल\nPittala (Brass)",
+        "वङ्ग\nVanga (Tin)",
+        "कांस्य\nKamsya (Bell-metal)"
+      ],
+      "ans": 2,
+      "shloka": "",
+      "exp": "रसरत्नसमुच्चय में नाग (सीसा) और वङ्ग (रांगा) को 'पूतिलोह' कहा गया है — ये दुर्गन्धयुक्त, अल्प गलनांक वाले धातु हैं।\nRRS classes Naga (lead) and Vanga (tin) as Putiloha — low-melting metals with foul odour on heating.\n\nसम्बन्धित विषय —\n• शुद्ध लोह — स्वर्ण, रजत, ताम्र, लोह (4)।\n• पूतिलोह — नाग, वङ्ग (2)।\n• मिश्र लोह — पित्तल (ताम्र + यशद), कांस्य (ताम्र + वङ्ग), वर्तलोह (पञ्चलोह)।\n• वङ्ग के दो भेद — खुरक (श्रेष्ठ, औषधि हेतु) व मिश्रक।\n• नाग-वङ्ग का सामान्य व विशेष शोधन — तप्त द्रव रूप में निर्गुण्डी/चूर्णोदक आदि में ढालना।\n\nविभिन्न आचार्यों का मत —\n• रसरत्नसमुच्चय (अ. 5): शुद्ध, पूति, मिश्र — त्रिविध लोह वर्ग।\n• रसतरङ्गिणी: धातु वर्ग में सप्त धातु (स्वर्ण, रजत, ताम्र, लोह, नाग, वङ्ग, यशद) व उपधातु; पित्तल-कांस्य मिश्र धातु।\n• आयुर्वेद प्रकाश: भी यही शुद्ध-पूति-मिश्र विभाजन स्वीकार करता है।\nPutiloha = Naga and Vanga; Mishraloha = Pittala, Kamsya, Vartaloha.",
+      "ref": "र.र.स. 5"
+    },
+    {
+      "subject": "Modern · Medicine",
+      "type": "Statement based",
+      "q": "Pleural effusion को exudate पहचानने के Light's criteria के सम्बन्ध में कथनों पर विचार कीजिए —\nConsider the statements regarding Light's criteria for identifying an exudative pleural effusion —\n\nकथन 1: Pleural fluid protein / serum protein का अनुपात > 0.5\nStatement 1: Pleural fluid protein / serum protein ratio > 0.5\nकथन 2: Pleural fluid LDH / serum LDH का अनुपात > 0.6\nStatement 2: Pleural fluid LDH / serum LDH ratio > 0.6\nकथन 3: Pleural fluid LDH > serum LDH की upper limit of normal का 2/3\nStatement 3: Pleural fluid LDH > 2/3 of the upper limit of normal serum LDH\nकथन 4: Exudate कहने के लिए तीनों में से कम से कम दो मानदण्ड आवश्यक हैं।\nStatement 4: At least two of the three criteria are needed to call it an exudate.",
+      "options": [
+        "केवल 1, 2 और 3 सही\nOnly 1, 2 and 3 are correct",
+        "केवल 1 और 2 सही\nOnly 1 and 2 are correct",
+        "केवल 2, 3 और 4 सही\nOnly 2, 3 and 4 are correct",
+        "सभी कथन सही\nAll statements are correct"
+      ],
+      "ans": 0,
+      "shloka": "",
+      "exp": "कथन 4 गलत है — तीनों में से कोई एक (≥ 1) मानदण्ड पूरा होने पर ही effusion को exudate माना जाता है।\nStatement 4 is wrong — meeting any ONE of the three criteria classifies the effusion as exudate.\n\nसम्बन्धित विषय —\n• Light's criteria — sensitivity ~98%, specificity ~77%; diuretics ले रहे heart failure रोगी में transudate भी exudate जैसा दिख सकता है → serum-pleural albumin gradient > 1.2 g/dL हो तो transudate।\n• Transudate के कारण — CHF (सबसे सामान्य), cirrhosis, nephrotic syndrome, hypoalbuminaemia।\n• Exudate के कारण — parapneumonic, TB, malignancy, pulmonary embolism, pancreatitis।\n• TB effusion — lymphocyte-predominant, ADA > 40 U/L; low glucose effusion — RA, empyema, TB, malignancy।\n• Empyema में chest drain के संकेत — pH < 7.2, glucose < 60 mg/dL, pus/organisms।\nLight's criteria: protein ratio > 0.5, LDH ratio > 0.6, fluid LDH > 2/3 ULN — any one = exudate.",
+      "ref": "Harrison's Principles of Internal Medicine"
+    },
+    {
+      "subject": "सुश्रुत संहिता",
+      "type": "Match the following",
+      "q": "सुश्रुत के अनुसार रक्त (शोणित) के गुण और उनसे सम्बन्धित महाभूत का सही मिलान कीजिए —\nMatch the qualities of Rakta with their Mahabhutas as per Sushruta —\n\n| सूची-I (गुण / Quality) | सूची-II (महाभूत / Mahabhuta) |\n|---|---|\n| 1. विस्रता (Vistrata — विशिष्ट गन्ध) | a. वायु (Vayu) |\n| 2. द्रवता (Dravata — द्रवत्व) | b. पृथ्वी (Prithvi) |\n| 3. राग (Raga — लालिमा) | c. तेज (Teja) |\n| 4. स्पन्दन (Spandana — गति) | d. जल (Jala) |",
+      "options": [
+        "1-d, 2-b, 3-c, 4-a",
+        "1-b, 2-d, 3-a, 4-c",
+        "1-c, 2-d, 3-b, 4-a",
+        "1-b, 2-d, 3-c, 4-a"
+      ],
+      "ans": 3,
+      "shloka": "विस्रता द्रवता रागः स्पन्दनं लघुता तथा। भूम्यादीनां गुणा ह्येते दृश्यन्ते चात्र शोणिते॥",
+      "exp": "सुश्रुत ने रक्त को पाञ्चभौतिक बताया — विस्रता पृथ्वी से, द्रवता जल से, राग तेज से, स्पन्दन वायु से और लघुता आकाश से।\nSushruta: Rakta is panchabhautika — smell from Prithvi, liquidity from Jala, red colour from Teja, movement from Vayu, lightness from Akasha.\n\nसम्बन्धित विषय —\n• रक्त की उत्पत्ति — रस धातु से रञ्जक पित्त द्वारा (यकृत-प्लीहा में रञ्जन)।\n• रक्त का प्रमाण — चरक: 8 अञ्जलि (च.शा. 7/15)।\n• रक्त — दश प्राणायतनों में एक; पित्त का प्रधान आश्रय।\n• सुश्रुत ने शोणित को व्रण व रोगोत्पत्ति में विशेष महत्त्व देते हुए दोष तुल्य माना — 'रक्त चतुर्थ दोष' (सु.सू. 21)।\n• शुद्ध रक्त — इन्द्रगोप (बीरबहूटी) समान वर्ण, न अति संहत न अति विरल।\n\nविभिन्न आचार्यों का मत —\n• सुश्रुत (सु.सू. 14/9): रक्त पाञ्चभौतिक; (सु.सू. 14): रक्त को 'जीव' कहा — 'देहस्य रुधिरं मूलं रुधिरेणैव धार्यते'।\n• चरक (च.सू. 24): 'विशुद्ध रक्त' के लक्षण व रक्तज रोग; रक्त को जीव का आधार माना।\n• वाग्भट (अ.हृ.सू. 11): रक्त का कर्म — 'जीवनं रक्तम्'।\nRakta: Vistrata–Prithvi, Dravata–Jala, Raga–Teja, Spandana–Vayu, Laghuta–Akasha.",
+      "ref": "सु.सू. 14/9"
+    },
+    {
+      "subject": "रोग निदान · Clinical",
+      "type": "Clinical",
+      "q": "28 वर्षीय युवक के वक्ष (छाती) पर श्वेत-ताम्र वर्ण के, पतले (तनु) चकत्ते हैं, जो अलाबु (लौकी) के पुष्प जैसे दिखते हैं। चकत्तों को रगड़ने पर सूक्ष्म धूलि (रज) जैसे शल्क झड़ते हैं। चरक अनुसार निदान और दोष क्या है?\nA 28-year-old man has thin, white-coppery patches on the chest resembling the flower of Alabu (bottle gourd); on rubbing, fine dust-like scales fall. As per Charaka, what is the diagnosis and its dosha?",
+      "options": [
+        "किटिभ — वात-कफ\nKitibha — Vata-Kapha",
+        "सिध्म — वात-कफ\nSidhma — Vata-Kapha",
+        "पुण्डरीक — कफ-पित्त\nPundarika — Kapha-Pitta",
+        "दद्रु — पित्त-कफ\nDadru — Pitta-Kapha"
+      ],
+      "ans": 1,
+      "shloka": "श्वेतं ताम्रं तनु च यद्रजो घृष्टं विमुञ्चति। प्रायश्चोरसि तत्सिध्ममलाबुकुसुमोपमम्॥",
+      "exp": "श्वेत-ताम्र, तनु, रगड़ने पर रज छोड़ने वाला, प्रायः उर (वक्ष) पर, अलाबुपुष्प समान — ये सिध्म के लक्षण हैं; चरक ने सिध्म को वात-कफ प्रधान महाकुष्ठ माना है।\nWhite-coppery, thin, dust on rubbing, mostly on chest, like Alabu flower — Sidhma, a Vata-Kapha Mahakushtha per Charaka (resembles Pityriasis versicolor).\n\nसम्बन्धित विषय —\n• चरक के 7 महाकुष्ठ — कपाल (वात), औदुम्बर (पित्त), मण्डल (कफ), ऋष्यजिह्व (वात-पित्त), पुण्डरीक (कफ-पित्त), सिध्म (वात-कफ), काकणक (त्रिदोषज, असाध्य)।\n• 11 क्षुद्र कुष्ठ — एककुष्ठ, चर्माख्य, किटिभ, विपादिका, अलसक (वात-कफ); पामा, शतारु, विस्फोटक, दद्रु, चर्मदल (पित्त-कफ); विचर्चिका (कफ)।\n• किटिभ — श्याव, किण (व्रणवस्तु) समान खर स्पर्श, परुष।\n• आधुनिक तुलना — सिध्म ≈ Pityriasis versicolor; किटिभ ≈ Psoriasis; दद्रु ≈ Tinea।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.चि. 7): सिध्म — महाकुष्ठ, वात-कफज।\n• सुश्रुत (सु.नि. 5): सिध्म को क्षुद्र कुष्ठ में गिना; दद्रु को महाकुष्ठ में।\n• वाग्भट (अ.हृ.नि. 14): चरक का अनुसरण — सिध्म महाकुष्ठ।\nSidhma: Vata-Kapha; Mahakushtha in Charaka, Kshudra in Sushruta.",
+      "ref": "च.चि. 7/19"
+    },
+    {
+      "subject": "पदार्थ विज्ञान",
+      "type": "श्लोक आधारित",
+      "q": "\"____ च विशेषं च गुणान् द्रव्याणि कर्म च। समवायं च तज्ज्ञात्वा तन्त्रोक्तं विधिमास्थिताः॥\" — चरक द्वारा षट् पदार्थों की गणना में रिक्त स्थान पर (प्रथम) कौन-सा पदार्थ है?\nIn Charaka's enumeration of the six Padarthas in this shloka, which Padartha fills the blank (listed first)?",
+      "options": [
+        "सामान्य\nSamanya",
+        "द्रव्य\nDravya",
+        "गुण\nGuna",
+        "समवाय\nSamavaya"
+      ],
+      "ans": 0,
+      "shloka": "सामान्यं च विशेषं च गुणान् द्रव्याणि कर्म च। समवायं च तज्ज्ञात्वा तन्त्रोक्तं विधिमास्थिताः॥",
+      "exp": "चरक ने षट् पदार्थों में 'सामान्य' को प्रथम रखा — क्योंकि चिकित्सा का मूल सिद्धान्त सामान्य-विशेष (वृद्धि-ह्रास) है।\nCharaka lists Samanya first, since Samanya-Vishesha (increase-decrease) is the basis of treatment.\n\nसम्बन्धित विषय —\n• चरक क्रम — सामान्य, विशेष, गुण, द्रव्य, कर्म, समवाय।\n• वैशेषिक (कणाद) क्रम — द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय; बाद में अभाव जोड़कर 7 पदार्थ।\n• 'सर्वदा सर्वभावानां सामान्यं वृद्धिकारणम्। ह्रासहेतुर्विशेषश्च' (च.सू. 1/44)।\n• कारण द्रव्य 9 — पञ्चमहाभूत, आत्मा, मन, काल, दिक् (च.सू. 1/48)।\n• चरक अनुसार गुण 41 — 20 गुर्वादि, 5 अर्थ (शब्दादि), 10 परादि, 6 आध्यात्मिक (बुद्धि, इच्छा, द्वेष, सुख, दुःख, प्रयत्न)।\n\nविभिन्न आचार्यों का मत —\n• चरक (च.सू. 1/28-29): सामान्य को प्रथम — चिकित्सा-उपयोगिता से।\n• कणाद (वैशेषिक सूत्र): द्रव्य को प्रथम — सबका आश्रय होने से।\n• चक्रपाणि: सामान्य-विशेष को पहले रखना चिकित्सा में उनकी प्रधानता दिखाता है।\nCharaka's order: Samanya, Vishesha, Guna, Dravya, Karma, Samavaya.",
+      "ref": "च.सू. 1/28-29"
+    }
+  ]
+}
